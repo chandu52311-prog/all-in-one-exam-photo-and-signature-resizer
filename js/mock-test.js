@@ -9,6 +9,7 @@
   const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_2BqA77mr-KyhwkqRcYMh0g_tQbM_zE9";
   const STORAGE_BUCKET = "exam-papers";
   const BUNDLE_JSON_URL = `${SUPABASE_URL}/storage/v1/object/public/${STORAGE_BUCKET}/supabase_mocks_ready.json`;
+  const GUEST_PROGRESS_KEY = "er_guest_progress";
 
   const GOLD_ACTIVE_BTN =
     "px-3.5 py-2 rounded-xl text-xs font-extrabold transition border border-amber-400 bg-gradient-to-r from-amber-500/30 to-yellow-500/20 text-amber-300 shadow-[0_0_18px_rgba(245,158,11,0.25)] cursor-pointer";
@@ -220,25 +221,82 @@
   let cbtAnswers = {};
   let cbtVisited = new Set();
   let cbtReview = new Set();
+  let cbtTotalSeconds = 3600;
   let cbtTimerSeconds = 3600;
   let cbtEndTime = 0;
   let cbtTimerInterval = null;
   let cbtSubmitted = false;
   let cbtLoadToken = 0;
-  let cbtExternalWindow = null;
   let mobilePaletteOpen = false;
+  let questionFontPx = 16;
+  let urgentBeepPlayed = false;
+
+  function handleBeforeUnloadGuard(e) {
+    if (!cbtSubmitted && CBT_ACTIVE_QUESTIONS.length > 0 && document.body.classList.contains('er-exam-live')) {
+      e.preventDefault();
+      e.returnValue = '';
+    }
+  }
+
+  function handleCbtKeydown(e) {
+    if (cbtSubmitted || !document.body.classList.contains('er-exam-live')) return;
+    const tag = (e.target && e.target.tagName) ? e.target.tagName.toUpperCase() : '';
+    if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+
+    const key = String(e.key || '').toLowerCase();
+    const q = CBT_ACTIVE_QUESTIONS[cbtIndex];
+    const optCount = q && Array.isArray(q.options) ? q.options.length : 4;
+
+    if (['1', '2', '3', '4'].includes(key)) {
+      const idx = Number(key) - 1;
+      if (idx < optCount) { e.preventDefault(); cbtSelectOpt(idx); }
+    } else if (['a', 'b', 'c', 'd'].includes(key)) {
+      const idx = key.charCodeAt(0) - 97;
+      if (idx < optCount) { e.preventDefault(); cbtSelectOpt(idx); }
+    } else if (key === 'n' || e.key === 'ArrowRight') {
+      e.preventDefault();
+      cbtSaveAndNext();
+    } else if (key === 'p' || e.key === 'ArrowLeft') {
+      e.preventDefault();
+      if (cbtIndex > 0) jumpCbt(cbtIndex - 1);
+    } else if (key === 'r') {
+      e.preventDefault();
+      cbtToggleReview();
+    } else if (key === 's') {
+      e.preventDefault();
+      cbtClearResponse();
+    }
+  }
+
+  function attachLiveExamListeners(active) {
+    if (active) {
+      window.addEventListener('beforeunload', handleBeforeUnloadGuard);
+      document.addEventListener('keydown', handleCbtKeydown);
+    } else {
+      window.removeEventListener('beforeunload', handleBeforeUnloadGuard);
+      document.removeEventListener('keydown', handleCbtKeydown);
+    }
+  }
 
   function ensureBaseStyles() {
     if (document.getElementById('er-cbt-gold-style')) return;
     const style = document.createElement('style');
     style.id = 'er-cbt-gold-style';
     style.textContent = `
+      @keyframes erClockPulse {
+        0%, 100% { transform: scale(1); box-shadow: 0 0 0 rgba(244, 63, 94, 0.35); }
+        50% { transform: scale(1.03); box-shadow: 0 0 18px rgba(244, 63, 94, 0.75); }
+      }
+      html, body {
+        max-width: 100vw;
+        overflow-x: hidden;
+      }
       .glass-card {
-        background: linear-gradient(145deg, rgba(15, 23, 42, 0.92), rgba(9, 13, 22, 0.95));
+        background: linear-gradient(145deg, rgba(15, 23, 42, 0.94), rgba(9, 13, 22, 0.97));
         backdrop-filter: blur(14px);
         -webkit-backdrop-filter: blur(14px);
-        border: 1px solid rgba(251, 191, 36, 0.26);
-        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+        border: 1px solid rgba(251, 191, 36, 0.28);
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.06);
       }
       .luxury-action-btn {
         background: linear-gradient(135deg, #fde047 0%, #f59e0b 52%, #b45309 100%);
@@ -253,20 +311,22 @@
         align-items: center;
         gap: 12px;
         width: 100%;
+        min-height: 50px;
         text-align: left;
         padding: 13px 16px;
         border-radius: 12px;
-        border: 1px solid rgba(251, 191, 36, 0.16);
-        background: rgba(15, 23, 42, 0.78);
+        border: 1px solid rgba(251, 191, 36, 0.18);
+        background: rgba(15, 23, 42, 0.85);
         color: #e2e8f0;
         cursor: pointer;
         transition: all 0.15s ease;
         word-break: break-word;
         overflow-wrap: anywhere;
+        box-sizing: border-box;
       }
       .cbt-opt-card:hover {
-        border-color: rgba(251, 191, 36, 0.48);
-        background: rgba(30, 41, 59, 0.9);
+        border-color: rgba(251, 191, 36, 0.5);
+        background: rgba(30, 41, 59, 0.95);
       }
       .cbt-opt-card.is-selected {
         border: 1.5px solid #fbbf24 !important;
@@ -274,50 +334,123 @@
         color: #fef3c7 !important;
         font-weight: 700 !important;
       }
+      .er-clock-pill {
+        background: #060a13;
+        border: 1px solid rgba(251, 191, 36, 0.65);
+        color: #fde047;
+        font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+        font-weight: 900;
+        font-size: 13px;
+        padding: 5px 10px;
+        border-radius: 8px;
+        flex-shrink: 0;
+      }
+      .er-clock-warn-5m {
+        border-color: #fb7185 !important;
+        color: #fda4af !important;
+        background: rgba(136, 19, 55, 0.45) !important;
+        animation: erClockPulse 1.4s infinite;
+      }
+      .er-clock-warn-1m {
+        border-color: #ef4444 !important;
+        color: #fecaca !important;
+        background: rgba(185, 28, 28, 0.65) !important;
+        animation: erClockPulse 0.75s infinite;
+      }
 
-      /* Full-screen real exam focus during active test */
       body.er-exam-live header,
       body.er-exam-live nav,
       body.er-exam-live footer,
       body.er-exam-live #main-dashboard-hub,
       body.er-exam-live #mock-hub-dashboard,
       body.er-exam-live #mock-gatekeeper-screen,
-      body.er-exam-live #mock-result-screen {
+      body.er-exam-live #mock-result-screen,
+      body.er-exam-live #studentLoginBox,
+      body.er-exam-live #studentProfileBox,
+      body.er-exam-live #candidateNameBar,
+      body.er-exam-live [data-back-to-menu],
+      body.er-exam-live [class*="back-to-menu"] {
         display: none !important;
       }
+
+      body.er-exam-live #mock-zone > div > div:first-child:not(#mock-live-screen) {
+        display: none !important;
+      }
+
       body.er-exam-live,
       body.er-exam-live #mock-zone,
       body.er-exam-live #mock-live-screen {
         margin: 0 !important;
-        padding: 0 !important;
-        width: 100vw !important;
-        max-width: 100vw !important;
+        padding-top: env(safe-area-inset-top, 0px) !important;
+        padding-bottom: calc(28px + env(safe-area-inset-bottom, 0px)) !important;
+        padding-left: env(safe-area-inset-left, 0px) !important;
+        padding-right: env(safe-area-inset-right, 0px) !important;
+        width: 100% !important;
+        max-width: 100% !important;
         min-height: 100vh !important;
         background: #060a13 !important;
+        overflow-x: hidden !important;
+        box-sizing: border-box !important;
       }
 
-      /* Mobile: single question full-screen + collapsed palette unless toggled */
-      @media (max-width: 768px) {
-        html, body {
-          max-width: 100vw !important;
-          overflow-x: hidden !important;
+      body.er-exam-live #cbtQuestionText,
+      body.er-exam-live #cbtOptionsContainer {
+        user-select: none;
+        -webkit-user-select: none;
+      }
+
+      @media (min-width: 769px) {
+        #cbtMobilePaletteToggleBtn,
+        #cbtPaletteDrawer {
+          display: none !important;
         }
-        body.er-exam-live:not(.er-mobile-palette-open) [data-cbt-palette-panel],
+        body.er-exam-live #mock-live-screen .grid {
+          display: grid !important;
+          grid-template-columns: minmax(0, 1fr) 300px !important;
+          gap: 16px !important;
+          width: 100% !important;
+          max-width: 100% !important;
+          box-sizing: border-box !important;
+        }
+        body.er-exam-live #cbtPaletteGrid {
+          display: grid !important;
+          grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+          gap: 6px !important;
+          width: 100% !important;
+        }
+      }
+
+      @media (max-width: 768px) {
+        body.er-exam-live #cbtLiveStickyBar {
+          position: sticky !important;
+          top: 0 !important;
+          z-index: 45 !important;
+          background: rgba(9, 13, 22, 0.98) !important;
+          backdrop-filter: blur(10px) !important;
+          border-bottom: 1px solid rgba(251, 191, 36, 0.35) !important;
+          padding: 8px 10px !important;
+        }
+        body.er-exam-live #cbtQuestionText {
+          font-size: var(--er-q-font-size, 16px) !important;
+          line-height: 1.55 !important;
+        }
         body.er-exam-live:not(.er-mobile-palette-open) #cbtPaletteGrid,
-        body.er-exam-live:not(.er-mobile-palette-open) #cbtPaletteDrawer {
+        body.er-exam-live:not(.er-mobile-palette-open) #cbtPaletteDrawer,
+        body.er-exam-live:not(.er-mobile-palette-open) [id*="Palette"]:not(#cbtMobilePaletteToggleBtn):not(#cbtPaletteDrawer):not(#cbtMobilePaletteBody) {
           display: none !important;
         }
         body.er-exam-live.er-mobile-palette-open #cbtPaletteDrawer {
           display: block !important;
           position: fixed;
-          inset: 56px 10px 10px 10px;
+          inset: calc(58px + env(safe-area-inset-top, 0px)) 10px calc(10px + env(safe-area-inset-bottom, 0px)) 10px;
           z-index: 60;
           overflow-y: auto;
           background: #0d1424;
           border: 1px solid rgba(251, 191, 36, 0.45);
           border-radius: 14px;
           padding: 14px;
-          box-shadow: 0 20px 50px rgba(0, 0, 0, 0.8);
+          box-shadow: 0 20px 50px rgba(0, 0, 0, 0.85);
+          box-sizing: border-box;
         }
         #mock-zone,
         #mock-zone > div,
@@ -327,7 +460,8 @@
         #mock-zone .max-w-7xl,
         #mock-zone .max-w-6xl,
         #mock-zone .max-w-5xl,
-        #mock-zone .max-w-4xl {
+        #mock-zone .max-w-4xl,
+        #mock-zone .grid {
           width: 100% !important;
           max-width: 100% !important;
           margin-left: 0 !important;
@@ -336,11 +470,8 @@
           padding-right: 8px !important;
           box-sizing: border-box !important;
         }
-        #cbtPaletteGrid {
-          display: grid !important;
-          grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
-          gap: 6px !important;
-          width: 100% !important;
+        #mock-zone .grid {
+          display: block !important;
         }
         #mock-zone button {
           max-width: 100% !important;
@@ -348,10 +479,13 @@
         }
       }
 
-      @media (min-width: 769px) {
-        #cbtMobilePaletteToggleBtn,
-        #cbtPaletteDrawer {
-          display: none !important;
+      @media (max-width: 768px) and (orientation: landscape) {
+        body.er-exam-live #cbtLiveStickyBar {
+          padding: 5px 10px !important;
+        }
+        body.er-exam-live .cbt-opt-card {
+          min-height: 44px !important;
+          padding: 9px 12px !important;
         }
       }
     `;
@@ -360,9 +494,12 @@
 
   function setExamLiveScreenMode(active) {
     document.body.classList.toggle('er-exam-live', Boolean(active));
+    attachLiveExamListeners(Boolean(active));
     if (!active) {
       mobilePaletteOpen = false;
       document.body.classList.remove('er-mobile-palette-open');
+      const toggleBtn = document.getElementById('cbtMobilePaletteToggleBtn');
+      if (toggleBtn) toggleBtn.innerText = '☰ Qs';
     }
     if (active && document.documentElement.requestFullscreen) {
       document.documentElement.requestFullscreen().catch(() => {});
@@ -380,6 +517,33 @@
     }
   }
   window.toggleMobilePalette = toggleMobilePalette;
+
+  function adjustQuestionFont(deltaPx) {
+    questionFontPx = Math.max(14, Math.min(18, questionFontPx + deltaPx));
+    document.documentElement.style.setProperty('--er-q-font-size', `${questionFontPx}px`);
+    const txtEl = document.getElementById('cbtQuestionText');
+    if (txtEl) txtEl.style.fontSize = `${questionFontPx}px`;
+    const badge = document.getElementById('erFontSizeBadge');
+    if (badge) badge.innerText = `${questionFontPx}px`;
+  }
+  window.adjustQuestionFont = adjustQuestionFont;
+
+  function playShortUrgentBeep() {
+    try {
+      const AudioCtx = window.AudioContext || window.webkitAudioContext;
+      if (!AudioCtx) return;
+      const ctx = new AudioCtx();
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.type = 'sine';
+      osc.frequency.value = 880;
+      gain.gain.value = 0.04;
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start();
+      osc.stop(ctx.currentTime + 0.14);
+    } catch (_) {}
+  }
 
   function escapeHTML(str) {
     if (str === null || str === undefined) return '';
@@ -417,13 +581,24 @@
     return 'er_progress_' + encodeURIComponent(name.trim().normalize('NFC').toLowerCase());
   }
 
-  function readStudentProgress(name) {
+  function readProgressMap(storageKey) {
     try {
-      const parsed = JSON.parse(localStorage.getItem(getStorageKeyForName(name)) || '{}');
+      const parsed = JSON.parse(localStorage.getItem(storageKey) || '{}');
       return parsed && typeof parsed === 'object' && !Array.isArray(parsed) ? parsed : {};
     } catch (_) {
       return {};
     }
+  }
+
+  function readStudentProgress(name) {
+    const guestMap = readProgressMap(GUEST_PROGRESS_KEY);
+    if (!name) return guestMap;
+    const namedMap = readProgressMap(getStorageKeyForName(name));
+    const merged = { ...guestMap, ...namedMap };
+    Object.keys(guestMap).forEach(k => {
+      merged[k] = Math.max(Number(namedMap[k]) || 1, Number(guestMap[k]) || 1);
+    });
+    return merged;
   }
 
   let savedName = '';
@@ -431,7 +606,7 @@
 
   let currentStudent = {
     name: savedName,
-    progress: savedName ? readStudentProgress(savedName) : {}
+    progress: readStudentProgress(savedName)
   };
 
   function checkExistingStudentSession() {
@@ -461,7 +636,7 @@
       return;
     }
     const key = getStorageKeyForName(name);
-    const stored = readStudentProgress(name);
+    const stored = readProgressMap(key);
     const merged = { ...stored };
     Object.keys(currentStudent.progress).forEach(k => {
       merged[k] = Math.max(Number(stored[k]) || 1, Number(currentStudent.progress[k]) || 1);
@@ -471,6 +646,7 @@
     try {
       localStorage.setItem('er_student_name', currentStudent.name);
       localStorage.setItem(key, JSON.stringify(currentStudent.progress));
+      localStorage.setItem(GUEST_PROGRESS_KEY, JSON.stringify(currentStudent.progress));
     } catch (_) {}
     checkExistingStudentSession();
     renderStageCards();
@@ -479,7 +655,7 @@
 
   function logoutStudent() {
     try { localStorage.removeItem('er_student_name'); } catch (_) {}
-    currentStudent = { name: '', progress: {} };
+    currentStudent = { name: '', progress: readProgressMap(GUEST_PROGRESS_KEY) };
     checkExistingStudentSession();
     renderStageCards();
   }
@@ -500,9 +676,12 @@
     const current = Number.isInteger(raw) && raw >= 1 ? Math.min(raw, maxStages) : 1;
     if (nextStage > current) {
       currentStudent.progress[targetKey] = nextStage;
-      if (currentStudent.name) {
-        try { localStorage.setItem(getStorageKeyForName(currentStudent.name), JSON.stringify(currentStudent.progress)); } catch (_) {}
-      }
+      try {
+        localStorage.setItem(GUEST_PROGRESS_KEY, JSON.stringify(currentStudent.progress));
+        if (currentStudent.name) {
+          localStorage.setItem(getStorageKeyForName(currentStudent.name), JSON.stringify(currentStudent.progress));
+        }
+      } catch (_) {}
     }
   }
 
@@ -681,11 +860,19 @@
     }
 
     cbtLoadToken++;
+    clearInterval(cbtTimerInterval);
+    setExamLiveScreenMode(false);
+    cbtSubmitted = false;
     currentTestStage = stage;
+
     const activeTitle = isExam ? cfg.branches[currentBranchKey] : cfg.title;
     const dash = document.getElementById('mock-hub-dashboard');
+    const live = document.getElementById('mock-live-screen');
+    const res = document.getElementById('mock-result-screen');
     const gate = document.getElementById('mock-gatekeeper-screen');
     if (dash) dash.classList.add('hidden');
+    if (live) live.classList.add('hidden');
+    if (res) res.classList.add('hidden');
     if (gate) gate.classList.remove('hidden');
 
     const titleEl = document.getElementById('gatekeeperTestTitle');
@@ -697,14 +884,17 @@
   }
   window.prepareTestStage = prepareTestStage;
 
+  window.__launchMockStageFromResult = function (targetStage) {
+    const cfg = CBT_SESSION_CONFIG || getActiveConfig();
+    const maxStages = cfg ? cfg.stages : 20;
+    const bounded = Math.max(1, Math.min(Number(targetStage) || 1, maxStages));
+    prepareTestStage(bounded);
+  };
+
   function returnToMockHub() {
     cbtLoadToken++;
     clearInterval(cbtTimerInterval);
     setExamLiveScreenMode(false);
-    if (cbtExternalWindow && !cbtExternalWindow.closed) {
-      try { cbtExternalWindow.close(); } catch (_) {}
-    }
-    cbtExternalWindow = null;
     CBT_ACTIVE_QUESTIONS = [];
     CBT_SESSION_CONFIG = null;
     CBT_SESSION_STAGE = 1;
@@ -827,21 +1017,33 @@
 
   function tickCbtTimer() {
     cbtTimerSeconds = Math.max(0, Math.ceil((cbtEndTime - Date.now()) / 1000));
-    const formatted = formatSecondsForClock(cbtTimerSeconds);
     const clock = document.getElementById('cbtClock');
-    if (clock) clock.innerText = formatted;
+    if (clock) {
+      clock.innerText = formatSecondsForClock(cbtTimerSeconds);
+      clock.classList.add('er-clock-pill');
+      clock.classList.remove('er-clock-warn-5m', 'er-clock-warn-1m');
+      if (cbtTimerSeconds <= 60 && cbtTimerSeconds > 0) {
+        clock.classList.add('er-clock-warn-1m');
+        if (!urgentBeepPlayed) {
+          urgentBeepPlayed = true;
+          playShortUrgentBeep();
+        }
+      } else if (cbtTimerSeconds <= 300 && cbtTimerSeconds > 0) {
+        clock.classList.add('er-clock-warn-5m');
+      }
+    }
 
-    if (cbtExternalWindow && !cbtExternalWindow.closed) {
-      try {
-        const winClock = cbtExternalWindow.document.getElementById('extCbtClock');
-        if (winClock) winClock.innerText = formatted;
-      } catch (_) {}
+    const bar = document.getElementById('erTimerProgressFill');
+    if (bar && cbtTotalSeconds > 0) {
+      const pctLeft = Math.max(0, Math.min(100, (cbtTimerSeconds / cbtTotalSeconds) * 100));
+      bar.style.width = `${pctLeft.toFixed(1)}%`;
+      bar.style.background = cbtTimerSeconds <= 60 ? '#ef4444' : (cbtTimerSeconds <= 300 ? '#fb7185' : 'linear-gradient(90deg, #fde047, #f59e0b)');
     }
 
     if (cbtTimerSeconds <= 0) submitCBT(true);
   }
 
-  function buildResultAnalysisMarkup(activeTitle, stageNum, netScore, maxMarks, pct, correctCount, wrongCount, pendingKeyCount, passed, nextStageNum, maxStages) {
+  function buildResultAnalysisMarkup(activeTitle, stageNum, rawNetScore, netScore, maxMarks, pct, verifiedPct, correctCount, wrongCount, pendingKeyCount, passed, nextStageNum, maxStages) {
     const itemsHtml = CBT_ACTIVE_QUESTIONS.map((q, idx) => {
       const picked = cbtAnswers[idx];
       const hasKey = q.answer_verified && Number.isInteger(q.correct) && q.correct >= 0 && q.correct < q.options.length;
@@ -849,12 +1051,12 @@
       const userStr = picked !== undefined ? `(${String.fromCharCode(65 + picked)}) ${escapeHTML(q.options[picked])}` : "Not Attempted";
       const ansStr = hasKey ? `(${String.fromCharCode(65 + q.correct)}) ${escapeHTML(q.options[q.correct])}` : "Pending Authentic Key Verification";
       return `
-        <div style="background:#0d1424;border:1px solid rgba(251,191,36,0.2);border-radius:12px;padding:14px;margin-bottom:10px;font-size:13px;">
-          <div style="font-weight:800;color:#fbbf24;margin-bottom:4px;">EXAMRESIZER.ME • Q${idx + 1} (${escapeHTML(q.section)})</div>
-          <div style="color:#fff;font-weight:600;margin-bottom:6px;">${escapeHTML(q.en)}</div>
-          <div style="color:${isRight ? '#34d399' : '#fb7185'};font-weight:700;margin-bottom:3px;">Your Answer: ${userStr}</div>
-          <div style="color:${hasKey ? '#34d399' : '#fbbf24'};font-weight:700;margin-bottom:4px;">Answer Key: ${ansStr}</div>
-          <div style="color:#cbd5e1;"><strong>Analysis:</strong> ${escapeHTML(q.explanation)}</div>
+        <div class="bg-slate-950/90 border border-amber-400/20 rounded-xl p-3.5 mb-2.5 text-xs sm:text-sm">
+          <div class="font-extrabold text-amber-300 mb-1">EXAMRESIZER.ME • Q${idx + 1} (${escapeHTML(q.section)})</div>
+          <div class="text-white font-semibold mb-1.5">${escapeHTML(q.en)}</div>
+          <div class="${isRight ? 'text-emerald-400' : 'text-rose-400'} font-bold mb-1">Your Answer: ${userStr}</div>
+          <div class="${hasKey ? 'text-emerald-400' : 'text-amber-300'} font-bold mb-1">Answer Key: ${ansStr}</div>
+          <div class="text-slate-300"><strong>Analysis:</strong> ${escapeHTML(q.explanation)}</div>
         </div>
       `;
     }).join('');
@@ -862,478 +1064,133 @@
     const canGoNext = passed && nextStageNum <= maxStages && nextStageNum > stageNum;
 
     return `
-      <div style="max-width:1160px;margin:0 auto;padding:16px;width:100%;box-sizing:border-box;">
-        <div style="background:#0d1424;border:1px solid rgba(251,191,36,0.4);border-radius:16px;padding:20px;margin-bottom:18px;">
-          <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-bottom:14px;">
-            <h2 style="margin:0;font-size:18px;font-weight:900;color:#fff;">EXAMRESIZER.ME • ${escapeHTML(activeTitle)} • Mock #${stageNum} Result & Analysis</h2>
-            <span style="padding:5px 12px;border-radius:999px;font-size:11px;font-weight:900;background:${passed ? 'rgba(16,185,129,0.2)' : 'rgba(244,63,94,0.2)'};color:${passed ? '#34d399' : '#fb7185'};border:1px solid ${passed ? 'rgba(52,211,153,0.4)' : 'rgba(251,113,133,0.4)'};">
+      <div class="max-w-6xl mx-auto p-3 sm:p-5 w-full box-border">
+        <div class="glass-card rounded-2xl p-4 sm:p-5 mb-4 border border-amber-400/40">
+          <div class="flex flex-wrap justify-between items-center gap-2 mb-3.5">
+            <h2 class="text-base sm:text-lg font-black text-white">EXAMRESIZER.ME • ${escapeHTML(activeTitle)} • Mock #${stageNum} Result & Analysis</h2>
+            <span class="px-3 py-1 rounded-full text-[11px] font-black ${passed ? 'bg-emerald-500/20 text-emerald-300 border border-emerald-400/40' : 'bg-rose-500/20 text-rose-300 border border-rose-400/40'}">
               ${passed ? 'PASSED (≥ 35%) • NEXT UNLOCKED' : 'BELOW 35% • RETRY TO UNLOCK NEXT'}
             </span>
           </div>
-          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;text-align:center;">
-            <div style="background:rgba(255,255,255,0.04);border:1px solid rgba(251,191,36,0.25);border-radius:12px;padding:12px;">
-              <div style="font-size:12px;color:#94a3b8;">Net Score</div>
-              <div style="font-size:18px;font-weight:900;color:#fbbf24;margin-top:4px;">${netScore.toFixed(2)} / ${maxMarks.toFixed(2)}</div>
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-center">
+            <div class="bg-white/5 border border-amber-400/25 rounded-xl p-3">
+              <div class="text-xs text-slate-400">Net Score (Raw)</div>
+              <div class="text-base sm:text-lg font-black text-amber-300 mt-1">${rawNetScore.toFixed(2)} / ${maxMarks.toFixed(2)}</div>
+              <div class="text-[10px] text-slate-400 mt-0.5">Floored: ${netScore.toFixed(2)}</div>
             </div>
-            <div style="background:rgba(255,255,255,0.04);border:1px solid rgba(251,191,36,0.25);border-radius:12px;padding:12px;">
-              <div style="font-size:12px;color:#94a3b8;">Accuracy / %</div>
-              <div style="font-size:18px;font-weight:900;color:#34d399;margin-top:4px;">${pct.toFixed(1)}%</div>
+            <div class="bg-white/5 border border-amber-400/25 rounded-xl p-3">
+              <div class="text-xs text-slate-400">Accuracy / %</div>
+              <div class="text-base sm:text-lg font-black text-emerald-400 mt-1">${pct.toFixed(1)}%</div>
+              <div class="text-[10px] text-slate-400 mt-0.5">Verified Keys: ${verifiedPct.toFixed(1)}%</div>
             </div>
-            <div style="background:rgba(255,255,255,0.04);border:1px solid rgba(251,191,36,0.25);border-radius:12px;padding:12px;">
-              <div style="font-size:12px;color:#94a3b8;">Correct</div>
-              <div style="font-size:18px;font-weight:900;color:#34d399;margin-top:4px;">${correctCount}</div>
+            <div class="bg-white/5 border border-amber-400/25 rounded-xl p-3">
+              <div class="text-xs text-slate-400">Correct</div>
+              <div class="text-base sm:text-lg font-black text-emerald-400 mt-1">${correctCount}</div>
             </div>
-            <div style="background:rgba(255,255,255,0.04);border:1px solid rgba(251,191,36,0.25);border-radius:12px;padding:12px;">
-              <div style="font-size:12px;color:#94a3b8;">Wrong / Key Pending</div>
-              <div style="font-size:18px;font-weight:900;color:#fb7185;margin-top:4px;">${wrongCount} / ${pendingKeyCount}</div>
+            <div class="bg-white/5 border border-amber-400/25 rounded-xl p-3">
+              <div class="text-xs text-slate-400">Wrong / Key Pending</div>
+              <div class="text-base sm:text-lg font-black text-rose-400 mt-1">${wrongCount} / ${pendingKeyCount}</div>
             </div>
           </div>
         </div>
 
-        <div style="margin-bottom:22px;">${itemsHtml}</div>
+        <div class="mb-5">${itemsHtml}</div>
 
-        <div style="background:#0d1424;border:1px solid rgba(251,191,36,0.35);border-radius:16px;padding:16px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;">
-          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+        <div class="glass-card rounded-2xl p-4 border border-amber-400/35 flex flex-wrap gap-3 items-center justify-between">
+          <div class="flex flex-wrap gap-2.5">
             ${canGoNext
-              ? `<button type="button" id="cbtNextMockBtn" onclick="window.__launchMockStageFromResult(${nextStageNum})" style="background:linear-gradient(135deg,#fde047,#d97706);color:#090d16;border:none;border-radius:10px;padding:11px 18px;font-weight:900;font-size:13px;cursor:pointer;">Next Mock Test (#${nextStageNum}) ➔</button>`
-              : `<span style="color:#fbbf24;font-weight:800;font-size:13px;padding:10px 4px;">${stageNum >= maxStages ? 'All 20 Mocks Completed' : 'Score ≥ 35% to Unlock Next Mock'}</span>`}
-            <button type="button" id="cbtRetrySameBtn" onclick="window.__launchMockStageFromResult(${stageNum})" style="background:#1e293b;color:#fde68a;border:1px solid rgba(251,191,36,0.45);border-radius:10px;padding:11px 18px;font-weight:800;font-size:13px;cursor:pointer;">Retry Same Exam (Mock #${stageNum}) 🔁</button>
+              ? `<button type="button" id="cbtNextMockBtn" onclick="window.__launchMockStageFromResult(${nextStageNum})" class="px-4 py-2.5 rounded-xl luxury-action-btn font-black text-xs cursor-pointer">Next Mock Test (#${nextStageNum}) ➔</button>`
+              : `<span class="text-amber-300 font-extrabold text-xs py-2">${stageNum >= maxStages ? 'All 20 Mocks Completed' : 'Score ≥ 35% to Unlock Next Mock'}</span>`}
+            <button type="button" id="cbtRetrySameBtn" onclick="window.__launchMockStageFromResult(${stageNum})" class="px-4 py-2.5 rounded-xl bg-slate-800 text-amber-200 border border-amber-400/45 font-extrabold text-xs cursor-pointer">Retry Same Exam (Mock #${stageNum}) 🔁</button>
           </div>
-          <button type="button" id="cbtBackToHubBtn" onclick="window.returnToMockHub()" style="background:rgba(255,255,255,0.06);color:#f8fafc;border:1px solid rgba(255,255,255,0.18);border-radius:10px;padding:11px 16px;font-weight:800;font-size:13px;cursor:pointer;">Back to Mock Hub</button>
+          <button type="button" id="cbtBackToHubBtn" onclick="window.returnToMockHub()" class="px-4 py-2.5 rounded-xl bg-white/5 text-slate-100 border border-white/15 font-extrabold text-xs cursor-pointer">Back to Mock Hub</button>
         </div>
       </div>
     `;
   }
 
-  function renderResultInExternalWindow(markup, nextStageNum, sameStageNum) {
-    if (!cbtExternalWindow || cbtExternalWindow.closed) return false;
-    try {
-      const doc = cbtExternalWindow.document;
-      doc.body.innerHTML = markup;
-      doc.title = `EXAMRESIZER.ME • Result & Analysis • Mock #${sameStageNum}`;
+  function ensureLiveExamChrome(liveScreen, examHeaderLabel) {
+    if (!liveScreen) return;
+    const candLabel = currentStudent.name || 'Guest Aspirant';
 
-      const nextBtn = doc.getElementById('cbtNextMockBtn');
-      if (nextBtn) {
-        nextBtn.onclick = () => {
-          if (window.opener && !window.opener.closed && typeof window.opener.__launchMockStageFromResult === 'function') {
-            window.opener.__launchMockStageFromResult(nextStageNum);
-          }
-        };
-      }
-
-      const retryBtn = doc.getElementById('cbtRetrySameBtn');
-      if (retryBtn) {
-        retryBtn.onclick = () => {
-          if (window.opener && !window.opener.closed && typeof window.opener.__launchMockStageFromResult === 'function') {
-            window.opener.__launchMockStageFromResult(sameStageNum);
-          }
-        };
-      }
-
-      const hubBtn = doc.getElementById('cbtBackToHubBtn');
-      if (hubBtn) {
-        hubBtn.onclick = () => {
-          if (window.opener && !window.opener.closed && typeof window.opener.returnToMockHub === 'function') {
-            window.opener.returnToMockHub();
-          }
-          try { cbtExternalWindow.close(); } catch (_) {}
-        };
-      }
-
-      cbtExternalWindow.scrollTo({ top: 0, behavior: 'smooth' });
-      cbtExternalWindow.focus();
-      return true;
-    } catch (_) {
-      return false;
-    }
-  }
-
-  window.__launchMockStageFromResult = function (targetStage) {
-    const cfg = CBT_SESSION_CONFIG || getActiveConfig();
-    const maxStages = cfg ? cfg.stages : 20;
-    const bounded = Math.max(1, Math.min(Number(targetStage) || 1, maxStages));
-    currentTestStage = bounded;
-    cbtSubmitted = false;
-    const gate = document.getElementById('mock-gatekeeper-screen');
-    if (gate) gate.classList.remove('hidden');
-    startCbtSession();
-  };
-
-  function renderExternalCbtWindow(examTitle, candidateName, durMins) {
-    if (window.innerWidth <= 768) return null;
-    try {
-      const win = window.open('', 'ExamResizerLiveCBT', 'popup=no,width=1440,height=900,left=0,top=0,scrollbars=yes,resizable=yes');
-      if (!win || win.closed) return null;
-
-      cbtExternalWindow = win;
-      const questionsJsonStr = JSON.stringify(CBT_ACTIVE_QUESTIONS).replace(/</g, '\\u003c');
-      const safeTitle = escapeHTML(examTitle);
-      const safeCandidate = escapeHTML(candidateName || 'Guest Aspirant');
-
-      win.document.open();
-      win.document.write(`<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>${safeTitle} — Live CBT Terminal</title>
-  <style>
-    *, *::before, *::after { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-      background: #060a13;
-      color: #f8fafc;
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-    }
-    .cbt-top {
-      background: linear-gradient(90deg, #0d1424 0%, #131c31 100%);
-      border-bottom: 1px solid rgba(251, 191, 36, 0.4);
-      padding: 12px 22px;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      position: sticky;
-      top: 0;
-      z-index: 20;
-    }
-    .cbt-brand { font-weight: 900; font-size: 15px; color: #fbbf24; letter-spacing: 0.4px; }
-    .cbt-sub { font-size: 12px; color: #94a3b8; margin-top: 2px; }
-    .cbt-controls-top { display: flex; align-items: center; gap: 12px; }
-    .cbt-timer {
-      background: #050811;
-      border: 1px solid #fbbf24;
-      color: #fbbf24;
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-weight: 800;
-      font-size: 16px;
-      padding: 7px 14px;
-      border-radius: 10px;
-    }
-    .btn-submit {
-      background: linear-gradient(135deg, #ef4444, #b91c1c);
-      color: #fff;
-      border: none;
-      font-weight: 800;
-      font-size: 12px;
-      padding: 9px 16px;
-      border-radius: 10px;
-      cursor: pointer;
-    }
-    .cbt-main {
-      flex: 1;
-      display: grid;
-      grid-template-columns: 1fr 310px;
-      gap: 16px;
-      padding: 18px 22px;
-      max-width: 1480px;
-      width: 100%;
-      margin: 0 auto;
-    }
-    @media (max-width: 900px) {
-      .cbt-main { grid-template-columns: 1fr; }
-    }
-    .q-panel {
-      background: #0d1424;
-      border: 1px solid rgba(251, 191, 36, 0.22);
-      border-radius: 14px;
-      padding: 22px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      min-height: 540px;
-    }
-    .q-meta {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      border-bottom: 1px solid rgba(255,255,255,0.08);
-      padding-bottom: 10px;
-      margin-bottom: 16px;
-      font-size: 12px;
-      color: #fbbf24;
-      font-weight: 700;
-    }
-    .q-text { font-size: 16px; line-height: 1.65; font-weight: 600; color: #fff; margin-bottom: 18px; }
-    .opt-list { display: flex; flex-direction: column; gap: 10px; }
-    .opt-item {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      padding: 12px 14px;
-      border-radius: 10px;
-      border: 1px solid rgba(251,191,36,0.16);
-      background: rgba(15, 23, 42, 0.85);
-      color: #e2e8f0;
-      font-size: 14px;
-      cursor: pointer;
-      text-align: left;
-    }
-    .opt-item.active {
-      border-color: #fbbf24;
-      background: rgba(245, 158, 11, 0.25);
-      color: #fef3c7;
-      font-weight: 700;
-    }
-    .q-footer {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 10px;
-      border-top: 1px solid rgba(255,255,255,0.1);
-      padding-top: 14px;
-      margin-top: 22px;
-    }
-    .btn-sec {
-      background: #1e293b;
-      color: #e2e8f0;
-      border: 1px solid rgba(255,255,255,0.16);
-      padding: 9px 14px;
-      border-radius: 10px;
-      font-size: 12px;
-      font-weight: 700;
-      cursor: pointer;
-    }
-    .btn-next {
-      background: linear-gradient(135deg, #fde047, #d97706);
-      color: #090d16;
-      border: none;
-      padding: 10px 20px;
-      border-radius: 10px;
-      font-size: 12px;
-      font-weight: 900;
-      cursor: pointer;
-    }
-    .palette-panel {
-      background: #0d1424;
-      border: 1px solid rgba(251, 191, 36, 0.22);
-      border-radius: 14px;
-      padding: 16px;
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
-    .palette-grid {
-      display: grid;
-      grid-template-columns: repeat(5, 1fr);
-      gap: 8px;
-      max-height: 360px;
-      overflow-y: auto;
-    }
-    .p-btn {
-      height: 36px;
-      border-radius: 8px;
-      border: 1px solid rgba(255,255,255,0.12);
-      background: #1e293b;
-      color: #cbd5e1;
-      font-family: monospace;
-      font-size: 12px;
-      font-weight: 700;
-      cursor: pointer;
-    }
-    .p-btn.ans { background: #f59e0b; color: #090d16; border-color: #fde68a; }
-    .p-btn.rev { background: #7c3aed; color: #fff; }
-    .p-btn.vis { background: rgba(244, 63, 94, 0.8); color: #fff; }
-    .p-btn.curr { outline: 2px solid #fef08a; }
-    .legend { font-size: 11px; color: #94a3b8; display: grid; gap: 6px; border-top: 1px solid rgba(255,255,255,0.08); padding-top: 10px; }
-  </style>
-</head>
-<body>
-  <div class="cbt-top">
-    <div>
-      <div class="cbt-brand">${safeTitle}</div>
-      <div class="cbt-sub">Candidate: ${safeCandidate} • Duration: ${Number(durMins)} Mins • Real CBT Session</div>
-    </div>
-    <div class="cbt-controls-top">
-      <span id="extCbtClock" class="cbt-timer">00:00</span>
-      <button type="button" id="extSubmitBtn" class="btn-submit">Submit Test</button>
-    </div>
-  </div>
-
-  <div class="cbt-main">
-    <div class="q-panel">
-      <div>
-        <div class="q-meta">
-          <span id="extQNum">Question 1</span>
-          <span id="extQSec">General</span>
+    let stickyBar = document.getElementById('cbtLiveStickyBar');
+    if (!stickyBar) {
+      stickyBar = document.createElement('div');
+      stickyBar.id = 'cbtLiveStickyBar';
+      stickyBar.className = 'w-full mb-2';
+      stickyBar.innerHTML = `
+        <div class="flex items-center justify-between gap-2">
+          <div class="min-w-0 flex-1">
+            <div id="erStickyExamTitle" class="text-xs sm:text-sm font-black text-amber-300 truncate"></div>
+            <div id="erCandidateWatermark" class="text-[10px] text-slate-400 font-semibold truncate"></div>
+          </div>
+          <div id="erStickyRightControls" class="flex items-center gap-1.5 flex-shrink-0">
+            <button type="button" onclick="adjustQuestionFont(-1)" class="px-2 py-1 rounded-md bg-slate-900 text-amber-200 border border-amber-400/30 text-[11px] font-bold cursor-pointer">A-</button>
+            <span id="erFontSizeBadge" class="text-[10px] font-mono text-slate-300">16px</span>
+            <button type="button" onclick="adjustQuestionFont(1)" class="px-2 py-1 rounded-md bg-slate-900 text-amber-200 border border-amber-400/30 text-[11px] font-bold cursor-pointer">A+</button>
+          </div>
         </div>
-        <div id="extQText" class="q-text"></div>
-        <div id="extOpts" class="opt-list"></div>
-      </div>
-      <div class="q-footer">
-        <div style="display:flex;gap:8px;flex-wrap:wrap;">
-          <button type="button" id="extClearBtn" class="btn-sec">Clear Response</button>
-          <button type="button" id="extReviewBtn" class="btn-sec">Mark for Review</button>
+        <div class="w-full h-1 bg-slate-800 rounded-full overflow-hidden mt-2">
+          <div id="erTimerProgressFill" class="h-full transition-all duration-500" style="width:100%;"></div>
         </div>
-        <button type="button" id="extSaveNextBtn" class="btn-next">Save & Next ➔</button>
-      </div>
-    </div>
-
-    <div class="palette-panel">
-      <div style="display:flex;justify-content:space-between;align-items:center;font-size:12px;font-weight:700;">
-        <span>Question Palette</span>
-        <span id="extAnsCount" style="color:#fbbf24;">0 Answered</span>
-      </div>
-      <div id="extPalette" class="palette-grid"></div>
-      <div class="legend">
-        <div>■ Amber = Answered</div>
-        <div>■ Purple = Marked for Review</div>
-        <div>■ Red = Not Answered (Visited)</div>
-        <div>■ Slate = Not Visited</div>
-      </div>
-    </div>
-  </div>
-
-  <script>
-    const Q_LIST = ${questionsJsonStr};
-    let idx = 0;
-    const ansMap = {};
-    const revSet = new Set();
-    const visSet = new Set([0]);
-
-    function syncParentState() {
-      if (window.opener && !window.opener.closed && typeof window.opener.__syncCbtFromExternal === 'function') {
-        window.opener.__syncCbtFromExternal(idx, { ...ansMap }, Array.from(revSet), Array.from(visSet));
-      }
+      `;
+      liveScreen.insertBefore(stickyBar, liveScreen.firstChild);
     }
 
-    function renderAll() {
-      const q = Q_LIST[idx];
-      if (!q) return;
-      visSet.add(idx);
-      document.getElementById('extQNum').textContent = 'Question ' + (idx + 1) + ' of ' + Q_LIST.length;
-      document.getElementById('extQSec').textContent = (q.section || 'General') + ' (+' + q.marks + ' / -' + q.negativeMarks + ')';
-      document.getElementById('extQText').textContent = q.en;
+    const sTitle = document.getElementById('erStickyExamTitle');
+    const sCand = document.getElementById('erCandidateWatermark');
+    if (sTitle) sTitle.innerText = examHeaderLabel;
+    if (sCand) sCand.innerText = `Candidate: ${candLabel} | EXAMRESIZER.ME`;
 
-      const picked = ansMap[idx];
-      const optsBox = document.getElementById('extOpts');
-      optsBox.innerHTML = '';
-      q.options.forEach((optText, oIdx) => {
-        const btn = document.createElement('button');
-        btn.type = 'button';
-        btn.className = 'opt-item' + (picked === oIdx ? ' active' : '');
-        const letter = String.fromCharCode(65 + oIdx);
-        btn.textContent = '(' + letter + ') ' + optText;
-        btn.onclick = () => {
-          ansMap[idx] = oIdx;
-          syncParentState();
-          renderAll();
-        };
-        optsBox.appendChild(btn);
-      });
-
-      const pal = document.getElementById('extPalette');
-      pal.innerHTML = '';
-      let answeredCount = 0;
-      Q_LIST.forEach((_, qIdx) => {
-        const b = document.createElement('button');
-        b.type = 'button';
-        const isA = ansMap[qIdx] !== undefined;
-        const isR = revSet.has(qIdx);
-        const isV = visSet.has(qIdx);
-        if (isA) answeredCount++;
-        let cls = 'p-btn';
-        if (isR) cls += ' rev';
-        else if (isA) cls += ' ans';
-        else if (isV) cls += ' vis';
-        if (qIdx === idx) cls += ' curr';
-        b.className = cls;
-        b.textContent = String(qIdx + 1);
-        b.onclick = () => {
-          idx = qIdx;
-          syncParentState();
-          renderAll();
-        };
-        pal.appendChild(b);
-      });
-
-      document.getElementById('extAnsCount').textContent = answeredCount + ' / ' + Q_LIST.length + ' Answered';
-    }
-
-    document.getElementById('extClearBtn').onclick = () => {
-      delete ansMap[idx];
-      syncParentState();
-      renderAll();
-    };
-
-    document.getElementById('extReviewBtn').onclick = () => {
-      if (revSet.has(idx)) revSet.delete(idx);
-      else revSet.add(idx);
-      syncParentState();
-      renderAll();
-    };
-
-    document.getElementById('extSaveNextBtn').onclick = () => {
-      if (idx < Q_LIST.length - 1) idx++;
-      syncParentState();
-      renderAll();
-    };
-
-    document.getElementById('extSubmitBtn').onclick = () => {
-      syncParentState();
-      if (window.opener && !window.opener.closed && typeof window.opener.submitCBT === 'function') {
-        window.opener.submitCBT(true);
-      }
-    };
-
-    renderAll();
-  <\/script>
-</body>
-</html>`);
-      win.document.close();
-      win.focus();
-      return win;
-    } catch (_) {
-      return null;
-    }
-  }
-
-  window.__syncCbtFromExternal = function (extIdx, extAnswers, extReviewArr, extVisitedArr) {
-    if (cbtSubmitted) return;
-    if (typeof extIdx === 'number' && extIdx >= 0 && extIdx < CBT_ACTIVE_QUESTIONS.length) {
-      cbtIndex = extIdx;
-    }
-    if (extAnswers && typeof extAnswers === 'object') {
-      cbtAnswers = { ...extAnswers };
-    }
-    if (Array.isArray(extReviewArr)) {
-      cbtReview = new Set(extReviewArr);
-    }
-    if (Array.isArray(extVisitedArr)) {
-      cbtVisited = new Set(extVisitedArr);
-    }
-    renderCbtQuestion();
-    renderCbtPalette();
-  };
-
-  function ensureMobilePaletteControls(liveScreen) {
-    if (!liveScreen || document.getElementById('cbtMobilePaletteToggleBtn')) return;
-    const toggleBtn = document.createElement('button');
-    toggleBtn.type = 'button';
-    toggleBtn.id = 'cbtMobilePaletteToggleBtn';
-    toggleBtn.innerText = '☰ Qs';
-    toggleBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-extrabold border border-amber-400/50 bg-slate-900 text-amber-300 cursor-pointer';
-    toggleBtn.onclick = () => toggleMobilePalette();
-
+    const rightBox = document.getElementById('erStickyRightControls');
     const clockEl = document.getElementById('cbtClock');
-    if (clockEl && clockEl.parentNode) {
-      clockEl.parentNode.insertBefore(toggleBtn, clockEl);
+    if (rightBox && clockEl) {
+      clockEl.classList.add('er-clock-pill');
+      rightBox.appendChild(clockEl);
     }
 
-    const drawer = document.createElement('div');
-    drawer.id = 'cbtPaletteDrawer';
-    drawer.innerHTML = `
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
-        <span style="font-size:13px;font-weight:900;color:#fbbf24;">EXAMRESIZER.ME • Question Palette</span>
-        <button type="button" onclick="toggleMobilePalette(false)" style="background:#1e293b;color:#fff;border:1px solid rgba(251,191,36,0.4);border-radius:8px;padding:4px 10px;font-size:12px;font-weight:700;cursor:pointer;">✕ Close</button>
-      </div>
-      <div id="cbtMobilePaletteBody"></div>
-    `;
-    liveScreen.appendChild(drawer);
+    if (rightBox && !document.getElementById('cbtMobilePaletteToggleBtn')) {
+      const toggleBtn = document.createElement('button');
+      toggleBtn.type = 'button';
+      toggleBtn.id = 'cbtMobilePaletteToggleBtn';
+      toggleBtn.innerText = '☰ Qs';
+      toggleBtn.className = 'px-2.5 py-1.5 rounded-lg text-xs font-extrabold border border-amber-400/50 bg-slate-900 text-amber-300 cursor-pointer flex-shrink-0';
+      toggleBtn.onclick = () => toggleMobilePalette();
+      rightBox.appendChild(toggleBtn);
+    }
+
+    const paletteGrid = document.getElementById('cbtPaletteGrid');
+    if (paletteGrid && !document.getElementById('erDesktopPaletteLegend')) {
+      const legend = document.createElement('div');
+      legend.id = 'erDesktopPaletteLegend';
+      legend.className = 'mt-3 pt-2.5 border-t border-white/10 grid grid-cols-2 gap-1.5 text-[10px] text-slate-300';
+      legend.innerHTML = `
+        <div><span class="inline-block w-2.5 h-2.5 rounded-sm bg-amber-400 mr-1"></span>Answered</div>
+        <div><span class="inline-block w-2.5 h-2.5 rounded-sm bg-purple-600 mr-1"></span>Marked for review</div>
+        <div><span class="inline-block w-2.5 h-2.5 rounded-sm bg-rose-500/80 mr-1"></span>Visited, not answered</div>
+        <div><span class="inline-block w-2.5 h-2.5 rounded-sm bg-slate-700 mr-1"></span>Not visited</div>
+      `;
+      paletteGrid.parentNode.appendChild(legend);
+    }
+
+    if (!document.getElementById('cbtPaletteDrawer')) {
+      const drawer = document.createElement('div');
+      drawer.id = 'cbtPaletteDrawer';
+      drawer.innerHTML = `
+        <div class="flex justify-between items-center mb-2.5">
+          <span class="text-xs font-black text-amber-300">EXAMRESIZER.ME • Question Palette</span>
+          <button type="button" onclick="toggleMobilePalette(false)" class="px-2.5 py-1 rounded-lg bg-slate-800 text-white border border-amber-400/40 text-xs font-bold cursor-pointer">✕ Close</button>
+        </div>
+        <div id="cbtMobilePaletteBody"></div>
+        <div class="mt-3 pt-2.5 border-t border-white/10 grid grid-cols-2 gap-1.5 text-[10px] text-slate-300">
+          <div><span class="inline-block w-2.5 h-2.5 rounded-sm bg-amber-400 mr-1"></span>Answered</div>
+          <div><span class="inline-block w-2.5 h-2.5 rounded-sm bg-purple-600 mr-1"></span>Marked for review</div>
+          <div><span class="inline-block w-2.5 h-2.5 rounded-sm bg-rose-500/80 mr-1"></span>Visited, not answered</div>
+          <div><span class="inline-block w-2.5 h-2.5 rounded-sm bg-slate-700 mr-1"></span>Not visited</div>
+        </div>
+      `;
+      liveScreen.appendChild(drawer);
+    }
   }
 
   async function startCbtSession() {
@@ -1381,15 +1238,17 @@
 
       cbtSubmitted = false;
       mobilePaletteOpen = false;
+      urgentBeepPlayed = false;
       gateScreen.classList.add('hidden');
       setExamLiveScreenMode(true);
+
+      const examHeaderLabel = `EXAMRESIZER.ME • ${activeTitleAtStart} • Mock #${stageAtStart}`;
       const liveScreen = document.getElementById('mock-live-screen');
       if (liveScreen) {
         liveScreen.classList.remove('hidden');
-        ensureMobilePaletteControls(liveScreen);
+        ensureLiveExamChrome(liveScreen, examHeaderLabel);
       }
 
-      const examHeaderLabel = `EXAMRESIZER.ME • ${activeTitleAtStart} • Mock #${stageAtStart}`;
       const hdr = document.getElementById('liveExamHeaderTitle');
       if (hdr) hdr.innerText = examHeaderLabel;
 
@@ -1403,9 +1262,9 @@
 
       const configMins = Math.round(cfg.timeSec / 60);
       const durMins = getSafeNum(row.duration_mins, configMins);
-      renderExternalCbtWindow(examHeaderLabel, currentStudent.name, durMins);
+      cbtTotalSeconds = Math.max(60, Math.round(durMins * 60));
 
-      cbtEndTime = Date.now() + durMins * 60 * 1000;
+      cbtEndTime = Date.now() + cbtTotalSeconds * 1000;
       tickCbtTimer();
       clearInterval(cbtTimerInterval);
       cbtTimerInterval = setInterval(tickCbtTimer, 1000);
@@ -1449,7 +1308,10 @@
     const txtEl = document.getElementById('cbtQuestionText');
     if (numEl) numEl.innerText = `EXAMRESIZER.ME • Question ${cbtIndex + 1} of ${CBT_ACTIVE_QUESTIONS.length}`;
     if (secEl) secEl.innerText = `${q.section} (+${q.marks} / -${q.negativeMarks})`;
-    if (txtEl) txtEl.textContent = q.en;
+    if (txtEl) {
+      txtEl.textContent = q.en;
+      txtEl.style.fontSize = `${questionFontPx}px`;
+    }
 
     const picked = cbtAnswers[cbtIndex];
     const cont = document.getElementById('cbtOptionsContainer');
@@ -1489,8 +1351,8 @@
     const mobBody = document.getElementById('cbtMobilePaletteBody');
     if (mobBody) {
       mobBody.innerHTML = `
-        <div style="font-size:12px;color:#fbbf24;font-weight:800;margin-bottom:8px;">${answered} / ${CBT_ACTIVE_QUESTIONS.length} Answered</div>
-        <div style="display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;">${buttonsHtml}</div>
+        <div class="text-xs text-amber-300 font-extrabold mb-2">${answered} / ${CBT_ACTIVE_QUESTIONS.length} Answered</div>
+        <div class="grid grid-cols-5 gap-1.5">${buttonsHtml}</div>
       `;
     }
 
@@ -1507,17 +1369,20 @@
   window.cbtSelectOpt = cbtSelectOpt;
 
   function cbtToggleReview() {
+    if (cbtSubmitted) return;
     if (cbtReview.has(cbtIndex)) cbtReview.delete(cbtIndex); else cbtReview.add(cbtIndex);
     renderCbtPalette();
   }
   window.cbtToggleReview = cbtToggleReview;
 
   function cbtSaveAndNext() {
+    if (cbtSubmitted) return;
     if (cbtIndex < CBT_ACTIVE_QUESTIONS.length - 1) { cbtIndex++; renderCbtQuestion(); renderCbtPalette(); }
   }
   window.cbtSaveAndNext = cbtSaveAndNext;
 
   function cbtClearResponse() {
+    if (cbtSubmitted) return;
     delete cbtAnswers[cbtIndex];
     syncOptionVisuals();
     renderCbtPalette();
@@ -1525,13 +1390,32 @@
   window.cbtClearResponse = cbtClearResponse;
 
   function jumpCbt(idx) {
+    if (cbtSubmitted) return;
     if (idx >= 0 && idx < CBT_ACTIVE_QUESTIONS.length) { cbtIndex = idx; renderCbtQuestion(); renderCbtPalette(); }
   }
   window.jumpCbt = jumpCbt;
 
   function submitCBT(force = false) {
     if (cbtSubmitted || !CBT_ACTIVE_QUESTIONS.length) return;
-    if (!force && !confirm("Submit this mock test and view answer key & analysis?")) return;
+
+    if (!force) {
+      const totalQ = CBT_ACTIVE_QUESTIONS.length;
+      const answeredQ = Object.keys(cbtAnswers).filter(k => cbtAnswers[k] !== undefined).length;
+      const notAnsweredQ = Math.max(0, totalQ - answeredQ);
+      const markedReviewQ = cbtReview.size;
+      let answeredAndMarkedQ = 0;
+      cbtReview.forEach(rIdx => {
+        if (cbtAnswers[rIdx] !== undefined) answeredAndMarkedQ++;
+      });
+
+      const summaryMsg =
+        `EXAMRESIZER.ME • Exam Summary\n` +
+        `• Answered: ${answeredQ}\n` +
+        `• Not Answered: ${notAnsweredQ}\n` +
+        `• Marked for Review: ${markedReviewQ} (Answered & Marked: ${answeredAndMarkedQ})\n\n` +
+        `Are you sure you want to submit?`;
+      if (!confirm(summaryMsg)) return;
+    }
 
     cbtSubmitted = true;
     clearInterval(cbtTimerInterval);
@@ -1542,10 +1426,11 @@
     const activeKey = cfg.activeKey || (currentMockMode === 'EXAM' ? currentBranchKey : cfg.prefix);
     const activeTitle = cfg.activeTitle || (currentMockMode === 'EXAM' ? cfg.branches[currentBranchKey] : cfg.title);
 
-    let correctCount = 0, wrongCount = 0, pendingKeyCount = 0, rawScore = 0, maxMarks = 0;
+    let correctCount = 0, wrongCount = 0, pendingKeyCount = 0, rawScore = 0, maxMarks = 0, verifiedMaxMarks = 0;
     CBT_ACTIVE_QUESTIONS.forEach((q, idx) => {
+      maxMarks += q.marks;
       const hasKey = q.answer_verified && Number.isInteger(q.correct) && q.correct >= 0 && q.correct < q.options.length;
-      if (hasKey) maxMarks += q.marks;
+      if (hasKey) verifiedMaxMarks += q.marks;
       if (cbtAnswers[idx] !== undefined) {
         if (!hasKey) pendingKeyCount++;
         else if (cbtAnswers[idx] === q.correct) { correctCount++; rawScore += q.marks; }
@@ -1553,8 +1438,10 @@
       }
     });
 
-    const netScore = Math.max(0, rawScore);
+    const rawNetScore = Number(rawScore.toFixed(2));
+    const netScore = Math.max(0, rawNetScore);
     const pct = maxMarks > 0 ? Number(((netScore / maxMarks) * 100).toFixed(1)) : 0;
+    const verifiedPct = verifiedMaxMarks > 0 ? Number(((netScore / verifiedMaxMarks) * 100).toFixed(1)) : pct;
     const passed = maxMarks > 0 && pct >= 35.0;
     if (passed && stageNum < cfg.stages) saveUserProgress(activeKey, stageNum + 1, cfg.stages);
 
@@ -1562,9 +1449,11 @@
     const analysisHtml = buildResultAnalysisMarkup(
       activeTitle,
       stageNum,
+      rawNetScore,
       netScore,
       maxMarks,
       pct,
+      verifiedPct,
       correctCount,
       wrongCount,
       pendingKeyCount,
@@ -1573,20 +1462,19 @@
       cfg.stages
     );
 
-    const renderedInNewWin = renderResultInExternalWindow(analysisHtml, nextStageNum, stageNum);
-
     const liveScreen = document.getElementById('mock-live-screen');
     const resScreen = document.getElementById('mock-result-screen');
     if (liveScreen) liveScreen.classList.add('hidden');
-    if (resScreen && !renderedInNewWin) {
+    if (resScreen) {
       resScreen.classList.remove('hidden');
       resScreen.innerHTML = `
         ${analysisHtml}
-        <div class="pt-2">
+        <div class="max-w-6xl mx-auto px-3 sm:px-5 pb-6">
           <button type="button" onclick="returnToMockHub()" class="px-5 py-2.5 rounded-xl luxury-action-btn font-extrabold text-xs cursor-pointer">Back to Mocks</button>
         </div>
       `;
     }
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   }
   window.submitCBT = submitCBT;
 
