@@ -165,7 +165,7 @@ const PDFSuite = {
           <div id="pdf-drop-box" onclick="document.getElementById('pdfFileInput').click()" class="border-2 border-dashed border-amber-400/40 hover:border-amber-300 rounded-xl p-6 sm:p-8 text-center cursor-pointer bg-white/[0.02] transition">
             <i data-lucide="minimize-2" class="w-9 h-9 text-amber-300 mx-auto mb-2"></i>
             <p class="text-sm font-semibold text-white break-all" id="pdf-file-label">Click to Select Certificate PDF</p>
-            <p class="text-[11px] text-slate-400 mt-1">Renders &amp; optimizes pages into A4 PDF under target size</p>
+            <p class="text-[11px] text-slate-400 mt-1">Renders &amp; optimizes pages into A4 PDF with readable quality</p>
             <input type="file" id="pdfFileInput" class="hidden" accept="application/pdf,.pdf" onchange="PDFSuite.handleFileSelect(event)">
           </div>
           <button type="button" id="pdf-process-btn" onclick="PDFSuite.processCompress()" disabled class="w-full py-3.5 rounded-xl bg-slate-800 text-slate-400 font-extrabold text-xs cursor-not-allowed transition flex items-center justify-center space-x-2">
@@ -260,7 +260,8 @@ const PDFSuite = {
   },
 
   handleFileSelect(e) {
-    const files = e && e.target && e.target.files ? Array.from(e.target.files) : [];
+    const inputEl = e && e.target ? e.target : null;
+    const files = inputEl && inputEl.files ? Array.from(inputEl.files) : [];
     if (!files.length) return;
     this.uploadedFiles = files;
 
@@ -280,6 +281,8 @@ const PDFSuite = {
       procBtn.className =
         'w-full py-3.5 rounded-xl luxury-action-btn text-black font-extrabold text-xs transition cursor-pointer flex items-center justify-center space-x-2';
     }
+
+    if (inputEl) inputEl.value = '';
   },
 
   parsePageIndices(rangeStr, totalPages) {
@@ -374,8 +377,8 @@ const PDFSuite = {
       const pdf = await pdfjsLib.getDocument({ data: new Uint8Array(arrayBuffer) }).promise;
       const numPages = pdf.numPages;
 
-      let quality = 0.72;
-      let scale = numPages > 8 ? 1.0 : 1.35;
+      let quality = 0.78;
+      let scale = numPages > 6 ? 1.0 : 1.25;
       let finalBlob = null;
       const maxAttempts = 3;
 
@@ -413,8 +416,8 @@ const PDFSuite = {
         finalBlob = new Blob([outBytes], { type: 'application/pdf' });
         if (finalBlob.size / 1024 <= this.targetLimitKb) break;
 
-        quality = Math.max(0.35, quality - 0.18);
-        scale = Math.max(0.75, scale - 0.25);
+        quality = Math.max(0.42, quality - 0.18);
+        scale = Math.max(0.8, scale - 0.22);
       }
 
       const finalKb = (finalBlob.size / 1024).toFixed(1);
@@ -481,12 +484,12 @@ const PDFSuite = {
       for (const file of this.uploadedFiles) {
         const image = await this.normalizeImageForPdf(file, pdfDoc);
         const page = pdfDoc.addPage([595.28, 841.89]);
-        const { width, height } = image.scaleToFit(550, 780);
+        const fitted = image.scaleToFit(550, 780);
         page.drawImage(image, {
-          x: (595.28 - width) / 2,
-          y: (841.89 - height) / 2,
-          width,
-          height
+          x: (595.28 - fitted.width) / 2,
+          y: (841.89 - fitted.height) / 2,
+          width: fitted.width,
+          height: fitted.height
         });
       }
 
@@ -523,6 +526,7 @@ const PDFSuite = {
       const targetPage = Number.isInteger(requestedPage) && requestedPage >= 1 && requestedPage <= totalPages
         ? requestedPage
         : 1;
+      if (pageInp) pageInp.value = String(targetPage);
 
       const page = await pdf.getPage(targetPage);
       const viewport = page.getViewport({ scale: 2.0 });
