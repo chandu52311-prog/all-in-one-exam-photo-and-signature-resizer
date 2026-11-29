@@ -1,11 +1,11 @@
 // ====================================================================
-// EXAMRESIZER.ME - CBT MOCK ENGINE (FULL-SCREEN EXAM + EXACT ROUTING)
+// EXAMRESIZER.ME - CBT MOCK ENGINE (REAL CBT UI + EXACT ROUTING)
 // Module: js/mock-test.js
 // ====================================================================
 (function () {
   'use strict';
 
-  const SUPABASE_URL = "https://znkwwzasysqkvtclmktd.supabase.co";
+  const SUPABASE_URL = "https://znkwwzasysqkvtclmkted.supabase.co";
   const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_2BqA77mr-KyhwkqRcYMh0g_tQbM_zE9";
   const STORAGE_BUCKET = "exam-papers";
   const BUNDLE_JSON_URL = `${SUPABASE_URL}/storage/v1/object/public/${STORAGE_BUCKET}/supabase_mocks_ready.json`;
@@ -311,10 +311,10 @@
         align-items: center;
         gap: 12px;
         width: 100%;
-        min-height: 50px;
+        min-height: 48px;
         text-align: left;
-        padding: 13px 16px;
-        border-radius: 12px;
+        padding: 12px 15px;
+        border-radius: 10px;
         border: 1px solid rgba(251, 191, 36, 0.18);
         background: rgba(15, 23, 42, 0.85);
         color: #e2e8f0;
@@ -336,13 +336,14 @@
       }
       .er-clock-pill {
         background: #060a13;
-        border: 1px solid rgba(251, 191, 36, 0.65);
+        border: 1px solid rgba(251, 191, 36, 0.7);
         color: #fde047;
         font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
         font-weight: 900;
         font-size: 13px;
         padding: 5px 10px;
         border-radius: 8px;
+        white-space: nowrap;
         flex-shrink: 0;
       }
       .er-clock-warn-5m {
@@ -358,6 +359,36 @@
         animation: erClockPulse 0.75s infinite;
       }
 
+      /* Compact real CBT palette buttons (never giant blocks) */
+      .er-q-num-btn {
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        width: 34px !important;
+        height: 34px !important;
+        min-width: 34px !important;
+        max-width: 34px !important;
+        min-height: 34px !important;
+        max-height: 34px !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        border-radius: 7px !important;
+        font-size: 11px !important;
+        line-height: 1 !important;
+        font-family: ui-monospace, SFMono-Regular, Menlo, monospace !important;
+        flex: 0 0 34px !important;
+        box-sizing: border-box !important;
+      }
+      .er-palette-flex-grid {
+        display: flex !important;
+        flex-wrap: wrap !important;
+        gap: 6px !important;
+        align-content: flex-start !important;
+        max-height: 300px !important;
+        overflow-y: auto !important;
+      }
+
+      /* Hide outer chrome, back strips, student login bar, and duplicate old live header during active exam */
       body.er-exam-live header,
       body.er-exam-live nav,
       body.er-exam-live footer,
@@ -368,6 +399,7 @@
       body.er-exam-live #studentLoginBox,
       body.er-exam-live #studentProfileBox,
       body.er-exam-live #candidateNameBar,
+      body.er-exam-live #liveExamHeaderTitle,
       body.er-exam-live [data-back-to-menu],
       body.er-exam-live [class*="back-to-menu"] {
         display: none !important;
@@ -382,7 +414,7 @@
       body.er-exam-live #mock-live-screen {
         margin: 0 !important;
         padding-top: env(safe-area-inset-top, 0px) !important;
-        padding-bottom: calc(28px + env(safe-area-inset-bottom, 0px)) !important;
+        padding-bottom: calc(24px + env(safe-area-inset-bottom, 0px)) !important;
         padding-left: env(safe-area-inset-left, 0px) !important;
         padding-right: env(safe-area-inset-right, 0px) !important;
         width: 100% !important;
@@ -404,19 +436,14 @@
         #cbtPaletteDrawer {
           display: none !important;
         }
-        body.er-exam-live #mock-live-screen .grid {
+        body.er-exam-live #erDesktopCbtLayout {
           display: grid !important;
-          grid-template-columns: minmax(0, 1fr) 300px !important;
+          grid-template-columns: minmax(0, 1fr) 286px !important;
           gap: 16px !important;
+          padding: 12px 18px 24px 18px !important;
           width: 100% !important;
           max-width: 100% !important;
           box-sizing: border-box !important;
-        }
-        body.er-exam-live #cbtPaletteGrid {
-          display: grid !important;
-          grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
-          gap: 6px !important;
-          width: 100% !important;
         }
       }
 
@@ -430,13 +457,21 @@
           border-bottom: 1px solid rgba(251, 191, 36, 0.35) !important;
           padding: 8px 10px !important;
         }
+        body.er-exam-live #erDesktopCbtLayout {
+          display: block !important;
+          padding: 8px 10px 24px 10px !important;
+          width: 100% !important;
+          max-width: 100% !important;
+          box-sizing: border-box !important;
+        }
+        body.er-exam-live #erDesktopPaletteColumn {
+          display: none !important;
+        }
         body.er-exam-live #cbtQuestionText {
           font-size: var(--er-q-font-size, 16px) !important;
           line-height: 1.55 !important;
         }
-        body.er-exam-live:not(.er-mobile-palette-open) #cbtPaletteGrid,
-        body.er-exam-live:not(.er-mobile-palette-open) #cbtPaletteDrawer,
-        body.er-exam-live:not(.er-mobile-palette-open) [id*="Palette"]:not(#cbtMobilePaletteToggleBtn):not(#cbtPaletteDrawer):not(#cbtMobilePaletteBody) {
+        body.er-exam-live:not(.er-mobile-palette-open) #cbtPaletteDrawer {
           display: none !important;
         }
         body.er-exam-live.er-mobile-palette-open #cbtPaletteDrawer {
@@ -460,21 +495,11 @@
         #mock-zone .max-w-7xl,
         #mock-zone .max-w-6xl,
         #mock-zone .max-w-5xl,
-        #mock-zone .max-w-4xl,
-        #mock-zone .grid {
+        #mock-zone .max-w-4xl {
           width: 100% !important;
           max-width: 100% !important;
           margin-left: 0 !important;
           margin-right: 0 !important;
-          padding-left: 8px !important;
-          padding-right: 8px !important;
-          box-sizing: border-box !important;
-        }
-        #mock-zone .grid {
-          display: block !important;
-        }
-        #mock-zone button {
-          max-width: 100% !important;
           box-sizing: border-box !important;
         }
       }
@@ -1117,7 +1142,7 @@
     if (!stickyBar) {
       stickyBar = document.createElement('div');
       stickyBar.id = 'cbtLiveStickyBar';
-      stickyBar.className = 'w-full mb-2';
+      stickyBar.className = 'w-full';
       stickyBar.innerHTML = `
         <div class="flex items-center justify-between gap-2">
           <div class="min-w-0 flex-1">
@@ -1159,18 +1184,77 @@
       rightBox.appendChild(toggleBtn);
     }
 
-    const paletteGrid = document.getElementById('cbtPaletteGrid');
-    if (paletteGrid && !document.getElementById('erDesktopPaletteLegend')) {
-      const legend = document.createElement('div');
-      legend.id = 'erDesktopPaletteLegend';
-      legend.className = 'mt-3 pt-2.5 border-t border-white/10 grid grid-cols-2 gap-1.5 text-[10px] text-slate-300';
-      legend.innerHTML = `
-        <div><span class="inline-block w-2.5 h-2.5 rounded-sm bg-amber-400 mr-1"></span>Answered</div>
-        <div><span class="inline-block w-2.5 h-2.5 rounded-sm bg-purple-600 mr-1"></span>Marked for review</div>
-        <div><span class="inline-block w-2.5 h-2.5 rounded-sm bg-rose-500/80 mr-1"></span>Visited, not answered</div>
-        <div><span class="inline-block w-2.5 h-2.5 rounded-sm bg-slate-700 mr-1"></span>Not visited</div>
+    let layoutWrap = document.getElementById('erDesktopCbtLayout');
+    if (!layoutWrap) {
+      layoutWrap = document.createElement('div');
+      layoutWrap.id = 'erDesktopCbtLayout';
+
+      const qCard = document.createElement('div');
+      qCard.className = 'glass-card rounded-2xl p-4 sm:p-5 flex flex-col justify-between min-w-0';
+
+      const qNumEl = document.getElementById('cbtQuestionNum');
+      const qSecEl = document.getElementById('cbtSectionTag');
+      const qTxtEl = document.getElementById('cbtQuestionText');
+      const qOptsEl = document.getElementById('cbtOptionsContainer');
+
+      const metaRow = document.createElement('div');
+      metaRow.className = 'flex flex-wrap items-center justify-between gap-2 pb-3 mb-4 border-b border-amber-400/15';
+      if (qNumEl) {
+        qNumEl.className = 'text-xs font-black text-amber-300 tracking-wide';
+        metaRow.appendChild(qNumEl);
+      }
+      if (qSecEl) {
+        qSecEl.className = 'text-[11px] font-bold px-2.5 py-1 rounded-full bg-amber-500/15 text-amber-200 border border-amber-400/30';
+        metaRow.appendChild(qSecEl);
+      }
+
+      const topArea = document.createElement('div');
+      topArea.appendChild(metaRow);
+      if (qTxtEl) {
+        qTxtEl.className = 'text-base sm:text-[17px] font-semibold text-white leading-relaxed mb-5';
+        topArea.appendChild(qTxtEl);
+      }
+      if (qOptsEl) {
+        qOptsEl.className = 'space-y-2.5';
+        topArea.appendChild(qOptsEl);
+      }
+
+      const actionBar = document.createElement('div');
+      actionBar.className = 'flex flex-wrap items-center justify-between gap-2.5 pt-4 mt-5 border-t border-white/10';
+      actionBar.innerHTML = `
+        <div class="flex flex-wrap gap-2">
+          <button type="button" onclick="cbtClearResponse()" class="px-3.5 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 border border-white/15 text-xs font-bold cursor-pointer">Clear Response</button>
+          <button type="button" onclick="cbtToggleReview()" class="px-3.5 py-2 rounded-xl bg-purple-950/70 hover:bg-purple-900/70 text-purple-200 border border-purple-400/35 text-xs font-bold cursor-pointer">Mark for Review</button>
+        </div>
+        <div class="flex items-center gap-2">
+          <button type="button" onclick="cbtSaveAndNext()" class="px-4 py-2 rounded-xl luxury-action-btn text-xs font-black cursor-pointer">Save & Next ➔</button>
+          <button type="button" onclick="submitCBT(false)" class="px-4 py-2 rounded-xl bg-rose-600 hover:bg-rose-500 text-white text-xs font-extrabold cursor-pointer">Submit</button>
+        </div>
       `;
-      paletteGrid.parentNode.appendChild(legend);
+
+      qCard.appendChild(topArea);
+      qCard.appendChild(actionBar);
+
+      const palCol = document.createElement('div');
+      palCol.id = 'erDesktopPaletteColumn';
+      palCol.className = 'glass-card rounded-2xl p-4 h-fit';
+      palCol.innerHTML = `
+        <div class="flex items-center justify-between mb-3 pb-2 border-b border-amber-400/20">
+          <span class="text-xs font-black text-amber-300">Question Palette</span>
+          <span id="paletteAnsweredCount" class="text-[11px] font-bold text-slate-300">0 Answered</span>
+        </div>
+        <div id="cbtPaletteGrid" class="er-palette-flex-grid"></div>
+        <div id="erDesktopPaletteLegend" class="mt-3 pt-2.5 border-t border-white/10 grid grid-cols-2 gap-1.5 text-[10px] text-slate-300">
+          <div><span class="inline-block w-2.5 h-2.5 rounded-sm bg-amber-400 mr-1"></span>Answered</div>
+          <div><span class="inline-block w-2.5 h-2.5 rounded-sm bg-purple-600 mr-1"></span>Marked for review</div>
+          <div><span class="inline-block w-2.5 h-2.5 rounded-sm bg-rose-500/80 mr-1"></span>Visited, not answered</div>
+          <div><span class="inline-block w-2.5 h-2.5 rounded-sm bg-slate-700 mr-1"></span>Not visited</div>
+        </div>
+      `;
+
+      layoutWrap.appendChild(qCard);
+      layoutWrap.appendChild(palCol);
+      liveScreen.appendChild(layoutWrap);
     }
 
     if (!document.getElementById('cbtPaletteDrawer')) {
@@ -1330,7 +1414,6 @@
 
   function renderCbtPalette() {
     const grid = document.getElementById('cbtPaletteGrid');
-    if (!grid) return;
     let answered = 0;
     const buttonsHtml = CBT_ACTIVE_QUESTIONS.map((_, idx) => {
       const isAns = cbtAnswers[idx] !== undefined;
@@ -1344,15 +1427,16 @@
       else if (isRev) cls = 'bg-purple-600 text-white font-extrabold';
       else if (isVis) cls = 'bg-rose-500/80 text-white font-bold';
       const ring = isCurr ? 'ring-2 ring-amber-300' : '';
-      return `<button type="button" onclick="jumpCbt(${idx}); toggleMobilePalette(false);" class="w-full aspect-square rounded-md text-[10px] font-mono cursor-pointer ${cls} ${ring}">${idx + 1}</button>`;
+      return `<button type="button" data-cbt-palette-btn="1" onclick="jumpCbt(${idx}); toggleMobilePalette(false);" class="er-q-num-btn cursor-pointer ${cls} ${ring}">${idx + 1}</button>`;
     }).join('');
 
-    grid.innerHTML = buttonsHtml;
+    if (grid) grid.innerHTML = buttonsHtml;
+
     const mobBody = document.getElementById('cbtMobilePaletteBody');
     if (mobBody) {
       mobBody.innerHTML = `
-        <div class="text-xs text-amber-300 font-extrabold mb-2">${answered} / ${CBT_ACTIVE_QUESTIONS.length} Answered</div>
-        <div class="grid grid-cols-5 gap-1.5">${buttonsHtml}</div>
+        <div class="text-xs text-amber-300 font-extrabold mb-2.5">${answered} / ${CBT_ACTIVE_QUESTIONS.length} Answered</div>
+        <div class="er-palette-flex-grid">${buttonsHtml}</div>
       `;
     }
 
