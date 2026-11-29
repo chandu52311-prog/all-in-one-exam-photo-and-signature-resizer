@@ -111,6 +111,8 @@ const EXAM_LABELS = {
   GENERIC_PSU: 'Public Sector Enterprise'
 };
 
+const MAX_SOURCE_DIM = 2200;
+
 let currentExam = 'SSC';
 let currentState = 'APPSC';
 let currentPsu = 'AP_PSU';
@@ -137,12 +139,12 @@ function updateDownloadBtn() {
 }
 
 function triggerDownload() {
-  if (!outputUrl) return;
-  const key = getActivePresetKey();
+  if (!outputUrl || !outputBlob) return;
+  const key = getActivePresetKey().toLowerCase();
+  const ext = outputBlob.type === 'image/png' ? '.png' : '.jpg';
   const a = document.createElement('a');
   a.href = outputUrl;
-  const ext = outputUrl.includes('image/png') ? '.png' : '.jpg';
-  a.download = key + '_' + currentMode.toUpperCase() + '_' + Date.now() + ext;
+  a.download = `examresizer.me_${key}_${currentMode}${ext}`;
   document.body.appendChild(a);
   a.click();
   setTimeout(() => {
@@ -154,16 +156,17 @@ function triggerDownload() {
 function resetOutput() {
   const card = $('outputCard');
   if (card) card.style.display = 'none';
-  if (outputUrl) { 
-    URL.revokeObjectURL(outputUrl); 
-    outputUrl = null; 
+  if (outputUrl) {
+    URL.revokeObjectURL(outputUrl);
+    outputUrl = null;
   }
   outputBlob = null;
 }
 
 function updateUI() {
   const activeKey = getActivePresetKey();
-  const spec = EXAM_PRESETS[activeKey][currentMode];
+  const presetGroup = EXAM_PRESETS[activeKey] || EXAM_PRESETS.SSC;
+  const spec = presetGroup[currentMode];
   const modeLabel = currentMode === 'photo' ? 'Passport Photo' : 'Signature';
   const examLabel = EXAM_LABELS[activeKey] || activeKey;
 
@@ -218,88 +221,119 @@ function setMode(mode) {
   updateUI();
 }
 
+function clampSourceImageIfHuge(img) {
+  const maxSide = Math.max(img.width || 0, img.height || 0);
+  if (maxSide <= MAX_SOURCE_DIM) return img;
+  const ratio = MAX_SOURCE_DIM / maxSide;
+  const tw = Math.max(1, Math.round(img.width * ratio));
+  const th = Math.max(1, Math.round(img.height * ratio));
+  const tmp = document.createElement('canvas');
+  tmp.width = tw;
+  tmp.height = th;
+  const tctx = tmp.getContext('2d');
+  tctx.imageSmoothingEnabled = true;
+  tctx.imageSmoothingQuality = 'high';
+  tctx.drawImage(img, 0, 0, tw, th);
+  const clamped = new Image();
+  clamped.width = tw;
+  clamped.height = th;
+  clamped.src = tmp.toDataURL('image/jpeg', 0.95);
+  tmp.width = 0;
+  tmp.height = 0;
+  return clamped;
+}
+
 function drawToCanvas(img, w, h) {
   const canvas = document.createElement('canvas');
-  canvas.width = w; 
+  canvas.width = w;
   canvas.height = h;
   const ctx = canvas.getContext('2d');
   ctx.fillStyle = '#ffffff';
   ctx.fillRect(0, 0, w, h);
   ctx.imageSmoothingEnabled = true;
   ctx.imageSmoothingQuality = 'high';
-  
+
   const srcRatio = img.width / img.height;
   const dstRatio = w / h;
   let sx = 0, sy = 0, sw = img.width, sh = img.height;
-  
-  if (srcRatio > dstRatio) { 
-    sw = img.height * dstRatio; 
-    sx = (img.width - sw) / 2; 
-  } else { 
-    sh = img.width / dstRatio; 
-    sy = (img.height - sh) / 2; 
+
+  if (srcRatio > dstRatio) {
+    sw = img.height * dstRatio;
+    sx = (img.width - sw) / 2;
+  } else {
+    sh = img.width / dstRatio;
+    sy = (img.height - sh) / 2;
   }
   ctx.drawImage(img, sx, sy, sw, sh, 0, 0, w, h);
   return canvas;
 }
 
-function toBlobAsync(canvas, quality) {
-  return new Promise((resolve) => canvas.toBlob(resolve, 'image/jpeg', quality));
+function releaseCanvas(canvas) {
+  if (canvas) {
+    canvas.width = 0;
+    canvas.height = 0;
+  }
 }
 
-// Binary Search Compression Engine
+function toBlobAsync(canvas, quality) {
+  return new Promise((resolve, reject) => {
+    canvas.toBlob(
+      (blob) => {
+        if (blob) resolve(blob);
+        else reject(new Error('toBlob failed'));
+      },
+      'image/jpeg',
+      quality
+    );
+  });
+}
+
 async function compressToTarget(img, spec) {
   const maxBytes = spec.maxKb * 1024;
   const minBytes = spec.minKb * 1024;
-  let w = spec.width, h = spec.height;
+  const w = spec.width;
+  const h = spec.height;
 
-  let canvas = drawToCanvas(img, w, h);
-  let blob = await toBlobAsync(canvas, 0.98);
+  const canvas = drawToCanvas(img, w, h);
+  try {
+    const initialBlob = await toBlobAsync(canvas, 1.0);
+    if (!initialBlob) return null;
 
-  if (blob && blob.size < minBytes) {
-    for (let scale = 1.1; scale <= 2.2; scale += 0.15) {
-      let scaledW = Math.round(spec.width * scale);
-      let scaledH = Math.round(spec.height * scale);
-      let scCanvas = drawToCanvas(img, scaledW, scaledH);
-      let scBlob = await toBlobAsync(scCanvas, 0.95);
-
-      if (scBlob.size >= minBytes && scBlob.size <= maxBytes) {
-        return { blob: scBlob, w: scaledW, h: scaledH };
-      }
-      if (scBlob.size > maxBytes) break;
-      blob = scBlob;
-      w = scaledW;
-      h = scaledH;
+    if (initialBlob.size <= maxBytes) {
+      return { blob: initialBlob, w, h };
     }
-    return { blob: blob, w: w, h: h };
-  }
 
-  if (blob && blob.size > maxBytes) {
-    for (let attempt = 0; attempt < 5; attempt++) {
-      let lo = 0.1, hi = 0.95, bestBlob = null;
-      for (let i = 0; i < 8; i++) {
-        let mid = (lo + hi) / 2;
-        let b = await toBlobAsync(canvas, mid);
-        if (b.size <= maxBytes) {
-          bestBlob = b;
-          lo = mid;
-        } else {
-          hi = mid;
-        }
+    let lo = 0.08;
+    let hi = 0.98;
+    let bestUnderMax = null;
+    let smallestSeen = initialBlob;
+
+    for (let i = 0; i < 12; i++) {
+      const mid = (lo + hi) / 2;
+      const b = await toBlobAsync(canvas, mid);
+      if (!b) continue;
+
+      if (b.size < smallestSeen.size) {
+        smallestSeen = b;
       }
-      if (bestBlob && bestBlob.size >= minBytes) {
-        return { blob: bestBlob, w: w, h: h };
+      if (b.size <= maxBytes) {
+        bestUnderMax = b;
+        lo = mid;
+      } else {
+        hi = mid;
       }
-      w = Math.round(w * 0.92);
-      h = Math.round(h * 0.92);
-      canvas = drawToCanvas(img, w, h);
     }
-  }
 
-  return { blob: blob, w: w, h: h };
+    const chosen = bestUnderMax || smallestSeen;
+    if (chosen.size < minBytes && bestUnderMax) {
+      return { blob: bestUnderMax, w, h };
+    }
+    return { blob: chosen, w, h };
+  } finally {
+    releaseCanvas(canvas);
+  }
 }
 
-// Event Listeners Registration
 function initResizerEngine() {
   document.querySelectorAll('.exam-btn').forEach((btn) => {
     btn.addEventListener('click', (e) => {
@@ -341,59 +375,76 @@ function initResizerEngine() {
     fileInput.addEventListener('change', (e) => {
       const file = e.target.files && e.target.files[0];
       if (!file) return;
-      if (!file.type.startsWith('image/')) { 
-        alert('Please select an image file (JPG, JPEG or PNG).'); 
-        return; 
+      if (!file.type.startsWith('image/')) {
+        alert('Please select an image file (JPG, JPEG or PNG).');
+        e.target.value = '';
+        return;
       }
       const reader = new FileReader();
       reader.onload = (ev) => {
         const img = new Image();
         img.onload = () => {
-          rawImage = img;
+          rawImage = clampSourceImageIfHuge(img);
           const prev = $('inputPreview');
-          prev.src = ev.target.result;
-          prev.style.display = 'block';
-          $('uploadPrompt').style.display = 'none';
+          if (prev) {
+            prev.src = ev.target.result;
+            prev.style.display = 'block';
+          }
+          const prompt = $('uploadPrompt');
+          if (prompt) prompt.style.display = 'none';
           resetOutput();
         };
         img.onerror = () => alert('Could not read this image. Please try another file.');
         img.src = ev.target.result;
       };
+      reader.onerror = () => {
+        alert(`Failed to read "${file.name}". Please try again.`);
+      };
       reader.readAsDataURL(file);
+      e.target.value = '';
     });
   }
 
   const genBtn = $('generateBtn');
   if (genBtn) {
     genBtn.addEventListener('click', async () => {
-      if (!rawImage) { alert('Please select an image first.'); return; }
+      if (!rawImage) {
+        alert('Please select an image first.');
+        return;
+      }
       const originalText = genBtn.innerText;
       genBtn.disabled = true;
       genBtn.innerText = '⏳ Processing...';
       try {
         const activeKey = getActivePresetKey();
-        const spec = EXAM_PRESETS[activeKey][currentMode];
+        const presetGroup = EXAM_PRESETS[activeKey] || EXAM_PRESETS.SSC;
+        const spec = presetGroup[currentMode];
         const result = await compressToTarget(rawImage, spec);
         if (!result || !result.blob) throw new Error('Compression failed');
-        
+
         resetOutput();
         outputBlob = result.blob;
         outputUrl = URL.createObjectURL(outputBlob);
-        $('outputImg').src = outputUrl;
+        const outImg = $('outputImg');
+        if (outImg) outImg.src = outputUrl;
 
         const kb = (outputBlob.size / 1024).toFixed(1);
         const pill = $('verifiedPill');
-        if (outputBlob.size < spec.minKb * 1024) {
-          pill.className = 'verified-pill warn';
-          pill.innerText = '⚠️ ' + kb + ' KB — below the ' + spec.minKb + ' KB minimum. Try a sharper source photo.';
-        } else {
-          pill.className = 'verified-pill';
-          pill.innerText = '✅ ' + kb + ' KB | ' + result.w + '×' + result.h + ' px — Image Ready to Download';
+        if (pill) {
+          if (outputBlob.size < spec.minKb * 1024) {
+            pill.className = 'verified-pill warn';
+            pill.innerText = '⚠️ ' + kb + ' KB — below the ' + spec.minKb + ' KB minimum. Try a sharper source photo.';
+          } else {
+            pill.className = 'verified-pill';
+            pill.innerText = '✅ ' + kb + ' KB | ' + result.w + '×' + result.h + ' px — Image Ready to Download';
+          }
         }
         updateDownloadBtn();
         const card = $('outputCard');
-        card.style.display = 'flex';
-        card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        if (card) {
+          card.style.display = 'flex';
+          card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
       } catch (err) {
         alert('Something went wrong while resizing. Please try a different image.');
       } finally {
@@ -414,7 +465,6 @@ function initResizerEngine() {
   updateUI();
 }
 
-// Auto-run when DOM is ready
 if (document.readyState === 'loading') {
   document.addEventListener('DOMContentLoaded', initResizerEngine);
 } else {
