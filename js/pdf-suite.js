@@ -28,6 +28,18 @@ const PDFSuite = {
     }
   },
 
+  ensureLibs(needPdfLib = true, needPdfJs = false) {
+    if (needPdfLib && !window.PDFLib) {
+      alert('PDF engine (PDFLib) is still loading or blocked. Please refresh and try again.');
+      return false;
+    }
+    if (needPdfJs && !window.pdfjsLib) {
+      alert('PDF renderer (pdfjsLib) is still loading or blocked. Please refresh and try again.');
+      return false;
+    }
+    return true;
+  },
+
   canvasToBlobAsync(canvas, mimeType = 'image/jpeg', quality = 0.85) {
     return new Promise((resolve, reject) => {
       if (!canvas || typeof canvas.toBlob !== 'function') {
@@ -37,7 +49,7 @@ const PDFSuite = {
       canvas.toBlob(
         (blob) => {
           if (blob) resolve(blob);
-          else reject(new Error('Failed to create image blob'));
+          else reject(new Error('Failed to create blob from canvas'));
         },
         mimeType,
         quality
@@ -87,7 +99,7 @@ const PDFSuite = {
           <button type="button" onclick="PDFSuite.setTool('pdf2img')" id="tool-btn-pdf2img" class="pdf-tool-card p-3 rounded-xl border border-white/10 bg-white/5 text-center hover:bg-white/10 transition cursor-pointer">
             <i data-lucide="file-image" class="w-5 h-5 text-slate-300 mx-auto mb-1"></i>
             <h4 class="font-bold text-xs text-white">PDF to JPG</h4>
-            <p class="text-[10px] text-slate-400">Extract Page 1</p>
+            <p class="text-[10px] text-slate-400">Extract Page JPG</p>
           </button>
 
           <button type="button" onclick="PDFSuite.setTool('split')" id="tool-btn-split" class="pdf-tool-card p-3 rounded-xl border border-white/10 bg-white/5 text-center hover:bg-white/10 transition cursor-pointer">
@@ -153,7 +165,7 @@ const PDFSuite = {
           <div id="pdf-drop-box" onclick="document.getElementById('pdfFileInput').click()" class="border-2 border-dashed border-amber-400/40 hover:border-amber-300 rounded-xl p-6 sm:p-8 text-center cursor-pointer bg-white/[0.02] transition">
             <i data-lucide="minimize-2" class="w-9 h-9 text-amber-300 mx-auto mb-2"></i>
             <p class="text-sm font-semibold text-white break-all" id="pdf-file-label">Click to Select Certificate PDF</p>
-            <p class="text-[11px] text-slate-400 mt-1">Direct safe compression inside browser memory</p>
+            <p class="text-[11px] text-slate-400 mt-1">Renders &amp; optimizes pages into A4 PDF under target size</p>
             <input type="file" id="pdfFileInput" class="hidden" accept="application/pdf,.pdf" onchange="PDFSuite.handleFileSelect(event)">
           </div>
           <button type="button" id="pdf-process-btn" onclick="PDFSuite.processCompress()" disabled class="w-full py-3.5 rounded-xl bg-slate-800 text-slate-400 font-extrabold text-xs cursor-not-allowed transition flex items-center justify-center space-x-2">
@@ -168,7 +180,7 @@ const PDFSuite = {
           <div id="pdf-drop-box" onclick="document.getElementById('mergePdfInput').click()" class="border-2 border-dashed border-amber-400/40 hover:border-amber-300 rounded-xl p-6 sm:p-8 text-center cursor-pointer bg-white/[0.02] transition">
             <i data-lucide="git-merge" class="w-9 h-9 text-amber-300 mx-auto mb-2"></i>
             <p class="text-sm font-semibold text-white break-all" id="pdf-file-label">Click to Select 2 or More PDF Files</p>
-            <p class="text-[11px] text-slate-400 mt-1">Combine Marksheets or Certificates into a single document</p>
+            <p class="text-[11px] text-slate-400 mt-1">Combine marksheets or certificates in selected order</p>
             <input type="file" id="mergePdfInput" class="hidden" accept="application/pdf,.pdf" multiple onchange="PDFSuite.handleFileSelect(event)">
           </div>
           <button type="button" id="pdf-process-btn" onclick="PDFSuite.processMergePdfs()" disabled class="w-full py-3.5 rounded-xl bg-slate-800 text-slate-400 font-extrabold text-xs cursor-not-allowed transition flex items-center justify-center space-x-2">
@@ -183,8 +195,8 @@ const PDFSuite = {
           <div id="pdf-drop-box" onclick="document.getElementById('img2pdfInput').click()" class="border-2 border-dashed border-amber-400/40 hover:border-amber-300 rounded-xl p-6 sm:p-8 text-center cursor-pointer bg-white/[0.02] transition">
             <i data-lucide="images" class="w-9 h-9 text-amber-300 mx-auto mb-2"></i>
             <p class="text-sm font-semibold text-white break-all" id="pdf-file-label">Click to Select Certificate Images</p>
-            <p class="text-[11px] text-slate-400 mt-1">Convert multiple JPG/PNG scans into clean standard A4 PDF</p>
-            <input type="file" id="img2pdfInput" class="hidden" accept="image/jpeg,image/png,image/webp,.jpg,.jpeg,.png" multiple onchange="PDFSuite.handleFileSelect(event)">
+            <p class="text-[11px] text-slate-400 mt-1">Convert JPG, PNG, or WebP scans into clean A4 PDF</p>
+            <input type="file" id="img2pdfInput" class="hidden" accept="image/*,.jpg,.jpeg,.png,.webp" multiple onchange="PDFSuite.handleFileSelect(event)">
           </div>
           <button type="button" id="pdf-process-btn" onclick="PDFSuite.processImagesToPdf()" disabled class="w-full py-3.5 rounded-xl bg-slate-800 text-slate-400 font-extrabold text-xs cursor-not-allowed transition flex items-center justify-center space-x-2">
             <i data-lucide="file-check" class="w-4 h-4"></i>
@@ -197,13 +209,17 @@ const PDFSuite = {
         <div class="space-y-4">
           <div id="pdf-drop-box" onclick="document.getElementById('pdf2imgInput').click()" class="border-2 border-dashed border-amber-400/40 hover:border-amber-300 rounded-xl p-6 sm:p-8 text-center cursor-pointer bg-white/[0.02] transition">
             <i data-lucide="file-image" class="w-9 h-9 text-amber-300 mx-auto mb-2"></i>
-            <p class="text-sm font-semibold text-white break-all" id="pdf-file-label">Select PDF to Extract Page 1 as JPG</p>
-            <p class="text-[11px] text-slate-400 mt-1">Renders Page 1 into a crisp clear JPG image</p>
+            <p class="text-sm font-semibold text-white break-all" id="pdf-file-label">Select PDF to Extract Page as JPG</p>
+            <p class="text-[11px] text-slate-400 mt-1">Renders selected page into a crisp high-res JPG</p>
             <input type="file" id="pdf2imgInput" class="hidden" accept="application/pdf,.pdf" onchange="PDFSuite.handleFileSelect(event)">
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <label for="pdf2img-page-num" class="text-xs text-white">Page Number to Extract:</label>
+            <input type="number" id="pdf2img-page-num" min="1" value="1" class="px-3 py-1.5 rounded-lg bg-black/40 border border-white/15 text-white text-xs w-24 text-center focus:border-amber-400 outline-none">
           </div>
           <button type="button" id="pdf-process-btn" onclick="PDFSuite.processPdfToImg()" disabled class="w-full py-3.5 rounded-xl bg-slate-800 text-slate-400 font-extrabold text-xs cursor-not-allowed transition flex items-center justify-center space-x-2">
             <i data-lucide="download" class="w-4 h-4"></i>
-            <span>Extract Page 1 as JPG</span>
+            <span>Extract Selected Page as JPG</span>
           </button>
         </div>
       `;
@@ -291,8 +307,50 @@ const PDFSuite = {
     return Array.from(chosen).sort((a, b) => a - b);
   },
 
+  async normalizeImageForPdf(file, pdfDoc) {
+    const isPng = file.type === 'image/png' || /\.png$/i.test(file.name);
+    const isJpg = file.type === 'image/jpeg' || /\.(jpe?g)$/i.test(file.name);
+    const rawBuffer = await file.arrayBuffer();
+
+    if (isPng) {
+      try {
+        return await pdfDoc.embedPng(rawBuffer);
+      } catch (_) {}
+    }
+    if (isJpg) {
+      try {
+        return await pdfDoc.embedJpg(rawBuffer);
+      } catch (_) {}
+    }
+
+    const tempUrl = URL.createObjectURL(file);
+    try {
+      const img = await new Promise((resolve, reject) => {
+        const el = new Image();
+        el.onload = () => resolve(el);
+        el.onerror = () => reject(new Error('Image load failed'));
+        el.src = tempUrl;
+      });
+      const canvas = document.createElement('canvas');
+      canvas.width = Math.max(1, img.naturalWidth || img.width);
+      canvas.height = Math.max(1, img.naturalHeight || img.height);
+      const ctx = canvas.getContext('2d');
+      ctx.fillStyle = '#ffffff';
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+      ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+
+      const jpgBlob = await this.canvasToBlobAsync(canvas, 'image/jpeg', 0.9);
+      const jpgBytes = new Uint8Array(await jpgBlob.arrayBuffer());
+      canvas.width = 0;
+      canvas.height = 0;
+      return await pdfDoc.embedJpg(jpgBytes);
+    } finally {
+      URL.revokeObjectURL(tempUrl);
+    }
+  },
+
   async processCompress() {
-    if (!this.uploadedFiles[0] || !window.PDFLib || !window.pdfjsLib) return;
+    if (!this.uploadedFiles[0] || !this.ensureLibs(true, true)) return;
     const btn = document.getElementById('pdf-process-btn');
     btn.disabled = true;
     btn.innerHTML = `<span>Analyzing &amp; Compressing PDF...</span>`;
@@ -376,10 +434,12 @@ const PDFSuite = {
   },
 
   async processMergePdfs() {
-    if (this.uploadedFiles.length < 2 || !window.PDFLib) {
+    if (this.uploadedFiles.length < 2) {
       alert('Please select at least 2 PDF files to merge.');
       return;
     }
+    if (!this.ensureLibs(true, false)) return;
+
     const btn = document.getElementById('pdf-process-btn');
     btn.disabled = true;
     btn.innerHTML = `<span>Merging Documents...</span>`;
@@ -411,7 +471,7 @@ const PDFSuite = {
   },
 
   async processImagesToPdf() {
-    if (!this.uploadedFiles.length || !window.PDFLib) return;
+    if (!this.uploadedFiles.length || !this.ensureLibs(true, false)) return;
     const btn = document.getElementById('pdf-process-btn');
     btn.disabled = true;
     btn.innerHTML = `<span>Generating A4 PDF...</span>`;
@@ -419,10 +479,7 @@ const PDFSuite = {
     try {
       const pdfDoc = await PDFLib.PDFDocument.create();
       for (const file of this.uploadedFiles) {
-        const imgBuffer = await file.arrayBuffer();
-        const isPng = file.type === 'image/png' || /\.png$/i.test(file.name);
-        const image = isPng ? await pdfDoc.embedPng(imgBuffer) : await pdfDoc.embedJpg(imgBuffer);
-
+        const image = await this.normalizeImageForPdf(file, pdfDoc);
         const page = pdfDoc.addPage([595.28, 841.89]);
         const { width, height } = image.scaleToFit(550, 780);
         page.drawImage(image, {
@@ -451,17 +508,23 @@ const PDFSuite = {
   },
 
   async processPdfToImg() {
-    if (!this.uploadedFiles[0] || !window.pdfjsLib) return;
+    if (!this.uploadedFiles[0] || !this.ensureLibs(false, true)) return;
+    const pageInp = document.getElementById('pdf2img-page-num');
+    const requestedPage = pageInp ? parseInt(pageInp.value, 10) : 1;
     const btn = document.getElementById('pdf-process-btn');
     btn.disabled = true;
-    btn.innerHTML = `<span>Rendering Page 1 to JPG...</span>`;
+    btn.innerHTML = `<span>Rendering Page to JPG...</span>`;
 
     try {
       const file = this.uploadedFiles[0];
       const arrayBuffer = await file.arrayBuffer();
       const pdf = await pdfjsLib.getDocument({ data: new Uint8Array(arrayBuffer) }).promise;
+      const totalPages = pdf.numPages || 1;
+      const targetPage = Number.isInteger(requestedPage) && requestedPage >= 1 && requestedPage <= totalPages
+        ? requestedPage
+        : 1;
 
-      const page = await pdf.getPage(1);
+      const page = await pdf.getPage(targetPage);
       const viewport = page.getViewport({ scale: 2.0 });
 
       const canvas = document.createElement('canvas');
@@ -478,21 +541,21 @@ const PDFSuite = {
 
       this.showDownloadResult(
         blob,
-        `${file.name.replace(/\.pdf$/i, '')}_page_1.jpg`,
-        `Extracted Page 1 as JPG (${sizeKb} KB, ${Math.round(viewport.width)}x${Math.round(viewport.height)}px)`
+        `${file.name.replace(/\.pdf$/i, '')}_page_${targetPage}.jpg`,
+        `Extracted Page ${targetPage} of ${totalPages} as JPG (${sizeKb} KB, ${Math.round(viewport.width)}x${Math.round(viewport.height)}px)`
       );
     } catch (err) {
       console.error(err);
       alert('Could not render PDF to JPG.');
     } finally {
       btn.disabled = false;
-      btn.innerHTML = `<i data-lucide="download" class="w-4 h-4"></i><span>Extract Page 1 as JPG</span>`;
+      btn.innerHTML = `<i data-lucide="download" class="w-4 h-4"></i><span>Extract Selected Page as JPG</span>`;
       if (window.lucide) lucide.createIcons();
     }
   },
 
   async processSplitPdf() {
-    if (!this.uploadedFiles[0] || !window.PDFLib) return;
+    if (!this.uploadedFiles[0] || !this.ensureLibs(true, false)) return;
     const rangeInputEl = document.getElementById('split-page-range');
     const rangeInput = rangeInputEl ? rangeInputEl.value.trim() : '';
     const btn = document.getElementById('pdf-process-btn');
