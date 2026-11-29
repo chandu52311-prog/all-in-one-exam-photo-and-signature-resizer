@@ -377,8 +377,8 @@ const PDFSuite = {
         const blob = new Blob([savedBytes], { type: 'application/pdf' });
         this.showDownloadResult(
           blob,
-          `Optimized_${this.targetLimitKb}KB.pdf`,
-          `File is already under limit: ${(blob.size / 1024).toFixed(1)} KB`
+          'examresizer.me_compress.pdf',
+          `File is already within target (${(blob.size / 1024).toFixed(1)} KB)`
         );
         return;
       }
@@ -445,12 +445,12 @@ const PDFSuite = {
       const finalKbStr = bestKb.toFixed(1);
       const metTarget = bestKb <= this.targetLimitKb;
       const statusMsg = metTarget
-        ? `Compressed to ${finalKbStr} KB (Target: ≤ ${this.targetLimitKb} KB • ${numPages} page(s))`
-        : `Smallest for ${numPages} pages: ${finalKbStr} KB (Target: ≤ ${this.targetLimitKb} KB — split pages for smaller KB)`;
+        ? `Compressed output ready: ${finalKbStr} KB (${numPages} page(s))`
+        : `Smallest output for ${numPages} page(s): ${finalKbStr} KB (split pages for smaller size)`;
 
       this.showDownloadResult(
         bestBlob,
-        `Compressed_${this.targetLimitKb}KB.pdf`,
+        'examresizer.me_compress.pdf',
         statusMsg
       );
     } catch (err) {
@@ -499,8 +499,8 @@ const PDFSuite = {
       const blob = new Blob([mergedBytes], { type: 'application/pdf' });
       this.showDownloadResult(
         blob,
-        'Merged_Documents.pdf',
-        `Merged ${this.uploadedFiles.length} PDFs (${addedPages} pages, ${(blob.size / 1024).toFixed(1)} KB)`
+        'examresizer.me_merge.pdf',
+        `Merged ${this.uploadedFiles.length} PDFs (${addedPages} pages)`
       );
     } catch (err) {
       console.error(err);
@@ -536,8 +536,8 @@ const PDFSuite = {
       const blob = new Blob([pdfBytes], { type: 'application/pdf' });
       this.showDownloadResult(
         blob,
-        'Marksheets_Combined.pdf',
-        `Generated A4 PDF with ${this.uploadedFiles.length} page(s) (${(blob.size / 1024).toFixed(1)} KB)`
+        'examresizer.me_img2pdf.pdf',
+        `Generated A4 PDF with ${this.uploadedFiles.length} page(s)`
       );
     } catch (err) {
       console.error(err);
@@ -577,15 +577,14 @@ const PDFSuite = {
 
       await page.render({ canvasContext: ctx, viewport }).promise;
       const blob = await this.canvasToBlobAsync(canvas, 'image/jpeg', 0.92);
-      const sizeKb = (blob.size / 1024).toFixed(1);
 
       canvas.width = 0;
       canvas.height = 0;
 
       this.showDownloadResult(
         blob,
-        `${file.name.replace(/\.pdf$/i, '')}_page_${targetPage}.jpg`,
-        `Extracted Page ${targetPage} of ${totalPages} as JPG (${sizeKb} KB, ${Math.round(viewport.width)}x${Math.round(viewport.height)}px)`
+        `examresizer.me_pdf2img_page_${targetPage}.jpg`,
+        `Extracted Page ${targetPage} of ${totalPages} as JPG (${Math.round(viewport.width)}x${Math.round(viewport.height)}px)`
       );
     } catch (err) {
       console.error(err);
@@ -625,8 +624,8 @@ const PDFSuite = {
       const blob = new Blob([pdfBytes], { type: 'application/pdf' });
       this.showDownloadResult(
         blob,
-        `${file.name.replace(/\.pdf$/i, '')}_extracted.pdf`,
-        `Extracted ${indices.length} page(s) (${(blob.size / 1024).toFixed(1)} KB)`
+        'examresizer.me_split.pdf',
+        `Extracted ${indices.length} page(s)`
       );
     } catch (err) {
       console.error(err);
