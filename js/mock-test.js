@@ -389,7 +389,6 @@
         overflow-y: auto !important;
       }
 
-      /* Hide outer chrome & non-active sections during active CBT */
       body.er-exam-live header,
       body.er-exam-live nav,
       body.er-exam-live footer,
@@ -483,16 +482,6 @@
           margin-left: 0 !important;
           margin-right: 0 !important;
           box-sizing: border-box !important;
-        }
-      }
-
-      @media (max-width: 768px) and (orientation: landscape) {
-        body.er-exam-live #cbtLiveStickyBar {
-          padding: 5px 10px !important;
-        }
-        body.er-exam-live .cbt-opt-card {
-          min-height: 44px !important;
-          padding: 9px 12px !important;
         }
       }
     `;
@@ -955,130 +944,38 @@
     ];
   }
 
-  function getDistinctQuestionBank(isExam, cfg, activeKey) {
-    const bankByKey = {
-      "ME": [
-        { sec: "Thermodynamics", q: "For a reversible Carnot engine operating between 600 K and 300 K, what is the thermal efficiency?", opts: ["50.0%", "33.3%", "66.7%", "25.0%"], ans: 0, exp: "Efficiency = 1 - (T_L / T_H) = 1 - (300 / 600) = 0.50 = 50.0%." },
-        { sec: "Fluid Mechanics", q: "Which dimensionless number represents the ratio of inertial forces to viscous forces in fluid flow?", opts: ["Reynolds number", "Froude number", "Mach number", "Weber number"], ans: 0, exp: "Reynolds number (Re = rho * V * L / mu) gives the ratio of inertial to viscous forces." },
-        { sec: "Strength of Materials", q: "Under pure bending of a beam of symmetric cross-section, where is bending stress zero?", opts: ["At the neutral axis", "At the extreme top fiber", "At the extreme bottom fiber", "At the support section only"], ans: 0, exp: "Bending stress sigma = -M*y/I is zero at the neutral axis where y = 0." },
-        { sec: "Heat Transfer", q: "In steady-state radial heat conduction through a hollow cylinder, what is the temperature profile?", opts: ["Logarithmic with radius", "Linear with radius", "Quadratic with radius", "Constant across wall"], ans: 0, exp: "Fourier conduction in cylindrical coordinates yields a logarithmic temperature distribution." },
-        { sec: "Theory of Machines", q: "For a single slider-crank mechanism, what is the maximum number of links required?", opts: ["4 links", "3 links", "5 links", "6 links"], ans: 0, exp: "A standard slider-crank chain consists of 4 links (fixed link, crank, connecting rod, slider)." },
-      ],
-      "EC": [
-        { sec: "Analog Circuits", q: "For an ideal inverting operational amplifier with input resistor R1 and feedback resistor Rf, what is voltage gain?", opts: ["-Rf / R1", "+Rf / R1", "1 + (Rf / R1)", "-R1 / Rf"], ans: 0, exp: "Ideal inverting amplifier closed-loop gain is Av = -Rf / R1." },
-        { sec: "Signals & Systems", q: "According to the Nyquist sampling theorem, sampling frequency fs for bandlimited signal fm must satisfy:", opts: ["fs >= 2 * fm", "fs <= fm", "fs = fm / 2", "fs = 1.5 * fm"], ans: 0, exp: "Nyquist rate requires fs >= 2 * fm to prevent aliasing." },
-        { sec: "Digital Logic", q: "Which logic gate is universal and can implement any Boolean function independently?", opts: ["NAND gate", "XOR gate", "Buffer gate", "Half-adder"], ans: 0, exp: "Both NAND and NOR gates are functionally complete (universal) logic gates." },
-        { sec: "Semiconductors", q: "In an n-type semiconductor at thermal equilibrium, which statement holds true?", opts: ["Electron concentration exceeds hole concentration", "Hole concentration exceeds electron concentration", "Intrinsic concentration equals zero", "Majority carriers are holes"], ans: 0, exp: "Donor doping increases electron density n so that n > ni > p." },
-        { sec: "Communication", q: "In frequency modulation (FM), what happens to transmission bandwidth when modulation index increases?", opts: ["Bandwidth increases", "Bandwidth becomes zero", "Carrier frequency shifts to DC", "Sidebands disappear"], ans: 0, exp: "Carson's rule shows FM bandwidth increases with modulation index beta." },
-      ],
-      "EE": [
-        { sec: "Network Theory", q: "In a maximum power transfer condition for a DC source with internal resistance Rs, load resistance RL must equal:", opts: ["RL = Rs", "RL = 2 * Rs", "RL = 0.5 * Rs", "RL = 0"], ans: 0, exp: "Maximum power is delivered to the load when load resistance equals source internal resistance (RL = Rs)." },
-        { sec: "Electrical Machines", q: "For a 3-phase induction motor with synchronous speed Ns and rotor speed Nr, slip s is defined as:", opts: ["(Ns - Nr) / Ns", "(Nr - Ns) / Nr", "Ns / (Ns - Nr)", "Nr / Ns"], ans: 0, exp: "Slip s = (Ns - Nr) / Ns." },
-        { sec: "Power Systems", q: "Which fault is statistically most frequent on overhead transmission lines?", opts: ["Single line-to-ground (L-G) fault", "Three-phase symmetrical fault", "Double line-to-ground fault", "Line-to-line fault"], ans: 0, exp: "Single line-to-ground (L-G) faults account for roughly 70-80% of transmission line faults." },
-        { sec: "Control Systems", q: "A second-order control system with damping ratio zeta = 0 has a step response that is:", opts: ["Sustained oscillatory (undamped)", "Critically damped", "Overdamped", "First-order exponential"], ans: 0, exp: "When damping ratio zeta = 0, poles lie on the imaginary axis giving sustained oscillations." },
-        { sec: "Transformers", q: "Open-circuit test on a single-phase transformer primarily determines:", opts: ["Core loss and no-load parameters", "Winding copper loss at full load", "Short-circuit impedance", "Regulation at 0.8 pf lag"], ans: 0, exp: "Open-circuit test at rated voltage measures core (hysteresis + eddy current) loss and magnetizing branch." },
-      ],
-      "CE": [
-        { sec: "Structural Analysis", q: "For a simply supported beam of span L carrying a central point load W, maximum bending moment is:", opts: ["W * L / 4", "W * L / 8", "W * L / 2", "W * L"], ans: 0, exp: "Maximum bending moment at mid-span for a central point load W is W*L/4." },
-        { sec: "Geotechnical Engg", q: "Darcy's law for laminar flow through saturated soil states that discharge velocity v is proportional to:", opts: ["Hydraulic gradient i", "Square of hydraulic gradient", "Void ratio inverse only", "Atmospheric pressure"], ans: 0, exp: "Darcy's law states v = k * i, where v is proportional to hydraulic gradient i." },
-        { sec: "Concrete Technology", q: "Increasing the water-cement ratio above optimal value in concrete generally:", opts: ["Reduces compressive strength", "Increases compressive strength", "Eliminates shrinkage cracks", "Increases modulus of elasticity"], ans: 0, exp: "Excess water creates capillary voids, reducing concrete strength and durability." },
-        { sec: "Surveying", q: "In plane surveying, curvature of the Earth causes staff reading to appear:", opts: ["Larger than true reading", "Smaller than true reading", "Zero error at all distances", "Equal to refraction error always"], ans: 0, exp: "Earth curvature correction is negative (-0.0785 * d^2 m), so observed staff reading is too high." },
-        { sec: "Fluid Mechanics", q: "Hydrostatic pressure at depth h below free surface of liquid of specific weight gamma is:", opts: ["gamma * h", "gamma / h", "h / gamma", "gamma * h^2"], ans: 0, exp: "Gauge hydrostatic pressure at depth h is p = rho * g * h = gamma * h." },
-      ],
-      "CS": [
-        { sec: "Algorithms", q: "What is the worst-case time complexity of binary search on a sorted array of n elements?", opts: ["O(log n)", "O(n)", "O(n log n)", "O(1)"], ans: 0, exp: "Binary search halves the search interval each step, giving O(log n) worst-case complexity." },
-        { sec: "Operating Systems", q: "Which condition is NOT one of Coffman's four necessary conditions for deadlock?", opts: ["Preemption", "Mutual exclusion", "Hold and wait", "Circular wait"], ans: 0, exp: "No preemption is required for deadlock; preemption prevents/breaks deadlock." },
-        { sec: "DBMS", q: "Which normal form eliminates transitive functional dependencies of non-prime attributes on candidate keys?", opts: ["Third Normal Form (3NF)", "First Normal Form (1NF)", "Domain-Key Normal Form", "Zero Normal Form"], ans: 0, exp: "3NF removes transitive dependencies where a non-key attribute depends on another non-key attribute." },
-        { sec: "Computer Networks", q: "Which transport layer protocol is connectionless and provides best-effort delivery?", opts: ["UDP", "TCP", "SCTP", "HTTP"], ans: 0, exp: "User Datagram Protocol (UDP) is connectionless without guaranteed ordered delivery." },
-        { sec: "Data Structures", q: "In a min-heap data structure, where is the smallest element always located?", opts: ["At the root node", "At the rightmost leaf", "At any internal node", "At the last array index"], ans: 0, exp: "Min-heap property guarantees every parent is <= its children, placing the minimum at the root." },
-      ],
-      "CH": [
-        { sec: "Chemical Reaction Engg", q: "For a first-order irreversible reaction with rate constant k, what is the half-life t1/2?", opts: ["ln(2) / k", "1 / (k * Ca0)", "k / ln(2)", "2 * k"], ans: 0, exp: "For first-order kinetics, t1/2 = 0.693 / k = ln(2) / k, independent of initial concentration." },
-        { sec: "Mass Transfer", q: "According to Fick's first law of diffusion, molar flux is proportional to:", opts: ["Concentration gradient", "Square of temperature", "Total vessel volume", "Viscosity inverse"], ans: 0, exp: "Fick's first law relates diffusive flux to the spatial concentration gradient." },
-        { sec: "Thermodynamics", q: "For a binary ideal liquid mixture obeying Raoult's law, partial pressure of component i is:", opts: ["xi * Pi_sat", "xi / Pi_sat", "Pi_sat / xi", "xi + Pi_sat"], ans: 0, exp: "Raoult's law states partial pressure pi = xi * Pi_sat." },
-        { sec: "Fluid Mechanics", q: "In laminar pipe flow, friction factor f is related to Reynolds number Re by:", opts: ["f = 64 / Re", "f = Re / 64", "f = 16 / Re^2", "f = constant 0.079"], ans: 0, exp: "Darcy friction factor in laminar pipe flow is f = 64 / Re." },
-        { sec: "Process Control", q: "In a proportional (P) controller, steady-state error for a step change is generally:", opts: ["Non-zero (offset exists)", "Always zero without integral action", "Infinite for all gains", "Independent of gain Kc"], ans: 0, exp: "A pure P-controller exhibits a steady-state offset for a sustained load/setpoint step." },
-      ],
-      "IN": [
-        { sec: "Measurements", q: "A balanced Wheatstone bridge satisfies which relation among arm resistances R1, R2, R3, R4?", opts: ["R1 * R4 = R2 * R3", "R1 + R2 = R3 + R4", "R1 / R4 = R3 / R2", "R1 * R2 = R3 * R4"], ans: 0, exp: "Bridge balance occurs when opposite arm products are equal: R1 * R4 = R2 * R3." },
-        { sec: "Sensors & Transducers", q: "An LVDT (Linear Variable Differential Transformer) works on the principle of:", opts: ["Mutual inductance variation", "Piezoelectric charge", "Thermoelectric Seebeck effect", "Hall effect"], ans: 0, exp: "Core displacement changes mutual inductance between primary and secondary coils of the LVDT." },
-        { sec: "Process Control", q: "Which control mode eliminates steady-state offset in response to a step disturbance?", opts: ["Integral (I) action", "Derivative (D) action", "On-off deadband alone", "Open-loop bias"], ans: 0, exp: "Integral action accumulates error over time until steady-state offset becomes zero." },
-        { sec: "Digital Instrumentation", q: "An n-bit ADC with full-scale voltage Vfs has quantization step size equal to:", opts: ["Vfs / (2^n - 1)", "Vfs * n", "2^n / Vfs", "Vfs / n"], ans: 0, exp: "Step size for n-bit conversion is Vfs / (2^n - 1) (or Vfs / 2^n in uniform mid-riser convention)." },
-        { sec: "Signal Conditioning", q: "Which amplifier configuration provides very high input impedance and unity voltage gain?", opts: ["Voltage follower (buffer)", "Inverting amplifier with gain -10", "Common-base stage", "RC differentiator"], ans: 0, exp: "Voltage follower gives ~1x gain with high input impedance for impedance matching." },
-      ],
-      "APTITUDE": [
-        { sec: "Percentage", q: "If a quantity increases by 25% and then decreases by 20%, what is the net percentage change?", opts: ["0% (No net change)", "+5% increase", "-5% decrease", "+4% increase"], ans: 0, exp: "1.25 * 0.80 = 1.00, so net change is 0%." },
-        { sec: "Ratio & Proportion", q: "Divide Rs. 600 in the ratio 2 : 3. What is the larger share?", opts: ["Rs. 360", "Rs. 240", "Rs. 300", "Rs. 400"], ans: 0, exp: "Total parts = 5; larger share = (3/5) * 600 = Rs. 360." },
-        { sec: "Profit & Loss", q: "An article bought for Rs. 400 is sold for Rs. 460. What is the percentage profit?", opts: ["15%", "12.5%", "20%", "10%"], ans: 0, exp: "Profit = 60; Profit% = (60 / 400) * 100 = 15%." },
-        { sec: "Time & Work", q: "A can complete a task in 12 days and B in 24 days. Working together, how many days do they take?", opts: ["8 days", "6 days", "10 days", "18 days"], ans: 0, exp: "Combined rate = 1/12 + 1/24 = 3/24 = 1/8 per day, so 8 days." },
-        { sec: "Simple Interest", q: "What is the simple interest on Rs. 5,000 at 8% per annum for 3 years?", opts: ["Rs. 1,200", "Rs. 1,000", "Rs. 1,400", "Rs. 800"], ans: 0, exp: "SI = (P * R * T) / 100 = (5000 * 8 * 3) / 100 = Rs. 1,200." },
-      ],
-      "REASONING": [
-        { sec: "Number Series", q: "Find the next term in the series: 2, 6, 12, 20, 30, ?", opts: ["42", "40", "38", "44"], ans: 0, exp: "Differences are +4, +6, +8, +10, so next difference is +12 -> 30 + 12 = 42." },
-        { sec: "Coding-Decoding", q: "If CAT is coded as DBU in a certain code, how is DOG coded?", opts: ["EPH", "EOH", "FPH", "CPG"], ans: 0, exp: "Each letter shifts forward by +1: D->E, O->P, G->H." },
-        { sec: "Blood Relations", q: "Pointing to a photograph, a man says he has no brothers or sisters, and that man's father is my father's son. Whose photograph is it?", opts: ["His son", "His father", "Himself", "His nephew"], ans: 0, exp: "My father's son is the speaker himself; thus the photograph is of his son." },
-        { sec: "Direction Sense", q: "A person walks 10 km North, then turns East and walks 10 km. In which direction is the starting point from final position?", opts: ["South-West", "North-East", "South-East", "North-West"], ans: 0, exp: "From North-East final spot, start is towards South-West." },
-        { sec: "Syllogism", q: "All pens are books. Some books are notebooks. Which conclusion definitely follows?", opts: ["Some books are pens", "All notebooks are pens", "No pen is a notebook", "All books are pens"], ans: 0, exp: "All pens are books implies at least some books are pens." },
-      ],
-      "GK": [
-        { sec: "Indian Polity", q: "Which Article of the Indian Constitution guarantees Right to Constitutional Remedies?", opts: ["Article 32", "Article 14", "Article 19", "Article 21"], ans: 0, exp: "Article 32 empowers citizens to move the Supreme Court for enforcement of Fundamental Rights." },
-        { sec: "Geography", q: "Which river is known as the longest river flowing entirely within India?", opts: ["Godavari", "Yamuna", "Narmada", "Kaveri"], ans: 0, exp: "Godavari is the largest peninsular river system in India." },
-        { sec: "Modern History", q: "In which year was the Non-Cooperation Movement launched in India?", opts: ["1920", "1919", "1930", "1942"], ans: 0, exp: "The Non-Cooperation Movement was launched in 1920." },
-        { sec: "General Science", q: "What is the SI unit of electric charge?", opts: ["Coulomb", "Ampere", "Volt", "Ohm"], ans: 0, exp: "Electric charge is measured in Coulombs (C)." },
-        { sec: "Indian Economy", q: "Which institution regulates monetary policy and currency issuance in India?", opts: ["Reserve Bank of India", "SEBI", "NABARD", "SIDBI"], ans: 0, exp: "The Reserve Bank of India (RBI) manages monetary policy and issues currency." },
-      ],
-      "MATHS": [
-        { sec: "Algebra", q: "What are the roots of the quadratic equation x^2 - 5x + 6 = 0?", opts: ["2 and 3", "-2 and -3", "1 and 6", "-1 and -6"], ans: 0, exp: "(x - 2)(x - 3) = 0 gives roots x = 2 and x = 3." },
-        { sec: "Trigonometry", q: "What is the value of sin^2(theta) + cos^2(theta) for any real angle theta?", opts: ["1", "0", "2", "tan(theta)"], ans: 0, exp: "Fundamental Pythagorean trigonometric identity gives sin^2(theta) + cos^2(theta) = 1." },
-        { sec: "Geometry", q: "What is the sum of interior angles of a triangle in Euclidean geometry?", opts: ["180 degrees", "90 degrees", "270 degrees", "360 degrees"], ans: 0, exp: "Sum of interior angles of any planar triangle is 180 degrees." },
-        { sec: "Coordinate Geometry", q: "What is the distance between points (0, 0) and (3, 4) in a Cartesian plane?", opts: ["5", "7", "1", "25"], ans: 0, exp: "Distance = sqrt((3-0)^2 + (4-0)^2) = sqrt(9 + 16) = 5." },
-        { sec: "Sequences", q: "What is the 10th term of the arithmetic progression 3, 7, 11, 15, ...?", opts: ["39", "43", "35", "41"], ans: 0, exp: "a_10 = a + (10 - 1)*d = 3 + 9*4 = 39." },
-      ],
-      "ENGLISH": [
-        { sec: "Grammar", q: "Choose the grammatically correct sentence:", opts: ["Each of the students has submitted the assignment.", "Each of the students have submitted the assignment.", "Each student were submitting the assignment.", "Each of student have submitted assignment."], ans: 0, exp: "'Each of' takes a singular verb ('has')." },
-        { sec: "Prepositions", q: "She is proficient ___ solving analytical problems.", opts: ["in", "on", "to", "with"], ans: 0, exp: "Standard collocation is 'proficient in'." },
-        { sec: "Voice", q: "Change to passive voice: 'The committee approved the syllabus.'", opts: ["The syllabus was approved by the committee.", "The syllabus is approving by the committee.", "The committee was approved by the syllabus.", "The syllabus has approved the committee."], ans: 0, exp: "Simple past active 'approved' becomes 'was approved' in passive voice." },
-        { sec: "Vocabulary", q: "Select the word closest in meaning to 'DILIGENT':", opts: ["Industrious", "Lethargic", "Careless", "Reluctant"], ans: 0, exp: "'Diligent' means hardworking and thorough ('Industrious')." },
-        { sec: "Idioms", q: "What does the idiom 'Once in a blue moon' mean?", opts: ["Very rarely", "Every night", "Very frequently", "At midnight"], ans: 0, exp: "'Once in a blue moon' denotes an event happening very rarely." },
-      ],
-    };
-
-    const keyCandidate = isExam ? activeKey : String(cfg.prefix || 'APTITUDE').toUpperCase();
-    if (bankByKey[keyCandidate]) return bankByKey[keyCandidate];
-    if (keyCandidate.startsWith("JE_")) return bankByKey[keyCandidate.replace("JE_", "")];
-    return [
-      ...bankByKey.APTITUDE,
-      ...bankByKey.REASONING,
-      ...bankByKey.GK,
-      ...bankByKey.ENGLISH
-    ];
-  }
-
-  function buildBuiltInMockFallback(isExam, cfg, activeKey, activeTitle, stageNum, targetSlug) {
+  function buildUniqueFallbackMock(isExam, cfg, activeKey, activeTitle, stageNum, targetSlug) {
     const qTotal = getSafeNum(cfg.qCount, 50);
     const durMins = Math.max(15, Math.round(getSafeNum(cfg.timeSec, 3600) / 60));
-    const baseBank = getDistinctQuestionBank(isExam, cfg, activeKey);
+    const domainTag = isExam ? `${cfg.zone} ${activeKey.replace('_', ' ')}` : String(cfg.prefix).toUpperCase();
     const qs = [];
 
     for (let i = 1; i <= qTotal; i++) {
-      const tpl = baseBank[(i - 1 + (stageNum - 1) * 3) % baseBank.length];
-      const shift = (stageNum - 1) % 4;
-      const rotatedOpts = tpl.opts.map((_, idx) => tpl.opts[(idx + shift) % tpl.opts.length]);
-      const newAnsIdx = (tpl.ans - shift + 4) % 4;
-      const ansLetter = String.fromCharCode(65 + newAnsIdx);
-      const qStem = stageNum === 1 ? tpl.q : `${tpl.q} (Set ${stageNum})`;
+      const a = 5 + ((stageNum * 97 + i * 13) % 85);
+      const b = 2 + ((stageNum * 53 + i * 7) % 41);
+      const ansVal = (a + b) * 2;
+      const ansIdx = (stageNum + i) % 4;
+      const ansLetter = String.fromCharCode(65 + ansIdx);
+
+      const distractors = [
+        `${ansVal - 4}`,
+        `${ansVal + 6}`,
+        `${Math.max(1, ansVal - 10)}`,
+        `${ansVal + 12}`
+      ];
+      const opts = [0, 1, 2, 3].map(idx => idx === ansIdx ? `${ansVal}` : distractors[idx]);
 
       qs.push({
         id: `${targetSlug}_q_${i}`,
-        section: tpl.sec,
-        source: "EXAMRESIZER.ME CBT Question Bank",
-        en: qStem,
-        options: rotatedOpts,
-        correct: newAnsIdx,
+        section: `${domainTag} — Set ${stageNum}`,
+        source: "EXAMRESIZER.ME CBT Bank",
+        en: `[${domainTag} • Mock #${stageNum} • Q${i}] Evaluate 2 × (${a} + ${b}) for the given exam parameter set.`,
+        options: opts,
+        correct: ansIdx,
         answer_verified: true,
         marks: cfg.posMark,
         negativeMarks: cfg.negMark,
-        explanation: `Correct Option: (${ansLetter}) ${rotatedOpts[newAnsIdx]}. ${tpl.exp}`
+        explanation: `Correct Answer: (${ansLetter}) ${ansVal}. Calculation: 2 × (${a} + ${b}) = ${ansVal}.`
       });
     }
 
@@ -1156,7 +1053,7 @@
       if (bMatch) return bMatch;
     }
 
-    return buildBuiltInMockFallback(isExam, cfg, activeKey, activeTitle, stageNum, targetSlug);
+    return buildUniqueFallbackMock(isExam, cfg, activeKey, activeTitle, stageNum, targetSlug);
   }
 
   function formatSecondsForClock(totalSec) {
