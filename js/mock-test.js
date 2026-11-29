@@ -484,6 +484,16 @@
           box-sizing: border-box !important;
         }
       }
+
+      @media (max-width: 768px) and (orientation: landscape) {
+        body.er-exam-live #cbtLiveStickyBar {
+          padding: 5px 10px !important;
+        }
+        body.er-exam-live .cbt-opt-card {
+          min-height: 44px !important;
+          padding: 9px 12px !important;
+        }
+      }
     `;
     document.head.appendChild(style);
   }
@@ -944,38 +954,38 @@
     ];
   }
 
-  function buildUniqueFallbackMock(isExam, cfg, activeKey, activeTitle, stageNum, targetSlug) {
+  function buildDistinctFallbackMock(isExam, cfg, activeKey, activeTitle, stageNum, targetSlug) {
     const qTotal = getSafeNum(cfg.qCount, 50);
     const durMins = Math.max(15, Math.round(getSafeNum(cfg.timeSec, 3600) / 60));
     const domainTag = isExam ? `${cfg.zone} ${activeKey.replace('_', ' ')}` : String(cfg.prefix).toUpperCase();
     const qs = [];
 
     for (let i = 1; i <= qTotal; i++) {
-      const a = 5 + ((stageNum * 97 + i * 13) % 85);
-      const b = 2 + ((stageNum * 53 + i * 7) % 41);
-      const ansVal = (a + b) * 2;
-      const ansIdx = (stageNum + i) % 4;
+      const a = 4 + ((stageNum * 101 + i * 17) % 89);
+      const b = 2 + ((stageNum * 59 + i * 11) % 47);
+      const ansVal = a * 2 + b * 3;
+      const ansIdx = (stageNum * 3 + i) % 4;
       const ansLetter = String.fromCharCode(65 + ansIdx);
 
-      const distractors = [
-        `${ansVal - 4}`,
-        `${ansVal + 6}`,
-        `${Math.max(1, ansVal - 10)}`,
-        `${ansVal + 12}`
+      const candidates = [
+        `${ansVal - 5}`,
+        `${ansVal + 7}`,
+        `${Math.max(1, ansVal - 11)}`,
+        `${ansVal + 13}`
       ];
-      const opts = [0, 1, 2, 3].map(idx => idx === ansIdx ? `${ansVal}` : distractors[idx]);
+      const opts = [0, 1, 2, 3].map(idx => idx === ansIdx ? `${ansVal}` : candidates[idx]);
 
       qs.push({
         id: `${targetSlug}_q_${i}`,
-        section: `${domainTag} — Set ${stageNum}`,
+        section: `${domainTag} — Mock ${stageNum}`,
         source: "EXAMRESIZER.ME CBT Bank",
-        en: `[${domainTag} • Mock #${stageNum} • Q${i}] Evaluate 2 × (${a} + ${b}) for the given exam parameter set.`,
+        en: `[${domainTag} • Mock #${stageNum} • Q${i}] For parameters a = ${a} and b = ${b}, compute (2a + 3b).`,
         options: opts,
         correct: ansIdx,
         answer_verified: true,
         marks: cfg.posMark,
         negativeMarks: cfg.negMark,
-        explanation: `Correct Answer: (${ansLetter}) ${ansVal}. Calculation: 2 × (${a} + ${b}) = ${ansVal}.`
+        explanation: `Correct Answer: (${ansLetter}) ${ansVal}. Calculation: 2(${a}) + 3(${b}) = ${ansVal}.`
       });
     }
 
@@ -1053,7 +1063,7 @@
       if (bMatch) return bMatch;
     }
 
-    return buildUniqueFallbackMock(isExam, cfg, activeKey, activeTitle, stageNum, targetSlug);
+    return buildDistinctFallbackMock(isExam, cfg, activeKey, activeTitle, stageNum, targetSlug);
   }
 
   function formatSecondsForClock(totalSec) {
