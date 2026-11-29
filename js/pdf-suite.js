@@ -1,6 +1,6 @@
 /**
  * ExamResizer Pro - Ultra-Fast Clean PDF Suite
- * 100% Client-Side Safe Operations (Zero Layout Breakage)
+ * 100% Client-Side Safe Operations (Zero Server Uploads)
  * Tools: Compress, Merge, Img2PDF, PDF2Img, Split/Extract Pages
  */
 
@@ -30,11 +30,11 @@ const PDFSuite = {
 
   ensureLibs(needPdfLib = true, needPdfJs = false) {
     if (needPdfLib && !window.PDFLib) {
-      alert('PDF engine (PDFLib) is still loading or blocked. Please refresh and try again.');
+      alert('PDF engine (PDFLib) is not loaded. Please refresh and try again.');
       return false;
     }
     if (needPdfJs && !window.pdfjsLib) {
-      alert('PDF renderer (pdfjsLib) is still loading or blocked. Please refresh and try again.');
+      alert('PDF renderer (pdfjsLib) is not loaded. Please refresh and try again.');
       return false;
     }
     return true;
@@ -165,7 +165,7 @@ const PDFSuite = {
           <div id="pdf-drop-box" onclick="document.getElementById('pdfFileInput').click()" class="border-2 border-dashed border-amber-400/40 hover:border-amber-300 rounded-xl p-6 sm:p-8 text-center cursor-pointer bg-white/[0.02] transition">
             <i data-lucide="minimize-2" class="w-9 h-9 text-amber-300 mx-auto mb-2"></i>
             <p class="text-sm font-semibold text-white break-all" id="pdf-file-label">Click to Select Certificate PDF</p>
-            <p class="text-[11px] text-slate-400 mt-1">Renders &amp; optimizes pages into A4 PDF with readable quality</p>
+            <p class="text-[11px] text-slate-400 mt-1">Optimizes pages into A4 PDF targeting your selected KB limit</p>
             <input type="file" id="pdfFileInput" class="hidden" accept="application/pdf,.pdf" onchange="PDFSuite.handleFileSelect(event)">
           </div>
           <button type="button" id="pdf-process-btn" onclick="PDFSuite.processCompress()" disabled class="w-full py-3.5 rounded-xl bg-slate-800 text-slate-400 font-extrabold text-xs cursor-not-allowed transition flex items-center justify-center space-x-2">
@@ -183,6 +183,7 @@ const PDFSuite = {
             <p class="text-[11px] text-slate-400 mt-1">Combine marksheets or certificates in selected order</p>
             <input type="file" id="mergePdfInput" class="hidden" accept="application/pdf,.pdf" multiple onchange="PDFSuite.handleFileSelect(event)">
           </div>
+          <div id="pdf-file-list" class="text-[11px] text-slate-300 space-y-1"></div>
           <button type="button" id="pdf-process-btn" onclick="PDFSuite.processMergePdfs()" disabled class="w-full py-3.5 rounded-xl bg-slate-800 text-slate-400 font-extrabold text-xs cursor-not-allowed transition flex items-center justify-center space-x-2">
             <i data-lucide="layers" class="w-4 h-4"></i>
             <span>Merge PDFs into Single File</span>
@@ -198,6 +199,7 @@ const PDFSuite = {
             <p class="text-[11px] text-slate-400 mt-1">Convert JPG, PNG, or WebP scans into clean A4 PDF</p>
             <input type="file" id="img2pdfInput" class="hidden" accept="image/*,.jpg,.jpeg,.png,.webp" multiple onchange="PDFSuite.handleFileSelect(event)">
           </div>
+          <div id="pdf-file-list" class="text-[11px] text-slate-300 space-y-1"></div>
           <button type="button" id="pdf-process-btn" onclick="PDFSuite.processImagesToPdf()" disabled class="w-full py-3.5 rounded-xl bg-slate-800 text-slate-400 font-extrabold text-xs cursor-not-allowed transition flex items-center justify-center space-x-2">
             <i data-lucide="file-check" class="w-4 h-4"></i>
             <span>Convert Images into A4 PDF</span>
@@ -273,6 +275,13 @@ const PDFSuite = {
       } else {
         label.innerText = `Selected: ${files.length} Files ready to process`;
       }
+    }
+
+    const listEl = document.getElementById('pdf-file-list');
+    if (listEl) {
+      listEl.innerHTML = files.length > 1
+        ? files.map((f, i) => `<div class="truncate">${i + 1}. ${f.name} (${(f.size / 1024).toFixed(1)} KB)</div>`).join('')
+        : '';
     }
 
     const procBtn = document.getElementById('pdf-process-btn');
@@ -377,12 +386,21 @@ const PDFSuite = {
       const pdf = await pdfjsLib.getDocument({ data: new Uint8Array(arrayBuffer) }).promise;
       const numPages = pdf.numPages;
 
-      let quality = 0.78;
-      let scale = numPages > 6 ? 1.0 : 1.25;
-      let finalBlob = null;
-      const maxAttempts = 3;
+      const steps = [
+        { scale: 1.25, quality: 0.78 },
+        { scale: 1.05, quality: 0.65 },
+        { scale: 0.88, quality: 0.50 },
+        { scale: 0.72, quality: 0.36 },
+        { scale: 0.58, quality: 0.25 },
+        { scale: 0.46, quality: 0.18 },
+        { scale: 0.36, quality: 0.14 }
+      ];
 
-      for (let attempt = 0; attempt < maxAttempts; attempt++) {
+      let bestBlob = null;
+      let bestKb = Infinity;
+
+      for (let i = 0; i < steps.length; i++) {
+        const { scale, quality } = steps[i];
         const newPdfDoc = await PDFLib.PDFDocument.create();
 
         for (let pageNum = 1; pageNum <= numPages; pageNum++) {
@@ -400,12 +418,12 @@ const PDFSuite = {
           const embeddedImg = await newPdfDoc.embedJpg(jpgBytes);
 
           const pdfPage = newPdfDoc.addPage([595.28, 841.89]);
-          const scaledDims = embeddedImg.scaleToFit(560, 800);
+          const fitted = embeddedImg.scaleToFit(560, 800);
           pdfPage.drawImage(embeddedImg, {
-            x: (595.28 - scaledDims.width) / 2,
-            y: (841.89 - scaledDims.height) / 2,
-            width: scaledDims.width,
-            height: scaledDims.height
+            x: (595.28 - fitted.width) / 2,
+            y: (841.89 - fitted.height) / 2,
+            width: fitted.width,
+            height: fitted.height
           });
 
           canvas.width = 0;
@@ -413,18 +431,27 @@ const PDFSuite = {
         }
 
         const outBytes = await newPdfDoc.save({ useObjectStreams: true });
-        finalBlob = new Blob([outBytes], { type: 'application/pdf' });
-        if (finalBlob.size / 1024 <= this.targetLimitKb) break;
+        const candidateBlob = new Blob([outBytes], { type: 'application/pdf' });
+        const candidateKb = candidateBlob.size / 1024;
 
-        quality = Math.max(0.42, quality - 0.18);
-        scale = Math.max(0.8, scale - 0.22);
+        if (candidateKb < bestKb) {
+          bestKb = candidateKb;
+          bestBlob = candidateBlob;
+        }
+
+        if (candidateKb <= this.targetLimitKb) break;
       }
 
-      const finalKb = (finalBlob.size / 1024).toFixed(1);
+      const finalKbStr = bestKb.toFixed(1);
+      const metTarget = bestKb <= this.targetLimitKb;
+      const statusMsg = metTarget
+        ? `Compressed to ${finalKbStr} KB (Target: ≤ ${this.targetLimitKb} KB • ${numPages} page(s))`
+        : `Smallest for ${numPages} pages: ${finalKbStr} KB (Target: ≤ ${this.targetLimitKb} KB — split pages for smaller KB)`;
+
       this.showDownloadResult(
-        finalBlob,
+        bestBlob,
         `Compressed_${this.targetLimitKb}KB.pdf`,
-        `Compressed to ${finalKb} KB (Target: ≤ ${this.targetLimitKb} KB)`
+        statusMsg
       );
     } catch (err) {
       console.error(err);
@@ -449,11 +476,23 @@ const PDFSuite = {
 
     try {
       const mergedPdf = await PDFLib.PDFDocument.create();
+      let addedPages = 0;
+
       for (const file of this.uploadedFiles) {
         const fileBuffer = await file.arrayBuffer();
         const pdf = await PDFLib.PDFDocument.load(fileBuffer, { ignoreEncryption: true });
-        const copiedPages = await mergedPdf.copyPages(pdf, pdf.getPageIndices());
-        copiedPages.forEach(page => mergedPdf.addPage(page));
+        const indices = pdf.getPageIndices();
+        if (!indices.length) continue;
+        const copiedPages = await mergedPdf.copyPages(pdf, indices);
+        copiedPages.forEach(page => {
+          mergedPdf.addPage(page);
+          addedPages++;
+        });
+      }
+
+      if (!addedPages) {
+        alert('No readable pages found in selected PDFs.');
+        return;
       }
 
       const mergedBytes = await mergedPdf.save({ useObjectStreams: true });
@@ -461,11 +500,11 @@ const PDFSuite = {
       this.showDownloadResult(
         blob,
         'Merged_Documents.pdf',
-        `Merged ${this.uploadedFiles.length} PDFs into a single file (${(blob.size / 1024).toFixed(1)} KB)`
+        `Merged ${this.uploadedFiles.length} PDFs (${addedPages} pages, ${(blob.size / 1024).toFixed(1)} KB)`
       );
     } catch (err) {
       console.error(err);
-      alert('Error merging PDFs.');
+      alert('Error merging PDFs. Check that files are valid unlocked PDFs.');
     } finally {
       btn.disabled = false;
       btn.innerHTML = `<i data-lucide="layers" class="w-4 h-4"></i><span>Merge PDFs into Single File</span>`;
