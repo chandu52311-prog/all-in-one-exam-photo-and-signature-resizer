@@ -1,6 +1,6 @@
 // ====================================================================
 // EXAMRESIZER.ME - OFFICIAL CBT EXAMINATION TERMINAL ENGINE
-// Module: js/mock-test.js
+// Module: js/mock-test.js (Real Data Only - Zero Fake Fallback)
 // ====================================================================
 (function () {
   'use strict';
@@ -358,7 +358,6 @@
         background: rgba(185, 28, 28, 0.65) !important;
         animation: erClockPulse 0.75s infinite;
       }
-
       .er-q-num-btn {
         display: inline-flex !important;
         align-items: center !important;
@@ -388,7 +387,6 @@
         max-height: 310px !important;
         overflow-y: auto !important;
       }
-
       body.er-exam-live header,
       body.er-exam-live nav,
       body.er-exam-live footer,
@@ -403,11 +401,9 @@
       body.er-exam-live [class*="back-to-menu"] {
         display: none !important;
       }
-
       body.er-exam-live #mock-zone > div > div:first-child:not(#mock-live-screen) {
         display: none !important;
       }
-
       body.er-exam-live,
       body.er-exam-live #mock-zone,
       body.er-exam-live #mock-live-screen {
@@ -423,20 +419,17 @@
         overflow-x: hidden !important;
         box-sizing: border-box !important;
       }
-
       body.er-exam-live #cbtQuestionText,
       body.er-exam-live #cbtOptionsContainer {
         user-select: none;
         -webkit-user-select: none;
       }
-
       @media (min-width: 769px) {
         #cbtMobilePaletteToggleBtn,
         #cbtPaletteDrawer {
           display: none !important;
         }
       }
-
       @media (max-width: 768px) {
         body.er-exam-live #cbtLiveStickyBar {
           position: sticky !important;
@@ -550,6 +543,14 @@
       .replace(/>/g, '&gt;')
       .replace(/"/g, '&quot;')
       .replace(/'/g, '&#39;');
+  }
+
+  function sanitizeSvg(svgStr) {
+    if (!svgStr || typeof svgStr !== 'string') return '';
+    const trimmed = svgStr.trim();
+    if (!trimmed.startsWith('<svg') || !trimmed.endsWith('</svg>')) return '';
+    if (/<script/i.test(trimmed) || /on\w+\s*=/i.test(trimmed)) return '';
+    return trimmed;
   }
 
   function getSafeNum(val, fallback) {
@@ -830,7 +831,7 @@
             <span>Mock #${upcomingStage}</span>
           </div>
           <h4 class="font-bold text-white text-sm">${escapeHTML(activeTitle)} • Mock ${upcomingStage}</h4>
-          <p class="text-[11px] text-slate-300 mt-0.5">Coming Soon • New Verified PYQ Set</p>
+          <p class="text-[11px] text-slate-300 mt-0.5">Coming Soon • Verified Set</p>
         </div>
         <div>
           <button type="button" disabled class="w-full py-2.5 rounded-xl bg-slate-900 text-amber-300 border border-amber-400/35 font-extrabold text-xs cursor-not-allowed">Coming Soon</button>
@@ -935,131 +936,16 @@
       ? `SUBJECT_${String(cfg.prefix).toUpperCase()}.json`
       : `${String(cfg.zone).toUpperCase()}_${String(activeKey).toUpperCase()}.json`;
     const folder = !isExam ? 'mocks/subjects' : 'mocks/exams';
-    const localFolder = !isExam ? 'individual_subject_mocks' : 'individual_exam_mocks';
+    const cb = `v=${Date.now()}`;
     return [
-      `${SUPABASE_URL}/storage/v1/object/public/${STORAGE_BUCKET}/${folder}/${fileName}`,
-      `${SUPABASE_URL}/storage/v1/object/public/${STORAGE_BUCKET}/${fileName}`,
-      `./data/${folder}/${fileName}`,
-      `./${localFolder}/${fileName}`
+      `${SUPABASE_URL}/storage/v1/object/public/${STORAGE_BUCKET}/${folder}/${fileName}?${cb}`,
+      `${SUPABASE_URL}/storage/v1/object/public/${STORAGE_BUCKET}/${fileName}?${cb}`,
+      `./moctest_new_2026/${folder}/${fileName}?${cb}`,
+      `./data/${folder}/${fileName}?${cb}`
     ];
   }
 
-  const DOMAIN_QUESTION_BANK = {
-    APTITUDE: [
-      { sec: "Percentage", q: "If a value increases by 20% and then decreases by 20%, what is the net change?", opts: ["4% decrease", "0% no change", "4% increase", "2% decrease"], ans: 0, exp: "Net change = -20*20/100 = -4% (4% decrease)." },
-      { sec: "Ratio & Proportion", q: "If A : B = 3 : 4 and B : C = 2 : 5, what is A : C?", opts: ["3 : 10", "6 : 20", "3 : 5", "2 : 5"], ans: 0, exp: "A:B:C = 3:4:10, so A:C = 3:10." },
-      { sec: "Time & Work", q: "X finishes a work in 10 days and Y finishes it in 15 days. Together they finish in:", opts: ["6 days", "5 days", "8 days", "12.5 days"], ans: 0, exp: "1/10 + 1/15 = 5/30 = 1/6 per day -> 6 days." },
-      { sec: "Profit & Loss", q: "Selling price is Rs. 540 after a 10% discount on marked price. Marked price is:", opts: ["Rs. 600", "Rs. 594", "Rs. 560", "Rs. 620"], ans: 0, exp: "MP * 0.90 = 540 => MP = Rs. 600." }
-    ],
-    REASONING: [
-      { sec: "Number Series", q: "Complete the series: 3, 8, 18, 38, 78, ?", opts: ["158", "148", "168", "118"], ans: 0, exp: "Each term is (previous * 2 + 2): 78*2 + 2 = 158." },
-      { sec: "Coding-Decoding", q: "If TRAIN is written as USBJO, how is PLANE written?", opts: ["QMBOf", "QMBOF", "QLBOF", "RMBOG"], ans: 1, exp: "Each letter shifts +1: P->Q, L->M, A->B, N->O, E->F." },
-      { sec: "Direction Sense", q: "Facing North, a person turns 90 deg clockwise, then 180 deg anti-clockwise. Direction now?", opts: ["West", "East", "South", "North"], ans: 0, exp: "North + 90 deg CW = East; East - 180 deg = West." },
-      { sec: "Syllogism", q: "All cats are animals. Some animals are black. Which is definitely true?", opts: ["Some animals are cats", "All black things are cats", "No cat is black", "All animals are cats"], ans: 0, exp: "All cats are animals implies some animals are cats." }
-    ],
-    GK: [
-      { sec: "Indian Polity", q: "Who is the constitutional head of a State in India?", opts: ["Governor", "Chief Minister", "Speaker", "Chief Justice"], ans: 0, exp: "Under Article 154, executive power of a State is vested in the Governor." },
-      { sec: "Geography", q: "Which latitude passes almost halfway through India?", opts: ["Tropic of Cancer", "Equator", "Tropic of Capricorn", "Arctic Circle"], ans: 0, exp: "Tropic of Cancer (23.5 deg N) passes through eight Indian states." },
-      { sec: "History", q: "Who founded the Brahmo Samaj in 1828?", opts: ["Raja Ram Mohan Roy", "Swami Vivekananda", "Ishwar Chandra Vidyasagar", "Dayanand Saraswati"], ans: 0, exp: "Raja Ram Mohan Roy established Brahmo Samaj in August 1828." },
-      { sec: "General Science", q: "Which device measures electric current in a circuit?", opts: ["Ammeter", "Voltmeter", "Barometer", "Hygrometer"], ans: 0, exp: "An ammeter is connected in series to measure electric current." }
-    ],
-    MATHS: [
-      { sec: "Algebra", q: "If x + 1/x = 4, what is the value of x^2 + 1/x^2?", opts: ["14", "16", "12", "18"], ans: 0, exp: "(x + 1/x)^2 - 2 = 16 - 2 = 14." },
-      { sec: "Trigonometry", q: "What is the value of tan(45 deg) + sin(30 deg)?", opts: ["1.5", "1.0", "2.0", "0.5"], ans: 0, exp: "tan(45 deg) = 1 and sin(30 deg) = 0.5 => 1.5." },
-      { sec: "Mensuration", q: "Area of a circle of radius 7 cm (pi = 22/7) is:", opts: ["154 sq.cm", "44 sq.cm", "308 sq.cm", "77 sq.cm"], ans: 0, exp: "Area = pi * r^2 = (22/7) * 7 * 7 = 154 sq.cm." },
-      { sec: "Coordinate Geometry", q: "What is the slope of the line passing through (1, 2) and (3, 6)?", opts: ["2", "4", "0.5", "-2"], ans: 0, exp: "Slope m = (6 - 2) / (3 - 1) = 4 / 2 = 2." }
-    ],
-    ENGLISH: [
-      { sec: "Grammar", q: "Neither the teacher nor the students ___ present today.", opts: ["were", "was", "is", "has"], ans: 0, exp: "With 'neither...nor', verb agrees with nearer subject ('students' -> 'were')." },
-      { sec: "Synonyms", q: "Choose the closest synonym for 'BENEVOLENT':", opts: ["Kind-hearted", "Cruel", "Selfish", "Harsh"], ans: 0, exp: "Benevolent means well-meaning and kindly." },
-      { sec: "Antonyms", q: "Choose the opposite of 'TRANSPARENT':", opts: ["Opaque", "Clear", "Lucid", "Bright"], ans: 0, exp: "Opaque means not able to be seen through." },
-      { sec: "Sentence Improvement", q: "He has been living here ___ 2018.", opts: ["since", "for", "from", "by"], ans: 0, exp: "'Since' is used for a specific point in time like 2018." }
-    ],
-    ME: [
-      { sec: "Thermodynamics", q: "First law of thermodynamics is a statement of conservation of:", opts: ["Energy", "Mass", "Momentum", "Entropy"], ans: 0, exp: "First law states energy can neither be created nor destroyed." },
-      { sec: "Fluid Mechanics", q: "Bernoulli's equation along a streamline assumes flow is:", opts: ["Steady, incompressible, inviscid", "Turbulent and compressible", "Unsteady and viscous", "Rotational only"], ans: 0, exp: "Bernoulli's theorem applies to steady, incompressible, frictionless flow." },
-      { sec: "Strength of Materials", q: "Poisson's ratio for an incompressible isotropic material is:", opts: ["0.5", "0.0", "0.25", "1.0"], ans: 0, exp: "For an incompressible material (bulk modulus -> infinity), nu = 0.5." },
-      { sec: "Heat Transfer", q: "Thermal conductivity k of a material primarily depends on:", opts: ["Material nature and temperature", "Cross-sectional area", "Wall thickness", "Convection coefficient"], ans: 0, exp: "Thermal conductivity is a property of the material and varies with temperature." }
-    ],
-    EC: [
-      { sec: "Analog Electronics", q: "A common-emitter BJT amplifier typically provides:", opts: ["High voltage & current gain with phase inversion", "Unity voltage gain only", "Zero phase shift always", "No current gain"], ans: 0, exp: "CE configuration offers good voltage and current amplification with 180 deg phase shift." },
-      { sec: "Digital Logic", q: "How many flip-flops are needed to build a MOD-8 ripple counter?", opts: ["3", "8", "4", "2"], ans: 0, exp: "2^3 = 8 states require 3 flip-flops." },
-      { sec: "Signals & Systems", q: "Fourier transform of a unit impulse delta(t) is:", opts: ["1", "0", "j*omega", "1 / (j*omega)"], ans: 0, exp: "Impulse has flat magnitude spectrum equal to 1 across all frequencies." },
-      { sec: "Communication", q: "In AM wave, total power Pt = Pc * (1 + mu^2 / 2). For mu = 1, Pt is:", opts: ["1.5 * Pc", "2.0 * Pc", "1.25 * Pc", "0.5 * Pc"], ans: 0, exp: "Pt = Pc * (1 + 1/2) = 1.5 * Pc." }
-    ],
-    EE: [
-      { sec: "Electrical Machines", q: "In a DC shunt generator, terminal voltage under load generally:", opts: ["Drops slightly due to armature reaction & drop", "Increases sharply with load", "Remains infinite", "Becomes negative always"], ans: 0, exp: "Armature reaction and IR drop cause slight voltage drop with increasing load." },
-      { sec: "Power Systems", q: "Skin effect increases effective AC resistance of a conductor when:", opts: ["Frequency or conductor radius increases", "Frequency decreases to zero", "Length decreases", "Voltage decreases"], ans: 0, exp: "Skin effect is stronger at higher frequency and larger conductor diameter." },
-      { sec: "Network Theory", q: "Superposition theorem applies only to:", opts: ["Linear bilateral networks", "Non-linear circuits", "Time-varying diode circuits", "Unilateral networks only"], ans: 0, exp: "Superposition requires linearity and bilateral elements." },
-      { sec: "Control Systems", q: "Steady-state error for a unit step input in a Type-1 system is:", opts: ["Zero", "1 / Kp", "Infinity", "1 / Kv"], ans: 0, exp: "Type-1 system has one pole at origin (Kv -> infinity), giving zero step error." }
-    ],
-    CE: [
-      { sec: "Structural Analysis", q: "Point of contraflexure in a beam is where bending moment:", opts: ["Changes sign (passes through zero)", "Is maximum", "Is equal to shear force", "Is constant"], ans: 0, exp: "Point of contraflexure (inflection) is where bending moment reverses sign." },
-      { sec: "Geotechnical Engg", q: "Specific gravity G of soil solids is typically around:", opts: ["2.65 to 2.75", "0.80 to 1.00", "1.10 to 1.30", "4.50 to 5.00"], ans: 0, exp: "Most inorganic soil minerals have specific gravity around 2.65 - 2.75." },
-      { sec: "Surveying", q: "A level line is a line every point of which is:", opts: ["Equidistant from the center of Earth (same gravity potential)", "Horizontal tangent to Earth", "Straight line parallel to horizon", "Vertical line"], ans: 0, exp: "A level surface/line is normal to plumb line at all points." },
-      { sec: "Concrete Technology", q: "Curing of concrete is mainly required to:", opts: ["Maintain moisture for cement hydration", "Increase water evaporation", "Reduce density", "Prevent setting initially"], ans: 0, exp: "Proper curing keeps concrete moist so cement hydration continues for strength gain." }
-    ],
-    CS: [
-      { sec: "Data Structures", q: "Which data structure uses LIFO (Last-In, First-Out) order?", opts: ["Stack", "Queue", "Priority Queue", "Tree"], ans: 0, exp: "Stack pushes and pops from the top following LIFO." },
-      { sec: "Operating Systems", q: "Thrashing in an operating system occurs when:", opts: ["Excessive time is spent paging rather than executing", "CPU is 100% idle", "Disk is empty", "No virtual memory exists"], ans: 0, exp: "Thrashing happens due to frequent page faults and page replacement." },
-      { sec: "DBMS", q: "Which SQL clause filters rows after GROUP BY aggregation?", opts: ["HAVING", "WHERE", "ORDER BY", "DISTINCT"], ans: 0, exp: "HAVING filters grouped aggregates, whereas WHERE filters rows before grouping." },
-      { sec: "Computer Networks", q: "Which layer of OSI model handles routing of packets across networks?", opts: ["Network Layer (Layer 3)", "Data Link Layer", "Session Layer", "Physical Layer"], ans: 0, exp: "Network layer determines logical addressing and packet routing." }
-    ]
-  };
-
-  function getBankForCurrentMock(isExam, cfg, activeKey) {
-    const key = isExam ? String(activeKey || '').toUpperCase() : String(cfg.prefix || '').toUpperCase();
-    if (DOMAIN_QUESTION_BANK[key]) return DOMAIN_QUESTION_BANK[key];
-    if (key.startsWith("JE_")) {
-      const b = key.replace("JE_", "");
-      if (DOMAIN_QUESTION_BANK[b]) return DOMAIN_QUESTION_BANK[b];
-    }
-    return [
-      ...DOMAIN_QUESTION_BANK.APTITUDE,
-      ...DOMAIN_QUESTION_BANK.REASONING,
-      ...DOMAIN_QUESTION_BANK.GK,
-      ...DOMAIN_QUESTION_BANK.MATHS,
-      ...DOMAIN_QUESTION_BANK.ENGLISH
-    ];
-  }
-
-  function buildCleanFallbackMock(isExam, cfg, activeKey, activeTitle, stageNum, targetSlug) {
-    const qTotal = getSafeNum(cfg.qCount, 50);
-    const durMins = Math.max(15, Math.round(getSafeNum(cfg.timeSec, 3600) / 60));
-    const bank = getBankForCurrentMock(isExam, cfg, activeKey);
-    const qs = [];
-
-    for (let i = 1; i <= qTotal; i++) {
-      const item = bank[(stageNum * 7 + i - 1) % bank.length];
-      const shift = (stageNum + i) % 4;
-      const rotated = item.opts.map((_, idx) => item.opts[(idx + shift) % item.opts.length]);
-      const ansIdx = (item.ans - shift + 4) % 4;
-      const ansLetter = String.fromCharCode(65 + ansIdx);
-
-      qs.push({
-        id: `${targetSlug}_q_${i}`,
-        section: item.sec,
-        source: "EXAMRESIZER.ME Question Bank",
-        en: `Q${i}. ${item.q} [Mock ${stageNum}]`,
-        options: rotated,
-        correct: ansIdx,
-        answer_verified: true,
-        marks: cfg.posMark,
-        negativeMarks: cfg.negMark,
-        explanation: `Correct Answer: (${ansLetter}) ${rotated[ansIdx]}. ${item.exp}`
-      });
-    }
-
-    return {
-      slug: targetSlug,
-      title: `EXAMRESIZER.ME • ${activeTitle} • Mock #${stageNum}`,
-      status: "ACTIVE",
-      duration_mins: durMins,
-      questions_json: qs
-    };
-  }
-
-  async function resolveMockRow(isExam, cfg, activeKey, activeTitle, stageNum, targetSlug, signal) {
+  async function resolveMockRow(isExam, cfg, activeKey, stageNum, targetSlug, signal) {
     const cacheKey = !isExam
       ? `subj:${String(cfg.prefix).toUpperCase()}`
       : `exam:${String(cfg.zone).toUpperCase()}_${String(activeKey).toUpperCase()}`;
@@ -1069,7 +955,7 @@
       const urls = buildCandidateJsonUrls(isExam, cfg, activeKey);
       for (const u of urls) {
         try {
-          const resp = await fetch(u, { signal });
+          const resp = await fetch(u, { signal, cache: 'no-store' });
           if (resp.ok) {
             const parsed = await resp.json();
             if (Array.isArray(parsed) && parsed.length > 0) {
@@ -1091,6 +977,7 @@
       const endpoint = `${SUPABASE_URL}/rest/v1/mock_tests?slug=eq.${encodeURIComponent(targetSlug)}&select=*`;
       const res = await fetch(endpoint, {
         signal,
+        cache: 'no-store',
         headers: {
           apikey: SUPABASE_PUBLISHABLE_KEY,
           Authorization: `Bearer ${SUPABASE_PUBLISHABLE_KEY}`
@@ -1105,9 +992,14 @@
     } catch (_) {}
 
     if (!Array.isArray(bundleCache) || bundleCache.length === 0) {
-      for (const bUrl of ["./data/mocks/supabase_mocks_ready.json", BUNDLE_JSON_URL]) {
+      const cb = `v=${Date.now()}`;
+      for (const bUrl of [
+        `${BUNDLE_JSON_URL}?${cb}`,
+        `./moctest_new_2026/supabase_mocks_ready.json?${cb}`,
+        `./data/mocks/supabase_mocks_ready.json?${cb}`
+      ]) {
         try {
-          const res = await fetch(bUrl, { signal });
+          const res = await fetch(bUrl, { signal, cache: 'no-store' });
           if (res.ok) {
             const data = await res.json();
             if (Array.isArray(data) && data.length > 0) {
@@ -1124,7 +1016,7 @@
       if (bMatch) return bMatch;
     }
 
-    return buildCleanFallbackMock(isExam, cfg, activeKey, activeTitle, stageNum, targetSlug);
+    return null;
   }
 
   function formatSecondsForClock(totalSec) {
@@ -1215,9 +1107,7 @@
             </div>
           </div>
         </div>
-
         <div class="mb-5">${itemsHtml}</div>
-
         <div class="glass-card rounded-2xl p-4 border border-amber-400/35 flex flex-wrap gap-3 items-center justify-between">
           <div class="flex flex-wrap gap-2.5">
             ${canGoNext
@@ -1352,9 +1242,9 @@
     const timer = setTimeout(() => controller.abort(), 12000);
 
     try {
-      const row = await resolveMockRow(isExam, cfg, activeKey, activeTitleAtStart, stageAtStart, targetSlug, controller.signal);
+      const row = await resolveMockRow(isExam, cfg, activeKey, stageAtStart, targetSlug, controller.signal);
       if (!row || !Array.isArray(row.questions_json) || row.questions_json.length === 0) {
-        throw new Error(`Missing mock for ${targetSlug}`);
+        throw new Error(`Mock data not found in Supabase/JSON for ${targetSlug}`);
       }
 
       const gateScreen = document.getElementById('mock-gatekeeper-screen');
@@ -1371,10 +1261,11 @@
         answer_verified: Boolean(q.answer_verified) && (Number.isInteger(q.correct) || Number.isInteger(q.answer_index)),
         marks: getSafeNum(q.marks, cfg.posMark),
         negativeMarks: getSafeNum(q.negativeMarks, cfg.negMark),
+        circuit_svg: sanitizeSvg(q.circuit_svg || ''),
         explanation: String(q.explanation || q.analysis || "").replace(/[\u0000-\u0008\u000B-\u001F\u007F-\u009F\uFFFD]/g, ' ').trim()
       })).filter(x => x.en && x.options.length >= 2);
 
-      if (!CBT_ACTIVE_QUESTIONS.length) throw new Error("No valid questions");
+      if (!CBT_ACTIVE_QUESTIONS.length) throw new Error("No valid questions in mock payload");
 
       cbtSubmitted = false;
       mobilePaletteOpen = false;
@@ -1412,7 +1303,7 @@
     } catch (err) {
       if (token === cbtLoadToken) {
         console.error(err);
-        alert(`Could not load mock (${targetSlug}). Check uploaded JSON files or Supabase.`);
+        alert(`Could not load real mock (${targetSlug}) from Supabase/JSON. Check uploaded file path in exam-papers bucket.`);
       }
     } finally {
       clearTimeout(timer);
@@ -1451,6 +1342,15 @@
     if (txtEl) {
       txtEl.textContent = q.en;
       txtEl.style.fontSize = `${questionFontPx}px`;
+
+      let svgBox = document.getElementById('erQuestionCircuitSvg');
+      if (!svgBox) {
+        svgBox = document.createElement('div');
+        svgBox.id = 'erQuestionCircuitSvg';
+        svgBox.className = 'mt-3 overflow-x-auto';
+        txtEl.parentNode.insertBefore(svgBox, txtEl.nextSibling);
+      }
+      svgBox.innerHTML = q.circuit_svg ? q.circuit_svg : '';
     }
 
     const picked = cbtAnswers[cbtIndex];
