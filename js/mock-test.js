@@ -1,6 +1,6 @@
 // ====================================================================
 // EXAMRESIZER.ME - OFFICIAL CBT EXAMINATION TERMINAL ENGINE
-// Module: js/mock-test.js (Exact Bucket Paths + Clean Action Bar)
+// Module: js/mock-test.js (Deep-Checked Storage Loader + All 35 Exams & 5 Subjects)
 // ====================================================================
 (function () {
   'use strict';
@@ -404,7 +404,6 @@
       body.er-exam-live #mock-zone > div > div:first-child:not(#mock-live-screen) {
         display: none !important;
       }
-      /* Hide duplicate top bar Submit button above Question No. and duplicate static bottom Save & Next bar */
       body.er-exam-live .er-hidden-dup-ctrl {
         display: none !important;
       }
@@ -488,7 +487,7 @@
   function cleanDuplicateLiveButtons(liveScreen) {
     if (!liveScreen) return;
     const qNumEl = document.getElementById('cbtQuestionNum');
-    const qNumTop = qNumEl ? qNumEl.getBoundingClientRect().top : 9999;
+    const qNumRect = qNumEl ? qNumEl.getBoundingClientRect() : null;
 
     liveScreen.querySelectorAll('button').forEach(btn => {
       if (btn.closest('#erLiveActionStrip') || btn.closest('#cbtLiveStickyBar') || btn.closest('#cbtPaletteDrawer')) {
@@ -496,18 +495,21 @@
       }
       const txt = String(btn.textContent || '').trim().toLowerCase();
       const cls = String(btn.className || '').toLowerCase();
-      const rect = btn.getBoundingClientRect();
+      const onClickAttr = String(btn.getAttribute('onclick') || '').toLowerCase();
 
-      // 1. Remove red "Submit Test" / "Submit" button above Question No.
-      if ((txt === 'submit test' || txt === 'submit') && rect.top < qNumTop) {
-        btn.classList.add('er-hidden-dup-ctrl');
-        return;
+      // Remove top "Submit Test" / "Submit" button above question area
+      if (txt === 'submit test' || (txt === 'submit' && onClickAttr.includes('submitcbt'))) {
+        const bRect = btn.getBoundingClientRect();
+        if (!qNumRect || bRect.top <= qNumRect.top + 10) {
+          btn.classList.add('er-hidden-dup-ctrl');
+          return;
+        }
       }
 
-      // 2. Remove green "Save & Next" button at bottom static bar
-      if (txt.includes('save & next') && (cls.includes('green') || cls.includes('emerald') || rect.top > qNumTop + 120)) {
+      // Remove bottom green/static "Save & Next" button outside #erLiveActionStrip
+      if (txt.includes('save & next') && (cls.includes('green') || cls.includes('emerald') || onClickAttr.includes('cbtsaveandnext'))) {
         const parentRow = btn.parentElement;
-        if (parentRow && parentRow.querySelectorAll('button').length <= 4 && !parentRow.id) {
+        if (parentRow && !parentRow.id && parentRow.querySelectorAll('button').length <= 4) {
           parentRow.classList.add('er-hidden-dup-ctrl');
         } else {
           btn.classList.add('er-hidden-dup-ctrl');
@@ -979,31 +981,36 @@
     ];
   }
 
+  async function fetchJsonSafe(url, signal) {
+    const res = await fetch(url, { signal, cache: 'no-store' });
+    if (!res.ok) return null;
+    const txt = await res.text();
+    const data = JSON.parse(txt);
+    return Array.isArray(data) && data.length > 0 ? data : null;
+  }
+
   async function resolveMockRow(isExam, cfg, activeKey, stageNum, targetSlug, signal) {
     const cacheKey = !isExam
       ? `subj:${String(cfg.prefix).toUpperCase()}`
       : `exam:${String(cfg.zone).toUpperCase()}_${String(activeKey).toUpperCase()}`;
 
     let rows = perFileCache.get(cacheKey);
-    if (!rows) {
+    if (!Array.isArray(rows) || rows.length === 0) {
       const urls = buildCandidateJsonUrls(isExam, cfg, activeKey);
       for (const u of urls) {
         try {
-          const resp = await fetch(u, { signal, cache: 'no-store' });
-          if (resp.ok) {
-            const parsed = await resp.json();
-            if (Array.isArray(parsed) && parsed.length > 0) {
-              rows = parsed;
-              perFileCache.set(cacheKey, rows);
-              break;
-            }
+          const parsed = await fetchJsonSafe(u, signal);
+          if (parsed) {
+            rows = parsed;
+            perFileCache.set(cacheKey, rows);
+            break;
           }
         } catch (_) {}
       }
     }
 
     if (Array.isArray(rows)) {
-      const match = rows.find(r => r && r.slug === targetSlug && (!r.status || r.status === 'ACTIVE'));
+      const match = rows.find(r => r && String(r.slug || '').trim() === targetSlug && (!r.status || r.status === 'ACTIVE'));
       if (match) return match;
     }
 
@@ -1014,20 +1021,17 @@
         `${SUPABASE_URL}/storage/v1/object/public/${STORAGE_BUCKET}/${STORAGE_BUCKET}/supabase_mocks_ready.json?${cb}`
       ]) {
         try {
-          const res = await fetch(bUrl, { signal, cache: 'no-store' });
-          if (res.ok) {
-            const data = await res.json();
-            if (Array.isArray(data) && data.length > 0) {
-              bundleCache = data;
-              break;
-            }
+          const parsedBundle = await fetchJsonSafe(bUrl, signal);
+          if (parsedBundle) {
+            bundleCache = parsedBundle;
+            break;
           }
         } catch (_) {}
       }
     }
 
     if (Array.isArray(bundleCache)) {
-      const bMatch = bundleCache.find(r => r && r.slug === targetSlug && (!r.status || r.status === 'ACTIVE'));
+      const bMatch = bundleCache.find(r => r && String(r.slug || '').trim() === targetSlug && (!r.status || r.status === 'ACTIVE'));
       if (bMatch) return bMatch;
     }
 
@@ -1256,7 +1260,7 @@
     const targetSlug = buildSlug(isExam, cfg, activeKey, stageAtStart);
 
     const controller = new AbortController();
-    const timer = setTimeout(() => controller.abort(), 12000);
+    const timer = setTimeout(() => controller.abort(), 15000);
 
     try {
       const row = await resolveMockRow(isExam, cfg, activeKey, stageAtStart, targetSlug, controller.signal);
@@ -1320,7 +1324,7 @@
     } catch (err) {
       if (token === cbtLoadToken) {
         console.error(err);
-        alert(`Could not load ${targetSlug}. Verify the file exists at the exact exam-papers bucket path and is public.`);
+        alert(`Could not load ${targetSlug}. Check public URL in exam-papers bucket (${STORAGE_BUCKET}/mocks/exams/...).`);
       }
     } finally {
       clearTimeout(timer);
