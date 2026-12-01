@@ -1,6 +1,6 @@
 // ====================================================================
 // EXAMRESIZER.ME - OFFICIAL CBT EXAMINATION TERMINAL ENGINE
-// Module: js/mock-test.js (Real Data Only - Zero Fake Fallback)
+// Module: js/mock-test.js (Exact Bucket Paths + Clean Action Bar)
 // ====================================================================
 (function () {
   'use strict';
@@ -404,6 +404,10 @@
       body.er-exam-live #mock-zone > div > div:first-child:not(#mock-live-screen) {
         display: none !important;
       }
+      /* Hide duplicate top bar Submit button above Question No. and duplicate static bottom Save & Next bar */
+      body.er-exam-live .er-hidden-dup-ctrl {
+        display: none !important;
+      }
       body.er-exam-live,
       body.er-exam-live #mock-zone,
       body.er-exam-live #mock-live-screen {
@@ -479,6 +483,37 @@
       }
     `;
     document.head.appendChild(style);
+  }
+
+  function cleanDuplicateLiveButtons(liveScreen) {
+    if (!liveScreen) return;
+    const qNumEl = document.getElementById('cbtQuestionNum');
+    const qNumTop = qNumEl ? qNumEl.getBoundingClientRect().top : 9999;
+
+    liveScreen.querySelectorAll('button').forEach(btn => {
+      if (btn.closest('#erLiveActionStrip') || btn.closest('#cbtLiveStickyBar') || btn.closest('#cbtPaletteDrawer')) {
+        return;
+      }
+      const txt = String(btn.textContent || '').trim().toLowerCase();
+      const cls = String(btn.className || '').toLowerCase();
+      const rect = btn.getBoundingClientRect();
+
+      // 1. Remove red "Submit Test" / "Submit" button above Question No.
+      if ((txt === 'submit test' || txt === 'submit') && rect.top < qNumTop) {
+        btn.classList.add('er-hidden-dup-ctrl');
+        return;
+      }
+
+      // 2. Remove green "Save & Next" button at bottom static bar
+      if (txt.includes('save & next') && (cls.includes('green') || cls.includes('emerald') || rect.top > qNumTop + 120)) {
+        const parentRow = btn.parentElement;
+        if (parentRow && parentRow.querySelectorAll('button').length <= 4 && !parentRow.id) {
+          parentRow.classList.add('er-hidden-dup-ctrl');
+        } else {
+          btn.classList.add('er-hidden-dup-ctrl');
+        }
+      }
+    });
   }
 
   function setExamLiveScreenMode(active) {
@@ -939,9 +974,8 @@
     const cb = `v=${Date.now()}`;
     return [
       `${SUPABASE_URL}/storage/v1/object/public/${STORAGE_BUCKET}/${folder}/${fileName}?${cb}`,
-      `${SUPABASE_URL}/storage/v1/object/public/${STORAGE_BUCKET}/${fileName}?${cb}`,
-      `./moctest_new_2026/${folder}/${fileName}?${cb}`,
-      `./data/${folder}/${fileName}?${cb}`
+      `${SUPABASE_URL}/storage/v1/object/public/${STORAGE_BUCKET}/${STORAGE_BUCKET}/${folder}/${fileName}?${cb}`,
+      `${SUPABASE_URL}/storage/v1/object/public/${STORAGE_BUCKET}/${fileName}?${cb}`
     ];
   }
 
@@ -973,30 +1007,11 @@
       if (match) return match;
     }
 
-    try {
-      const endpoint = `${SUPABASE_URL}/rest/v1/mock_tests?slug=eq.${encodeURIComponent(targetSlug)}&select=*`;
-      const res = await fetch(endpoint, {
-        signal,
-        cache: 'no-store',
-        headers: {
-          apikey: SUPABASE_PUBLISHABLE_KEY,
-          Authorization: `Bearer ${SUPABASE_PUBLISHABLE_KEY}`
-        }
-      });
-      if (res.ok) {
-        const dbRows = await res.json();
-        if (Array.isArray(dbRows) && dbRows.length > 0 && (!dbRows[0].status || dbRows[0].status === 'ACTIVE')) {
-          return dbRows[0];
-        }
-      }
-    } catch (_) {}
-
     if (!Array.isArray(bundleCache) || bundleCache.length === 0) {
       const cb = `v=${Date.now()}`;
       for (const bUrl of [
         `${BUNDLE_JSON_URL}?${cb}`,
-        `./moctest_new_2026/supabase_mocks_ready.json?${cb}`,
-        `./data/mocks/supabase_mocks_ready.json?${cb}`
+        `${SUPABASE_URL}/storage/v1/object/public/${STORAGE_BUCKET}/${STORAGE_BUCKET}/supabase_mocks_ready.json?${cb}`
       ]) {
         try {
           const res = await fetch(bUrl, { signal, cache: 'no-store' });
@@ -1172,7 +1187,7 @@
     }
 
     const optsCont = document.getElementById('cbtOptionsContainer');
-    if (optsCont && !document.getElementById('erLiveActionStrip') && !optsCont.parentNode.querySelector('[onclick*="cbtSaveAndNext"]')) {
+    if (optsCont && !document.getElementById('erLiveActionStrip')) {
       const strip = document.createElement('div');
       strip.id = 'erLiveActionStrip';
       strip.className = 'flex flex-wrap items-center justify-between gap-2 pt-4 mt-4 border-t border-white/10';
@@ -1221,6 +1236,8 @@
       `;
       liveScreen.appendChild(drawer);
     }
+
+    cleanDuplicateLiveButtons(liveScreen);
   }
 
   async function startCbtSession() {
@@ -1244,7 +1261,7 @@
     try {
       const row = await resolveMockRow(isExam, cfg, activeKey, stageAtStart, targetSlug, controller.signal);
       if (!row || !Array.isArray(row.questions_json) || row.questions_json.length === 0) {
-        throw new Error(`Mock data not found in Supabase/JSON for ${targetSlug}`);
+        throw new Error(`Mock not found at expected path for ${targetSlug}`);
       }
 
       const gateScreen = document.getElementById('mock-gatekeeper-screen');
@@ -1303,7 +1320,7 @@
     } catch (err) {
       if (token === cbtLoadToken) {
         console.error(err);
-        alert(`Could not load real mock (${targetSlug}) from Supabase/JSON. Check uploaded file path in exam-papers bucket.`);
+        alert(`Could not load ${targetSlug}. Verify the file exists at the exact exam-papers bucket path and is public.`);
       }
     } finally {
       clearTimeout(timer);
@@ -1366,6 +1383,7 @@
         `;
       }).join('');
     }
+    cleanDuplicateLiveButtons(document.getElementById('mock-live-screen'));
   }
 
   function renderCbtPalette() {
