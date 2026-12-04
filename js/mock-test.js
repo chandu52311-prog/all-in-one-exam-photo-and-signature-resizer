@@ -975,6 +975,8 @@
     const folder = !isExam ? 'mocks/subjects' : 'mocks/exams';
     const cb = `v=${Date.now()}`;
     return [
+      `./${folder}/${fileName}?${cb}`,
+      `/${folder}/${fileName}?${cb}`,
       `${SUPABASE_URL}/storage/v1/object/public/${STORAGE_BUCKET}/${folder}/${fileName}?${cb}`,
       `${SUPABASE_URL}/storage/v1/object/public/${STORAGE_BUCKET}/${STORAGE_BUCKET}/${folder}/${fileName}?${cb}`,
       `${SUPABASE_URL}/storage/v1/object/public/${STORAGE_BUCKET}/${fileName}?${cb}`
