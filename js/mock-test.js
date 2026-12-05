@@ -5,7 +5,7 @@
 (function () {
   'use strict';
 
-  const SUPABASE_URL = "https://znkwwzasysqkvtclmkted.supabase.co";
+  const SUPABASE_URL = "https://znkwwzasysqkvtclmktd.supabase.co";
   const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_2BqA77mr-KyhwkqRcYMh0g_tQbM_zE9";
   const STORAGE_BUCKET = "exam-papers";
   const BUNDLE_JSON_URL = `${SUPABASE_URL}/storage/v1/object/public/${STORAGE_BUCKET}/supabase_mocks_ready.json`;
@@ -165,18 +165,19 @@
           "IN": "GATE Instrumentation (65 Qs • 180m)"
         },
         branchSpecs: {
-          "ME": { qCount: 65, timeSec: 10800, posMark: 1.54, negMark: 0.50 },
-          "EC": { qCount: 65, timeSec: 10800, posMark: 1.54, negMark: 0.50 },
-          "EE": { qCount: 65, timeSec: 10800, posMark: 1.54, negMark: 0.50 },
-          "CE": { qCount: 65, timeSec: 10800, posMark: 1.54, negMark: 0.50 },
-          "CS": { qCount: 65, timeSec: 10800, posMark: 1.54, negMark: 0.50 },
-          "CH": { qCount: 65, timeSec: 10800, posMark: 1.54, negMark: 0.50 },
-          "IN": { qCount: 65, timeSec: 10800, posMark: 1.54, negMark: 0.50 }
+          "ME": { qCount: 65, timeSec: 10800, posMark: 1.00, negMark: 0.33 },
+          "EC": { qCount: 65, timeSec: 10800, posMark: 1.00, negMark: 0.33 },
+          "EE": { qCount: 65, timeSec: 10800, posMark: 1.00, negMark: 0.33 },
+          "CE": { qCount: 65, timeSec: 10800, posMark: 1.00, negMark: 0.33 },
+          "CS": { qCount: 65, timeSec: 10800, posMark: 1.00, negMark: 0.33 },
+          "CH": { qCount: 65, timeSec: 10800, posMark: 1.00, negMark: 0.33 },
+          "IN": { qCount: 65, timeSec: 10800, posMark: 1.00, negMark: 0.33 }
         },
         qCount: 65,
         timeSec: 10800,
-        posMark: 1.54,
-        negMark: 0.50,
+        posMark: 1.00,
+        negMark: 0.33,
+        variableMarks: true,
         stages: 20
       }
     },
@@ -596,6 +597,13 @@
     return Number.isFinite(n) ? n : fallback;
   }
 
+  function getMarkingDescription(cfg) {
+    if (cfg.variableMarks) {
+      return 'Marks and penalties vary by question; see the per-question scoring shown in the test.';
+    }
+    return `Correct +${Number(cfg.posMark).toFixed(2)} marks; incorrect -${Number(cfg.negMark).toFixed(2)} marks. Unattempted questions score zero.`;
+  }
+
   function getActiveConfig() {
     if (currentMockMode === 'EXAM') {
       const auth = MOCK_CONFIG.EXAM[currentAuthorityKey] || MOCK_CONFIG.EXAM.SSC;
@@ -911,6 +919,10 @@
 
     const titleEl = document.getElementById('gatekeeperTestTitle');
     if (titleEl) titleEl.innerText = `EXAMRESIZER.ME • ${activeTitle} • Mock #${stage}`;
+    const scoringRule = document.getElementById('gatekeeperScoringRule');
+    if (scoringRule) {
+      scoringRule.innerHTML = `2. <strong>Scoring System:</strong> ${escapeHTML(getMarkingDescription(cfg))}`;
+    }
 
     const chk = document.getElementById('policyAgreementCheckbox');
     if (chk) { chk.checked = false; toggleCBTReady(chk); }

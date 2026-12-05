@@ -1,15 +1,26 @@
 /**
  * ExamResizer Pro - Progressive Web App Service Worker
  * Module: sw.js
- * Architecture: Stale-While-Revalidate Caching for Instant Loading
+ * Architecture: Network-First Caching with Offline Fallback
  */
 
-const CACHE_NAME = 'examresizer-core-v1';
+const CACHE_NAME = 'examresizer-core-v2';
 const ASSETS_TO_CACHE = [
   '/',
   '/index.html',
   '/manifest.json',
+  '/about.html',
+  '/contact.html',
+  '/privacy-policy.html',
+  '/terms.html',
+  '/terms-and-conditions.html',
+  '/disclaimer.html',
+  '/favicon.png',
+  '/favicon-192.png',
+  '/apple-touch-icon.png',
+  '/og-image.png',
   '/js/app.js',
+  '/js/iq-arena.js',
   '/js/resizer.js',
   '/js/pdf-suite.js',
   '/js/pyq-hub.js',
@@ -40,24 +51,26 @@ self.addEventListener('activate', (event) => {
 });
 
 self.addEventListener('fetch', (event) => {
-  // Pass non-GET requests directly to network
-  if (event.request.method !== 'GET') return;
+  const requestUrl = new URL(event.request.url);
+  if (event.request.method !== 'GET' || requestUrl.origin !== self.location.origin) return;
+  const cacheKey = new Request(`${requestUrl.origin}${requestUrl.pathname}`);
 
-  event.respondWith(
-    caches.match(event.request).then((cachedResponse) => {
-      if (cachedResponse) {
-        // Return cached version while fetching update in background
-        fetch(event.request).then((networkResponse) => {
-          if (networkResponse && networkResponse.status === 200) {
-            caches.open(CACHE_NAME).then((cache) => {
-              cache.put(event.request, networkResponse);
-            });
-          }
-        }).catch(() => {});
-        return cachedResponse;
+  event.respondWith((async () => {
+    const cache = await caches.open(CACHE_NAME);
+    try {
+      const networkResponse = await fetch(event.request);
+      if (networkResponse.ok && networkResponse.type === 'basic') {
+        try {
+          await cache.put(cacheKey, networkResponse.clone());
+        } catch (error) {
+          console.warn('Could not update the offline cache for', event.request.url, error);
+        }
       }
-
-      return fetch(event.request);
-    })
-  );
+      return networkResponse;
+    } catch (error) {
+      const cachedResponse = await cache.match(cacheKey);
+      if (cachedResponse) return cachedResponse;
+      throw error;
+    }
+  })());
 });

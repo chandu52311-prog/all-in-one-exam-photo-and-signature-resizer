@@ -17,8 +17,8 @@
   <meta property="og:description" content="1-Click automatic KB and dimensions formatter for SSC, UPSC, GATE, APPSC, TGPSC, TRANSCO, GENCO, PGCIL & State exams.">
   <meta property="og:image" content="https://www.examresizer.me/og-image.png">
   <meta property="og:type" content="website">
-  <link rel="icon" type="image/png" href="/favicon.png">
-  <link rel="apple-touch-icon" href="/favicon.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="/favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="manifest" href="/manifest.json">
   <meta name="theme-color" content="#03060c">
 
@@ -33,10 +33,13 @@
   <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 
   <style>
+    html { overflow-x: clip; }
     body { 
       background-color: #03060c; 
       color: #f1f5f9; 
       font-family: 'Plus Jakarta Sans', sans-serif; 
+      max-width: 100%;
+      overflow-x: clip;
       -webkit-tap-highlight-color: transparent;
       background-image: 
         radial-gradient(circle at 50% 0%, rgba(245, 158, 11, 0.08) 0%, transparent 45%),
@@ -331,7 +334,7 @@
         <div class="flex-grow">
           <span class="inline-block bg-blue-500/20 text-blue-300 text-[10px] font-black px-2 py-0.5 rounded-md tracking-wider uppercase border border-blue-500/40 mb-1">CBT INTERFACE</span>
           <h3 class="font-extrabold text-white text-sm sm:text-base group-hover:text-blue-400 transition">CBT Exam Terminal</h3>
-          <p class="text-[11px] text-slate-400 leading-snug mt-0.5">10 Sequential Levels • 35% Qualifying Pass Rule • Solutions</p>
+          <p class="text-[11px] text-slate-400 leading-snug mt-0.5">20 Sequential Levels • 35% Qualifying Pass Rule • Solutions</p>
         </div>
         <span class="text-slate-500 group-hover:text-blue-400 font-black text-lg transition group-hover:translate-x-1">➔</span>
       </div>
@@ -929,17 +932,17 @@
 
           <div class="flex items-center gap-2 p-1.5 bg-[#05070e] rounded-xl border border-white/10 w-full sm:w-fit">
             <button type="button" onclick="switchMockMode('EXAM')" id="mode-btn-EXAM" class="flex-1 sm:flex-none px-4 py-2 rounded-lg text-xs font-black transition bg-amber-500/20 text-amber-300 border border-amber-500/40">
-              🏛️ Full-Length Exam Mocks (100 Qs • 120m)
+              🏛️ Full-Length Exam Mocks (Exam-specific counts &amp; timing)
             </button>
             <button type="button" onclick="switchMockMode('SUBJECT')" id="mode-btn-SUBJECT" class="flex-1 sm:flex-none px-4 py-2 rounded-lg text-xs font-semibold text-slate-400 hover:text-white transition">
-              🎯 Subject Mastery Drills (50 Qs • 60m)
+              🎯 Subject Mastery Drills (50 Qs • 35–60m)
             </button>
           </div>
 
           <div id="examDomainNavBlock" class="space-y-3">
             <div>
               <label class="block text-[11px] font-bold text-slate-400 uppercase tracking-wider mb-2.5">
-                Select Examination Domain (10 Sequential Stages)
+                Select Examination Domain (20 Sequential Stages)
               </label>
               <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-2" id="mockDomainTabsNav">
                 <button type="button" onclick="selectMockDomain('GATE')" id="domain-btn-GATE" class="exam-btn active p-2.5 text-xs text-center">GATE</button>
@@ -1005,7 +1008,7 @@
               </div>
               <div>
                 <h3 class="font-bold text-white mb-1">Scoring and unlock</h3>
-                <p>Correct answers score <strong class="text-emerald-300">+2.00</strong>; incorrect answers receive <strong class="text-rose-300">-0.50</strong>. Unattempted questions remain zero. Reach at least 35% to unlock the next stage.</p>
+                <p>Positive and negative marks are specific to the selected exam and may vary by question. Check the displayed scoring before answering. Unattempted questions remain zero. Reach at least 35% to unlock the next stage.</p>
               </div>
             </div>
             <h3 class="font-black text-white">Recommended attempt method</h3>
@@ -1014,7 +1017,7 @@
             <p>An emerald or answered status means a choice has been recorded. A purple marked-for-review status can also display a recorded answer. A rose or not-answered status means no valid saved response was recorded. A slate or not-visited status means the question has not yet been opened. Saving a selection and marking it for review are separate actions; submitting or moving on without saving can leave the expected response absent.</p>
             <div class="grid md:grid-cols-3 gap-3">
               <p><strong class="text-white">Time management:</strong> Allocate a first pass to confident questions, mark uncertain items, and reserve a review buffer. Avoid spending the whole timer on one difficult question.</p>
-              <p><strong class="text-white">Negative marking:</strong> Use a minimum-confidence rule before guessing. One correct answer is <strong>+2.00</strong>, while an incorrect choice may cost <strong>-0.50</strong>; blank answers do not add a penalty.</p>
+              <p><strong class="text-white">Negative marking:</strong> Use a minimum-confidence rule before guessing. The positive and negative marks shown for the selected test (and question) determine the score; blank answers do not add a penalty.</p>
               <p><strong class="text-white">Privacy:</strong> Candidate name and progress are browser-profile data. Clear the saved profile or browser storage on a shared device after practice.</p>
             </div>
             <h3 class="font-black text-white">Post-test review</h3>
@@ -1039,13 +1042,13 @@
           <div class="bg-black/50 p-4 rounded-xl border border-white/10 text-xs text-slate-300 space-y-2.5 leading-relaxed">
             <h4 class="font-bold text-white uppercase tracking-wider">Candidate Guidelines & Examination Rules:</h4>
             <p>1. <strong>Passing Criterion:</strong> Score at least <strong>35.00% Marks</strong> to unlock the next test.</p>
-            <p id="gatekeeperScoringRule">2. <strong>Scoring System:</strong> Correct +2.00 marks, Incorrect -0.50 negative marks.</p>
+            <p id="gatekeeperScoringRule">2. <strong>Scoring System:</strong> Scoring varies by examination; check the selected test's rules and per-question marks.</p>
             <p>3. <strong>Timer Control:</strong> Session timer runs uninterrupted.</p>
             <p>4. <strong>Result Analysis:</strong> Download your analytical result card with answer keys.</p>
           </div>
           <article class="p-4 rounded-xl border border-blue-500/20 bg-blue-500/[0.04] text-xs leading-relaxed text-slate-300 space-y-2">
             <h4 class="font-bold text-blue-300">How to take a CBT mock</h4>
-            <p>Choose an exam and branch or a subject drill, select an unlocked test, accept the rules, and start the uninterrupted timer. Every correct response earns <strong>+2.00</strong>; every incorrect response deducts <strong>-0.50</strong>. An unattempted question normally earns zero. A configured score of at least 35% unlocks the next stage.</p>
+            <p>Choose an exam and branch or a subject drill, select an unlocked test, accept the rules, and start the uninterrupted timer. Positive and negative marks are displayed for the selected test and question. An unattempted question normally earns zero. A configured score of at least 35% unlocks the next stage.</p>
             <p><strong>Before starting:</strong> close unrelated tabs, use a stable internet connection when questions must load, and read the timer and scoring line. Do not refresh or share the session link; the browser profile controls local progression.</p>
             <p><strong>Time management:</strong> scan the section first, answer confident questions early, mark difficult items for review, and reserve a final few minutes for rechecking marked responses. Save &amp; Next records an answer; Clear Response removes it; Mark for Review changes the palette status.</p>
             <p><strong>After submission:</strong> review the analysis and answer solutions, classify each error, and revise the concept before repeating. A practice negative mark should be used to improve caution, not to discourage later exam attempts.</p>
@@ -1103,7 +1106,7 @@
                     <span class="text-xs font-bold text-amber-400 uppercase tracking-wider" id="cbtQuestionNum">Question No. 1</span>
                     <div class="flex items-center space-x-2">
                       <span class="text-[10px] text-slate-400 bg-white/5 px-2.5 py-0.5 rounded-md border border-white/10" id="cbtSectionTag">General Studies</span>
-                      <span class="text-[10px] text-emerald-400 font-bold">+2.00 / -0.50</span>
+                      <span class="text-[10px] text-emerald-400 font-bold">Per-question marks shown</span>
                     </div>
                   </div>
                   

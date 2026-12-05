@@ -120,6 +120,7 @@ let currentMode = 'photo';
 let rawImage = null;
 let outputBlob = null;
 let outputUrl = null;
+let outputExceedsMax = false;
 
 const $ = (id) => document.getElementById(id);
 
@@ -132,8 +133,8 @@ function getActivePresetKey() {
 function updateDownloadBtn() {
   const btn = $('downloadBtn');
   if (btn) {
-    btn.innerText = '📥 Download Resized File';
-    btn.style.background = '#10b981';
+    btn.innerText = outputExceedsMax ? '⚠️ Download Anyway — Above Limit' : '📥 Download Resized File';
+    btn.style.background = outputExceedsMax ? '#d97706' : '#10b981';
     btn.disabled = false;
   }
 }
@@ -161,6 +162,7 @@ function resetOutput() {
     outputUrl = null;
   }
   outputBlob = null;
+  outputExceedsMax = false;
 }
 
 function updateUI() {
@@ -424,6 +426,7 @@ function initResizerEngine() {
 
         resetOutput();
         outputBlob = result.blob;
+        outputExceedsMax = outputBlob.size > spec.maxKb * 1024;
         outputUrl = URL.createObjectURL(outputBlob);
         const outImg = $('outputImg');
         if (outImg) outImg.src = outputUrl;
@@ -431,7 +434,10 @@ function initResizerEngine() {
         const kb = (outputBlob.size / 1024).toFixed(1);
         const pill = $('verifiedPill');
         if (pill) {
-          if (outputBlob.size < spec.minKb * 1024) {
+          if (outputExceedsMax) {
+            pill.className = 'verified-pill warn';
+            pill.innerText = '⚠️ ' + kb + ' KB — above the ' + spec.maxKb + ' KB maximum. This file does not meet the selected size limit.';
+          } else if (outputBlob.size < spec.minKb * 1024) {
             pill.className = 'verified-pill warn';
             pill.innerText = '⚠️ ' + kb + ' KB — below the ' + spec.minKb + ' KB minimum. Try a sharper source photo.';
           } else {

@@ -117,6 +117,18 @@ function pushViewState(viewToken) {
   }
 }
 
+function syncNavStack(viewToken) {
+  const isValidZone = viewToken.startsWith('zone:') && ZONE_IDS.includes(viewToken.slice(5));
+  const targetToken = viewToken === 'dashboard' || isValidZone ? viewToken : 'dashboard';
+  const existingIndex = navStack.lastIndexOf(targetToken);
+
+  if (existingIndex >= 0) {
+    navStack.length = existingIndex + 1;
+  } else {
+    navStack.push(targetToken);
+  }
+}
+
 // Open selected tool as a separate full-page workspace
 window.switchZone = function (targetZoneId) {
   if (!ZONE_IDS.includes(targetZoneId)) return;
@@ -199,8 +211,10 @@ window.addEventListener('popstate', (event) => {
   isApplyingHistory = true;
   try {
     const stateView = event.state && event.state.view;
-    if (stateView && stateView.startsWith('zone:')) {
-      const zId = stateView.replace('zone:', '');
+    const viewToken = typeof stateView === 'string' ? stateView : 'dashboard';
+    syncNavStack(viewToken);
+    if (viewToken.startsWith('zone:') && ZONE_IDS.includes(viewToken.slice(5))) {
+      const zId = viewToken.slice(5);
       renderZoneView(zId);
     } else {
       renderDashboardView();
