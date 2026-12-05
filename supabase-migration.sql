@@ -53,6 +53,24 @@ create table if not exists public.recruitment_automation_logs (
   details jsonb
 );
 
+create index if not exists live_job_alerts_verified_deadline_idx
+  on public.live_job_alerts (closing_at, released_at desc)
+  where verification_status = 'verified'
+    and is_government_employer = true
+    and disabled = false;
+
+create or replace function public.is_allowed_recruitment_url(candidate_url text)
+returns boolean
+language sql
+immutable
+set search_path = public, pg_temp
+as $$
+  select coalesce(
+    candidate_url ~* '^https://([a-z0-9-]+[.])*(gov[.]in|nic[.]in|ibps[.]in|sbi[.]co[.]in|nta[.]ac[.]in|iitr[.]ac[.]in)(/[^[:space:]]+)$',
+    false
+  );
+$$;
+
 create or replace function public.set_updated_at()
 returns trigger language plpgsql as $$
 begin
@@ -70,13 +88,42 @@ alter table public.live_job_alerts enable row level security;
 alter table public.recruitment_automation_logs enable row level security;
 
 drop policy if exists "Public can read verified active or archived records" on public.live_job_alerts;
-create policy "Public can read verified active or archived records"
+drop policy if exists "Public can read verified active records" on public.live_job_alerts;
+create policy "Public can read verified active records"
 on public.live_job_alerts for select
 to anon, authenticated
 using (
   verification_status = 'verified'
   and is_government_employer = true
   and disabled = false
+  and status in ('Verified Notice', 'Applications Open')
+  and (
+    status <> 'Applications Open'
+    or (application_start_date is not null and application_start_date <= now())
+  )
+  and released_at is not null
+  and released_at <= now()
+  and verified_at is not null
+  and verified_at <= now()
+  and least(closing_at, closing_date, last_date) > now()
+  and coalesce(nullif(btrim(exam_name), ''), nullif(btrim(title), '')) is not null
+  and coalesce(nullif(btrim(organization), ''), nullif(btrim(authority), '')) is not null
+  and public.is_allowed_recruitment_url(source_url)
+  and (
+    notification_pdf_url is null
+    or public.is_allowed_recruitment_url(notification_pdf_url)
+  )
+  and (
+    official_notification_url is null
+    or public.is_allowed_recruitment_url(official_notification_url)
+  )
+  and (
+    application_url is null
+    or (
+      application_url_verified = true
+      and public.is_allowed_recruitment_url(application_url)
+    )
+  )
 );
 
 drop policy if exists "Admins manage live job alerts" on public.live_job_alerts;
@@ -93,13 +140,25 @@ to authenticated
 using (coalesce(auth.jwt()->'app_metadata'->>'role', '') = 'admin');
 
 drop policy if exists "Admins manage automation logs" on public.recruitment_automation_logs;
-create policy "Admins manage automation logs"
-on public.recruitment_automation_logs for insert, update
+drop policy if exists "Admins insert automation logs" on public.recruitment_automation_logs;
+create policy "Admins insert automation logs"
+on public.recruitment_automation_logs for insert
 to authenticated
 with check (coalesce(auth.jwt()->'app_metadata'->>'role', '') = 'admin');
 
+drop policy if exists "Admins update automation logs" on public.recruitment_automation_logs;
+create policy "Admins update automation logs"
+on public.recruitment_automation_logs for update
+to authenticated
+using (coalesce(auth.jwt()->'app_metadata'->>'role', '') = 'admin')
+with check (coalesce(auth.jwt()->'app_metadata'->>'role', '') = 'admin');
+
 create or replace function public.archive_expired_live_job_alerts()
-returns integer language plpgsql security definer set search_path = public as $$
+returns integer
+language plpgsql
+security definer
+set search_path = public, pg_temp
+as $$
 declare affected_count integer;
 begin
   update public.live_job_alerts
@@ -107,12 +166,14 @@ begin
       archive_reason = 'Application Closed',
       archived_at = coalesce(archived_at, now()),
       updated_at = now()
-  where coalesce(closing_at, closing_date, last_date) is not null
-    and coalesce(closing_at, closing_date, last_date) <= now()
+  where least(closing_at, closing_date, last_date) is not null
+    and least(closing_at, closing_date, last_date) <= now()
     and status is distinct from 'Application Closed';
   get diagnostics affected_count = row_count;
   return affected_count;
 end;
 $$;
 
+revoke all on function public.archive_expired_live_job_alerts() from public, anon;
 grant execute on function public.archive_expired_live_job_alerts() to authenticated;
+grant execute on function public.archive_expired_live_job_alerts() to service_role;
