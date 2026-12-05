@@ -2,10 +2,12 @@
 
 import os
 import sys
+import json
 import re
 import hashlib
 import logging
 from datetime import date, datetime, time
+from pathlib import Path
 from zoneinfo import ZoneInfo
 from urllib.parse import urljoin, urlparse
 
@@ -20,10 +22,8 @@ logging.basicConfig(
 logger = logging.getLogger("GovJobCrawler")
 
 IST = ZoneInfo("Asia/Kolkata")
-SUPABASE_URL = os.getenv("SUPABASE_URL", "").rstrip("/")
-SUPABASE_SERVICE_ROLE_KEY = os.getenv("SUPABASE_SERVICE_ROLE_KEY", "").strip()
-
 EMPLOYMENT_NEWS_URL = "https://employmentnews.gov.in/newemp/AllJobs.aspx?k=All"
+DATA_FEED_PATH = Path(__file__).resolve().parent / "data" / "live_job_alerts.json"
 OFFICIAL_DOMAINS = (
     "gov.in", "nic.in", "ibps.in", "sbi.co.in", "nta.ac.in", "iitr.ac.in",
 )
@@ -133,19 +133,12 @@ def has_source_value(value: str) -> bool:
     )
 
 
-def get_auth_headers():
-    return {
-        "apikey": SUPABASE_SERVICE_ROLE_KEY,
-        "Authorization": f"Bearer {SUPABASE_SERVICE_ROLE_KEY}",
-        "Content-Type": "application/json",
-        "Prefer": "return=minimal"
-    }
-
-
 def validate_job_record(job: dict, now: datetime | None = None) -> None:
     now = now or datetime.now(IST)
     if (
-        job.get("verification_status") != "verified"
+        not isinstance(job.get("id"), str)
+        or not job["id"].strip()
+        or job.get("verification_status") != "verified"
         or job.get("is_government_employer") is not True
         or job.get("status") not in {"Verified Notice", "Applications Open"}
         or not has_source_value(job.get("title", ""))
@@ -188,35 +181,34 @@ def validate_job_record(job: dict, now: datetime | None = None) -> None:
         raise ValueError(f"Refusing unverified application URL: {job.get('id', '<no id>')}")
 
 
-def archive_expired(session: requests.Session):
-    url = f"{SUPABASE_URL}/rest/v1/rpc/archive_expired_live_job_alerts"
-    headers = get_auth_headers()
-    headers["Prefer"] = "return=representation"
-    response = session.post(url, headers=headers, json={}, timeout=20)
-    response.raise_for_status()
-    result = response.json()
-    archived = result[0] if isinstance(result, list) and result else result
-    logger.info("Archived expired records: %s", archived)
-    return archived
-
-
-def sync_jobs(session: requests.Session, jobs: list[dict]):
-    if not jobs:
-        logger.info("No verified active notifications found; no records were inserted.")
-        return 0
-
-    unique_jobs = {}
+def write_feed(jobs: list[dict], now: datetime | None = None) -> int:
+    now = (now or datetime.now(IST)).astimezone(IST)
+    active_jobs = {}
     for job in jobs:
-        validate_job_record(job)
-        unique_jobs[job["id"]] = job
+        closing_value = job.get("closing_at")
+        if not isinstance(closing_value, str) or not closing_value:
+            raise ValueError(f"Missing closing_at in verified job record {job.get('id', '<no id>')}")
+        closing_at = datetime.fromisoformat(closing_value.replace("Z", "+00:00"))
+        if closing_at.tzinfo is None:
+            raise ValueError(f"closing_at must include a timezone in {job.get('id', '<no id>')}")
+        if closing_at.astimezone(IST) <= now:
+            continue
+        validate_job_record(job, now)
+        active_jobs[job["id"]] = job
 
-    url = f"{SUPABASE_URL}/rest/v1/live_job_alerts?on_conflict=id"
-    headers = get_auth_headers()
-    headers["Prefer"] = "resolution=merge-duplicates,return=minimal"
-    response = session.post(url, headers=headers, json=list(unique_jobs.values()), timeout=30)
-    response.raise_for_status()
-    logger.info("Supabase upsert succeeded for %d verified records.", len(unique_jobs))
-    return len(unique_jobs)
+    payload = {
+        "last_verified_at": now.isoformat(),
+        "items": list(active_jobs.values()),
+    }
+    DATA_FEED_PATH.parent.mkdir(parents=True, exist_ok=True)
+    temporary_path = DATA_FEED_PATH.with_suffix(".json.tmp")
+    temporary_path.write_text(
+        json.dumps(payload, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+    )
+    os.replace(temporary_path, DATA_FEED_PATH)
+    logger.info("Wrote %d verified active records to %s.", len(active_jobs), DATA_FEED_PATH)
+    return len(active_jobs)
 
 
 def discover_employment_news(session: requests.Session) -> list[dict]:
@@ -377,23 +369,13 @@ def discover_employment_news(session: requests.Session) -> list[dict]:
 
 def main():
     logger.info("=== STARTING RECRUITMENT INGESTION PIPELINE ===")
-    if not SUPABASE_URL or not SUPABASE_SERVICE_ROLE_KEY:
-        logger.critical("Supabase credentials missing in secrets. Terminating.")
-        sys.exit(1)
-
     session = requests.Session()
-
     try:
-        archived_count = archive_expired(session)
         all_jobs = discover_employment_news(session)
-        upserted_count = sync_jobs(session, all_jobs)
-        logger.info(
-            "=== PIPELINE COMPLETED: %s active records upserted; %s expired records archived ===",
-            upserted_count,
-            archived_count,
-        )
+        verified_count = write_feed(all_jobs)
+        logger.info("=== PIPELINE COMPLETED: %s active verified records ===", verified_count)
     except Exception:
-        logger.exception("Recruitment ingestion failed closed; no unverified fallback data was written.")
+        logger.exception("Recruitment feed update failed closed; the prior feed was preserved.")
         sys.exit(1)
 
 

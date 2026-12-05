@@ -1,11 +1,10 @@
 /**
  * ExamResizer - Live Government Recruitment & Examination Notifications
- * Frontend reads only verified records from Supabase.
+ * Frontend reads only the verified static JSON feed.
  * No fabricated notification, vacancy, deadline or application URL is rendered.
  */
 
-const SUPABASE_API_URL = "https://znkwwzasysqkvtclmktd.supabase.co/rest/v1";
-const SUPABASE_ANON_KEY = "sb_publishable_2BqA77mr-KyhwkqRcYMh0g_tQbM_zE9";
+const JOB_ALERTS_FEED_URL = "./data/live_job_alerts.json";
 const IST = "Asia/Kolkata";
 const OFFICIAL_DOMAINS = [
   "gov.in", "nic.in", "ibps.in", "sbi.co.in", "nta.ac.in", "iitr.ac.in"
@@ -186,7 +185,7 @@ const JobAlertsRegistry = {
   archiveRecords: [],
   isLoading: false,
   loadError: false,
-  lastSuccessfulFetch: null,
+  lastVerifiedAt: null,
   lastFetchAttemptAt: 0,
   abortController: null,
 
@@ -288,40 +287,27 @@ const JobAlertsRegistry = {
     this.isLoading = true;
     if (!silent) this.renderListing();
 
-    const columns = [
-      "id","authority","organization","title","notification_number","exam_name",
-      "posts","qualification","age_limit","fee","vacancies","application_start_date",
-      "closing_at","closing_date","last_date","exam_date","official_notification_url",
-      "notification_pdf_url","application_url","application_url_verified","official_portal",
-      "category","state","verified_at","verification_status","is_government_employer",
-      "disabled","status","released_at","source_url"
-    ].join(",");
-
     try {
-      const url = new URL(`${SUPABASE_API_URL}/live_job_alerts`);
-      url.searchParams.set("select", columns);
-      url.searchParams.set("order", "released_at.desc.nullslast,verified_at.desc");
-      url.searchParams.set("limit", "500");
-
-      const response = await fetch(url, {
+      const response = await fetch(JOB_ALERTS_FEED_URL, {
         cache: "no-store",
         signal: controller.signal,
-        headers: {
-          apikey: SUPABASE_ANON_KEY,
-          Authorization: `Bearer ${SUPABASE_ANON_KEY}`,
-          "Cache-Control": "no-cache",
-          Pragma: "no-cache"
-        }
+        headers: { "Cache-Control": "no-cache", Pragma: "no-cache" }
       });
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
-      const rows = await response.json();
-      if (!Array.isArray(rows)) throw new Error("Invalid notification payload");
+      const payload = await response.json();
+      if (!payload || !Array.isArray(payload.items) || typeof payload.last_verified_at !== "string") {
+        throw new Error("Invalid notification feed");
+      }
 
       const now = new Date();
+      const sourceVerifiedAt = parseIST(payload.last_verified_at);
+      if (!sourceVerifiedAt || sourceVerifiedAt.getTime() > now.getTime()) {
+        throw new Error("Invalid feed verification timestamp");
+      }
       const active = [];
       const archived = [];
       const seen = new Set();
-      for (const row of rows) {
+      for (const row of payload.items) {
         if (
           !row || row.disabled === true
           || row.verification_status !== "verified"
@@ -345,13 +331,14 @@ const JobAlertsRegistry = {
       this.records = active;
       this.archiveRecords = archived;
       this.loadError = false;
-      this.lastSuccessfulFetch = now;
+      this.lastVerifiedAt = sourceVerifiedAt;
       this.scheduleExpiryCheck();
     } catch (error) {
       if (error.name !== "AbortError" && controller === this.abortController) {
         this.records = [];
         this.archiveRecords = [];
         this.loadError = true;
+        this.lastVerifiedAt = null;
         clearTimeout(this.expiryTimer);
       }
     } finally {
@@ -444,9 +431,9 @@ const JobAlertsRegistry = {
     const verification = document.getElementById("jobLastVerified");
     if (verification) {
       verification.textContent = this.loadError
-        ? `The live registry could not be refreshed. No cached job cards are being shown.${this.lastSuccessfulFetch ? ` Last successful fetch: ${formatIST(this.lastSuccessfulFetch.toISOString())}.` : ""}`
-        : this.lastSuccessfulFetch
-          ? `Registry last refreshed: ${formatIST(this.lastSuccessfulFetch.toISOString())}`
+        ? "The live job feed is unavailable. No cached job cards are being shown."
+        : this.lastVerifiedAt
+          ? `Official source last verified: ${formatIST(this.lastVerifiedAt.toISOString())}`
           : "Only verified records from official recruitment sources are listed.";
     }
 

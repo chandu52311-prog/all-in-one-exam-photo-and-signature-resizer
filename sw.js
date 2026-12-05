@@ -4,7 +4,7 @@
  * Architecture: Network-First Caching with Offline Fallback
  */
 
-const CACHE_NAME = 'examresizer-core-v2';
+const CACHE_NAME = 'examresizer-core-v3';
 const ASSETS_TO_CACHE = [
   '/',
   '/index.html',
@@ -53,6 +53,10 @@ self.addEventListener('activate', (event) => {
 self.addEventListener('fetch', (event) => {
   const requestUrl = new URL(event.request.url);
   if (event.request.method !== 'GET' || requestUrl.origin !== self.location.origin) return;
+  if (requestUrl.pathname === '/data/live_job_alerts.json') {
+    event.respondWith(fetch(event.request, { cache: 'no-store' }));
+    return;
+  }
   const cacheKey = new Request(`${requestUrl.origin}${requestUrl.pathname}`);
 
   event.respondWith((async () => {

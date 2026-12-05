@@ -3,224 +3,62 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Recruitment Registry Admin | EXAMRESIZER</title>
+  <title>Government Job Feed Status | EXAMRESIZER</title>
   <style>
-    :root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#03060c;color:#e2e8f0;font-family:Segoe UI,Arial,sans-serif}main{max-width:1100px;margin:auto;padding:24px}.card{background:#0b101b;border:1px solid rgba(245,158,11,.25);border-radius:14px;padding:16px;margin:12px 0}h1,h2,h3{color:#fbbf24}input,select,textarea,button{width:100%;margin:6px 0;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,.12);background:#05070e;color:white}button{background:linear-gradient(180deg,#fde047,#f59e0b,#b45309);color:#05070e;font-weight:900;cursor:pointer}.grid{display:grid;grid-cols:1fr 1fr;gap:12px}.row{border-top:1px solid rgba(255,255,255,.08);padding:12px 0}.muted{color:#94a3b8}.gold{color:#fbbf24}@media(min-width:800px){.grid{grid-template-columns:1fr 1fr}}
+    :root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;min-height:100vh;background:#03060c;color:#e2e8f0;font-family:Segoe UI,Arial,sans-serif;display:grid;place-items:center;padding:20px}main{width:min(720px,100%);background:#0b101b;border:1px solid rgba(245,158,11,.25);border-radius:16px;padding:24px}h1{color:#fbbf24}p{line-height:1.6}.muted{color:#94a3b8}.status{border:1px solid rgba(245,158,11,.25);border-radius:12px;padding:16px;color:#fde68a}.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}a{color:#fbbf24}
   </style>
-  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
 </head>
 <body>
   <main>
-    <h1>Recruitment Registry Admin</h1>
-    <p class="muted">Administrative access requires a Supabase authenticated account with <code>app_metadata.role = "admin"</code>. This page never contains a service-role credential.</p>
-    <section class="card" id="loginCard">
-      <h2>Administrator Sign In</h2>
-      <input id="adminEmail" type="email" placeholder="Admin email" autocomplete="username">
-      <input id="adminPassword" type="password" placeholder="Password" autocomplete="current-password">
-      <button type="button" onclick="adminSignIn()">Sign In</button>
-      <p id="loginStatus" class="muted"></p>
-    </section>
-    <section class="card hidden" id="adminPanel" style="display:none">
-      <div class="grid">
-        <div>
-          <h2>Add or Edit Notification</h2>
-          <input id="recordId" placeholder="Stable notification ID (leave blank to generate)">
-          <input id="organization" placeholder="Organization / conducting body">
-          <input id="examName" placeholder="Specific examination name">
-          <input id="notificationNumber" placeholder="Notification number">
-          <select id="category"><option>UPSC</option><option>SSC</option><option>RAILWAYS</option><option>APPSC</option><option>TGPSC</option><option>STATE_PSC</option><option>STATE_GOVT</option><option>BANKING</option><option>DEFENCE</option><option>PSU</option></select>
-          <input id="state" placeholder="State, if applicable">
-          <textarea id="qualification" placeholder="Eligibility / qualification"></textarea>
-          <input id="vacancies" placeholder="Vacancies (only if official)">
-          <label for="publishedDate" class="muted">Published date/time (IST)</label>
-          <input id="publishedDate" type="datetime-local">
-          <label for="openingDate" class="muted">Application opening (IST), if stated</label>
-          <input id="openingDate" type="datetime-local">
-          <label for="closingDate" class="muted">Application deadline (IST)</label>
-          <input id="closingDate" type="datetime-local">
-          <label for="examDate" class="muted">Examination date (IST), if stated</label>
-          <input id="examDate" type="datetime-local">
-          <input id="notificationUrl" type="url" placeholder="Specific official notification URL">
-          <input id="applicationUrl" type="url" placeholder="Official application URL, if verified">
-          <input id="sourceUrl" type="url" placeholder="Specific official source page URL">
-          <label class="muted"><input id="verifiedChecklist" type="checkbox" style="width:auto"> I checked the official notice, employer, dates, and URL domains.</label>
-          <button type="button" onclick="saveNotification()">Save / Verify Notification</button>
-          <p id="editorStatus" class="muted" role="status"></p>
-        </div>
-        <div>
-          <h2>Records &amp; Logs</h2>
-          <button type="button" onclick="loadRecords()">Refresh Records</button>
-          <button type="button" onclick="archiveExpired()">Archive Expired Records</button>
-          <div id="recordList"></div>
-        </div>
-      </div>
-    </section>
+    <h1>Government Job Feed</h1>
+    <p class="muted">Job notifications are now published as a static JSON feed by scheduled GitHub Actions. Only verified official-source entries are included; expired entries are omitted. Manual registry editing has been retired.</p>
+    <p id="feedStatus" class="status" role="status" aria-live="polite">Checking the latest feed…</p>
+    <div class="links">
+      <a href="./index.html">Open EXAMRESIZER.ME job alerts</a>
+      <a href="./data/live_job_alerts.json">View the published JSON feed</a>
+    </div>
   </main>
   <script>
-    const SUPABASE_URL = "https://znkwwzasysqkvtclmktd.supabase.co";
-    const SUPABASE_ANON_KEY = "sb_publishable_2BqA77mr-KyhwkqRcYMh0g_tQbM_zE9";
-    const supabase = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
-    const OFFICIAL_DOMAINS = ["gov.in", "nic.in", "ibps.in", "sbi.co.in", "nta.ac.in", "iitr.ac.in"];
+    const OFFICIAL_DOMAINS=["gov.in","nic.in","ibps.in","sbi.co.in","nta.ac.in","iitr.ac.in"];
 
-    function approvedOfficialUrl(value, requireSpecificPage = false){
-      if(!value) return "";
+    function isOfficialUrl(value){
       try{
-        const url=new URL(value.trim());
-        const host=url.hostname.toLowerCase();
-        const approved=OFFICIAL_DOMAINS.some(domain=>host===domain||host.endsWith(`.${domain}`));
-        if(url.protocol!=="https:"||url.username||url.password||!approved) return "";
-        if(requireSpecificPage&&(!url.pathname||url.pathname==="/")) return "";
-        return url.href;
-      }catch{return "";}
+        const url=new URL(value);
+        return url.protocol==="https:"&&OFFICIAL_DOMAINS.some(domain=>url.hostname===domain||url.hostname.endsWith(`.${domain}`));
+      }catch{return false;}
     }
 
-    function istDateTimeToIso(value){
-      if(!value||!(/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(?::\d{2})?$/.test(value))) return null;
-      const withSeconds=value.length===16?`${value}:00`:value;
-      const date=new Date(`${withSeconds}+05:30`);
-      return Number.isFinite(date.getTime())?date.toISOString():null;
-    }
-
-    function setEditorStatus(message){
-      document.getElementById("editorStatus").textContent=message;
-    }
-
-    function hasRealField(value){
-      const cleaned=(value||"").trim();
-      return Boolean(cleaned&&!/^(sample|demo|test|placeholder|unknown|n\/?a|not available|not specified|recruitment notification)$/i.test(cleaned)&&!/\b(sample|demo|placeholder|fake|guessed|test\s+(data|record|notification))\b/i.test(cleaned));
-    }
-
-    async function adminSignIn(){
-      const email=document.getElementById("adminEmail").value;
-      const password=document.getElementById("adminPassword").value;
-      const status=document.getElementById("loginStatus");
-      const {data,error}=await supabase.auth.signInWithPassword({email,password});
-      if(error){status.textContent=error.message;return;}
-      const role=data.session?.user?.app_metadata?.role;
-      if(role!=="admin"){await supabase.auth.signOut();status.textContent="This account does not have administrator permission.";return;}
-      document.getElementById("loginCard").style.display="none";
-      document.getElementById("adminPanel").style.display="block";
-      await loadRecords();
-    }
-
-    async function saveNotification(){
-      const organization=document.getElementById("organization").value.trim();
-      const examName=document.getElementById("examName").value.trim();
-      const publishedAt=istDateTimeToIso(document.getElementById("publishedDate").value);
-      const openingAt=istDateTimeToIso(document.getElementById("openingDate").value);
-      const closingAt=istDateTimeToIso(document.getElementById("closingDate").value);
-      const examAt=istDateTimeToIso(document.getElementById("examDate").value);
-      const notificationUrl=approvedOfficialUrl(document.getElementById("notificationUrl").value,true);
-      const applicationInput=document.getElementById("applicationUrl").value.trim();
-      const applicationUrl=applicationInput?approvedOfficialUrl(applicationInput,true):"";
-      const sourceUrl=approvedOfficialUrl(document.getElementById("sourceUrl").value,true);
-      const now=Date.now();
-      const optionalValues=["notificationNumber","state","qualification","vacancies"]
-        .map(id=>document.getElementById(id).value.trim())
-        .filter(Boolean);
-
-      if(!hasRealField(organization)||!hasRealField(examName)){
-        setEditorStatus("Enter the specific organization and post/exam name from the official notice.");
-        return;
-      }
-      if(optionalValues.some(value=>!hasRealField(value))){
-        setEditorStatus("Remove placeholder or unverified values from optional notification fields.");
-        return;
-      }
-      if(!publishedAt||new Date(publishedAt).getTime()>now||!closingAt||new Date(closingAt).getTime()<=now){
-        setEditorStatus("A verified published date and a future application deadline are required.");
-        return;
-      }
-      if(openingAt&&new Date(openingAt).getTime()>new Date(closingAt).getTime()){
-        setEditorStatus("The application opening date must be before its deadline.");
-        return;
-      }
-      if(!notificationUrl||!sourceUrl||applicationInput&&!applicationUrl){
-        setEditorStatus("Use specific HTTPS URLs on an approved official government, commission, or public-sector domain.");
-        return;
-      }
-      if(!document.getElementById("verifiedChecklist").checked){
-        setEditorStatus("Confirm that you checked the employer, official notice, dates, and URL domains.");
-        return;
-      }
-
-      const id=document.getElementById("recordId").value.trim()||crypto.randomUUID();
-      const row={
-        id,
-        organization,
-        authority:organization,
-        exam_name:examName,
-        title:examName,
-        notification_number:document.getElementById("notificationNumber").value.trim(),
-        category:document.getElementById("category").value,
-        state:document.getElementById("state").value.trim(),
-        qualification:document.getElementById("qualification").value.trim(),
-        vacancies:document.getElementById("vacancies").value.trim(),
-        released_at:publishedAt,
-        application_start_date:openingAt,
-        closing_at:closingAt,
-        closing_date:closingAt,
-        exam_date:examAt,
-        notification_pdf_url:notificationUrl,
-        official_notification_url:notificationUrl,
-        application_url:applicationUrl||null,
-        application_url_verified:Boolean(applicationUrl),
-        source_url:sourceUrl,
-        official_portal:new URL(sourceUrl).origin,
-        is_government_employer:true,
-        verification_status:"verified",
-        disabled:false,
-        status:openingAt&&new Date(openingAt).getTime()<=now?"Applications Open":"Verified Notice",
-        verified_at:new Date().toISOString()
-      };
-      const {error}=await supabase.from("live_job_alerts").upsert(row,{onConflict:"id"});
-      setEditorStatus(error?`Save failed: ${error.message}`:"Verified official notice saved.");
-      if(!error){
-        document.getElementById("verifiedChecklist").checked=false;
-        await loadRecords();
+    async function showFeedStatus(){
+      const status=document.getElementById("feedStatus");
+      try{
+        const response=await fetch("./data/live_job_alerts.json",{cache:"no-store"});
+        if(!response.ok)throw new Error(`HTTP ${response.status}`);
+        const feed=await response.json();
+        if(!feed||!Array.isArray(feed.items)||typeof feed.last_verified_at!=="string")throw new Error("Invalid feed format");
+        const verifiedAt=new Date(feed.last_verified_at);
+        if(!Number.isFinite(verifiedAt.getTime())||verifiedAt.getTime()>Date.now())throw new Error("Invalid verification time");
+        const active=feed.items.filter(item=>
+          item&&["Verified Notice","Applications Open"].includes(item.status)
+          &&item.verification_status==="verified"
+          &&item.is_government_employer===true
+          &&typeof item.title==="string"&&item.title.trim()
+          &&typeof item.organization==="string"&&item.organization.trim()
+          &&isOfficialUrl(item.source_url)
+          &&Number.isFinite(Date.parse(item.closing_at))
+          &&Date.parse(item.closing_at)>Date.now()
+        );
+        const lastVerified=new Intl.DateTimeFormat("en-IN",{
+          dateStyle:"medium",timeStyle:"short",timeZone:"Asia/Kolkata"
+        }).format(verifiedAt);
+        status.textContent=active.length
+          ?`${active.length} active verified notice(s). Official source last verified: ${lastVerified} IST.`
+          :`No active verified notifications are currently listed. Official source last verified: ${lastVerified} IST.`;
+      }catch(error){
+        status.textContent="The static job feed is unavailable. No cached or unverified notifications are shown.";
       }
     }
 
-    async function loadRecords(){
-      const list=document.getElementById("recordList");
-      const {data,error}=await supabase.from("live_job_alerts").select("*").order("updated_at",{ascending:false}).limit(200);
-      if(error){list.textContent=error.message;return;}
-      list.replaceChildren();
-      (data||[]).forEach(row=>{
-        const entry=document.createElement("div");
-        entry.className="row";
-        const title=document.createElement("strong");
-        title.textContent=row.exam_name||row.title||"Untitled registry record";
-        const details=document.createElement("div");
-        details.className="muted";
-        details.textContent=[
-          row.organization||row.authority||"Organization not recorded",
-          row.category||"Category not recorded",
-          row.status||"Awaiting Official Verification",
-          row.closing_at?`Deadline: ${new Date(row.closing_at).toLocaleString("en-IN",{timeZone:"Asia/Kolkata"})} IST`:"No deadline recorded"
-        ].join(" • ");
-        const button=document.createElement("button");
-        button.type="button";
-        button.textContent=row.disabled?"Enable":"Disable";
-        button.addEventListener("click",()=>disableRecord(row.id));
-        entry.append(title,details,button);
-        list.append(entry);
-      });
-    }
-
-    async function disableRecord(id){
-      const {data,error:readError}=await supabase.from("live_job_alerts").select("disabled").eq("id",id).maybeSingle();
-      if(readError||!data){setEditorStatus(readError?`Record lookup failed: ${readError.message}`:"Record was not found.");return;}
-      const {error:updateError}=await supabase.from("live_job_alerts").update({disabled:!data.disabled}).eq("id",id);
-      if(updateError){setEditorStatus(`Record update failed: ${updateError.message}`);return;}
-      await loadRecords();
-    }
-
-    async function archiveExpired(){
-      const {error}=await supabase.rpc("archive_expired_live_job_alerts");
-      alert(error?error.message:"Expired records archived.");
-      await loadRecords();
-    }
+    showFeedStatus();
   </script>
 </body>
 </html>
