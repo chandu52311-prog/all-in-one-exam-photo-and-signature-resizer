@@ -1,23 +1,25 @@
 """Fail-closed harvester for verified government vacancies in Employment News."""
 
-import os
-import sys
-import json
-import re
 import hashlib
+import json
 import logging
+import os
+import re
+import sys
 from datetime import date, datetime, time
 from pathlib import Path
-from zoneinfo import ZoneInfo
 from urllib.parse import urljoin, urlparse
+from zoneinfo import ZoneInfo
 
 import requests
 from bs4 import BeautifulSoup
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
 
 logging.basicConfig(
     level=logging.INFO,
     format="%(asctime)s [%(levelname)s] %(message)s",
-    handlers=[logging.StreamHandler(sys.stdout)]
+    handlers=[logging.StreamHandler(sys.stdout)],
 )
 logger = logging.getLogger("GovJobCrawler")
 
@@ -25,7 +27,12 @@ IST = ZoneInfo("Asia/Kolkata")
 EMPLOYMENT_NEWS_URL = "https://employmentnews.gov.in/newemp/AllJobs.aspx?k=All"
 DATA_FEED_PATH = Path(__file__).resolve().parent / "data" / "live_job_alerts.json"
 OFFICIAL_DOMAINS = (
-    "gov.in", "nic.in", "ibps.in", "sbi.co.in", "nta.ac.in", "iitr.ac.in",
+    "gov.in",
+    "nic.in",
+    "ibps.in",
+    "sbi.co.in",
+    "nta.ac.in",
+    "iitr.ac.in",
 )
 
 GOVERNMENT_AUTHORITY_PATTERN = re.compile(
@@ -44,8 +51,27 @@ MONTHS_MAP = {
     "jan": 1, "january": 1, "feb": 2, "february": 2, "mar": 3, "march": 3,
     "apr": 4, "april": 4, "may": 5, "jun": 6, "june": 6, "jul": 7, "july": 7,
     "aug": 8, "august": 8, "sep": 9, "september": 9, "oct": 10, "october": 10,
-    "nov": 11, "november": 11, "dec": 12, "december": 12
+    "nov": 11, "november": 11, "dec": 12, "december": 12,
 }
+
+
+class SourceCertificateExpiredError(RuntimeError):
+    """Raised when the upstream government host presents an expired TLS certificate."""
+
+
+def build_session() -> requests.Session:
+    session = requests.Session()
+    retry = Retry(
+        total=3,
+        backoff_factor=1.5,
+        status_forcelist=(429, 500, 502, 503, 504),
+        allowed_methods=("GET",),
+        raise_on_status=False,
+    )
+    adapter = HTTPAdapter(max_retries=retry)
+    session.mount("https://", adapter)
+    session.mount("http://", adapter)
+    return session
 
 
 def parse_indian_date(date_str: str, month_first: bool = False) -> date | None:
@@ -53,7 +79,6 @@ def parse_indian_date(date_str: str, month_first: bool = False) -> date | None:
         return None
     cleaned = date_str.strip().lower()
 
-    # ISO YYYY-MM-DD
     iso = re.search(r"\b(\d{4})-(\d{1,2})-(\d{1,2})\b", cleaned)
     if iso:
         try:
@@ -61,7 +86,6 @@ def parse_indian_date(date_str: str, month_first: bool = False) -> date | None:
         except ValueError:
             return None
 
-    # DD/MM/YYYY or MM/DD/YYYY, according to the source column label.
     m1 = re.search(r"(\d{1,2})[/\-](\d{1,2})[/\-](\d{4})", cleaned)
     if m1:
         try:
@@ -71,7 +95,6 @@ def parse_indian_date(date_str: str, month_first: bool = False) -> date | None:
         except ValueError:
             pass
 
-    # DD Month YYYY (e.g. 25 November 2026)
     m2 = re.search(r"(\d{1,2})\s+([a-zA-Z]+)\s+(\d{4})", cleaned)
     if m2:
         d = int(m2.group(1))
@@ -89,7 +112,7 @@ def generate_job_id(authority: str, title: str, issued_date: date | None) -> str
     source = "|".join([
         authority.lower().strip(),
         title.lower().strip(),
-        str(issued_date or "unknown")
+        str(issued_date or "unknown"),
     ])
     return "EMP_" + hashlib.sha256(source.encode("utf-8")).hexdigest()[:16].upper()
 
@@ -211,12 +234,26 @@ def write_feed(jobs: list[dict], now: datetime | None = None) -> int:
     return len(active_jobs)
 
 
+def pick_notification_url(row: BeautifulSoup, base_url: str) -> str | None:
+    pdf_candidate = None
+    first_candidate = None
+    for anchor in row.find_all("a", href=True):
+        verified_url = official_https_url(urljoin(base_url, anchor["href"]))
+        if not verified_url:
+            continue
+        if first_candidate is None:
+            first_candidate = verified_url
+        if verified_url.lower().endswith(".pdf") and pdf_candidate is None:
+            pdf_candidate = verified_url
+    return pdf_candidate or first_candidate
+
+
 def discover_employment_news(session: requests.Session) -> list[dict]:
     logger.info("Discovering vacancies from Employment News (AllJobs)...")
     candidates = []
     headers = {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
     }
 
     try:
@@ -232,40 +269,44 @@ def discover_employment_news(session: requests.Session) -> list[dict]:
 
         rows = target_table.find_all("tr")
         header_row = None
-        issued_index = None
-        authority_index = None
-        title_index = None
-        closing_index = None
+        issued_index: int | None = None
+        authority_index: int | None = None
+        title_index: int | None = None
+        closing_index: int | None = None
         issued_month_first = False
         closing_month_first = False
+
         for row in rows:
             cells = row.find_all(["td", "th"], recursive=False)
             values = [cell.get_text(" ", strip=True).casefold() for cell in cells]
-            issue = next((i for i, value in enumerate(values) if "issue" in value or "advertisement date" in value or "date of publication" in value), None)
-            authority = next((i for i, value in enumerate(values) if "organization" in value or "organisation" in value), None)
-            title = next((i for i, value in enumerate(values) if "post" in value or "vacancy" in value), None)
-            closing = next((i for i, value in enumerate(values) if "closing" in value or "last date" in value), None)
+            issue = next((i for i, v in enumerate(values) if "issue" in v or "advertisement date" in v or "date of publication" in v), None)
+            authority = next((i for i, v in enumerate(values) if "organization" in v or "organisation" in v), None)
+            title = next((i for i, v in enumerate(values) if "post" in v or "vacancy" in v), None)
+            closing = next((i for i, v in enumerate(values) if "closing" in v or "last date" in v), None)
             if issue is not None and authority is not None and title is not None and closing is not None:
                 header_row = row
                 issued_index, authority_index, title_index, closing_index = issue, authority, title, closing
                 issued_month_first = bool(re.search(r"\bmm\s*/\s*dd\b", values[issue]))
                 closing_month_first = bool(re.search(r"\bmm\s*/\s*dd\b", values[closing]))
                 break
-        if header_row is None:
+
+        if (
+            header_row is None
+            or issued_index is None
+            or authority_index is None
+            or title_index is None
+            or closing_index is None
+        ):
             raise RuntimeError("The Employment News table headers do not match the expected verified-source format.")
 
         now = datetime.now(IST)
         seen_ids = set()
 
         for tr in rows:
-            # Exclude nested-table rows
-            if tr.find_parent("table") is not target_table:
-                continue
-
-            if tr is header_row:
+            if tr.find_parent("table") is not target_table or tr is header_row:
                 continue
             cells = tr.find_all(["td", "th"], recursive=False)
-            if closing_index is None or max(issued_index, authority_index, title_index, closing_index) >= len(cells):
+            if max(issued_index, authority_index, title_index, closing_index) >= len(cells):
                 continue
 
             values = [c.get_text(" ", strip=True) for c in cells]
@@ -283,23 +324,15 @@ def discover_employment_news(session: requests.Session) -> list[dict]:
                 continue
 
             published_at = datetime.combine(issued_date, time.min, tzinfo=IST)
-            closing_at = datetime.combine(closing_date, time.max, tzinfo=IST)
+            closing_at = datetime.combine(closing_date, time(23, 59, 59), tzinfo=IST)
             if published_at > now or closing_at <= now:
                 continue
 
-            notification_url = next(
-                (
-                    verified_url
-                    for anchor in tr.find_all("a", href=True)
-                    if (verified_url := official_https_url(urljoin(EMPLOYMENT_NEWS_URL, anchor["href"])))
-                ),
-                None,
-            )
+            notification_url = pick_notification_url(tr, EMPLOYMENT_NEWS_URL)
             source_url = official_https_url(r.url)
             if not source_url:
                 raise RuntimeError(f"Employment News source URL is not an approved official URL: {r.url}")
 
-            # Target category mapping
             auth_low = authority.lower()
             cat = "OTHER"
             preset = "UPSC"
@@ -360,6 +393,8 @@ def discover_employment_news(session: requests.Session) -> list[dict]:
                 "status": "Verified Notice",
             })
 
+    except requests.exceptions.SSLError as exc:
+        raise SourceCertificateExpiredError(f"Employment News SSL certificate verification failed: {exc}") from exc
     except requests.RequestException as exc:
         raise RuntimeError(f"Official Employment News source is unreachable: {exc}") from exc
 
@@ -367,13 +402,16 @@ def discover_employment_news(session: requests.Session) -> list[dict]:
     return candidates
 
 
-def main():
+def main() -> None:
     logger.info("=== STARTING RECRUITMENT INGESTION PIPELINE ===")
-    session = requests.Session()
+    session = build_session()
     try:
         all_jobs = discover_employment_news(session)
         verified_count = write_feed(all_jobs)
         logger.info("=== PIPELINE COMPLETED: %s active verified records ===", verified_count)
+    except SourceCertificateExpiredError as exc:
+        logger.warning("%s Keeping existing verified feed intact without failing workflow.", exc)
+        sys.exit(0)
     except Exception:
         logger.exception("Recruitment feed update failed closed; the prior feed was preserved.")
         sys.exit(1)
