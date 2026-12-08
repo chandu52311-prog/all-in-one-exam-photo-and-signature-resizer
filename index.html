@@ -345,7 +345,7 @@
         <div class="flex-grow">
           <span class="inline-block bg-emerald-500/20 text-emerald-300 text-[10px] font-black px-2 py-0.5 rounded-md tracking-wider uppercase border border-emerald-500/40 mb-1">STANDARD FORMATS</span>
           <h3 class="font-extrabold text-white text-sm sm:text-base group-hover:text-emerald-400 transition">PDF Mega Suite</h3>
-          <p class="text-[11px] text-slate-400 leading-snug mt-0.5">Compress Under 100/200 KB, Merge Documents & Image to A4 PDF</p>
+          <p class="text-[11px] text-slate-400 leading-snug mt-0.5">Lossless PDF optimization, merge, A4 conversion & page extraction</p>
         </div>
         <span class="text-slate-500 group-hover:text-emerald-400 font-black text-lg transition group-hover:translate-x-1">➔</span>
       </div>
@@ -762,20 +762,13 @@
 
         <div>
           <label class="block text-[11px] font-bold text-slate-400 uppercase tracking-wider mb-2.5">Select Examination Sector</label>
-          <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-7 gap-2" id="authorityTabsNav">
-            <button type="button" onclick="switchAuthority('GATE')" id="auth-btn-GATE" class="exam-btn active p-2.5 text-xs text-center">GATE</button>
-            <button type="button" onclick="switchAuthority('SSC')" id="auth-btn-SSC" class="exam-btn p-2.5 text-xs text-center">SSC</button>
-            <button type="button" onclick="switchAuthority('RRB')" id="auth-btn-RRB" class="exam-btn p-2.5 text-xs text-center">RRB</button>
-            <button type="button" onclick="switchAuthority('STATE_PSC')" id="auth-btn-STATE_PSC" class="exam-btn p-2.5 text-xs text-center">APPSC / TSPSC</button>
-            <button type="button" onclick="switchAuthority('BTECH')" id="auth-btn-BTECH" class="exam-btn p-2.5 text-xs text-center">B.Tech (JNTU)</button>
-            <button type="button" onclick="switchAuthority('UPSC')" id="auth-btn-UPSC" class="exam-btn p-2.5 text-xs text-center">UPSC</button>
-            <button type="button" onclick="switchAuthority('ENTRANCE')" id="auth-btn-ENTRANCE" class="exam-btn p-2.5 text-xs text-center">NEET / JEE</button>
+          <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-7 gap-2" id="authorityTabsNav" role="group" aria-label="Examination sectors">
           </div>
         </div>
 
         <div class="p-4 rounded-xl bg-[#05070e] border border-white/10 space-y-2.5">
           <label class="block text-[11px] font-extrabold text-amber-400 uppercase tracking-wider">Select Stream / Discipline / Post Cadre</label>
-          <div class="flex flex-wrap gap-2 items-center" id="streamSubButtonsContainer"></div>
+          <div class="flex flex-wrap gap-2 items-center" id="streamSubButtonsContainer" role="group" aria-label="Sector categories"></div>
         </div>
 
         <div class="p-4 rounded-xl bg-amber-500/10 border border-amber-500/30 flex flex-col md:flex-row md:items-center justify-between gap-3">
@@ -783,10 +776,10 @@
             <h3 class="font-bold text-white text-base" id="activeAuthorityTitle">Graduate Aptitude Test in Engineering (GATE)</h3>
             <p class="text-xs text-slate-300" id="activeAuthorityDesc">Curated Past Question Papers & Reference Answer Keys.</p>
           </div>
-          <span class="px-3 py-1 rounded-md bg-black/60 border border-white/10 text-slate-300 font-bold text-xs" id="activeAuthorityCount">Archive Scope: 2020–2026</span>
+          <span class="px-3 py-1 rounded-md bg-black/60 border border-white/10 text-slate-300 font-bold text-xs" id="activeAuthorityCount" aria-live="polite">Archive Scope: 2020–2026</span>
         </div>
 
-        <div class="space-y-3" id="papersStackContainer"></div>
+        <div class="space-y-3" id="papersStackContainer" aria-live="polite"></div>
 
         <article id="pyqSectorGuide" class="p-5 rounded-xl border border-white/10 bg-white/[0.02] space-y-4 text-xs leading-relaxed text-slate-300">
           <h2 id="pyqSectorGuideTitle" class="text-base font-black text-amber-400">GATE paper guide: pattern, strategy, and review</h2>
@@ -1177,10 +1170,10 @@
         <p>PDF Fast Studio performs the selected operation locally in browser memory. It can help prepare application documents, but it does not verify the legal validity or acceptance of a certificate. The final notice and upload portal control page count, size, orientation, format, and legibility.</p>
         <div class="grid md:grid-cols-2 gap-4">
           <div>
-            <h3 class="font-black text-white mb-2">Compress under 100, 200, or 300 KB</h3>
+            <h3 class="font-black text-white mb-2">Optimize with maximum sizes of 100, 200, or 300 KB</h3>
             <ol class="space-y-1.5 list-decimal list-inside">
               <li>Keep a clear, complete PDF original and confirm whether the portal permits 100, 200, or 300 KB.</li>
-              <li>Select the PDF, choose the exact target, and start compression.</li>
+              <li>Select a maximum size of 100, 200, or 300 KB. If meeting it would reduce readability, download the clearly labeled best readable alternative instead.</li>
               <li>Download and inspect the output at full zoom. Verify actual file size with the device's properties or file manager.</li>
               <li>Reject the result if text, signatures, seals, portrait, or margins become unreadable.</li>
             </ol>

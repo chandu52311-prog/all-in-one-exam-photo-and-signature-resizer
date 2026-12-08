@@ -7,6 +7,7 @@
 
 let currentAuthorityKey = 'GATE';
 let currentStreamKey = '';
+const selectedStreamByAuthority = {};
 let activeReaderToken = 0;
 let isReaderExpandedOnlyPaper = false;
 let isOpeningSharedPyq = false;
@@ -14,6 +15,7 @@ const SUPABASE_STORAGE_BASE = "https://znkwwzasysqkvtclmktd.supabase.co/storage/
 
 const COMPREHENSIVE_AUTHORITY_CATALOG = {
   GATE: {
+    label: "GATE",
     title: "Graduate Aptitude Test in Engineering (GATE)",
     desc: "Verified GATE master question papers.",
     folder: "pyq/GATE",
@@ -100,6 +102,7 @@ const COMPREHENSIVE_AUTHORITY_CATALOG = {
     }
   },
   SSC: {
+    label: "SSC",
     title: "Staff Selection Commission (SSC)",
     desc: "Verified SSC CGL, CHSL, JE, CPO, GD, MTS & Stenographer papers.",
     folder: "pyq/SSC",
@@ -215,6 +218,7 @@ const COMPREHENSIVE_AUTHORITY_CATALOG = {
     }
   },
   RRB: {
+    label: "RRB",
     title: "Railway Recruitment Boards (RRB)",
     desc: "Verified RRB NTPC, JE, ALP, Group D & Technician papers.",
     folder: "pyq/RRB",
@@ -348,6 +352,7 @@ const COMPREHENSIVE_AUTHORITY_CATALOG = {
     }
   },
   STATE_PSC: {
+    label: "APPSC / TSPSC",
     title: "Andhra Pradesh (APPSC) & Telangana (TSPSC / TGPSC)",
     desc: "Verified APPSC & TSPSC/TGPSC papers.",
     folder: "pyq",
@@ -449,7 +454,15 @@ const COMPREHENSIVE_AUTHORITY_CATALOG = {
       ]
     }
   },
+  BTECH: {
+    label: "B.Tech (JNTU)",
+    title: "B.Tech (JNTU)",
+    desc: "No B.Tech papers are currently cataloged.",
+    folder: "pyq/BTECH",
+    subStreams: {}
+  },
   UPSC: {
+    label: "UPSC",
     title: "Union Public Service Commission (UPSC)",
     desc: "Verified UPSC General Studies & NDA papers.",
     folder: "pyq/UPSC",
@@ -471,7 +484,15 @@ const COMPREHENSIVE_AUTHORITY_CATALOG = {
       ]
     }
   },
+  ENTRANCE: {
+    label: "NEET / JEE",
+    title: "NEET / JEE",
+    desc: "No NEET or JEE papers are currently cataloged.",
+    folder: "pyq/ENTRANCE",
+    subStreams: {}
+  },
   BANKING: {
+    label: "Banking",
     title: "Banking & Financial Recruitments (IBPS / SBI)",
     desc: "Verified IBPS & SBI papers.",
     folder: "pyq/BANKING",
@@ -523,6 +544,7 @@ const COMPREHENSIVE_AUTHORITY_CATALOG = {
     }
   },
   PSU: {
+    label: "PSU",
     title: "Public Sector Undertakings & Power (PGCIL / DRDO / PSUs)",
     desc: "Verified PSU & technical papers.",
     folder: "pyq/PSU",
@@ -563,6 +585,7 @@ const COMPREHENSIVE_AUTHORITY_CATALOG = {
     }
   },
   GENERAL: {
+    label: "Other Verified Papers",
     title: "Additional Verified Papers",
     desc: "Verified examination papers cataloged from storage.",
     folder: "pyq",
@@ -689,7 +712,8 @@ function isPyqZoneCurrentlyVisible() {
 // ----------------------------------------------------
 function switchAuthority(authKey) {
   if (!COMPREHENSIVE_AUTHORITY_CATALOG[authKey]) {
-    authKey = Object.keys(COMPREHENSIVE_AUTHORITY_CATALOG)[0] || 'GATE';
+    console.error(`Unknown PYQ authority "${authKey}".`);
+    return;
   }
   currentAuthorityKey = authKey;
   const data = COMPREHENSIVE_AUTHORITY_CATALOG[authKey];
@@ -700,34 +724,8 @@ function switchAuthority(authKey) {
 
   if (data && titleEl) titleEl.innerText = data.title;
   if (data && descEl) descEl.innerText = data.desc;
-
-  const allKeys = Object.keys(COMPREHENSIVE_AUTHORITY_CATALOG);
-  allKeys.forEach(function (k) {
-    const btn = document.getElementById('auth-btn-' + k);
-    if (btn) {
-      if (k === authKey) {
-        btn.classList.add('active');
-        btn.style.background = 'linear-gradient(180deg, #fef08a 0%, #f59e0b 55%, #b45309 100%)';
-        btn.style.color = '#03060c';
-        btn.style.borderColor = '#fffbeb';
-      } else {
-        btn.classList.remove('active');
-        btn.style.background = 'linear-gradient(180deg, rgba(30, 41, 59, 0.5) 0%, rgba(15, 23, 42, 0.8) 100%)';
-        btn.style.color = '#cbd5e1';
-        btn.style.borderColor = 'rgba(255, 255, 255, 0.12)';
-      }
-    }
-  });
-
-  if (!isPyqZoneCurrentlyVisible()) {
-    return;
-  }
-
-  const stats = getCatalogStats();
-  if (countEl) {
-    countEl.innerText = `Sector: ${stats.sectorCataloged} Papers (${stats.sectorAvailable} Live) | Total: ${stats.totalCataloged} Papers (${stats.totalAvailable} Live)`;
-  }
-
+  if (countEl) countEl.setAttribute('aria-live', 'polite');
+  renderAuthorityButtons();
   renderSubButtons();
 }
 window.switchAuthority = switchAuthority;
@@ -750,9 +748,17 @@ function getPyqSectorGuide(authKey) {
       title: 'APPSC/TGPSC paper guide: syllabus and state-awareness review',
       pattern: 'Confirm paper number, optional or technical subject, screening stage, language, and official marks. APPSC and TGPSC post patterns are different and may change by recruitment.'
     },
+    BTECH: {
+      title: 'B.Tech paper guide: branch, semester, and subject review',
+      pattern: 'Match the university, branch, semester, subject code, and exam session before using a paper. No B.Tech papers are currently cataloged here; check the current university notice and syllabus.'
+    },
     UPSC: {
       title: 'UPSC Prelims paper guide: elimination and revision method',
       pattern: 'Separate GS-1 scope, CSAT nature, number of questions, and official negative marking. Earlier papers help identify themes but do not replace the current syllabus.'
+    },
+    ENTRANCE: {
+      title: 'NEET/JEE paper guide: exam version and subject review',
+      pattern: 'Confirm NEET or JEE, exam year, session, paper or question-set code, and official answer key before comparing attempts. No entrance papers are currently cataloged here.'
     },
     BANKING: {
       title: 'Banking paper guide: speed, accuracy, and sectional timing',
@@ -761,13 +767,67 @@ function getPyqSectorGuide(authKey) {
     PSU: {
       title: 'PSU & Power paper guide: core technical and aptitude split',
       pattern: 'Check organization-specific discipline weightage (Technical vs General Aptitude) for PGCIL, DRDO, and core engineering PSU recruitments.'
+    },
+    GENERAL: {
+      title: 'Additional papers guide: verify the source and exam details',
+      pattern: 'Confirm the examination, year, paper code, stage, and official source before using an archived question paper or answer key.'
     }
   };
-  return guides[authKey] || guides.GATE;
+  return guides[authKey] || guides.GENERAL;
+}
+
+function renderPyqSectorGuide() {
+  const guide = getPyqSectorGuide(currentAuthorityKey);
+  const title = document.getElementById('pyqSectorGuideTitle');
+  const overview = document.getElementById('pyqSectorGuideOverview');
+  if (title) title.innerText = guide.title;
+  if (overview) overview.innerText = guide.pattern;
+}
+
+function applyAuthorityButtonVisualState(btn, isSelected) {
+  if (!btn) return;
+  btn.classList.toggle('active', isSelected);
+  btn.setAttribute('aria-pressed', String(isSelected));
+  btn.style.background = isSelected
+    ? 'linear-gradient(180deg, #fef08a 0%, #f59e0b 55%, #b45309 100%)'
+    : 'linear-gradient(180deg, rgba(30, 41, 59, 0.5) 0%, rgba(15, 23, 42, 0.8) 100%)';
+  btn.style.color = isSelected ? '#03060c' : '#cbd5e1';
+  btn.style.borderColor = isSelected ? '#fffbeb' : 'rgba(255, 255, 255, 0.12)';
+}
+
+function renderAuthorityButtons() {
+  const container = document.getElementById('authorityTabsNav');
+  if (!container) return;
+
+  const authorityKeys = Object.keys(COMPREHENSIVE_AUTHORITY_CATALOG);
+  container.innerHTML = authorityKeys.map(function (authKey) {
+    const data = COMPREHENSIVE_AUTHORITY_CATALOG[authKey];
+    return `
+      <button type="button" data-authority-key="${escHtml(authKey)}"
+        id="auth-btn-${sanitizeId(authKey)}"
+        class="exam-btn p-2.5 text-xs text-center"
+        aria-pressed="${authKey === currentAuthorityKey}">
+        ${escHtml(data.label || data.title)}
+      </button>
+    `;
+  }).join('');
+
+  container.onclick = function (e) {
+    const btn = e.target.closest('[data-authority-key]');
+    if (btn) switchAuthority(btn.getAttribute('data-authority-key'));
+  };
+
+  container.querySelectorAll('[data-authority-key]').forEach(function (btn) {
+    applyAuthorityButtonVisualState(
+      btn,
+      btn.getAttribute('data-authority-key') === currentAuthorityKey
+    );
+  });
 }
 
 function applySubButtonVisualState(btn, isSelected) {
   if (!btn) return;
+  btn.setAttribute('aria-pressed', String(isSelected));
   if (isSelected) {
     btn.className = "sub-stream-btn active px-3 py-1.5 rounded-lg text-xs font-semibold transition border bg-amber-500/25 text-amber-300 border-amber-400/60";
     btn.style.background = "linear-gradient(180deg, rgba(254, 240, 138, 0.28) 0%, rgba(245, 158, 11, 0.35) 100%)";
@@ -789,25 +849,32 @@ function renderSubButtons() {
   const container = document.getElementById('streamSubButtonsContainer');
   if (!data || !container) return;
 
-  const streams = Object.keys(data.subStreams);
-  currentStreamKey = streams[0] || '';
+  const streams = Object.keys(data.subStreams || {});
+  const rememberedStream = selectedStreamByAuthority[currentAuthorityKey];
+  currentStreamKey = streams.includes(rememberedStream) ? rememberedStream : (streams[0] || '');
+  selectedStreamByAuthority[currentAuthorityKey] = currentStreamKey;
 
-  container.innerHTML = streams.map(function (st) {
+  container.innerHTML = streams.length ? streams.map(function (st) {
     const count = (data.subStreams[st] || []).length;
     return `
       <button
         type="button"
         data-stream-name="${escHtml(st)}"
         id="sub-btn-${sanitizeId(st)}"
-        class="sub-stream-btn px-3 py-1.5 rounded-lg text-xs font-semibold transition border">
+        class="sub-stream-btn px-3 py-1.5 rounded-lg text-xs font-semibold transition border"
+        aria-pressed="${st === currentStreamKey}"
+        aria-label="${escHtml(st)}, ${count} papers"
+        aria-controls="papersStackContainer">
         ${escHtml(st)} <span class="opacity-75">(${count})</span>
       </button>
     `;
-  }).join('');
+  }).join('') : '<span class="text-xs text-slate-400" role="status">No subcategories are currently cataloged for this sector.</span>';
 
-  Object.keys(data.subStreams).forEach(function (st) {
-    const btn = document.getElementById('sub-btn-' + sanitizeId(st));
-    applySubButtonVisualState(btn, st === currentStreamKey);
+  container.querySelectorAll('[data-stream-name]').forEach(function (btn) {
+    applySubButtonVisualState(
+      btn,
+      btn.getAttribute('data-stream-name') === currentStreamKey
+    );
   });
 
   container.onclick = function (e) {
@@ -820,14 +887,23 @@ function renderSubButtons() {
 }
 
 function switchStream(streamName) {
-  currentStreamKey = streamName;
   const data = COMPREHENSIVE_AUTHORITY_CATALOG[currentAuthorityKey];
-  if (!data) return;
+  if (!data || !Object.prototype.hasOwnProperty.call(data.subStreams || {}, streamName)) {
+    console.error(`Unknown PYQ subcategory "${streamName}" for "${currentAuthorityKey}".`);
+    return;
+  }
 
-  Object.keys(data.subStreams).forEach(function (st) {
-    const btn = document.getElementById('sub-btn-' + sanitizeId(st));
-    applySubButtonVisualState(btn, st === streamName);
-  });
+  currentStreamKey = streamName;
+  selectedStreamByAuthority[currentAuthorityKey] = streamName;
+  const container = document.getElementById('streamSubButtonsContainer');
+  if (container) {
+    container.querySelectorAll('[data-stream-name]').forEach(function (btn) {
+      applySubButtonVisualState(
+        btn,
+        btn.getAttribute('data-stream-name') === streamName
+      );
+    });
+  }
 
   renderPaperCards();
 }
@@ -842,6 +918,12 @@ function renderPaperCards() {
   if (!data || !container) return;
 
   const papers = data.subStreams[currentStreamKey] || [];
+  const stats = getCatalogStats();
+  const countEl = document.getElementById('activeAuthorityCount');
+  if (countEl) {
+    countEl.innerText = `Sector: ${stats.sectorCataloged} Papers (${stats.sectorAvailable} Live) | Category: ${papers.length} Papers | Total: ${stats.totalCataloged} Papers (${stats.totalAvailable} Live)`;
+  }
+  container.setAttribute('aria-live', 'polite');
 
   if (papers.length === 0) {
     container.innerHTML = `

@@ -14,6 +14,8 @@ const PDFSuite = {
   uploadedFiles: [],
   targetLimitKb: 100,
   lastObjectUrl: null,
+  compressionRequestId: 0,
+  compressing: false,
 
   init() {
     this.renderUI();
@@ -25,6 +27,29 @@ const PDFSuite = {
         URL.revokeObjectURL(this.lastObjectUrl);
       } catch (_) {}
       this.lastObjectUrl = null;
+    }
+  },
+
+  clearDownloadResult() {
+    this.revokeLastUrl();
+    const outputCard = document.getElementById('pdf-output-card');
+    const downloadBtn = document.getElementById('pdf-download-btn');
+    if (outputCard) outputCard.classList.add('hidden');
+    if (downloadBtn) {
+      downloadBtn.removeAttribute('href');
+      downloadBtn.removeAttribute('download');
+    }
+  },
+
+  invalidateCompression() {
+    this.compressionRequestId++;
+    this.compressing = false;
+    this.clearDownloadResult();
+    const btn = document.getElementById('pdf-process-btn');
+    if (btn && this.activeTool === 'compress') {
+      btn.disabled = this.uploadedFiles.length === 0;
+      btn.innerHTML = `<i data-lucide="sparkles" class="w-4 h-4"></i><span>Optimize PDF for Maximum Size</span>`;
+      if (window.lucide) lucide.createIcons();
     }
   },
 
@@ -81,7 +106,7 @@ const PDFSuite = {
           <button type="button" onclick="PDFSuite.setTool('compress')" id="tool-btn-compress" class="pdf-tool-card p-3 rounded-xl border border-amber-400 bg-amber-500/20 text-center transition cursor-pointer">
             <i data-lucide="minimize-2" class="w-5 h-5 text-amber-300 mx-auto mb-1"></i>
             <h4 class="font-bold text-xs text-white">Compress</h4>
-            <p class="text-[10px] text-amber-200">Under 100/200/300 KB</p>
+            <p class="text-[10px] text-amber-200">Maximum 100/200/300 KB</p>
           </button>
 
           <button type="button" onclick="PDFSuite.setTool('merge')" id="tool-btn-merge" class="pdf-tool-card p-3 rounded-xl border border-white/10 bg-white/5 text-center hover:bg-white/10 transition cursor-pointer">
@@ -126,9 +151,9 @@ const PDFSuite = {
   },
 
   setTool(tool) {
+    this.invalidateCompression();
     this.activeTool = tool;
     this.uploadedFiles = [];
-    this.revokeLastUrl();
 
     document.querySelectorAll('.pdf-tool-card').forEach(b => {
       b.classList.remove('border-amber-400', 'bg-amber-500/20');
@@ -141,9 +166,6 @@ const PDFSuite = {
       activeBtn.classList.remove('border-white/10', 'bg-white/5');
     }
 
-    const outputCard = document.getElementById('pdf-output-card');
-    if (outputCard) outputCard.classList.add('hidden');
-
     this.updateWorkspace();
   },
 
@@ -155,22 +177,22 @@ const PDFSuite = {
       ws.innerHTML = `
         <div class="space-y-4">
           <div class="flex flex-wrap items-center justify-between gap-2">
-            <label class="text-xs font-bold text-white uppercase tracking-wider">Target Threshold:</label>
+            <label class="text-xs font-bold text-white uppercase tracking-wider">Maximum File Size:</label>
             <div class="flex space-x-2 text-xs">
               ${[100, 200, 300].map(kb => `
-                <button type="button" onclick="PDFSuite.setCompressLimit(${kb})" id="limit-${kb}" class="px-2.5 py-1 rounded cursor-pointer ${this.targetLimitKb === kb ? 'bg-amber-400 text-black font-extrabold' : 'bg-white/5 border border-white/10 text-slate-300'}">${kb} KB</button>
+                <button type="button" onclick="PDFSuite.setCompressLimit(${kb})" id="limit-${kb}" aria-pressed="${this.targetLimitKb === kb}" class="px-2.5 py-1 rounded cursor-pointer ${this.targetLimitKb === kb ? 'bg-amber-400 text-black font-extrabold' : 'bg-white/5 border border-white/10 text-slate-300'}">${kb} KB</button>
               `).join('')}
             </div>
           </div>
           <div id="pdf-drop-box" onclick="document.getElementById('pdfFileInput').click()" class="border-2 border-dashed border-amber-400/40 hover:border-amber-300 rounded-xl p-6 sm:p-8 text-center cursor-pointer bg-white/[0.02] transition">
             <i data-lucide="minimize-2" class="w-9 h-9 text-amber-300 mx-auto mb-2"></i>
             <p class="text-sm font-semibold text-white break-all" id="pdf-file-label">Click to Select Certificate PDF</p>
-            <p class="text-[11px] text-slate-400 mt-1">Optimizes pages into A4 PDF targeting your selected KB limit</p>
+            <p class="text-[11px] text-slate-400 mt-1">Lossless optimization preserves page content. If the limit would reduce readability, the best readable file is offered instead.</p>
             <input type="file" id="pdfFileInput" class="hidden" accept="application/pdf,.pdf" onchange="PDFSuite.handleFileSelect(event)">
           </div>
           <button type="button" id="pdf-process-btn" onclick="PDFSuite.processCompress()" disabled class="w-full py-3.5 rounded-xl bg-slate-800 text-slate-400 font-extrabold text-xs cursor-not-allowed transition flex items-center justify-center space-x-2">
             <i data-lucide="sparkles" class="w-4 h-4"></i>
-            <span>Compress PDF Under Target KB</span>
+            <span>Optimize PDF for Maximum Size</span>
           </button>
         </div>
       `;
@@ -250,10 +272,16 @@ const PDFSuite = {
   },
 
   setCompressLimit(kb) {
+    if (![100, 200, 300].includes(kb)) {
+      console.error(`Unsupported PDF compression target: ${kb} KB.`);
+      return;
+    }
+    if (kb !== this.targetLimitKb) this.invalidateCompression();
     this.targetLimitKb = kb;
     [100, 200, 300].forEach(val => {
       const btn = document.getElementById(`limit-${val}`);
       if (btn) {
+        btn.setAttribute('aria-pressed', String(val === kb));
         btn.className = val === kb
           ? 'px-2.5 py-1 rounded bg-amber-400 text-black font-extrabold cursor-pointer'
           : 'px-2.5 py-1 rounded bg-white/5 border border-white/10 text-slate-300 cursor-pointer';
@@ -266,6 +294,7 @@ const PDFSuite = {
     const files = inputEl && inputEl.files ? Array.from(inputEl.files) : [];
     if (!files.length) return;
     this.uploadedFiles = files;
+    this.invalidateCompression();
 
     const label = document.getElementById('pdf-file-label');
     if (label) {
@@ -361,105 +390,118 @@ const PDFSuite = {
     }
   },
 
+  async extractPdfTextPages(bytes) {
+    const pdf = await pdfjsLib.getDocument({ data: new Uint8Array(bytes) }).promise;
+    const textPages = [];
+    try {
+      for (let pageNumber = 1; pageNumber <= pdf.numPages; pageNumber++) {
+        const page = await pdf.getPage(pageNumber);
+        const content = await page.getTextContent();
+        textPages.push(content.items
+          .map(item => item.str || '')
+          .join('')
+          .replace(/\s+/g, ' ')
+          .trim());
+      }
+    } finally {
+      await pdf.destroy();
+    }
+    return { pageCount: pdf.numPages, textPages };
+  },
+
   async processCompress() {
-    if (!this.uploadedFiles[0] || !this.ensureLibs(true, true)) return;
+    if (!this.uploadedFiles[0] || !this.ensureLibs(true, true) || this.compressing) return;
+    const file = this.uploadedFiles[0];
+    const targetLimitKb = this.targetLimitKb;
+    const requestId = ++this.compressionRequestId;
     const btn = document.getElementById('pdf-process-btn');
+    if (!btn) return;
+    this.compressing = true;
+    this.clearDownloadResult();
     btn.disabled = true;
-    btn.innerHTML = `<span>Analyzing &amp; Compressing PDF...</span>`;
+    btn.innerHTML = `<span>Checking &amp; Optimizing PDF...</span>`;
 
     try {
-      const file = this.uploadedFiles[0];
-      const arrayBuffer = await file.arrayBuffer();
+      const sourceBytes = new Uint8Array(await file.arrayBuffer());
+      const sourcePdf = await PDFLib.PDFDocument.load(sourceBytes);
+      const sourcePages = sourcePdf.getPages();
+      if (!sourcePages.length) throw new Error('The PDF contains no pages.');
+      if (requestId !== this.compressionRequestId) return;
 
-      if (file.size / 1024 <= this.targetLimitKb) {
-        const originalPdf = await PDFLib.PDFDocument.load(arrayBuffer, { ignoreEncryption: true });
-        const savedBytes = await originalPdf.save({ useObjectStreams: true });
-        const blob = new Blob([savedBytes], { type: 'application/pdf' });
-        this.showDownloadResult(
-          blob,
-          'examresizer.me_compress.pdf',
-          `File is already within target (${(blob.size / 1024).toFixed(1)} KB)`
-        );
-        return;
-      }
+      const originalBlob = new Blob([sourceBytes], { type: 'application/pdf' });
+      let bestBlob = originalBlob;
+      const alreadyWithinTarget = originalBlob.size <= targetLimitKb * 1024;
 
-      const pdf = await pdfjsLib.getDocument({ data: new Uint8Array(arrayBuffer) }).promise;
-      const numPages = pdf.numPages;
+      if (!alreadyWithinTarget) {
+        const sourceText = await this.extractPdfTextPages(sourceBytes);
+        if (sourceText.pageCount !== sourcePages.length) {
+          throw new Error('The source PDF page count could not be verified.');
+        }
+        if (requestId !== this.compressionRequestId) return;
 
-      const steps = [
-        { scale: 1.25, quality: 0.78 },
-        { scale: 1.05, quality: 0.65 },
-        { scale: 0.88, quality: 0.50 },
-        { scale: 0.72, quality: 0.36 },
-        { scale: 0.58, quality: 0.25 },
-        { scale: 0.46, quality: 0.18 },
-        { scale: 0.36, quality: 0.14 }
-      ];
-
-      let bestBlob = null;
-      let bestKb = Infinity;
-
-      for (let i = 0; i < steps.length; i++) {
-        const { scale, quality } = steps[i];
-        const newPdfDoc = await PDFLib.PDFDocument.create();
-
-        for (let pageNum = 1; pageNum <= numPages; pageNum++) {
-          const page = await pdf.getPage(pageNum);
-          const viewport = page.getViewport({ scale });
-
-          const canvas = document.createElement('canvas');
-          const ctx = canvas.getContext('2d');
-          canvas.width = Math.max(1, Math.round(viewport.width));
-          canvas.height = Math.max(1, Math.round(viewport.height));
-
-          await page.render({ canvasContext: ctx, viewport }).promise;
-          const jpgBlob = await this.canvasToBlobAsync(canvas, 'image/jpeg', quality);
-          const jpgBytes = new Uint8Array(await jpgBlob.arrayBuffer());
-          const embeddedImg = await newPdfDoc.embedJpg(jpgBytes);
-
-          const pdfPage = newPdfDoc.addPage([595.28, 841.89]);
-          const fitted = embeddedImg.scaleToFit(560, 800);
-          pdfPage.drawImage(embeddedImg, {
-            x: (595.28 - fitted.width) / 2,
-            y: (841.89 - fitted.height) / 2,
-            width: fitted.width,
-            height: fitted.height
-          });
-
-          canvas.width = 0;
-          canvas.height = 0;
+        const optimizedBytes = await sourcePdf.save({ useObjectStreams: true });
+        if (requestId !== this.compressionRequestId) return;
+        if (!optimizedBytes.length || String.fromCharCode.apply(null, optimizedBytes.subarray(0, 5)) !== '%PDF-') {
+          throw new Error('The optimized output is not a valid PDF.');
         }
 
-        const outBytes = await newPdfDoc.save({ useObjectStreams: true });
-        const candidateBlob = new Blob([outBytes], { type: 'application/pdf' });
-        const candidateKb = candidateBlob.size / 1024;
+        const optimizedPdf = await PDFLib.PDFDocument.load(optimizedBytes);
+        const optimizedPages = optimizedPdf.getPages();
+        if (optimizedPages.length !== sourcePages.length) {
+          throw new Error('Lossless optimization changed the page count.');
+        }
+        sourcePages.forEach(function (page, index) {
+          const originalSize = page.getSize();
+          const optimizedSize = optimizedPages[index].getSize();
+          const originalRotation = page.getRotation().angle;
+          const optimizedRotation = optimizedPages[index].getRotation().angle;
+          if (Math.abs(originalSize.width - optimizedSize.width) > 0.01
+            || Math.abs(originalSize.height - optimizedSize.height) > 0.01
+            || originalRotation !== optimizedRotation) {
+            throw new Error(`Lossless optimization changed page ${index + 1} dimensions or orientation.`);
+          }
+        });
+        if (requestId !== this.compressionRequestId) return;
 
-        if (candidateKb < bestKb) {
-          bestKb = candidateKb;
-          bestBlob = candidateBlob;
+        const optimizedText = await this.extractPdfTextPages(optimizedBytes);
+        if (requestId !== this.compressionRequestId) return;
+        if (optimizedText.pageCount !== sourceText.pageCount
+          || optimizedText.textPages.some((text, index) => text !== sourceText.textPages[index])) {
+          throw new Error('Lossless optimization did not preserve the page text.');
         }
 
-        if (candidateKb <= this.targetLimitKb) break;
+        const optimizedBlob = new Blob([optimizedBytes], { type: 'application/pdf' });
+        if (optimizedBlob.size < originalBlob.size) bestBlob = optimizedBlob;
       }
 
-      const finalKbStr = bestKb.toFixed(1);
-      const metTarget = bestKb <= this.targetLimitKb;
-      const statusMsg = metTarget
-        ? `Compressed output ready: ${finalKbStr} KB (${numPages} page(s))`
-        : `Smallest output for ${numPages} page(s): ${finalKbStr} KB (split pages for smaller size)`;
+      if (requestId !== this.compressionRequestId) return;
+
+      const finalKb = bestBlob.size / 1024;
+      const metTarget = bestBlob.size <= targetLimitKb * 1024;
+      const statusText = alreadyWithinTarget
+        ? `Original PDF is already within the ${targetLimitKb} KB limit. Preserved without recompression (${finalKb.toFixed(1)} KB).`
+        : metTarget
+          ? `Losslessly optimized PDF: ${finalKb.toFixed(1)} KB of ${targetLimitKb} KB (${sourcePages.length} page(s)); text, page size, and page count verified.`
+          : `The ${targetLimitKb} KB target cannot be met without reducing readability. Best readable alternative: ${finalKb.toFixed(1)} KB (${sourcePages.length} page(s)); original structure preserved.`;
 
       this.showDownloadResult(
         bestBlob,
         'examresizer.me_compress.pdf',
-        statusMsg
+        statusText,
+        metTarget ? 'Download Optimized PDF' : `Download Best Readable Alternative (${finalKb.toFixed(1)} KB)`
       );
     } catch (err) {
       console.error(err);
-      alert('Could not compress this PDF. Ensure it is not password-protected.');
+      if (requestId === this.compressionRequestId) {
+        alert('Could not safely optimize this PDF. It may be invalid, password-protected, or unsupported.');
+      }
     } finally {
-      btn.disabled = false;
-      btn.innerHTML = `<i data-lucide="sparkles" class="w-4 h-4"></i><span>Compress PDF Under Target KB</span>`;
-      if (window.lucide) lucide.createIcons();
+      if (requestId === this.compressionRequestId) {
+        this.compressing = false;
+        btn.disabled = false;
+        btn.innerHTML = `<i data-lucide="sparkles" class="w-4 h-4"></i><span>Optimize PDF for Maximum Size</span>`;
+        if (window.lucide) lucide.createIcons();
+      }
     }
   },
 
@@ -637,7 +679,7 @@ const PDFSuite = {
     }
   },
 
-  showDownloadResult(blob, filename, statusText) {
+  showDownloadResult(blob, filename, statusText, downloadLabel) {
     const outputCard = document.getElementById('pdf-output-card');
     const status = document.getElementById('pdf-result-status');
     const downloadBtn = document.getElementById('pdf-download-btn');
@@ -651,7 +693,7 @@ const PDFSuite = {
       status.innerText = statusText;
       downloadBtn.href = url;
       downloadBtn.download = filename;
-      if (downloadText) downloadText.innerText = `Download ${filename}`;
+      if (downloadText) downloadText.innerText = downloadLabel || `Download ${filename}`;
 
       outputCard.classList.remove('hidden');
       outputCard.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
