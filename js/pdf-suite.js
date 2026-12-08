@@ -16,6 +16,10 @@ const PDFSuite = {
   lastObjectUrl: null,
   compressionRequestId: 0,
   compressing: false,
+  compressionWorker: null,
+  compressionCancel: null,
+  maxCompressionInputBytes: 25 * 1024 * 1024,
+  maxCompressionPages: 100,
 
   init() {
     this.renderUI();
@@ -38,13 +42,24 @@ const PDFSuite = {
     if (downloadBtn) {
       downloadBtn.removeAttribute('href');
       downloadBtn.removeAttribute('download');
+      downloadBtn.classList.add('hidden');
     }
   },
 
   invalidateCompression() {
     this.compressionRequestId++;
+    const cancelWorker = this.compressionCancel;
+    this.compressionCancel = null;
+    if (cancelWorker) {
+      cancelWorker();
+    } else if (this.compressionWorker) {
+      this.compressionWorker.terminate();
+      this.compressionWorker = null;
+    }
     this.compressing = false;
     this.clearDownloadResult();
+    const cancelBtn = document.getElementById('pdf-compression-cancel-btn');
+    if (cancelBtn) cancelBtn.hidden = true;
     const btn = document.getElementById('pdf-process-btn');
     if (btn && this.activeTool === 'compress') {
       btn.disabled = this.uploadedFiles.length === 0;
@@ -187,12 +202,15 @@ const PDFSuite = {
           <div id="pdf-drop-box" onclick="document.getElementById('pdfFileInput').click()" class="border-2 border-dashed border-amber-400/40 hover:border-amber-300 rounded-xl p-6 sm:p-8 text-center cursor-pointer bg-white/[0.02] transition">
             <i data-lucide="minimize-2" class="w-9 h-9 text-amber-300 mx-auto mb-2"></i>
             <p class="text-sm font-semibold text-white break-all" id="pdf-file-label">Click to Select Certificate PDF</p>
-            <p class="text-[11px] text-slate-400 mt-1">Lossless optimization preserves page content. If the limit would reduce readability, the best readable file is offered instead.</p>
+            <p class="text-[11px] text-slate-400 mt-1">Lossless cleanup first, then adaptive image compression. Selectable text and vectors stay intact; image-heavy files are processed locally in a cancellable worker.</p>
             <input type="file" id="pdfFileInput" class="hidden" accept="application/pdf,.pdf" onchange="PDFSuite.handleFileSelect(event)">
           </div>
           <button type="button" id="pdf-process-btn" onclick="PDFSuite.processCompress()" disabled class="w-full py-3.5 rounded-xl bg-slate-800 text-slate-400 font-extrabold text-xs cursor-not-allowed transition flex items-center justify-center space-x-2">
             <i data-lucide="sparkles" class="w-4 h-4"></i>
-            <span>Optimize PDF for Maximum Size</span>
+            <span>Compress PDF to Selected Maximum</span>
+          </button>
+          <button type="button" id="pdf-compression-cancel-btn" onclick="PDFSuite.cancelCompression()" hidden class="w-full py-2.5 rounded-xl border border-rose-400/40 text-rose-200 text-xs font-bold hover:bg-rose-500/10">
+            Cancel Compression
           </button>
         </div>
       `;
@@ -293,6 +311,13 @@ const PDFSuite = {
     const inputEl = e && e.target ? e.target : null;
     const files = inputEl && inputEl.files ? Array.from(inputEl.files) : [];
     if (!files.length) return;
+    if (this.activeTool === 'compress' && files[0].size > this.maxCompressionInputBytes) {
+      this.uploadedFiles = [];
+      this.invalidateCompression();
+      if (inputEl) inputEl.value = '';
+      alert(`Please select a PDF smaller than ${(this.maxCompressionInputBytes / (1024 * 1024)).toFixed(0)} MB for safe browser processing.`);
+      return;
+    }
     this.uploadedFiles = files;
     this.invalidateCompression();
 
@@ -392,10 +417,18 @@ const PDFSuite = {
 
   async extractPdfTextPages(bytes) {
     const pdf = await pdfjsLib.getDocument({ data: new Uint8Array(bytes) }).promise;
+    const pageCount = pdf.numPages;
     const textPages = [];
+    const pageMetrics = [];
     try {
-      for (let pageNumber = 1; pageNumber <= pdf.numPages; pageNumber++) {
+      for (let pageNumber = 1; pageNumber <= pageCount; pageNumber++) {
         const page = await pdf.getPage(pageNumber);
+        const viewport = page.getViewport({ scale: 1 });
+        pageMetrics.push({
+          width: viewport.width,
+          height: viewport.height,
+          rotation: page.rotate
+        });
         const content = await page.getTextContent();
         textPages.push(content.items
           .map(item => item.str || '')
@@ -406,100 +439,271 @@ const PDFSuite = {
     } finally {
       await pdf.destroy();
     }
-    return { pageCount: pdf.numPages, textPages };
+    return { pageCount, pageMetrics, textPages };
+  },
+
+  formatCompressionSummary(originalBytes, outputBytes, targetLimitKb, targetAchieved, note) {
+    const reduction = outputBytes === null || originalBytes === 0
+      ? 0
+      : Math.max(0, ((originalBytes - outputBytes) / originalBytes) * 100);
+    return [
+      `Original file size: ${this.formatFileSize(originalBytes)}`,
+      `Compressed file size: ${outputBytes === null ? 'Not generated' : this.formatFileSize(outputBytes)}`,
+      `Selected target: ${targetLimitKb} KB maximum`,
+      `Actual reduction: ${reduction.toFixed(1)}%`,
+      `Target achieved: ${targetAchieved ? 'Yes' : 'No'}`,
+      note
+    ].filter(Boolean).join('\n');
+  },
+
+  formatFileSize(bytes) {
+    return `${(bytes / 1024).toFixed(1)} KB (${bytes.toLocaleString('en-US')} bytes)`;
+  },
+
+  showCompressionStatus(blob, statusText, downloadLabel) {
+    const outputCard = document.getElementById('pdf-output-card');
+    const status = document.getElementById('pdf-result-status');
+    const downloadBtn = document.getElementById('pdf-download-btn');
+    const downloadText = document.getElementById('pdf-download-text');
+    if (!outputCard || !status || !downloadBtn) return;
+
+    this.revokeLastUrl();
+    downloadBtn.removeAttribute('href');
+    downloadBtn.removeAttribute('download');
+    status.innerText = statusText;
+    if (blob) {
+      this.lastObjectUrl = URL.createObjectURL(blob);
+      downloadBtn.href = this.lastObjectUrl;
+      downloadBtn.download = 'examresizer.me_compress.pdf';
+      downloadBtn.classList.remove('hidden');
+      if (downloadText) downloadText.innerText = downloadLabel;
+    } else {
+      downloadBtn.classList.add('hidden');
+    }
+    outputCard.classList.remove('hidden');
+    outputCard.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  },
+
+  runCompressionWorker(inputBuffer, targetBytes, requestId, onProgress) {
+    return new Promise((resolve, reject) => {
+      const worker = new Worker('/js/pdf-compression.worker.js');
+      this.compressionWorker = worker;
+      let settled = false;
+      let cancelWorker;
+
+      const finish = (callback, value) => {
+        if (settled) return;
+        settled = true;
+        worker.terminate();
+        if (this.compressionWorker === worker) this.compressionWorker = null;
+        if (this.compressionCancel === cancelWorker) this.compressionCancel = null;
+        callback(value);
+      };
+
+      cancelWorker = () => finish(resolve, null);
+      this.compressionCancel = cancelWorker;
+      worker.onmessage = event => {
+        const message = event.data || {};
+        if (message.requestId !== requestId || requestId !== this.compressionRequestId) return;
+        if (message.type === 'progress') {
+          onProgress(message);
+        } else if (message.type === 'result') {
+          finish(resolve, message);
+        } else if (message.type === 'error') {
+          finish(reject, new Error(message.message || 'The PDF compression worker failed.'));
+        }
+      };
+      worker.onerror = event => {
+        event.preventDefault();
+        finish(reject, new Error('The PDF compression worker could not complete the request.'));
+      };
+      worker.onmessageerror = () => {
+        finish(reject, new Error('The PDF compression worker returned an unreadable response.'));
+      };
+      worker.postMessage(
+        { type: 'compress', requestId, inputBuffer, targetBytes },
+        [inputBuffer]
+      );
+    });
+  },
+
+  cancelCompression() {
+    if (!this.compressing) return;
+    const requestId = this.compressionRequestId;
+    this.invalidateCompression();
+    if (requestId !== this.compressionRequestId) {
+      this.showCompressionStatus(
+        null,
+        this.formatCompressionSummary(
+          this.uploadedFiles[0] ? this.uploadedFiles[0].size : 0,
+          null,
+          this.targetLimitKb,
+          false,
+          'Compression cancelled. The original file was not changed and no output was created.'
+        )
+      );
+    }
   },
 
   async processCompress() {
-    if (!this.uploadedFiles[0] || !this.ensureLibs(true, true) || this.compressing) return;
+    if (!this.uploadedFiles[0] || !this.ensureLibs(false, true) || this.compressing) return;
     const file = this.uploadedFiles[0];
     const targetLimitKb = this.targetLimitKb;
+    const targetBytes = targetLimitKb * 1024;
     const requestId = ++this.compressionRequestId;
     const btn = document.getElementById('pdf-process-btn');
+    const cancelBtn = document.getElementById('pdf-compression-cancel-btn');
     if (!btn) return;
     this.compressing = true;
     this.clearDownloadResult();
     btn.disabled = true;
-    btn.innerHTML = `<span>Checking &amp; Optimizing PDF...</span>`;
+    btn.innerText = 'Validating source PDF...';
+    if (cancelBtn) cancelBtn.hidden = false;
 
     try {
-      const sourceBytes = new Uint8Array(await file.arrayBuffer());
-      const sourcePdf = await PDFLib.PDFDocument.load(sourceBytes);
-      const sourcePages = sourcePdf.getPages();
-      if (!sourcePages.length) throw new Error('The PDF contains no pages.');
-      if (requestId !== this.compressionRequestId) return;
-
-      const originalBlob = new Blob([sourceBytes], { type: 'application/pdf' });
-      let bestBlob = originalBlob;
-      const alreadyWithinTarget = originalBlob.size <= targetLimitKb * 1024;
-
-      if (!alreadyWithinTarget) {
-        const sourceText = await this.extractPdfTextPages(sourceBytes);
-        if (sourceText.pageCount !== sourcePages.length) {
-          throw new Error('The source PDF page count could not be verified.');
-        }
-        if (requestId !== this.compressionRequestId) return;
-
-        const optimizedBytes = await sourcePdf.save({ useObjectStreams: true });
-        if (requestId !== this.compressionRequestId) return;
-        if (!optimizedBytes.length || String.fromCharCode.apply(null, optimizedBytes.subarray(0, 5)) !== '%PDF-') {
-          throw new Error('The optimized output is not a valid PDF.');
-        }
-
-        const optimizedPdf = await PDFLib.PDFDocument.load(optimizedBytes);
-        const optimizedPages = optimizedPdf.getPages();
-        if (optimizedPages.length !== sourcePages.length) {
-          throw new Error('Lossless optimization changed the page count.');
-        }
-        sourcePages.forEach(function (page, index) {
-          const originalSize = page.getSize();
-          const optimizedSize = optimizedPages[index].getSize();
-          const originalRotation = page.getRotation().angle;
-          const optimizedRotation = optimizedPages[index].getRotation().angle;
-          if (Math.abs(originalSize.width - optimizedSize.width) > 0.01
-            || Math.abs(originalSize.height - optimizedSize.height) > 0.01
-            || originalRotation !== optimizedRotation) {
-            throw new Error(`Lossless optimization changed page ${index + 1} dimensions or orientation.`);
-          }
-        });
-        if (requestId !== this.compressionRequestId) return;
-
-        const optimizedText = await this.extractPdfTextPages(optimizedBytes);
-        if (requestId !== this.compressionRequestId) return;
-        if (optimizedText.pageCount !== sourceText.pageCount
-          || optimizedText.textPages.some((text, index) => text !== sourceText.textPages[index])) {
-          throw new Error('Lossless optimization did not preserve the page text.');
-        }
-
-        const optimizedBlob = new Blob([optimizedBytes], { type: 'application/pdf' });
-        if (optimizedBlob.size < originalBlob.size) bestBlob = optimizedBlob;
+      if (file.size > this.maxCompressionInputBytes) {
+        throw new Error(`PDFs larger than ${(this.maxCompressionInputBytes / (1024 * 1024)).toFixed(0)} MB are not accepted.`);
       }
 
+      const inputBuffer = await file.arrayBuffer();
       if (requestId !== this.compressionRequestId) return;
+      const sourceInfo = await this.extractPdfTextPages(inputBuffer.slice(0));
+      if (requestId !== this.compressionRequestId) return;
+      if (!sourceInfo.pageCount) throw new Error('The PDF contains no readable pages.');
+      if (sourceInfo.pageCount > this.maxCompressionPages) {
+        throw new Error(`PDFs with more than ${this.maxCompressionPages} pages are not accepted for bounded browser processing.`);
+      }
 
-      const finalKb = bestBlob.size / 1024;
-      const metTarget = bestBlob.size <= targetLimitKb * 1024;
-      const statusText = alreadyWithinTarget
-        ? `Original PDF is already within the ${targetLimitKb} KB limit. Preserved without recompression (${finalKb.toFixed(1)} KB).`
-        : metTarget
-          ? `Losslessly optimized PDF: ${finalKb.toFixed(1)} KB of ${targetLimitKb} KB (${sourcePages.length} page(s)); text, page size, and page count verified.`
-          : `The ${targetLimitKb} KB target cannot be met without reducing readability. Best readable alternative: ${finalKb.toFixed(1)} KB (${sourcePages.length} page(s)); original structure preserved.`;
+      if (file.size <= targetBytes) {
+        this.showCompressionStatus(
+          null,
+          this.formatCompressionSummary(
+            file.size,
+            null,
+            targetLimitKb,
+            true,
+            'Compression is unnecessary: the validated original is already within the selected limit. No replacement file was generated.'
+          )
+        );
+        return;
+      }
 
-      this.showDownloadResult(
-        bestBlob,
-        'examresizer.me_compress.pdf',
+      btn.innerText = 'Running lossless cleanup and adaptive image candidates...';
+      const result = await this.runCompressionWorker(
+        inputBuffer,
+        targetBytes,
+        requestId,
+        progress => {
+          if (requestId !== this.compressionRequestId) return;
+          if (progress.stage === 'lossless') {
+            btn.innerText = 'Applying lossless PDF optimization...';
+          } else if (progress.stage === 'engine') {
+            btn.innerText = 'Loading local image-compression engine...';
+          } else if (progress.stage === 'candidate') {
+            btn.innerText = `Testing quality candidate ${progress.index} of ${progress.total}...`;
+          } else {
+            btn.innerText = 'Verifying compressed PDF...';
+          }
+        }
+      );
+      if (requestId !== this.compressionRequestId || !result) return;
+
+      if (result.kind === 'signed') {
+        this.showCompressionStatus(
+          null,
+          this.formatCompressionSummary(
+            file.size,
+            null,
+            targetLimitKb,
+            false,
+            'This digitally signed PDF was left unchanged to protect its cryptographic signature. Compression would invalidate that signature.'
+          )
+        );
+        return;
+      }
+
+      const outputBytes = result.outputBuffer
+        ? new Uint8Array(result.outputBuffer)
+        : null;
+      const outputSize = outputBytes ? outputBytes.byteLength : result.outputSize;
+      const metTarget = outputBytes !== null && outputSize <= targetBytes;
+      const savedBytes = outputBytes === null ? 0 : file.size - outputSize;
+      const reduction = file.size ? (savedBytes / file.size) * 100 : 0;
+      const meaningfulReduction = savedBytes >= 1024 && reduction >= 1;
+      let outputText = '';
+
+      if (outputBytes && savedBytes > 0) {
+        const outputInfo = await this.extractPdfTextPages(outputBytes.slice().buffer);
+        if (requestId !== this.compressionRequestId) return;
+        if (outputInfo.pageCount !== sourceInfo.pageCount
+          || outputInfo.textPages.some((text, index) => text !== sourceInfo.textPages[index])
+          || outputInfo.pageMetrics.some((page, index) => {
+            const source = sourceInfo.pageMetrics[index];
+            return !source
+              || Math.abs(page.width - source.width) > 0.01
+              || Math.abs(page.height - source.height) > 0.01
+              || page.rotation !== source.rotation;
+          })) {
+          throw new Error('The output failed independent PDF.js checks for text, page count, page dimensions, or orientation.');
+        }
+        outputText = `Pages, orientation, dimensions, and selectable text verified (${outputInfo.pageCount} page(s)).`;
+      }
+
+      let note = '';
+      if (!outputBytes || savedBytes <= 0) {
+        note = 'No smaller PDF was produced. No download is offered and compression is not reported as successful.';
+      } else if (!metTarget) {
+        note = `The target was not reached. The smaller alternative passed PDF structure and selectable-text checks, but automated checks cannot guarantee visual readability; inspect pages at 100% and 200% zoom before use.${result.quality ? ` Best selected image candidate: ${result.quality.dpi} DPI / JPEG quality ${result.quality.quality}.` : ''}`;
+      } else {
+        note = `Target met${result.quality ? ` at ${result.quality.dpi} DPI / JPEG quality ${result.quality.quality}` : ' by lossless optimization'}. ${outputText}`;
+      }
+      if (result.losslessSkipped) {
+        note += ' The separate lossless pass was unavailable; the selected adaptive output still passed validation.';
+      }
+      if (result.rejectedCandidates) {
+        note += ` ${result.rejectedCandidates} candidate(s) failed PDF structure checks and were discarded.`;
+      }
+      const imageReport = result.report && result.report.images;
+      if (imageReport && imageReport.skipped_by_reason.length) {
+        const skipped = imageReport.skipped_by_reason
+          .map(item => `${item.images} ${item.reason}`)
+          .join(', ');
+        note += ` Some image streams were preserved because their format or safety checks did not permit recompression (${skipped}).`;
+      }
+
+      const allowDownload = outputBytes
+        && savedBytes > 0
+        && (metTarget || meaningfulReduction);
+      if (!allowDownload && outputBytes && savedBytes > 0) {
+        note += ' The size change was below the 1% / 1 KB threshold, so no download is offered as a meaningful compression result.';
+      }
+      const statusText = this.formatCompressionSummary(
+        file.size,
+        outputBytes ? outputSize : (result.outputSize || null),
+        targetLimitKb,
+        metTarget,
+        note
+      );
+      const downloadLabel = metTarget
+        ? 'Download Compressed PDF'
+        : `Download Quality-Limited Alternative (${(outputSize / 1024).toFixed(1)} KB)`;
+      this.showCompressionStatus(
+        allowDownload ? new Blob([outputBytes], { type: 'application/pdf' }) : null,
         statusText,
-        metTarget ? 'Download Optimized PDF' : `Download Best Readable Alternative (${finalKb.toFixed(1)} KB)`
+        downloadLabel
       );
     } catch (err) {
       console.error(err);
       if (requestId === this.compressionRequestId) {
-        alert('Could not safely optimize this PDF. It may be invalid, password-protected, or unsupported.');
+        alert(`Could not safely compress this PDF. ${err && err.message ? err.message : 'It may be invalid, password-protected, or unsupported.'}`);
       }
     } finally {
       if (requestId === this.compressionRequestId) {
         this.compressing = false;
+        this.compressionCancel = null;
+        if (cancelBtn) cancelBtn.hidden = true;
         btn.disabled = false;
-        btn.innerHTML = `<i data-lucide="sparkles" class="w-4 h-4"></i><span>Optimize PDF for Maximum Size</span>`;
+        btn.innerText = 'Compress PDF to Selected Maximum';
         if (window.lucide) lucide.createIcons();
       }
     }
@@ -693,6 +897,7 @@ const PDFSuite = {
       status.innerText = statusText;
       downloadBtn.href = url;
       downloadBtn.download = filename;
+      downloadBtn.classList.remove('hidden');
       if (downloadText) downloadText.innerText = downloadLabel || `Download ${filename}`;
 
       outputCard.classList.remove('hidden');

@@ -24,7 +24,7 @@
 
   <!-- Core CDNs (Pinned Stable Versions) -->
   <script src="https://cdn.tailwindcss.com"></script>
-  <script src="https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+  <script src="/vendor/pdf-lib/1.17.1/pdf-lib.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
   <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
   
@@ -1173,9 +1173,9 @@
             <h3 class="font-black text-white mb-2">Optimize with maximum sizes of 100, 200, or 300 KB</h3>
             <ol class="space-y-1.5 list-decimal list-inside">
               <li>Keep a clear, complete PDF original and confirm whether the portal permits 100, 200, or 300 KB.</li>
-              <li>Select a maximum size of 100, 200, or 300 KB. If meeting it would reduce readability, download the clearly labeled best readable alternative instead.</li>
-              <li>Download and inspect the output at full zoom. Verify actual file size with the device's properties or file manager.</li>
-              <li>Reject the result if text, signatures, seals, portrait, or margins become unreadable.</li>
+              <li>Select a maximum size of 100, 200, or 300 KB. The tool tries lossless cleanup first, then bounded image-resolution and JPEG-quality candidates while keeping native text and vectors.</li>
+              <li>Review the displayed original/output byte counts, reduction, and target result. If the target cannot be met, the smaller alternative is labeled and the missed target is stated.</li>
+              <li>Open the downloaded PDF and inspect small text, signatures, seals, diagrams, tables, and margins at normal and 200% zoom. Automated checks cannot guarantee visual readability for every source scan.</li>
             </ol>
           </div>
           <div>
