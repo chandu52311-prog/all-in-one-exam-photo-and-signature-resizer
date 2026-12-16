@@ -3,20 +3,35 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Government Job Feed Status | EXAMRESIZER</title>
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Study Library status | ExamResizer</title>
   <style>
     :root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;min-height:100vh;background:#03060c;color:#e2e8f0;font-family:Segoe UI,Arial,sans-serif;display:grid;place-items:center;padding:20px}main{width:min(720px,100%);background:#0b101b;border:1px solid rgba(245,158,11,.25);border-radius:16px;padding:24px}h1{color:#fbbf24}p{line-height:1.6}.muted{color:#94a3b8}.status{border:1px solid rgba(245,158,11,.25);border-radius:12px;padding:16px;color:#fde68a}.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}a{color:#fbbf24}
   </style>
 </head>
 <body>
   <main>
-    <h1>Government Job Feed</h1>
-    <p class="muted">Job notifications are now published as a static JSON feed by scheduled GitHub Actions. Only verified official-source entries are included; expired entries are omitted. Manual registry editing has been retired.</p>
+
+<h1>Study Library status</h1>
+<p id="inventory" role="status">Checking published topics…</p>
+<p><a href="/library.html">Open library</a> · <a href="/data/pyq-review.json">Paper review register</a></p>
+<p>Use the Supabase dashboard to review sources and record PDF permissions before publication. The library uses a static snapshot.</p>
+<details><summary>Historical feed diagnostics</summary>
     <p id="feedStatus" class="status" role="status" aria-live="polite">Checking the latest feed…</p>
     <div class="links">
-      <a href="./index.html">Open EXAMRESIZER.ME job alerts</a>
       <a href="./data/live_job_alerts.json">View the published JSON feed</a>
     </div>
+</details>
+<script>
+fetch('/library.html',{cache:'no-store'}).then(r=>{
+ if(!r.ok) throw Error();
+ return r.text();
+}).then(html=>{
+ const articles=[...new DOMParser().parseFromString(html,'text/html').querySelectorAll('#lessons article')];
+ const incomplete=articles.filter(a=>!a.dataset.path||!a.querySelector('details')||!a.id);
+ document.querySelector('#inventory').textContent=articles.length+' published topics · '+incomplete.length+' incomplete records';
+}).catch(()=>document.querySelector('#inventory').textContent='Could not read library snapshot.');
+</script>
   </main>
   <script>
     const OFFICIAL_DOMAINS=["gov.in","nic.in","ibps.in","sbi.co.in","nta.ac.in","iitr.ac.in"];

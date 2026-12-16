@@ -1,0 +1,1050 @@
+[
+  {
+    "id": "CS08-1",
+    "section": "GA",
+    "math": false,
+    "marks": 1,
+    "topic": "English usage",
+    "en": "Finish the sentence. Hardly had the bell rung ___ the lights went out.",
+    "key": "B",
+    "options": [
+      "than",
+      "when",
+      "then",
+      "while"
+    ],
+    "explanation": "Hardly pairs with when for an event immediately following another. Than would follow no sooner.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS08-2",
+    "section": "GA",
+    "math": false,
+    "marks": 1,
+    "topic": "Meaning in context",
+    "en": "A design is described as viable after a cost review. What does viable suggest?",
+    "key": "D",
+    "options": [
+      "It is free",
+      "It is the only design",
+      "It has already failed",
+      "It can work in practice"
+    ],
+    "explanation": "Viability concerns feasibility. It implies neither zero cost nor uniqueness.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS08-3",
+    "section": "GA",
+    "math": false,
+    "marks": 1,
+    "topic": "Quantitative aptitude",
+    "en": "A clock gains 90 seconds in 6 hours at a uniform rate. How many minutes does it gain in two days?",
+    "key": "B",
+    "options": [
+      "18",
+      "12",
+      "24",
+      "8"
+    ],
+    "explanation": "Two days contain eight six-hour periods, so the gain is 720 seconds.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS08-4",
+    "section": "GA",
+    "math": false,
+    "marks": 1,
+    "topic": "Orientation",
+    "en": "Facing west, walk 4 units. Reverse and walk 3. Turn left and walk 5. Turn right and walk 1. Find the squared straight-line distance from the start in unit-grid coordinates.",
+    "key": "B",
+    "options": [
+      "5",
+      "25",
+      "24",
+      "26"
+    ],
+    "explanation": "The legs are west 4, east 3, north 5, east 1. Adding signed components gives (east, north) = (0, 5). The requested quantity is 25.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS08-5",
+    "section": "GA",
+    "math": false,
+    "marks": 1,
+    "topic": "Reasoning",
+    "en": "In a queue R is seventh from the front and eleventh from the back. How many people are there?",
+    "key": "B",
+    "options": [
+      "19",
+      "17",
+      "18",
+      "16"
+    ],
+    "explanation": "There are six ahead and ten behind. Add R exactly once.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS08-6",
+    "section": "GA",
+    "math": false,
+    "marks": 2,
+    "topic": "Ordering",
+    "en": "Five speakers occupy slots 1 to 5. Pia follows Sia immediately. Pia is not last. Nia occupies an odd slot. Jai is neither first nor last. Which sequence is possible?",
+    "key": "A",
+    "options": [
+      "Sia, Pia, Nia, Jai, Ana",
+      "Jai, Sia, Pia, Ana, Nia",
+      "Pia, Ana, Jai, Sia, Nia",
+      "Pia, Ana, Sia, Jai, Nia"
+    ],
+    "explanation": "Sia, Pia, Nia, Jai, Ana satisfies all four conditions. Eliminate the alternatives by their first failed condition. Pia, Ana, Sia, Jai, Nia violates “Pia follows Sia immediately”. Pia, Ana, Jai, Sia, Nia violates “Pia follows Sia immediately”. Jai, Sia, Pia, Ana, Nia violates “Jai is neither first nor last”.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS08-7",
+    "section": "GA",
+    "math": false,
+    "marks": 2,
+    "topic": "Data interpretation",
+    "en": "Unit sales in West, Central and East, respectively, are Soap (30, 51, 21), Pens (27, 24, 36), Cloth (60, 21, 54), Lamps (57, 42, 48). Which line has the greatest range across the three markets?",
+    "key": "D",
+    "options": [
+      "Lamps",
+      "Soap",
+      "Pens",
+      "Cloth"
+    ],
+    "explanation": "Compute the same measure for each line, using fractions for ratios. Soap gives 30, Pens gives 12, Cloth gives 39, Lamps gives 15. The maximum belongs to Cloth.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS08-8",
+    "section": "GA",
+    "math": false,
+    "marks": 2,
+    "topic": "Applied mathematics",
+    "en": "A theatre has 12 rows with two more seats per row than the preceding row. Removing the front row leaves 330 seats. How many seats were in the front row?",
+    "key": "C",
+    "options": [
+      "20",
+      "22",
+      "18",
+      "16"
+    ],
+    "explanation": "The eleven remaining rows have mean 30, the size of original row seven. Six steps back subtract twelve seats.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS08-9",
+    "section": "GA",
+    "math": false,
+    "marks": 2,
+    "topic": "Constraints",
+    "en": "A token occupies one of the boxes I, A, B, J, M. Four claims about its location are “in I”, “in I or M”, “in neither J nor A”, “in J or I”. Exactly 2 of the four claims hold. Where is the token?",
+    "key": "A",
+    "options": [
+      "M",
+      "B",
+      "I",
+      "J"
+    ],
+    "explanation": "Check each location against all four statements. The true counts are I: 4, A: 0, B: 1, J: 1, M: 2. Only M gives 2.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS08-10",
+    "section": "GA",
+    "math": false,
+    "marks": 2,
+    "topic": "Critical reading",
+    "en": "A survey finds that households with more books report higher reading scores. Which missing variable could plausibly affect both?",
+    "key": "D",
+    "options": [
+      "The number of digits in the survey code",
+      "Alphabetical rank of the town",
+      "Colour of the survey form",
+      "Access to educational resources"
+    ],
+    "explanation": "Access can affect both ownership and reading practice. The association alone cannot isolate the effect of book ownership.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS08-11",
+    "section": "CS",
+    "math": true,
+    "marks": 1,
+    "topic": "Logic",
+    "en": "Which bit triples in order QEM satisfy ((Q AND E) iff M)? Use 1 for true.",
+    "key": "AC",
+    "options": [
+      "100",
+      "101",
+      "111",
+      "001"
+    ],
+    "explanation": "First evaluate AND on the first two bits. Apply iff to that result and the last bit. The satisfying rows are 000, 010, 100, 111.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS08-12",
+    "section": "CS",
+    "math": true,
+    "marks": 1,
+    "topic": "Statistics",
+    "en": "Readings in arrival order are 19, 4, 3, 8, 9, 20, 17. Replace every reading by its absolute difference from the first. Find the median after this operation.",
+    "key": "C",
+    "options": [
+      "11",
+      "8",
+      "10",
+      "9"
+    ],
+    "explanation": "The transformed sorted list is 0, 1, 2, 10, 11, 15, 16. Average the two central positions, counting the sole middle value twice for odd lengths. The result is 10.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS08-13",
+    "section": "CS",
+    "math": true,
+    "marks": 1,
+    "topic": "Sets",
+    "en": "The universe is {E, Q, C, J, G, P, Y}. Given A={C, G, J, P}, B={C, E, P, Q}, C={C, J, P, Y}, which elements belong to A minus (B ∩ C)?",
+    "key": "CD",
+    "options": [
+      "Q",
+      "E",
+      "G",
+      "J"
+    ],
+    "explanation": "Record membership in order A,B,C. E=010, Q=010, C=111, J=101, G=100, P=111, Y=001. Applying the condition retains G, J.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS08-14",
+    "section": "CS",
+    "math": true,
+    "marks": 1,
+    "topic": "Probability",
+    "en": "A normal random variable is symmetric about 8. If P(X<5)=0.12, what is P(5≤X≤11)?",
+    "key": "C",
+    "options": [
+      "0.24",
+      "0.64",
+      "0.76",
+      "0.88"
+    ],
+    "explanation": "Symmetry gives an upper tail of 0.12 as well. Subtract both tails from one.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS08-15",
+    "section": "CS",
+    "math": true,
+    "marks": 1,
+    "topic": "Differentiation",
+    "en": "Let f(x) be ln(1+4x²). Evaluate its derivative at x=1. Angles, if any, are in radians.",
+    "key": "1.6",
+    "options": [],
+    "explanation": "The logarithm gives 8x divided by 1+4x². At x=1 the result is 8/5.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS08-16",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Digital logic",
+    "en": "Left = H NAND B, Right = B NOR N, and Output = Left AND Right. Which HBN inputs produce output 1?",
+    "key": "CD",
+    "options": [
+      "011",
+      "101",
+      "000",
+      "100"
+    ],
+    "explanation": "Form the left and right signals first, then apply AND. For inputs 000 through 111 in binary order, the outputs are 10001000. Select the positions containing 1.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS08-17",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Bit operations",
+    "en": "Apply bitwise XOR to the bytes 01111001 and 10010110. Find the unsigned value after interchanging its two nibbles of the result.",
+    "key": "B",
+    "options": [
+      "253",
+      "254",
+      "16",
+      "239"
+    ],
+    "explanation": "Combining corresponding positions gives 11101111. Exchange the high and low groups of four bits. This gives 254.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS08-18",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Architecture",
+    "en": "A processor fetches a 32-bit instruction over an 8-bit bus. Each transfer uses three clock cycles without overlap. How many cycles fetch one instruction?",
+    "key": "D",
+    "options": [
+      "4",
+      "16",
+      "8",
+      "12"
+    ],
+    "explanation": "Four transfers are needed to obtain four bytes. Each occupies three cycles.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS08-19",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Pipeline hazards",
+    "en": "Consider pairwise register conflicts, ignoring intervening instructions and renaming. I1: F ← A + B. I2: B ← C + D. I3: C ← B + D. I4: B ← A + D. Which conflicts exist?",
+    "key": "ABD",
+    "options": [
+      "RAW between I2 and I3",
+      "WAR between I2 and I3",
+      "RAW between I3 and I4",
+      "WAW between I2 and I4"
+    ],
+    "explanation": "Compare the earlier write with later reads for RAW, earlier reads with the later write for WAR, and both destinations for WAW. The matching pairs are WAR between I1 and I2, WAR between I1 and I4, RAW between I2 and I3, WAR between I2 and I3, WAW between I2 and I4, WAR between I3 and I4.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS08-20",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "C operators",
+    "en": "In C, int a=3, b=2, c=6. What is the value of (a / b) + c? Apply integer division before addition.",
+    "key": "A",
+    "options": [
+      "7",
+      "12",
+      "11",
+      "1"
+    ],
+    "explanation": "Evaluate the parenthesized operands first. This gives 1. The integer operation 1 + 6 then gives 7.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS08-21",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Deque",
+    "en": "A deque reads MSA from front to back. Apply remove front, insert U at front, insert L at front, remove back, insert T at front. What is its final order?",
+    "key": "D",
+    "options": [
+      "UTSL",
+      "TLSU",
+      "STUL",
+      "TLUS"
+    ],
+    "explanation": "Apply each operation only at its indicated end. The successive contents are SA → USA → LUSA → LUS → TLUS.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS08-22",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Sorting",
+    "en": "On [13, 10, 16, 22, 24, 2, 12], scan adjacent pairs left to right and swap inverted pairs on each pass. After two passes how many entries differ from their starting positions?",
+    "key": "A",
+    "options": [
+      "6",
+      "10",
+      "16",
+      "22"
+    ],
+    "explanation": "The first pass gives [10, 13, 16, 22, 2, 12, 24]. The second gives [10, 13, 16, 2, 12, 22, 24]. Applying the requested measure gives 6.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS08-23",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Directed graphs",
+    "en": "For directed edges N→I, I→X, N→J, F→N, J→X, X→J, which other vertices are exactly two shortest hops from F?",
+    "key": "AD",
+    "options": [
+      "I",
+      "X",
+      "N",
+      "J"
+    ],
+    "explanation": "Run breadth-first searches in the graph and its reverse. Distances (outbound, inbound) are N: (1, inf), I: (2, inf), X: (3, inf), J: (2, inf). The symbol inf means no directed path. The qualifying vertices are I, J.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS08-24",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Regular expressions",
+    "en": "Which complete strings match n(h|j)*j? Here | means choice, * means zero or more repetitions and + means one or more.",
+    "key": "AB",
+    "options": [
+      "nj",
+      "njhj",
+      "njhh",
+      "nh"
+    ],
+    "explanation": "Split at the boundaries of the repeated groups. nj matches with group unused on its last iteration. njhj matches with group h on its last iteration. A prefix match alone is insufficient.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS08-25",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Finite automata",
+    "en": "DFA destinations on 0 then 1 are Z→(K, V), K→(Z, E), V→(V, E), E→(Z, E). Start at E and read 100000. Identify the state just before the last bit, counting the start as a visit.",
+    "key": "A",
+    "options": [
+      "K",
+      "V",
+      "Z",
+      "E"
+    ],
+    "explanation": "Use the first destination for zero and the second for one. The run is E → E → Z → K → Z → K → Z.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS08-26",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Predictive parsing",
+    "en": "For S → X Y, X → y X | ε, Y → j Y | n, which lookaheads select X → ε in the LL(1) table?",
+    "key": "AD",
+    "options": [
+      "n",
+      "o",
+      "y",
+      "j"
+    ],
+    "explanation": "Only y starts the nonempty X alternative. The empty alternative is selected on FOLLOW(X), which equals FIRST(Y) = {j, n}.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS08-27",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Liveness",
+    "en": "A block executes g=p+z, then z=y+g, then g=z+p. Only g is live on exit. Without deleting instructions, which variables are live on entry?",
+    "key": "ABD",
+    "options": [
+      "y",
+      "z",
+      "g",
+      "p"
+    ],
+    "explanation": "For each line in reverse, remove the destination and add both operands. Successive live sets are pz → gpy → pyz.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS08-28",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Scheduling",
+    "en": "Nonpreemptive scheduling chooses the shortest job among ready jobs. No dispatch overhead. Jobs (arrival, burst) are P(0, 6), Y(4, 9), H(5, 2), L(6, 5). Find the completion time of Y.",
+    "key": "A",
+    "options": [
+      "22",
+      "9",
+      "21",
+      "13"
+    ],
+    "explanation": "Dispatch in order P at 0, H at 6, L at 8, Y at 13. Job Y arrives at 4 and completes at 22. Its completion time is 22.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS08-29",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Allocation",
+    "en": "Holes in address order (KiB) are R=38, W=30, Y=13, Q=39, V=22. Apply best fit to requests 13, 19, 15 KiB, retaining remainders in place. Resolve ties by address. How much remains at Y?",
+    "key": "A",
+    "options": [
+      "0",
+      "38",
+      "15",
+      "39"
+    ],
+    "explanation": "The requests go to Y, V, W in sequence. Subtract each request immediately before choosing again. Final sizes are R=38, W=15, Y=0, Q=39, V=3.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS08-30",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Attribute closure",
+    "en": "In R(C, V, X, O) assume X→C, V→C, CO→V. Which of the following sets excluding V determine V?",
+    "key": "AB",
+    "options": [
+      "XO",
+      "CXO",
+      "X",
+      "C"
+    ],
+    "explanation": "Start with each set and add right sides whose left sides are present until stable. Closures of candidates excluding V are C→C, X→CX, O→O, CX→CX, CO→COV, XO→COVX, CXO→COVX.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS08-31",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "SQL",
+    "en": "T(v) contains 1, 2, 5, NULL, 4, 2, 3, 5. What does SELECT COUNT(v) FROM T WHERE v <= 3 OR v IS NULL return?",
+    "key": "D",
+    "options": [
+      "3",
+      "2",
+      "5",
+      "4"
+    ],
+    "explanation": "Rows surviving the predicate have values 1, 2, NULL, 2, 3. Ignore NULL before aggregation. The result is 4.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS08-32",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Databases",
+    "en": "A table has a non-null UNIQUE email column and an unrelated primary key. What can be inferred about email?",
+    "key": "B",
+    "options": [
+      "It permits duplicate emails",
+      "It is a candidate key",
+      "It must be the primary key",
+      "It is a foreign key"
+    ],
+    "explanation": "A single non-null attribute that uniquely identifies rows is a minimal key under the usual relational model without an empty key.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS08-33",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Link state routing",
+    "en": "Undirected link costs are GZ=3, IG=12, PZ=2, IX=1, PI=7, GX=5, PX=8. For a least-cost route from I to G, which neighbour is the first hop?",
+    "key": "D",
+    "options": [
+      "G",
+      "Z",
+      "P",
+      "X"
+    ],
+    "explanation": "Adding the first edge cost to each neighbour’s shortest remaining distance gives G via cost 12, X via cost 6, P via cost 12. Only X attains cost 6.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS08-34",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Networking",
+    "en": "An HTTP cache receives a 304 response to a conditional GET. What should it normally do?",
+    "key": "C",
+    "options": [
+      "Change the destination IP",
+      "Replace the representation with an empty body",
+      "Reuse its stored representation",
+      "Retry the request only over UDP"
+    ],
+    "explanation": "A 304 confirms that the selected representation has not changed since the supplied validator.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS08-35",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Polynomial division",
+    "en": "Bits 10010 are given. Use generator x⁴ (quartic term) + x + 1 over GF(2), highest degree first. Divide the given received word without padding. What is the decimal value of the remainder?",
+    "key": "B",
+    "options": [
+      "3",
+      "1",
+      "2",
+      "0"
+    ],
+    "explanation": "Use dividend 10010 and divisor 10011. Cancel each leading one with a shifted XOR. The successive residues are 1. Interpreting the last as binary gives 1.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS08-36",
+    "section": "CS",
+    "math": true,
+    "marks": 2,
+    "topic": "Constrained counting",
+    "en": "How many distinct arrangements of RPHDRPD satisfy both rules? R is never next to P and no identical neighbours occur.",
+    "key": "18",
+    "options": [],
+    "explanation": "Branch once for each distinct remaining letter and decrease its multiplicity. Reject prefixes as soon as a rule fails. Grouping completed words by first letter gives R: 9, P: 9, H: 0, D: 0, totalling 18. One example is PDPDRHR.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS08-37",
+    "section": "CS",
+    "math": true,
+    "marks": 2,
+    "topic": "Determinants",
+    "en": "Matrix A has rows [1, 2, 0], [0, 1, 5], [8, 0, 1]. Find the determinant of A after swapping columns one and two and doubling the last column.",
+    "key": "-162",
+    "options": [],
+    "explanation": "In the original matrix the diagonal product is one and the other nonzero signed term is 2×5×8. Thus det(A)=81. One swap negates it and scaling one column doubles it. The requested value is -162.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS08-38",
+    "section": "CS",
+    "math": true,
+    "marks": 2,
+    "topic": "Graph theory",
+    "en": "An undirected graph has vertices LWOXVU and edges WU, OU, XV, VU, LX, OV. Which of these groups are independent sets?",
+    "key": "CD",
+    "options": [
+      "LXU",
+      "OU",
+      "LWO",
+      "LV"
+    ],
+    "explanation": "No listed edge may have both endpoints inside. Checking the given edges leaves LWO and LV. The groups OU and LXU fail this test.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS08-39",
+    "section": "CS",
+    "math": true,
+    "marks": 2,
+    "topic": "Conditional probability",
+    "en": "Two independent uniform integers from 1 to 10 inclusive are drawn in order. Given that their sum is even, what is the probability that the numbers differ by at most two?",
+    "key": "B",
+    "options": [
+      "13/50",
+      "13/25",
+      "12/25",
+      "1/2"
+    ],
+    "explanation": "Keep 50 ordered pairs after conditioning. For first entries 1 through 10 the favourable counts are 2, 2, 3, 3, 3, 3, 3, 3, 2, 2. They sum to 26, giving 13/25.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS08-40",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Boolean equivalence",
+    "en": "For all assignments of Y, X, O, which expressions are equivalent to (NOT X XOR Y) OR O?",
+    "key": "AB",
+    "options": [
+      "(NOT Y XOR X) OR O",
+      "(Y XOR NOT X) OR O",
+      "(NOT O OR X) XOR Y",
+      "(NOT X XOR NOT Y) OR NOT O"
+    ],
+    "explanation": "Use bit triples in order 000 through 111 for YXO. The target has output vector 11010111. (NOT O OR X) XOR Y gives 10110100. (Y XOR NOT X) OR O gives 11010111. (NOT Y XOR X) OR O gives 11010111. (NOT X XOR NOT Y) OR NOT O gives 10111110.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS08-41",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Synchronous circuits",
+    "en": "In bit order JFX, the next state is (J OR F, NOT X, F). Start at 011 and update simultaneously. Find the number of distinct states seen before a repeat.",
+    "key": "5",
+    "options": [],
+    "explanation": "Using the previous state for every right side gives 011 → 101 → 100 → 110 → 111 → 101. The first 1 states are transient and then 4 states repeat. This gives 5.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS08-42",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Fixed width arithmetic",
+    "en": "Four-bit registers S=1010, A=0101 undergo logical shifts by 2 bits, S to the left and A to the right. Combine the new words with XOR. Read the result as a decimal integer with signed interpretation (two’s complement for signed values).",
+    "key": "C",
+    "options": [
+      "8",
+      "1",
+      "-7",
+      "9"
+    ],
+    "explanation": "Discard shifted-out bits and fill with zeros. The words become 1000 and 0001. Applying XOR gives 1001, representing -7 under the stated convention.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS08-43",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Cache replacement",
+    "en": "An empty 2-way cache has 3 sets indexed by block number modulo 3, using FIFO. Block numbers are B=0, D=3, U=6, Q=9, S=13, N=15. For accesses QBDSUNSNSBBND, count evictions.",
+    "key": "5",
+    "options": [],
+    "explanation": "Keep a separate order per set. Only insertion changes age. The hit/miss trace is MMMMMMHHHMHHM. The cache ends with 3 residents after 8 fills, yielding 5 for the requested count.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS08-44",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Instruction dependencies",
+    "en": "Issue in order, at most one instruction per cycle starting at 1. Each operation reads only the named source. Results are readable after these cycle offsets: ADD=1, MUL=4, LOAD=3. Only true dependencies stall. Q ← MUL(C), Q ← MUL(B), Q ← LOAD(X), B ← MUL(C), Q ← MUL(X), Q ← LOAD(B). Find the first cycle when all results have become available.",
+    "key": "11",
+    "options": [],
+    "explanation": "Take the later of the next free issue slot and the source readiness cycle. Issue cycles are 1, 2, 3, 4, 5, 8. Corresponding result cycles are 5, 6, 6, 8, 9, 11. The requested value is 11.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS08-45",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Performance",
+    "en": "A 100-instruction trace has class counts L=20, X=10, R=30 with costs 2, 5, 3 cycles respectively. The remaining 40 instructions take one cycle each. At fixed frequency, P would replace each R instruction by two one-cycle instructions. Independently Q would convert every X instruction into one L instruction. Which claims hold?",
+    "key": "ACD",
+    "options": [
+      "Design P has a speedup of 220/190 relative to the original",
+      "P finishes sooner than Q",
+      "Design P executes 130 instructions",
+      "Design Q takes 190 cycles"
+    ],
+    "explanation": "Baseline cost is 40 + 50 + 90 + 40 = 220. Applying P alone changes the cycle count by -30 and leaves 130 instructions. Q alone changes it by -30. Compare 190 and 190 cycles and use baseline time divided by new time for speedup.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS08-46",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "C execution",
+    "en": "In C, int c[6] = {9, 11, 5, 3, 10, 8}. For index d running from 5 down to 0, update c[d] = c[(d+1)%6] + c[(d+2)%6] in place. What is c[2] at the end?",
+    "key": "78",
+    "options": [],
+    "explanation": "Read current entries, including earlier writes. The writes in loop order are 20, 29, 49, 78, 127, 205. The final array in increasing index order is [205, 127, 78, 49, 29, 20], so index 2 holds 78.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS08-47",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Heap repair",
+    "en": "A zero-based binary min-heap contains [2,5,3,9,7,6,8]. Delete its minimum by moving the last key to the root and sifting down via the smaller child. Then insert 4 by appending and sifting up. Which statements hold?",
+    "key": "AB",
+    "options": [
+      "Deletion makes two downward swaps.",
+      "The final array is [3,5,4,9,7,8,6].",
+      "The key 7 changes its index.",
+      "Insertion makes two upward swaps."
+    ],
+    "explanation": "The replacement 8 exchanges with 3 and then 6, giving [3,5,6,9,7,8]. The appended 4 exchanges only with 6, since 3 is smaller. Key 7 remains at index 4.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS08-48",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Recursion",
+    "en": "F(0)=1, F(1)=6. For n≥2 first take the maximum of 3×F(n−1) and 2×F(n−2), then add previous index (n−1) to obtain F(n). Here % denotes remainder. Compute F(7).",
+    "key": "4917",
+    "options": [],
+    "explanation": "Fill the array from left to right, reusing the previous two completed values. Starting at index zero, the sequence is 1, 6, 19, 59, 180, 544, 1637, 4917.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS08-49",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "DAG optimization",
+    "en": "In a directed acyclic graph an entry UV(w) denotes U to V with weight w. Edges are FR(3), IF(-1), JF(6), FO(-3), FX(3), RO(6), JR(6), IJ(4), IO(5), XR(2). Find the minimum path weight from I to O.",
+    "key": "-4",
+    "options": [],
+    "explanation": "Process vertices in topological order IJFXRO. For each vertex take the minimum of predecessor cost plus edge weight. The resulting labels are I=0, J=4, F=-1, X=2, R=2, O=-4.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS08-50",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Minimum spanning tree",
+    "en": "An undirected graph has weighted edges AR=8, WR=9, WT=11, ER=12, EW=3, EA=2, WA=10. Which edges are in its minimum spanning tree?",
+    "key": "ABC",
+    "options": [
+      "EW",
+      "WT",
+      "EA",
+      "WA"
+    ],
+    "explanation": "All weights differ. Add edges in increasing cost order whenever they join different components. The accepted edges in order are EA, EW, AR, WT. Skipped edges would close cycles.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS08-51",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "String alignment",
+    "en": "Converting CART to CRATE allows individual insertions and deletions of cost one. Substitution and transposition are forbidden. What is the minimum total cost?",
+    "key": "B",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "explanation": "CAT is common to both words. A and R occur in opposite orders, so at most three letters can be retained. Delete one and insert two for cost three.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS08-52",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "DFA distinguishability",
+    "en": "Transition pairs in symbol order m, f are K:(K, M), P:(P, K), A:(A, K), M:(M, P). Only M accepts. Which words distinguish states A and K?",
+    "key": "CD",
+    "options": [
+      "mm",
+      "mfff",
+      "ffmm",
+      "mfm"
+    ],
+    "explanation": "Track both start states in parallel. Final pairs in the stated start order are mfm:(K,M), ffmm:(M,P), mm:(A,K), mfff:(P,K). Exactly one entry must be M.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS08-53",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Grammar derivations",
+    "en": "The only productions are the binary rule S → S S, the wrapping rule S → qq S iq, and S → l. A complete derivation applies the last rule 6 times and produces 22 terminal symbols. Find the number of occurrences of i.",
+    "key": "4",
+    "options": [],
+    "explanation": "Start with one S. Each binary step adds one S and each base step removes one, so there are 5 binary steps. After subtracting base and binary terminals, 16 symbols remain. Each wrap adds 4, requiring 4 wraps. The requested count is 4.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS08-54",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Subset construction",
+    "en": "An NFA starts at P and only M accepts. For each state, destinations on 0 then 1 are P: (P, NM), M: (∅, P), A: (∅, P), N: (A, MP). Before minimization count the reachable subsets including the initial one.",
+    "key": "A",
+    "options": [
+      "7",
+      "6",
+      "8",
+      "5"
+    ],
+    "explanation": "Take the union of destinations for each symbol and add any new subset to the queue. The reachable subsets are P, MN, A, MP, ∅, MNP, AP. A subset accepts exactly when it contains M.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS08-55",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Code generation",
+    "en": "Evaluate (a+(((y×v)−s)−((e+m)+(q−b)))) as the given binary tree, with each subtree completed before starting its sibling or parent operation. Either child may go first. Leaves require a register and an operation overwrites one operand. What minimum number of registers avoids spilling?",
+    "key": "C",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "1"
+    ],
+    "explanation": "Evaluate the more demanding subtree first. Equal demands require one extra register, otherwise take the larger demand. Bottom-up counts: (y×v): 2, ((y×v)−s): 2, (e+m): 2, (q−b): 2, ((e+m)+(q−b)): 3, (((y×v)−s)−((e+m)+(q−b))): 3, (a+(((y×v)−s)−((e+m)+(q−b)))): 3.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS08-56",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Predictive parsing",
+    "en": "Consider S → a A and A → b A or ε, with end marker $. In a predictive parser, which actions are correct when A is on top?",
+    "key": "BD",
+    "options": [
+      "Expand to ε on a.",
+      "Expand to b A on b.",
+      "Report an error on $.",
+      "Expand to ε on $."
+    ],
+    "explanation": "The only nonempty alternative for A starts with b. As A always occurs last, FOLLOW(A) contains only the end marker inherited from S. The entry for a is empty, so the parser must reject there.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS08-57",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Deadlock avoidance",
+    "en": "Free units of resources X,Y are [4, 2]. Each process is listed with held vector then remaining need: M [4, 3] [1, 2], F [1, 2] [2, 3], U [3, 2] [8, 1], K [3, 2] [8, 5]. Which completion orders are safe under the banker’s test?",
+    "key": "ABD",
+    "options": [
+      "MUKF",
+      "MKFU",
+      "FUKM",
+      "MUFK"
+    ],
+    "explanation": "A job qualifies when both needs fit. Upon completion add its original allocation to the free vector. The safe permutations are MFUK, MFKU, MUFK, MUKF, MKFU, MKUF.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS08-58",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Preemptive scheduling",
+    "en": "Processes (arrival, CPU burst) are I(0,8), W(1,7), O(3,2), G(4,6). Run the shortest remaining time first, breaking ties by earlier arrival. Ignore overhead. Find the sum of response times.",
+    "key": "21",
+    "options": [],
+    "explanation": "Re-evaluate at arrivals and completions. Each letter in IIIOOIIIIIGGGGGGWWWWWWW represents one time unit. First starts in input order are 0, 16, 3, 10 and finishes are 10, 23, 5, 16. Subtract arrivals from first starts. This yields 21.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS08-59",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Demand paging",
+    "en": "Reference string IRQZNRQZIQRNQZ uses 2 empty frames with FIFO replacement. Count references that hit resident pages.",
+    "key": "0",
+    "options": [],
+    "explanation": "Remove the oldest loaded page even if recently touched. The fault/hit sequence is FFFFFFFFFFFFFF with 14 faults and 2 initial fills. This gives 0.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS08-60",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Transactions",
+    "en": "Operations use R or W, transaction letter and item in parentheses. For RQ(k), RE(k), RB(x), RQ(k), WE(d), WK(k), RB(k), WK(d), count conflict-equivalent serial orders.",
+    "key": "2",
+    "options": [],
+    "explanation": "Conflicts on shared items with at least one write impose E→K, K→B, Q→K. Enumerate orders respecting all those arrows: QEKB, EQKB. This gives 2.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS08-61",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "SQL joins",
+    "en": "Tables W(k) and T(k) store one letter per row, respectively a, c, b, b, a, c and b, c, c, c, d, d, d. Under bag semantics with alphabetical comparison, evaluate SELECT COUNT(T.k) FROM W INNER JOIN T ON W.k <> T.k.",
+    "key": "34",
+    "options": [],
+    "explanation": "For each left row count matching right rows including repeats. Contributions in left input order are 7, 4, 6, 6, 7, 4. Their sum is 34.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS08-62",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Normalization",
+    "en": "For relation R(E, L, H, J, O) use dependencies J→H, LJ→E, LJ→O, O→J and their consequences only. Count the attributes present in every candidate key.",
+    "key": "C",
+    "options": [
+      "2",
+      "0",
+      "1",
+      "3"
+    ],
+    "explanation": "Close subsets in increasing size and skip supersets of known keys. The minimal sets reaching every attribute are LJ, LO. Counting attributes present in every candidate key gives 1.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS08-63",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "CIDR aggregation",
+    "en": "A campus owns the four adjacent networks 10.2.12.0/24 through 10.2.15.0/24. Which single prefix covers precisely these addresses?",
+    "key": "D",
+    "options": [
+      "10.2.0.0/20",
+      "10.2.12.0/23",
+      "10.2.8.0/21",
+      "10.2.12.0/22"
+    ],
+    "explanation": "Four blocks of 256 addresses require ten host bits. The third octet 12 is divisible by four, so the aligned /22 covers exactly 12 through 15.",
+    "type": "MCQ",
+    "syllabus": "GATE CS 2027 §10",
+    "review": "Independent academic review pending",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "CS08-64",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Packet switching",
+    "en": "On path N → V → M → A link rates in order are 5, 8, 4 Mbit/s. Three packets of 1800, 1000, 1200 bytes use store and forward in order without processing delays. Ignore propagation and other delays. All packets are ready at zero. When in microseconds does packet 2 finish arriving at A?",
+    "key": "10280",
+    "options": [],
+    "explanation": "Start each transmission after both packet arrival and the previous transmission finish. Add 8 times bytes divided by Mbit/s plus propagation. Arrival rows by packet in microseconds: [2880, 4680, 8280], [4480, 5680, 10280], [6400, 7600, 12680]. Read row 2, column 3.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS08-65",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "TCP reassembly",
+    "en": "With 1000-byte TCP segments H, I, K, W, D, R in send order starting at sequence 6600, the receiver has retained K, H, R, D. If I arrives next, by how many bytes does the cumulative ACK advance?",
+    "key": "A",
+    "options": [
+      "2000",
+      "2001",
+      "1999",
+      "1998"
+    ],
+    "explanation": "The first gap begins at 7600. Filling it releases the already buffered contiguous successors up to byte 9599. The new ACK is 9600, a gain of 2000.",
+    "type": "MCQ"
+  }
+]

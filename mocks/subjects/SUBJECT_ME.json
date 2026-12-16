@@ -1,0 +1,115 @@
+[
+  {
+    "slug": "subject-me-mock-01",
+    "title": "Thermal and mechanical systems",
+    "group": "GATE ME",
+    "difficulty": "Applied",
+    "duration_mins": 9,
+    "questions_json": [
+      {
+        "id": "gate_me_m01_q026",
+        "number": 1,
+        "section": "Thermal and mechanical systems",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "A reversible Carnot engine operates between thermal reservoirs at T_H = 611 K and T_L = 311 K. Find its thermal efficiency.",
+        "options": [
+          "100.00%",
+          "49.10%",
+          "50.90%",
+          "24.55%"
+        ],
+        "correct": 1,
+        "explanation": "Use absolute temperatures in 1−Tₗ/Tₕ. The ideal fraction converted to work is (611−311)/611 = 0.4910, or 49.10%."
+      },
+      {
+        "id": "gate_me_m01_q027",
+        "number": 2,
+        "section": "Thermal and mechanical systems",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "A prismatic steel bar of cross-sectional area 120 mm^2 carries an axial tensile load of 32 kN. Find normal stress in MPa.",
+        "options": [
+          "266.67 MPa",
+          "26.67 MPa",
+          "533.34 MPa",
+          "32.00 MPa"
+        ],
+        "correct": 0,
+        "explanation": "Divide 32000 N by 120 mm² to get 266.67 N/mm². Each N/mm² equals one MPa."
+      },
+      {
+        "id": "gate_me_m01_q028",
+        "number": 3,
+        "section": "Thermal and mechanical systems",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "Water (ρ = 1000 kg/m^3) flows steadily at velocity V = 5 m/s. Find the dynamic pressure (1/2)ρV^2 in kPa.",
+        "options": [
+          "25.00 kPa",
+          "6.25 kPa",
+          "5.00 kPa",
+          "12.50 kPa"
+        ],
+        "correct": 3,
+        "explanation": "Dynamic pressure is half the density times speed squared. Multiplying 500 by 25 gives 12500 Pa, or 12.50 kPa."
+      },
+      {
+        "id": "gate_me_m01_q029",
+        "number": 4,
+        "section": "Thermal and mechanical systems",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "A plane wall (k = 54 W/m·K, thickness 0.05 m, area 2.0 m^2) maintains a temperature difference of 54 K. Find steady heat transfer rate.",
+        "options": [
+          "233.28 kW",
+          "54.00 kW",
+          "116.64 kW",
+          "58.32 kW"
+        ],
+        "correct": 2,
+        "explanation": "For one-dimensional steady conduction, divide kAΔT by thickness. The result is 54 × 2 × 54 / 0.05 = 116640 W, or 116.64 kW."
+      },
+      {
+        "id": "gate_me_m01_q030",
+        "number": 5,
+        "section": "Thermal and mechanical systems",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "Use speed magnitudes. A pinion with 25 teeth meshes externally with a gear having 70 teeth. What is the speed reduction ratio ω_pinion / ω_gear?",
+        "options": [
+          "95.00",
+          "2.80",
+          "0.36",
+          "45.00"
+        ],
+        "correct": 1,
+        "explanation": "The same number of teeth pass the contact each second. The smaller gear turns faster, so the speed magnitude ratio is 70/25 = 2.80."
+      },
+      {
+        "id": "gate_me_m01_q032",
+        "number": 6,
+        "section": "Thermal and mechanical systems",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "A 20 mm diameter rod carries 40 kN tension. Find stress.",
+        "options": [
+          "127.3 MPa",
+          "63.7 MPa",
+          "100 MPa",
+          "254.6 MPa"
+        ],
+        "correct": 0,
+        "explanation": "A 20 mm diameter gives a 10 mm radius. Divide 40000 N by π × 10² mm² for 127.3 MPa. Using the diameter as radius gives one quarter of this."
+      }
+    ],
+    "total_marks": 6,
+    "question_count": 6
+  }
+]

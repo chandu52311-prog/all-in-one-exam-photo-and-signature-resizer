@@ -1,0 +1,1282 @@
+[
+  {
+    "id": "UPSC-01-1",
+    "topic": "Inference",
+    "en": "A district added evening buses only on routes where employers had already promised longer shifts. Evening ridership rose on every selected route. Which inference is best supported?",
+    "options": [
+      "More buses necessarily create longer shifts",
+      "Every route in the district needs evening buses",
+      "The rise is compatible with a change in both supply and demand",
+      "The shift change had no influence"
+    ],
+    "explanation": "The selection rule ties added services to changing work schedules, so the effects cannot be separated by this comparison.",
+    "key": "C",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-2",
+    "topic": "Assumption",
+    "en": "A village committee claims a single online notice reaches every affected family because every household owns a phone. Which missing assumption matters most?",
+    "options": [
+      "Phones were purchased locally",
+      "The committee has seven members",
+      "The notice contains no photographs",
+      "Each household can and will access that notice in time"
+    ],
+    "explanation": "Ownership alone cannot establish timely access to a specific online message.",
+    "key": "D",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-3",
+    "topic": "Reading",
+    "en": "A school measures attendance by the first roll call. After moving that call from 9:00 to 9:20, attendance rose but the number present at noon stayed constant. What is the strongest caution?",
+    "options": [
+      "The revised measurement can capture late arrivals differently",
+      "Learning necessarily improved",
+      "The noon count must be wrong",
+      "All pupils began arriving earlier"
+    ],
+    "explanation": "A later observation changes the classification of pupils arriving between the two times, even with identical behaviour.",
+    "key": "A",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-4",
+    "topic": "Main idea",
+    "en": "A town’s restored pond holds less water than a new reservoir would. Yet it also cools adjoining streets, supports recreation and slows runoff. A comparison restricted to storage undervalues the restoration. What is the central argument?",
+    "options": [
+      "Ponds always store more water",
+      "Project appraisal should account for several services",
+      "Reservoirs never affect runoff",
+      "Recreation is the sole objective"
+    ],
+    "explanation": "The author lists additional benefits to show why storage alone is incomplete without ranking every possible project.",
+    "key": "B",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-5",
+    "topic": "Inference",
+    "en": "The number of grievances resolved doubled after a new office opened. Submissions tripled over the same period. Assuming nonzero counts and resolutions drawn only from each period’s submissions, which conclusion follows?",
+    "options": [
+      "The unresolved count fell",
+      "The new share was exactly two thirds",
+      "The share resolved fell to two thirds of its old value",
+      "The share resolved doubled"
+    ],
+    "explanation": "If the original share is r/s the new share is 2r/(3s). The multiplier is known even though neither absolute share is given.",
+    "key": "C",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-6",
+    "topic": "Reading",
+    "en": "A translation programme selects books by past sales. Works in languages with limited distribution may record poor sales even when readers want them. Which weakness does this identify?",
+    "options": [
+      "Every low-selling book deserves translation",
+      "Past sales contain no information at all",
+      "Recorded sales can reflect supply constraints as well as interest",
+      "Translation necessarily reduces demand"
+    ],
+    "explanation": "Limited access can depress observed purchases. The argument questions the completeness of the indicator.",
+    "key": "C",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-7",
+    "topic": "Evidence",
+    "en": "After two neighbouring districts adopted different irrigation plans, one reported higher yields. Rainfall also differed sharply. Which comparison would most help separate plan effects from rainfall?",
+    "options": [
+      "The number of officials in each district",
+      "A comparison of rainfall with no yield observations",
+      "The total length of each plan document",
+      "Similar farms exposed to comparable rainfall under each plan"
+    ],
+    "explanation": "Comparable rainfall and farms reduce important alternative explanations while retaining variation in plans.",
+    "key": "D",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-8",
+    "topic": "Inference",
+    "en": "A report says a subsidy is available to all eligible growers who apply, but that a minority of eligible growers apply. What is established by the report?",
+    "options": [
+      "All eligible growers receive money",
+      "Every nonapplicant lacks information",
+      "Availability to applicants can coexist with limited uptake",
+      "Most applicants are ineligible"
+    ],
+    "explanation": "The eligibility and application conditions restrict actual uptake. Motives for not applying are unspecified.",
+    "key": "C",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-9",
+    "topic": "Argument",
+    "en": "A city proposes closing underused reading rooms. A librarian notes that the rooms were open only during local working hours. Which claim is the librarian most directly questioning?",
+    "options": [
+      "Some books are rarely read",
+      "The city has a budget",
+      "The rooms had restricted opening times",
+      "Observed visits reliably measure demand under other schedules"
+    ],
+    "explanation": "The hours may prevent potential users from attending. Current visits therefore need not predict visits with different hours.",
+    "key": "D",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-10",
+    "topic": "Inference",
+    "en": "A farmer uses three crop varieties. Across five seasons the mixture never produced the highest possible yield, but its worst harvest exceeded the worst harvest of every single variety grown alone. What objective could favour the mixture?",
+    "options": [
+      "Maximising the greatest observed yield",
+      "Eliminating every possible future loss",
+      "Maximising the minimum observed yield",
+      "Proving identical yields each year"
+    ],
+    "explanation": "A maximin comparison ranks options by their worst observed result. The mixture wins on that stated measure.",
+    "key": "C",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-11",
+    "topic": "Passage logic",
+    "en": "An archive digitised the most frequently requested items first. Online requests now concentrate on digitised items. Why is this weak evidence that digitisation alone made these items popular?",
+    "options": [
+      "Digital files cannot be requested",
+      "Historical requests were randomly allocated",
+      "All archive items were digitised simultaneously",
+      "Selection already favoured popular items"
+    ],
+    "explanation": "Popularity influenced selection before the change. Prior demand and ease of online access can both explain the concentration.",
+    "key": "D",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-12",
+    "topic": "Inference",
+    "en": "Two areas have the same number of clinics per resident. In one, nearly all clinics are near a highway while households are scattered across hills. Which conclusion follows most cautiously?",
+    "options": [
+      "The hill area has fewer clinics in absolute numbers",
+      "The highway reduces access for every household",
+      "Travel times must be identical",
+      "An equal ratio need not imply equal travel access"
+    ],
+    "explanation": "The ratio ignores spatial distribution and terrain, both relevant to time required to reach care.",
+    "key": "D",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-13",
+    "topic": "Assumption",
+    "en": "“The queue will disappear if we add a service counter, because average daily capacity will then exceed average daily arrivals.” What does this overlook?",
+    "options": [
+      "Every customer will use both counters",
+      "Queues can occur only outdoors",
+      "The daily count must equal zero",
+      "Arrivals may cluster faster than counters can serve them"
+    ],
+    "explanation": "An average across the day permits temporary bursts above service capacity. A positive queue can form during such bursts.",
+    "key": "D",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-14",
+    "topic": "Main idea",
+    "en": "A forest survey records planted saplings at the end of each season but never revisits earlier plots. Its tables document planting effort carefully while leaving long-term survival unknown. Which addition best addresses that gap?",
+    "options": [
+      "Follow marked cohorts at fixed later intervals",
+      "List the officials attending each launch",
+      "Count more planting tools",
+      "Increase the number of photographs at planting"
+    ],
+    "explanation": "Survival is a longitudinal outcome. Revisiting identifiable groups supplies the missing denominator and later count.",
+    "key": "A",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-15",
+    "topic": "Interpretation",
+    "en": "In a region, the share of people employed in farming fell while the number employed in farming rose. What must have happened to total employment, assuming comparable categories?",
+    "options": [
+      "It remained unchanged",
+      "It fell at the same rate as the share",
+      "It rose more slowly than farming employment",
+      "It rose faster proportionally than farming employment"
+    ],
+    "explanation": "Write the share as F/T. With F increasing and F/T decreasing, T must grow by a larger factor than F.",
+    "key": "D",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-16",
+    "topic": "Inference",
+    "en": "A council publishes summaries of decisions but omits rejected alternatives and reasons. A critic argues that residents can see what was chosen without being able to assess the trade-offs. Which reform responds directly?",
+    "options": [
+      "Delay each publication by a month",
+      "Publish the options considered and reasons for rejection",
+      "Print more identical summaries",
+      "Change the font size alone"
+    ],
+    "explanation": "The critic identifies missing information about choice among alternatives. Adding reasons makes that comparison possible.",
+    "key": "B",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-17",
+    "topic": "Evidence",
+    "en": "A reading app reports that pupils who completed every module improved more than those who stopped. Which fact most weakens a causal interpretation?",
+    "options": [
+      "Completers already had stronger study habits before enrolment",
+      "There were ten modules",
+      "All participants saw the same opening screen",
+      "The app used the same logo throughout"
+    ],
+    "explanation": "Pre-existing habits can affect both completion and improvement, making selection into completion relevant.",
+    "key": "A",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-18",
+    "topic": "Main idea",
+    "en": "A coastal town treats the absence of recent floods as proof that drainage spending is unnecessary. An engineer points out that the drains were maintained throughout the flood-free years. What is the engineer’s reasoning?",
+    "options": [
+      "A protective measure can help create the very observation used against it",
+      "All future floods are impossible",
+      "Drainage determines rainfall",
+      "Every avoided flood can be individually identified"
+    ],
+    "explanation": "The observed years include maintenance. They cannot directly reveal the outcome without maintenance.",
+    "key": "A",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-19",
+    "topic": "Inference",
+    "en": "A bus corridor shortened average journeys by eight minutes. A separate survey found that passengers changing buses waited longer. Which possibility reconciles the observations?",
+    "options": [
+      "Large savings for direct riders outweighed transfer delays",
+      "Every individual saved exactly eight minutes",
+      "Transfer passengers did not travel",
+      "All journeys became longer"
+    ],
+    "explanation": "A weighted mean can fall while one subgroup experiences an increase, provided other savings are large enough.",
+    "key": "A",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-20",
+    "topic": "Reading",
+    "en": "A committee asks for objections within three days using a form available only in one language. Few objections arrive. What additional evidence would strengthen the claim that the policy is widely accepted?",
+    "options": [
+      "An accessible representative survey allowing more time",
+      "A shorter submission window",
+      "A second count of the same forms",
+      "Confirmation of the form’s page count"
+    ],
+    "explanation": "A broader method addresses barriers that may have suppressed objections in the original process.",
+    "key": "A",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-21",
+    "topic": "Assumption",
+    "en": "A proposal ranks villages for road repairs solely by recorded vehicle counts. A remote village argues that poor road conditions already discourage trips. What assumption is disputed?",
+    "options": [
+      "Current traffic reflects potential use after repairs",
+      "A vehicle can be counted more than once",
+      "Road surfaces can deteriorate",
+      "Villages have different populations"
+    ],
+    "explanation": "Suppressed travel makes observed traffic a possibly poor estimate of use under improved conditions.",
+    "key": "A",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-22",
+    "topic": "Inference",
+    "en": "A scheme reduced the fee for every user by the same rupee amount. Initial fees were positive and higher for commercial users. What follows for a positive reduction smaller than every fee?",
+    "options": [
+      "Every user receives the same percentage reduction",
+      "The original difference in fees grows",
+      "Commercial users receive a larger rupee reduction",
+      "The percentage reduction is larger for lower initial fees"
+    ],
+    "explanation": "Divide the fixed saving by the initial fee. The smaller denominator produces the larger proportional saving.",
+    "key": "D",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-23",
+    "topic": "Critical reading",
+    "en": "A survey estimates district income from landowners alone. Landless workers are numerous and typically earn less. What is the likely direction of the sampling distortion?",
+    "options": [
+      "The district average is overstated",
+      "There is no selection effect",
+      "The district average is necessarily exact",
+      "The estimate is too low"
+    ],
+    "explanation": "The sample omits a lower-income group. Including that group would tend to pull the overall mean down.",
+    "key": "A",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-24",
+    "topic": "Inference",
+    "en": "A court publishes the median disposal time for completed matters. Several very old matters remain open. What is the appropriate limitation?",
+    "options": [
+      "The median describes completed matters and may omit long unresolved waits",
+      "The reported median must equal the mean",
+      "Every open matter is newer than every closed matter",
+      "No completed matter took longer than the median"
+    ],
+    "explanation": "The sampled population excludes ongoing cases. Their waiting times cannot be inferred from the completed-case statistic.",
+    "key": "A",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-25",
+    "topic": "Number theory",
+    "en": "Find the smallest three-digit positive integer that leaves remainder 2 when divided by 5, 7 or 9 separately.",
+    "options": [
+      "317",
+      "212",
+      "632",
+      "107"
+    ],
+    "explanation": "Subtracting two must give a multiple of lcm(5,7,9)=315. Adding two to the first positive multiple gives 317.",
+    "key": "A",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-26",
+    "topic": "Divisibility",
+    "en": "How many positive integers up to 500 are divisible by exactly one of 6 and 10?",
+    "options": [
+      "101",
+      "100",
+      "117",
+      "133"
+    ],
+    "explanation": "There are 83 multiples of 6, 50 of 10 and 16 of both. Subtract the overlap twice to get 101.",
+    "key": "A",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-27",
+    "topic": "Digits",
+    "en": "How many times is digit 5 written when numbering pages 1 through 159 inclusive?",
+    "options": [
+      "26",
+      "36",
+      "35",
+      "34"
+    ],
+    "explanation": "Units contribute 16 occurrences through 155. Tens contribute ten each from 50–59 and 150–159. Repeated digits count twice.",
+    "key": "B",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-28",
+    "topic": "Remainders",
+    "en": "What remainder does 2^50 + 3^50 leave on division by 5?",
+    "options": [
+      "4",
+      "3",
+      "1",
+      "2"
+    ],
+    "explanation": "The two bases are opposites modulo 5. Each even power here reduces to 2² modulo 5 since 50 leaves 2 modulo 4. Twice four leaves three.",
+    "key": "B",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-29",
+    "topic": "Factorisation",
+    "en": "How many odd positive divisors does 3600 have?",
+    "options": [
+      "9",
+      "15",
+      "18",
+      "12"
+    ],
+    "explanation": "Factor 3600 as 2⁴×3²×5². An odd divisor excludes two and has three exponent choices for each remaining prime.",
+    "key": "A",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-30",
+    "topic": "Counting",
+    "en": "Three different books are chosen from seven and arranged on a shelf. Two specified books must appear together among the chosen three, in adjacent positions. How many arrangements?",
+    "options": [
+      "60",
+      "10",
+      "30",
+      "20"
+    ],
+    "explanation": "Choose the third book in five ways, order the two-book block internally in two ways and place it before or after the third.",
+    "key": "D",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-31",
+    "topic": "Probability",
+    "en": "Two fair dice are rolled. Given that the product is odd, what is the probability their sum exceeds six?",
+    "options": [
+      "1/3",
+      "1/2",
+      "2/9",
+      "4/9"
+    ],
+    "explanation": "Both faces must belong to 1,3,5. Of nine equally likely pairs only (3,5), (5,3), (5,5) have sums above six.",
+    "key": "A",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-32",
+    "topic": "Data interpretation",
+    "en": "Two districts have populations in ratio 3:2 and literacy rates 80% and 65%. What fraction of all literate people in the two districts belong to the second?",
+    "options": [
+      "2/5",
+      "24/37",
+      "13/29",
+      "13/37"
+    ],
+    "explanation": "Weight the populations to get literate counts proportional to 2.4 and 1.3. The second share is 1.3/3.7.",
+    "key": "D",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-33",
+    "topic": "Percentages",
+    "en": "A price index rises from 120 to 150 and then falls to 135. What percentage of the first absolute increase has been reversed?",
+    "options": [
+      "12.5%",
+      "50%",
+      "10%",
+      "15%"
+    ],
+    "explanation": "The absolute gain was 30 points. The loss of 15 points equals half that gain, irrespective of the later percentage fall.",
+    "key": "B",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-34",
+    "topic": "Ratios",
+    "en": "An amount is divided so that A receives half of what B and C together get, and B receives a third of what A and C together get. What fraction goes to C?",
+    "options": [
+      "1/6",
+      "1/4",
+      "7/12",
+      "5/12"
+    ],
+    "explanation": "A is one third of the total and B one quarter. The remainder is 1−1/3−1/4=5/12.",
+    "key": "D",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-35",
+    "topic": "Mixture replacement",
+    "en": "A full tank has 80 litres of milk. Twice in succession 20 litres of well-mixed contents are withdrawn and replaced by water. How much milk remains?",
+    "options": [
+      "45 L",
+      "50 L",
+      "60 L",
+      "40 L"
+    ],
+    "explanation": "Each withdrawal leaves three quarters of the current milk. Multiply 80 by (3/4)².",
+    "key": "A",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-36",
+    "topic": "Work",
+    "en": "A team of 12 finishes one quarter of a project in 8 days. To finish in 12 more days at unchanged individual rates, how many additional workers are needed?",
+    "options": [
+      "16",
+      "12",
+      "24",
+      "8"
+    ],
+    "explanation": "Remaining work is three times 96 worker-days. Dividing 288 by 12 gives 24 workers in total, requiring 12 additions.",
+    "key": "B",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-37",
+    "topic": "Relative motion",
+    "en": "Two walkers start from the same point on a 600 m circuit in opposite directions at 4 and 6 m/s. When do both first return to the starting point together?",
+    "options": [
+      "60 s",
+      "300 s",
+      "150 s",
+      "600 s"
+    ],
+    "explanation": "Individual lap times are 150 and 100 seconds. Their least common multiple is 300. The first meeting need not occur at the start.",
+    "key": "B",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-38",
+    "topic": "Time and distance",
+    "en": "A vehicle covers the first third of a distance at 30 km/h and the rest at 60 km/h. What fraction of total travel time is spent at 30 km/h?",
+    "options": [
+      "1/2",
+      "1/4",
+      "1/3",
+      "2/3"
+    ],
+    "explanation": "The first portion takes D/90 hours and the remaining portion 2D/180, the same time.",
+    "key": "A",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-39",
+    "topic": "Geometry",
+    "en": "A rectangle of fixed perimeter 60 m has integer side lengths in metres. How many distinct unordered side pairs give area at least 216 m²?",
+    "options": [
+      "6",
+      "3",
+      "4",
+      "7"
+    ],
+    "explanation": "For shorter side x≤15, x(30−x)≥216 requires 12≤x≤18. Intersect to obtain x=12,13,14,15.",
+    "key": "C",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-40",
+    "topic": "Area",
+    "en": "Joining the midpoints of a square forms another square. Repeat using the new square twice more. If the original area is 384 cm², find the final area.",
+    "options": [
+      "48 cm²",
+      "12 cm²",
+      "24 cm²",
+      "96 cm²"
+    ],
+    "explanation": "Each midpoint construction halves area because the new diagonals equal the preceding side. Three halvings leave 48.",
+    "key": "A",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-41",
+    "topic": "Measurement",
+    "en": "Rain of depth 12 mm falls uniformly on a flat roof measuring 25 m by 16 m. If 15% is lost, how many litres can be collected?",
+    "options": [
+      "4200",
+      "3600",
+      "4080",
+      "4800"
+    ],
+    "explanation": "The roof catches 400×0.012=4.8 cubic metres before loss. Retaining 85 percent gives 4080 litres.",
+    "key": "C",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-42",
+    "topic": "Statistics",
+    "en": "Thirty observations have mean 42. The first 18 average 40 and the last 13 average 46. What is the overlapping observation?",
+    "options": [
+      "58",
+      "54",
+      "48",
+      "52"
+    ],
+    "explanation": "The partial totals 720 and 598 count the 18th observation twice. Their sum exceeds the full total 1260 by 58.",
+    "key": "A",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-43",
+    "topic": "Median",
+    "en": "A list of seven distinct positive integers has median 12 and maximum 20. What is the largest possible sum?",
+    "options": [
+      "101",
+      "97",
+      "100",
+      "99"
+    ],
+    "explanation": "Below 12 choose 9,10,11 and above choose 18,19,20. Their sum with 12 is 99.",
+    "key": "D",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-44",
+    "topic": "Data sufficiency",
+    "en": "For positive integers m,n, is m/n an integer? I. Both are even. II. Their greatest common divisor equals n. Which data suffice?",
+    "options": [
+      "I alone",
+      "Both required",
+      "II alone",
+      "Even both fail"
+    ],
+    "explanation": "The greatest common divisor equalling n means n divides m. Evenness alone allows both 6/4 and 8/4.",
+    "key": "C",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-45",
+    "topic": "Algebra",
+    "en": "Positive numbers a,b satisfy a+b=14 and ab=40. Find the sum of their reciprocals.",
+    "options": [
+      "7/20",
+      "20/7",
+      "5/7",
+      "1/14"
+    ],
+    "explanation": "Combine over the product to get (a+b)/(ab)=14/40=7/20.",
+    "key": "A",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-46",
+    "topic": "Averages",
+    "en": "Five consecutive multiples of 7 have sum 385. How many are also multiples of 3?",
+    "options": [
+      "1",
+      "0",
+      "3",
+      "2"
+    ],
+    "explanation": "The middle multiple is 77. The list 63,70,77,84,91 contains 63 and 84 divisible by three.",
+    "key": "D",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-47",
+    "topic": "Sets",
+    "en": "In a group of 100, 65 use buses, 55 use trains and 45 cycle. What is the minimum possible number using all three?",
+    "options": [
+      "5",
+      "0",
+      "10",
+      "15"
+    ],
+    "explanation": "Zero is feasible. Place 35 in bus and train only, 30 in bus and cycle only, 15 in train and cycle only and five in train alone. The other 15 use none.",
+    "key": "B",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-48",
+    "topic": "Probability",
+    "en": "A box has three labelled red and four labelled green balls. Three balls are chosen uniformly without replacement. What is the probability of getting exactly two red?",
+    "options": [
+      "9/35",
+      "18/35",
+      "12/35",
+      "3/7"
+    ],
+    "explanation": "Choose two of three red balls in three ways and one of four green in four ways. Divide by 35 equally likely triples.",
+    "key": "C",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-49",
+    "topic": "Arithmetic",
+    "en": "A family spends half its income on necessities and a third of the remainder on travel. It saves 60% of what is then left. Savings are ₹4200. What is its income?",
+    "options": [
+      "₹21000",
+      "₹14000",
+      "₹25200",
+      "₹18000"
+    ],
+    "explanation": "After travel one third of income remains. Saving 60 percent of that equals one fifth of income.",
+    "key": "A",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-50",
+    "topic": "Time",
+    "en": "A watch gains 5 minutes every 6 true hours. It is correct at 8 am Monday. What time does it display at 8 pm Tuesday?",
+    "options": [
+      "8:25 pm",
+      "9:00 pm",
+      "8:20 pm",
+      "8:30 pm"
+    ],
+    "explanation": "Thirty-six real hours contain six gain periods. The watch runs 30 minutes ahead.",
+    "key": "D",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-51",
+    "topic": "Profit",
+    "en": "A trader sells half a stock at 20% gain and one quarter at 10% loss. All units cost the same. What gain rate on the remainder gives 15% overall?",
+    "options": [
+      "20%",
+      "30%",
+      "35%",
+      "25%"
+    ],
+    "explanation": "The first two sales contribute 10−2.5=7.5 percentage points. The last quarter must contribute another 7.5, requiring 30 percent.",
+    "key": "B",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-52",
+    "topic": "Counting",
+    "en": "How many four-digit even integers can be formed using 0,1,2,3 exactly once?",
+    "options": [
+      "8",
+      "12",
+      "10",
+      "6"
+    ],
+    "explanation": "Ending in zero allows six permutations. Ending in two permits two choices for the first digit and two for the middle pair, adding four.",
+    "key": "C",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-53",
+    "topic": "Scheduling",
+    "en": "Six talks A to F occupy six consecutive slots. A precedes B, B precedes C, and D follows C. E is first and F is last. Which slot belongs to C?",
+    "options": [
+      "Cannot be fixed",
+      "Fifth",
+      "Third",
+      "Fourth"
+    ],
+    "explanation": "The four internal positions must follow the chain A,B,C,D. C takes the fourth slot overall.",
+    "key": "D",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-54",
+    "topic": "Logic",
+    "en": "Every audited project has a file. Every file is either public or sealed, never both. Project X was audited and its only file is not public. What follows?",
+    "options": [
+      "Every sealed file was audited",
+      "It has no file",
+      "Its file is sealed",
+      "X was not audited"
+    ],
+    "explanation": "Audit ensures a file exists. The exhaustive alternatives and exclusion of public determine the sealed status.",
+    "key": "C",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-55",
+    "topic": "Truth statements",
+    "en": "A says “B is wrong.” B says “C is wrong.” C says “A and B are both wrong.” Each makes just this statement. Who speaks truly?",
+    "options": [
+      "A alone",
+      "C alone",
+      "A and C",
+      "B alone"
+    ],
+    "explanation": "A and B have opposite truth values. C’s claim that both are wrong is false, so B’s statement is true and A’s false.",
+    "key": "D",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-56",
+    "topic": "Data sufficiency",
+    "en": "Who is oldest among A,B,C, with distinct ages? I. A is older than B. II. C is younger than B. Select the sufficient evidence.",
+    "options": [
+      "Together only",
+      "Neither together",
+      "I alone",
+      "II alone"
+    ],
+    "explanation": "Combining gives A>B>C. Either statement on its own leaves an unranked person who could be oldest.",
+    "key": "A",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-57",
+    "topic": "Constraints",
+    "en": "A panel must include exactly two of K,L,M and exactly one of P,Q. K cannot serve with P and L cannot serve with Q. How many panels are feasible?",
+    "options": [
+      "4",
+      "3",
+      "2",
+      "6"
+    ],
+    "explanation": "With P the pair must be L,M. With Q the pair must be K,M. The pair K,L works with neither.",
+    "key": "C",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-58",
+    "topic": "Direction",
+    "en": "A surveyor walks due north 3 km, east 6 km, then southwest at 45° for 3√2 km. What is the final position relative to the start?",
+    "options": [
+      "At the start",
+      "3 km east",
+      "3 km north",
+      "6 km east"
+    ],
+    "explanation": "The diagonal removes 3 km from both coordinates. North displacement cancels and 3 km east remains.",
+    "key": "B",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-59",
+    "topic": "Calendar",
+    "en": "A leap year begins on Wednesday. How many Sundays occur in it?",
+    "options": [
+      "Depends on the month lengths",
+      "53",
+      "51",
+      "52"
+    ],
+    "explanation": "There are 52 weeks plus Wednesday and Thursday. Sunday appears only in the full weeks.",
+    "key": "D",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-60",
+    "topic": "Ordering",
+    "en": "Cities P,Q,R,S,T lie on one straight road in some order. R is midway between P and T. Q lies strictly between P and R, and S strictly between R and T. Which city is second from T?",
+    "options": [
+      "S",
+      "Q",
+      "P",
+      "R"
+    ],
+    "explanation": "Walking from T toward P gives T,S,R,Q,P irrespective of how the map is oriented.",
+    "key": "A",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-61",
+    "topic": "Counterexample",
+    "en": "Which pair of positive integers disproves “If a product is divisible by six, one factor must be divisible by six”?",
+    "options": [
+      "3 and 5",
+      "2 and 9",
+      "6 and 5",
+      "12 and 7"
+    ],
+    "explanation": "The product 18 is divisible by six. Neither 2 nor 9 alone contains both prime factors 2 and 3.",
+    "key": "B",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-62",
+    "topic": "Inference",
+    "en": "A method passes inspection only if both tests X and Y pass. Inspection failed. Which conclusion is logically warranted without any other rule?",
+    "options": [
+      "X must have failed",
+      "Both must have failed",
+      "Y must have failed",
+      "Both tests might still have passed"
+    ],
+    "explanation": "The tests are necessary conditions. Other unstated conditions could prevent inspection success even after both tests pass.",
+    "key": "D",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-63",
+    "topic": "Spatial reasoning",
+    "en": "A 3×3 square grid of nine small squares is drawn. How many axis-aligned squares of all sizes are present?",
+    "options": [
+      "12",
+      "9",
+      "14",
+      "18"
+    ],
+    "explanation": "There are nine unit squares, four squares of side two and one entire square.",
+    "key": "C",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-64",
+    "topic": "Pigeonhole principle",
+    "en": "What minimum number of people guarantees at least four whose birthdays fall in the same month, irrespective of year?",
+    "options": [
+      "36",
+      "37",
+      "49",
+      "48"
+    ],
+    "explanation": "At most three people in each of twelve months allows 36. The next person forces a fourth in some month.",
+    "key": "B",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-65",
+    "topic": "Sequence",
+    "en": "A sequence starts with 1 and 4. Every later term equals the sum of the preceding two plus one. Find the sixth term.",
+    "options": [
+      "27",
+      "29",
+      "28",
+      "30"
+    ],
+    "explanation": "The next terms are 6, 11, 18 and 30 from repeated addition with one extra.",
+    "key": "D",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-66",
+    "topic": "Number puzzle",
+    "en": "A two-digit number is four times the sum of its digits. Reversing its digits increases it by 27. Find the number.",
+    "options": [
+      "48",
+      "63",
+      "24",
+      "36"
+    ],
+    "explanation": "Reversal implies units exceed tens by three. The first relation gives units twice tens, hence digits 3 and 6.",
+    "key": "D",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-67",
+    "topic": "Clocks",
+    "en": "After 4:00 and before 5:00 when do the hands first coincide, in minutes after four?",
+    "options": [
+      "24",
+      "22",
+      "240/11",
+      "120/11"
+    ],
+    "explanation": "At four the minute hand trails by 120°. It gains 5.5° per minute and needs 120/5.5 minutes.",
+    "key": "C",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-68",
+    "topic": "Ordering",
+    "en": "An official may inspect A and B in either order. C must be after both, and D must follow A but can precede C. In how many orders can four inspections occur?",
+    "options": [
+      "4",
+      "3",
+      "6",
+      "5"
+    ],
+    "explanation": "Starting A permits BCD, BDC or DBC. Starting B forces A next, then CD or DC. These exhaust the possibilities.",
+    "key": "D",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-69",
+    "topic": "Decision analysis",
+    "en": "Three sites score (cost, travel time) as A=(10,7), B=(9,8), C=(11,9). Lower is better on both. Which site is strictly dominated by both others?",
+    "options": [
+      "None",
+      "C",
+      "B",
+      "A"
+    ],
+    "explanation": "A and B each have lower cost and lower travel time than C. They trade off against one another.",
+    "key": "B",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-70",
+    "topic": "Rates",
+    "en": "A queue starts with 18 people. Every five minutes three people join and five leave, starting after the first five minutes. After how many such intervals does the queue first reach six?",
+    "options": [
+      "4",
+      "8",
+      "6",
+      "3"
+    ],
+    "explanation": "The net decrease is two per interval. Removing a net twelve requires six intervals.",
+    "key": "C",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-71",
+    "topic": "Relation",
+    "en": "A family has two parents and three children. Each child has exactly two siblings in this family. How many distinct unordered sibling pairs are there?",
+    "options": [
+      "6",
+      "2",
+      "3",
+      "4"
+    ],
+    "explanation": "Choosing any two of the three children gives a pair. Counting from each child separately would count each pair twice.",
+    "key": "C",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-72",
+    "topic": "Logic",
+    "en": "Of three statements “A is selected”, “B is selected”, “Exactly one of A and B is selected”, exactly two are true. Which selection is impossible?",
+    "options": [
+      "Only A",
+      "Neither A nor B",
+      "Both A and B",
+      "Only B"
+    ],
+    "explanation": "With neither, all three statements are false. The other cases each make precisely two true.",
+    "key": "B",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-73",
+    "topic": "Scale",
+    "en": "Two maps of the same field use scales 1:200 and 1:500. What is the ratio of represented areas on the first map to the second?",
+    "options": [
+      "4:25",
+      "5:2",
+      "2:5",
+      "25:4"
+    ],
+    "explanation": "The first drawing’s linear scale is 500/200=5/2 times larger. Squaring gives 25/4.",
+    "key": "D",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-74",
+    "topic": "Data interpretation",
+    "en": "Output was indexed at 100 in year one. It grew 20% in year two and 25% in year three. If year two is rebased to 100, what is the new year-three index?",
+    "options": [
+      "120",
+      "150",
+      "125",
+      "145"
+    ],
+    "explanation": "The new base removes the earlier growth. Year three is 1.25 times year two, so its rebased index is 125.",
+    "key": "C",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-75",
+    "topic": "Optimisation",
+    "en": "A vehicle can carry at most 500 kg per trip. There are five indivisible 270 kg crates and five 220 kg crates. Find the least number of trips.",
+    "options": [
+      "5",
+      "10",
+      "7",
+      "6"
+    ],
+    "explanation": "No trip can take two heavy crates, so five are required. One large and one small weigh 490 kg, achieving the bound.",
+    "key": "A",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-76",
+    "topic": "Sets",
+    "en": "Each of 60 learners studies at least one of two subjects. Exactly 20 study both, and the ratio studying only the first to only the second is 3:2. How many study the first subject in total?",
+    "options": [
+      "36",
+      "24",
+      "40",
+      "44"
+    ],
+    "explanation": "Forty study just one subject. Three fifths of forty plus the twenty common learners gives 44.",
+    "key": "D",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-77",
+    "topic": "Fractions",
+    "en": "Two taps together fill a tank in 4 hours. One delivers three times the flow of the other. How long would the slower tap take to fill half the tank?",
+    "options": [
+      "8 hours",
+      "12 hours",
+      "16 hours",
+      "6 hours"
+    ],
+    "explanation": "The slower tap supplies one quarter of the joint rate, or 1/16 tank per hour. Half a tank takes eight hours.",
+    "key": "A",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-78",
+    "topic": "Measurement",
+    "en": "A cube’s numerical surface area in cm² equals its numerical volume in cm³. What is the length of its space diagonal?",
+    "options": [
+      "12 cm",
+      "6√3 cm",
+      "6√2 cm",
+      "3√6 cm"
+    ],
+    "explanation": "For positive side s, 6s²=s³ gives s=6. The space diagonal is s√3.",
+    "key": "B",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-79",
+    "topic": "Data sufficiency",
+    "en": "Can a rectangle’s area be determined? I. Its perimeter is 40 cm. II. The difference between longer and shorter sides is 4 cm.",
+    "options": [
+      "II alone",
+      "I alone",
+      "Both jointly only",
+      "Not even together"
+    ],
+    "explanation": "The sum is 20 and difference 4, giving 12 and 8 and an area of 96. Each single constraint admits several rectangles.",
+    "key": "C",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  },
+  {
+    "id": "UPSC-01-80",
+    "topic": "Bounds",
+    "en": "A box has 9 red, 12 blue and 15 white beads. Without looking, how many must be taken to guarantee at least two of every colour?",
+    "options": [
+      "29",
+      "28",
+      "30",
+      "27"
+    ],
+    "explanation": "The worst case takes all 27 nonred beads plus one red. The 29th ensures a second red, and the other colours have smaller worst cases.",
+    "key": "A",
+    "marks": 2.5,
+    "section": "GS II",
+    "type": "MCQ"
+  }
+]

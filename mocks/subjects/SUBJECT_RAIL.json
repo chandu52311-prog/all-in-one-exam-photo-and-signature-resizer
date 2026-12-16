@@ -1,0 +1,98 @@
+[
+  {
+    "slug": "subject-rail-mock-01",
+    "title": "Railway fundamentals",
+    "group": "RRB · NTPC, ALP, Group D, Technician and RPF",
+    "difficulty": "Foundation",
+    "duration_mins": 6,
+    "questions_json": [
+      {
+        "id": "rrb_alp_m01_q005",
+        "number": 1,
+        "section": "Railway fundamentals",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "A ray in a horizontal plane makes an angle of 30° clockwise with a reference line. What is the reflex angle formed by the same ray?",
+        "options": [
+          "30°",
+          "150°",
+          "360°",
+          "330°"
+        ],
+        "correct": 3,
+        "explanation": "One full revolution measures 360°. The larger angle between the same directions covers 360°−30° = 330°."
+      },
+      {
+        "id": "rrb_alp_m01_q009",
+        "number": 2,
+        "section": "Railway fundamentals",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "If P # Q is defined as 2 × (P + Q), what is the value of 8 # 6?",
+        "options": [
+          "14",
+          "96",
+          "32",
+          "28"
+        ],
+        "correct": 3,
+        "explanation": "Substitute P = 8 and Q = 6 into the given operation. The brackets give 14, then multiplication by 2 gives 28."
+      },
+      {
+        "id": "rrb_alp_m01_q016",
+        "number": 3,
+        "section": "Railway fundamentals",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "Calculate the kinetic energy of a 21 kg object moving at a speed of 8 m/s.",
+        "options": [
+          "672.00 J",
+          "168.00 J",
+          "1344.00 J",
+          "336.00 J"
+        ],
+        "correct": 0,
+        "explanation": "Translational kinetic energy is mv²/2. The squared speed is 64 m²/s². Multiply by 21/2 to get 672 J."
+      },
+      {
+        "id": "rrb_alp_m01_q017",
+        "number": 4,
+        "section": "Railway fundamentals",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "Which instrument is used to measure atmospheric pressure?",
+        "options": [
+          "Hygrometer",
+          "Anemometer",
+          "Galvanometer",
+          "Barometer"
+        ],
+        "correct": 3,
+        "explanation": "A barometer responds to atmospheric pressure. A hygrometer measures humidity and an anemometer measures wind speed."
+      },
+      {
+        "id": "rrb_alp_m01_q020",
+        "number": 5,
+        "section": "Railway fundamentals",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "An item priced at ₹1120 is sold after a 10% discount. What is the selling price?",
+        "options": [
+          "₹1008.00",
+          "₹112.00",
+          "₹1058.00",
+          "₹1120.00"
+        ],
+        "correct": 0,
+        "explanation": "The discount is one tenth of 1120 rupees, or ₹112. Subtract that amount from the original price to get ₹1008."
+      }
+    ],
+    "total_marks": 5,
+    "question_count": 5
+  }
+]

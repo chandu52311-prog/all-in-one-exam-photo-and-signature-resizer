@@ -1,0 +1,98 @@
+[
+  {
+    "slug": "subject-logic-mock-01",
+    "title": "Reasoning and counting",
+    "group": "Reasoning · SSC, RRB and banking",
+    "difficulty": "Applied",
+    "duration_mins": 8,
+    "questions_json": [
+      {
+        "id": "rrb_group_d_m01_q099",
+        "number": 1,
+        "section": "Reasoning and counting",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "Find the next number in the series: 12, 16, 23, 33, 46, ?",
+        "options": [
+          "61",
+          "65",
+          "63",
+          "62"
+        ],
+        "correct": 3,
+        "explanation": "Consecutive gaps are 4, 7, 10 and 13. Increasing each gap by 3 gives 16 next. Add 16 to 46 for 62."
+      },
+      {
+        "id": "gate_ce_m01_q004",
+        "number": 2,
+        "section": "Reasoning and counting",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "How many 2-member review pairs can be formed from 6 faculty members?",
+        "options": [
+          "19",
+          "12",
+          "13",
+          "15"
+        ],
+        "correct": 3,
+        "explanation": "Choose the first member in six ways and the next in five ways. Each pair was counted in both orders. Divide 30 by 2 for 15."
+      },
+      {
+        "id": "gate_ee_m01_q005",
+        "number": 3,
+        "section": "Reasoning and counting",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "How many distinct 4-digit even codes can be formed using the digits {1, 2, 3, 4, 5} without repetition?",
+        "options": [
+          "48",
+          "36",
+          "60",
+          "24"
+        ],
+        "correct": 0,
+        "explanation": "The final digit must be 2 or 4. The other slots then have four, three and two choices. Multiplying gives 2 × 4 × 3 × 2 = 48."
+      },
+      {
+        "id": "gate_ee_m01_q006",
+        "number": 4,
+        "section": "Reasoning and counting",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "Two independent protective relays R1 and R2 have failure probabilities 0.05 and 0.08 respectively. What is the probability that at least one relay fails?",
+        "options": [
+          "0.130",
+          "0.004",
+          "0.126",
+          "0.874"
+        ],
+        "correct": 2,
+        "explanation": "The probability both work is 0.95 × 0.92 = 0.874 by independence. The complement includes one or both failures, so the answer is 0.126."
+      },
+      {
+        "id": "gate_ee_m01_q012",
+        "number": 5,
+        "section": "Reasoning and counting",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "Statements: All transformers are inductive devices. Some inductive devices are cooling units. Which conclusion definitely follows?",
+        "options": [
+          "All cooling units are transformers",
+          "Some cooling units are inductive devices",
+          "No transformer is a cooling unit",
+          "All inductive devices are transformers"
+        ],
+        "correct": 1,
+        "explanation": "Some inductive devices belong to the cooling group. Those same objects are cooling units that are inductive. No overlap with transformers is required."
+      }
+    ],
+    "total_marks": 5,
+    "question_count": 5
+  }
+]

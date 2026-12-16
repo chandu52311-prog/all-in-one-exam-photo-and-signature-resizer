@@ -1,0 +1,115 @@
+[
+  {
+    "slug": "subject-chem-mock-01",
+    "title": "Chemical engineering",
+    "group": "GATE CH",
+    "difficulty": "Applied",
+    "duration_mins": 9,
+    "questions_json": [
+      {
+        "id": "gate_ch_m01_q026",
+        "number": 1,
+        "section": "Chemical engineering",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "An irreversible liquid-phase first-order reaction A -> B has rate constant k = 0.060 min^-1. Find its half-life t_{1/2}.",
+        "options": [
+          "8.33 min",
+          "11.55 min",
+          "16.67 min",
+          "23.10 min"
+        ],
+        "correct": 1,
+        "explanation": "First-order decay leaves exp(−kt) of the initial amount. Set this equal to ½. Then t = ln(2)/0.060 ≈ 11.55 min."
+      },
+      {
+        "id": "gate_ch_m01_q027",
+        "number": 2,
+        "section": "Chemical engineering",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "A first-order reaction (k = 0.2 min^-1) runs in an ideal isothermal CSTR with space time τ = 7 min. Find fractional conversion X_A.",
+        "options": [
+          "0.5833",
+          "0.7534",
+          "0.4167",
+          "1.4000"
+        ],
+        "correct": 0,
+        "explanation": "In a perfectly mixed vessel the reaction rate uses the outlet concentration. Balance X = kτ(1−X). With kτ = 1.4 this gives 1.4/2.4 = 0.5833."
+      },
+      {
+        "id": "gate_ch_m01_q028",
+        "number": 3,
+        "section": "Chemical engineering",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "A fluid (ρ = 900 kg/m^3, μ = 0.001 Pa·s) flows at 2.0 m/s inside a smooth pipe of inner diameter 0.08 m. Compute Reynolds number Re.",
+        "options": [
+          "14400",
+          "288000",
+          "72000",
+          "144000"
+        ],
+        "correct": 3,
+        "explanation": "Use the pipe diameter in metres and dynamic viscosity in Pa·s. Re = ρvD/μ = 900 × 2 × 0.08 / 0.001 = 144000, a dimensionless ratio."
+      },
+      {
+        "id": "gate_ch_m01_q029",
+        "number": 4,
+        "section": "Chemical engineering",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "For an ideal binary mixture with constant relative volatility α = 1.90 and liquid mole fraction x = 0.40, find equilibrium vapor mole fraction y.",
+        "options": [
+          "0.7600",
+          "0.4412",
+          "0.5588",
+          "0.4000"
+        ],
+        "correct": 2,
+        "explanation": "Relative volatility relates the vapour and liquid mole ratios. Solving y/(1−y) = 1.9 × 0.4/0.6 gives y = 0.76/1.36 ≈ 0.5588."
+      },
+      {
+        "id": "gate_ch_m01_q030",
+        "number": 5,
+        "section": "Chemical engineering",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "A process stream with mass flow rate 5.0 kg/s and heat capacity 3.00 kJ/(kg K) is heated by 25 K without phase change. Find the heat duty.",
+        "options": [
+          "25.00 kW",
+          "375.00 kW",
+          "75.00 kW",
+          "750.00 kW"
+        ],
+        "correct": 1,
+        "explanation": "Each kilogram takes 3 × 25 = 75 kJ. Heating 5 kg each second takes 375 kJ/s, equal to 375 kW."
+      },
+      {
+        "id": "gate_ch_m01_q032",
+        "number": 6,
+        "section": "Chemical engineering",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "Assume constant volumetric flow. An ideal PFR processes a first-order reaction with k=0.2 min^-1 and space time 5 min. Find conversion.",
+        "options": [
+          "0.800",
+          "0.632",
+          "0.400",
+          "0.500"
+        ],
+        "correct": 1,
+        "explanation": "For constant volumetric flow in plug flow, the fraction remaining is exp(−kτ). Here kτ = 1 and conversion is 1−exp(−1) ≈ 0.632."
+      }
+    ],
+    "total_marks": 6,
+    "question_count": 6
+  }
+]

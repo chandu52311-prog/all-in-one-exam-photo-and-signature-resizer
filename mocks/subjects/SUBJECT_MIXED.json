@@ -1,0 +1,99 @@
+[
+  {
+    "slug": "subject-mixed-mock-01",
+    "title": "Quantitative reasoning",
+    "question_count": 5,
+    "duration_mins": 6,
+    "total_marks": 5,
+    "questions_json": [
+      {
+        "id": "maths_m01_q001",
+        "number": 1,
+        "section": "Mathematics",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "Find the area of a circle of radius 14 cm (using π = 22/7).",
+        "options": [
+          "88 sq.cm",
+          "1232 sq.cm",
+          "308 sq.cm",
+          "616 sq.cm"
+        ],
+        "correct": 3,
+        "explanation": "Area = (22/7) × (14)^2 = 22 × 7 × 4 = 616 sq.cm."
+      },
+      {
+        "id": "maths_m01_q002",
+        "number": 2,
+        "section": "Mathematics",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "A quadratic equation x^2 - 11x + 28 = 0 has roots α and β. What is the value of (1/α + 1/β)?",
+        "options": [
+          "11",
+          "28",
+          "11/28",
+          "28/11"
+        ],
+        "correct": 2,
+        "explanation": "1/α + 1/β = (α + β)/(αβ) = sum/product = 11/28."
+      },
+      {
+        "id": "aptitude_m01_q001",
+        "number": 3,
+        "section": "Quantitative Aptitude & DI",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "Find the difference between 2-year compound interest (compounded annually) and 2-year simple interest on ₹10701 at 11% per annum. Round to the nearest paisa.",
+        "options": [
+          "₹258.96",
+          "₹64.74",
+          "₹2354.22",
+          "₹129.48"
+        ],
+        "correct": 3,
+        "explanation": "Interest on the first year’s interest gives 10701 × 0.11 × 0.11 = ₹129.4821, or ₹129.48."
+      },
+      {
+        "id": "aptitude_m01_q002",
+        "number": 4,
+        "section": "Quantitative Aptitude & DI",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "Branch X processes a batch of loan files in 12 hours and Branch Y processes the same batch in 36 hours. Working together, how many hours do they take?",
+        "options": [
+          "10.35 hours",
+          "48.00 hours",
+          "9.00 hours",
+          "24.00 hours"
+        ],
+        "correct": 2,
+        "explanation": "Add work rates, not durations. Together they finish 1/12 + 1/36 = 4/36 of a batch each hour. One batch takes 36/4 = 9 hours.",
+        "circuit_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 135\" width=\"420\" height=\"135\"><rect x=\"0\" y=\"0\" width=\"420\" height=\"135\" rx=\"8\" fill=\"#0f172a\"/><rect x=\"24\" y=\"30\" width=\"106\" height=\"52\" rx=\"6\" fill=\"#1e293b\" stroke=\"#38bdf8\" stroke-width=\"2\"/><text x=\"77\" y=\"60\" fill=\"#f8fafc\" font-size=\"11\" text-anchor=\"middle\">Input / Source</text><line x1=\"130\" y1=\"56\" x2=\"157\" y2=\"56\" stroke=\"#fbbf24\" stroke-width=\"2\"/><rect x=\"157\" y=\"30\" width=\"106\" height=\"52\" rx=\"6\" fill=\"#1e293b\" stroke=\"#fbbf24\" stroke-width=\"2\"/><text x=\"210\" y=\"60\" fill=\"#fef3c7\" font-size=\"11\" text-anchor=\"middle\">Core Process</text><line x1=\"263\" y1=\"56\" x2=\"290\" y2=\"56\" stroke=\"#34d399\" stroke-width=\"2\"/><rect x=\"290\" y=\"30\" width=\"106\" height=\"52\" rx=\"6\" fill=\"#1e293b\" stroke=\"#34d399\" stroke-width=\"2\"/><text x=\"343\" y=\"60\" fill=\"#d1fae5\" font-size=\"11\" text-anchor=\"middle\">Output / Result</text><text x=\"210\" y=\"114\" fill=\"#94a3b8\" font-size=\"11\" text-anchor=\"middle\">Aptitude Mastery</text></svg>"
+      },
+      {
+        "id": "reasoning_m01_q001",
+        "number": 5,
+        "section": "Reasoning & Analytical Ability",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "What comes next in the logical number sequence: 5, 18, 57, 174, ?",
+        "options": [
+          "528",
+          "180",
+          "522",
+          "525"
+        ],
+        "correct": 3,
+        "explanation": "Rule is Next = Prev × 3 + 3; thus 174 × 3 + 3 = 525."
+      }
+    ],
+    "group": "Subject practice",
+    "difficulty": "Applied"
+  }
+]

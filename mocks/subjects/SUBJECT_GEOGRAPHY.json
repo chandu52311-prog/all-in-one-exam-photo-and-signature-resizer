@@ -1,0 +1,132 @@
+[
+  {
+    "slug": "subject-geography-mock-01",
+    "title": "Landforms and wetlands",
+    "group": "General studies · geography",
+    "difficulty": "Foundation",
+    "duration_mins": 6,
+    "questions_json": [
+      {
+        "id": "appsc_group_1_m01_q061",
+        "number": 1,
+        "section": "Landforms and wetlands",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "In which state or territory is Kaziranga National Park located?",
+        "options": [
+          "Karnataka",
+          "Rajasthan",
+          "Uttarakhand",
+          "Assam"
+        ],
+        "correct": 3,
+        "explanation": "Locate the Brahmaputra floodplain in Assam. Kaziranga lies in that landscape and is associated with the greater one-horned rhinoceros."
+      },
+      {
+        "id": "appsc_group_1_m01_q062",
+        "number": 2,
+        "section": "Landforms and wetlands",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "In which state or territory is Gir National Park located?",
+        "options": [
+          "Gujarat",
+          "West Bengal",
+          "Karnataka",
+          "Odisha"
+        ],
+        "correct": 0,
+        "explanation": "Gir is in the Saurashtra region of Gujarat. Its dry forest habitat is associated with the Asiatic lion."
+      },
+      {
+        "id": "appsc_group_1_m01_q144",
+        "number": 3,
+        "section": "Landforms and wetlands",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "Which description is correctly associated with Western Ghats?",
+        "options": [
+          "a Manipur lake known for floating phumdis",
+          "run roughly parallel to India's western coast",
+          "between the Pir Panjal and Greater Himalaya ranges",
+          "a tidal mangrove region in the Ganga-Brahmaputra delta"
+        ],
+        "correct": 1,
+        "explanation": "Trace the mountain belt inland from the Arabian Sea. Its broad alignment follows the western coastline of peninsular India."
+      },
+      {
+        "id": "appsc_group_1_m01_q147",
+        "number": 4,
+        "section": "Landforms and wetlands",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "Which description is correctly associated with Sundarbans?",
+        "options": [
+          "a tidal mangrove region in the Ganga-Brahmaputra delta",
+          "a Manipur lake known for floating phumdis",
+          "between the Pir Panjal and Greater Himalaya ranges",
+          "an ancient mountain system of north-western India"
+        ],
+        "correct": 0,
+        "explanation": "The Sundarbans occupy a tidal delta shared by India and Bangladesh. Salt-tolerant mangroves distinguish this landscape from an inland lake."
+      },
+      {
+        "id": "appsc_group_1_m01_q148",
+        "number": 5,
+        "section": "Landforms and wetlands",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "Which description is correctly associated with Chilika Lake?",
+        "options": [
+          "between the Pir Panjal and Greater Himalaya ranges",
+          "a brackish-water lagoon on the Odisha coast",
+          "form a discontinuous range along eastern India",
+          "run roughly parallel to India's western coast"
+        ],
+        "correct": 1,
+        "explanation": "Chilika connects to the Bay of Bengal along Odisha’s coast. River and marine inputs make it a brackish lagoon."
+      },
+      {
+        "id": "appsc_group_1_m01_q149",
+        "number": 6,
+        "section": "Landforms and wetlands",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "Which description is correctly associated with Loktak Lake?",
+        "options": [
+          "occupies much of peninsular India south of the Narmada",
+          "a Manipur lake known for floating phumdis",
+          "a tidal mangrove region in the Ganga-Brahmaputra delta",
+          "form a discontinuous range along eastern India"
+        ],
+        "correct": 1,
+        "explanation": "The floating masses of vegetation and organic matter called phumdis identify Loktak in Manipur."
+      },
+      {
+        "id": "appsc_group_1_m01_q150",
+        "number": 7,
+        "section": "Landforms and wetlands",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "Which description is correctly associated with Rann of Kutch?",
+        "options": [
+          "run roughly parallel to India's western coast",
+          "a seasonal salt marsh in Gujarat",
+          "a brackish-water lagoon on the Odisha coast",
+          "located mainly in Rajasthan in north-western India"
+        ],
+        "correct": 1,
+        "explanation": "The Rann is a salt marsh in Gujarat. Seasonal inundation followed by evaporation explains the broad exposed salt surface."
+      }
+    ],
+    "total_marks": 7,
+    "question_count": 7
+  }
+]

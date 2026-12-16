@@ -6,7 +6,7 @@
 
 if (window.pdfjsLib) {
   pdfjsLib.GlobalWorkerOptions.workerSrc =
-    'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+    '/vendor/pdf.worker.min.js';
 }
 
 const PDFSuite = {
@@ -23,6 +23,8 @@ const PDFSuite = {
 
   init() {
     this.renderUI();
+    const tool = location.hash.slice(1);
+    if (document.getElementById('tool-btn-'+tool)) this.setTool(tool);
   },
 
   revokeLastUrl() {
@@ -168,6 +170,7 @@ const PDFSuite = {
   setTool(tool) {
     this.invalidateCompression();
     this.activeTool = tool;
+    if (typeof location !== 'undefined') history.replaceState(null, '', '#'+tool);
     this.uploadedFiles = [];
 
     document.querySelectorAll('.pdf-tool-card').forEach(b => {
@@ -199,7 +202,7 @@ const PDFSuite = {
               `).join('')}
             </div>
           </div>
-          <div id="pdf-drop-box" onclick="document.getElementById('pdfFileInput').click()" class="border-2 border-dashed border-amber-400/40 hover:border-amber-300 rounded-xl p-6 sm:p-8 text-center cursor-pointer bg-white/[0.02] transition">
+          <div id="pdf-drop-box" tabindex="0" role="button" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click()}" onclick="document.getElementById('pdfFileInput').click()" class="border-2 border-dashed border-amber-400/40 hover:border-amber-300 rounded-xl p-6 sm:p-8 text-center cursor-pointer bg-white/[0.02] transition">
             <i data-lucide="minimize-2" class="w-9 h-9 text-amber-300 mx-auto mb-2"></i>
             <p class="text-sm font-semibold text-white break-all" id="pdf-file-label">Click to Select Certificate PDF</p>
             <p class="text-[11px] text-slate-400 mt-1">Lossless cleanup first, then adaptive image compression. Selectable text and vectors stay intact; image-heavy files are processed locally in a cancellable worker.</p>
@@ -217,7 +220,7 @@ const PDFSuite = {
     } else if (this.activeTool === 'merge') {
       ws.innerHTML = `
         <div class="space-y-4">
-          <div id="pdf-drop-box" onclick="document.getElementById('mergePdfInput').click()" class="border-2 border-dashed border-amber-400/40 hover:border-amber-300 rounded-xl p-6 sm:p-8 text-center cursor-pointer bg-white/[0.02] transition">
+          <div id="pdf-drop-box" tabindex="0" role="button" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click()}" onclick="document.getElementById('mergePdfInput').click()" class="border-2 border-dashed border-amber-400/40 hover:border-amber-300 rounded-xl p-6 sm:p-8 text-center cursor-pointer bg-white/[0.02] transition">
             <i data-lucide="git-merge" class="w-9 h-9 text-amber-300 mx-auto mb-2"></i>
             <p class="text-sm font-semibold text-white break-all" id="pdf-file-label">Click to Select 2 or More PDF Files</p>
             <p class="text-[11px] text-slate-400 mt-1">Combine marksheets or certificates in selected order</p>
@@ -233,7 +236,7 @@ const PDFSuite = {
     } else if (this.activeTool === 'img2pdf') {
       ws.innerHTML = `
         <div class="space-y-4">
-          <div id="pdf-drop-box" onclick="document.getElementById('img2pdfInput').click()" class="border-2 border-dashed border-amber-400/40 hover:border-amber-300 rounded-xl p-6 sm:p-8 text-center cursor-pointer bg-white/[0.02] transition">
+          <div id="pdf-drop-box" tabindex="0" role="button" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click()}" onclick="document.getElementById('img2pdfInput').click()" class="border-2 border-dashed border-amber-400/40 hover:border-amber-300 rounded-xl p-6 sm:p-8 text-center cursor-pointer bg-white/[0.02] transition">
             <i data-lucide="images" class="w-9 h-9 text-amber-300 mx-auto mb-2"></i>
             <p class="text-sm font-semibold text-white break-all" id="pdf-file-label">Click to Select Certificate Images</p>
             <p class="text-[11px] text-slate-400 mt-1">Convert JPG, PNG, or WebP scans into clean A4 PDF</p>
@@ -249,7 +252,7 @@ const PDFSuite = {
     } else if (this.activeTool === 'pdf2img') {
       ws.innerHTML = `
         <div class="space-y-4">
-          <div id="pdf-drop-box" onclick="document.getElementById('pdf2imgInput').click()" class="border-2 border-dashed border-amber-400/40 hover:border-amber-300 rounded-xl p-6 sm:p-8 text-center cursor-pointer bg-white/[0.02] transition">
+          <div id="pdf-drop-box" tabindex="0" role="button" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click()}" onclick="document.getElementById('pdf2imgInput').click()" class="border-2 border-dashed border-amber-400/40 hover:border-amber-300 rounded-xl p-6 sm:p-8 text-center cursor-pointer bg-white/[0.02] transition">
             <i data-lucide="file-image" class="w-9 h-9 text-amber-300 mx-auto mb-2"></i>
             <p class="text-sm font-semibold text-white break-all" id="pdf-file-label">Select PDF to Extract Page as JPG</p>
             <p class="text-[11px] text-slate-400 mt-1">Renders selected page into a crisp high-res JPG</p>
@@ -268,7 +271,7 @@ const PDFSuite = {
     } else if (this.activeTool === 'split') {
       ws.innerHTML = `
         <div class="space-y-4">
-          <div id="pdf-drop-box" onclick="document.getElementById('splitPdfInput').click()" class="border-2 border-dashed border-amber-400/40 hover:border-amber-300 rounded-xl p-6 sm:p-8 text-center cursor-pointer bg-white/[0.02] transition">
+          <div id="pdf-drop-box" tabindex="0" role="button" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click()}" onclick="document.getElementById('splitPdfInput').click()" class="border-2 border-dashed border-amber-400/40 hover:border-amber-300 rounded-xl p-6 sm:p-8 text-center cursor-pointer bg-white/[0.02] transition">
             <i data-lucide="scissors" class="w-9 h-9 text-amber-300 mx-auto mb-2"></i>
             <p class="text-sm font-semibold text-white break-all" id="pdf-file-label">Select PDF to Split / Extract Pages</p>
             <p class="text-[11px] text-slate-400 mt-1">Extract specific pages (e.g., 1, 1-2, or 1,3-4) from a PDF</p>
@@ -416,7 +419,7 @@ const PDFSuite = {
   },
 
   async extractPdfTextPages(bytes) {
-    const pdf = await pdfjsLib.getDocument({ data: new Uint8Array(bytes) }).promise;
+    const pdf = await pdfjsLib.getDocument({ isEvalSupported:false, data: new Uint8Array(bytes) }).promise;
     const pageCount = pdf.numPages;
     const textPages = [];
     const pageMetrics = [];
@@ -481,7 +484,7 @@ const PDFSuite = {
       downloadBtn.classList.add('hidden');
     }
     outputCard.classList.remove('hidden');
-    outputCard.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    outputCard.scrollIntoView({ behavior: window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block: 'nearest' });
   },
 
   runCompressionWorker(inputBuffer, targetBytes, requestId, onProgress) {
@@ -806,7 +809,7 @@ const PDFSuite = {
     try {
       const file = this.uploadedFiles[0];
       const arrayBuffer = await file.arrayBuffer();
-      const pdf = await pdfjsLib.getDocument({ data: new Uint8Array(arrayBuffer) }).promise;
+      const pdf = await pdfjsLib.getDocument({ isEvalSupported:false, data: new Uint8Array(arrayBuffer) }).promise;
       const totalPages = pdf.numPages || 1;
       const targetPage = Number.isInteger(requestedPage) && requestedPage >= 1 && requestedPage <= totalPages
         ? requestedPage
@@ -901,7 +904,7 @@ const PDFSuite = {
       if (downloadText) downloadText.innerText = downloadLabel || `Download ${filename}`;
 
       outputCard.classList.remove('hidden');
-      outputCard.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      outputCard.scrollIntoView({ behavior: window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block: 'nearest' });
     }
   }
 };

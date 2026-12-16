@@ -1,0 +1,81 @@
+[
+  {
+    "slug": "subject-cs-mock-01",
+    "title": "Computer science",
+    "group": "GATE CS",
+    "difficulty": "Applied",
+    "duration_mins": 6,
+    "questions_json": [
+      {
+        "id": "gate_cs_m01_q026",
+        "number": 1,
+        "section": "Computer science",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "A perfect binary tree has 31 nodes (root at depth 0). What is its height?",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "15"
+        ],
+        "correct": 1,
+        "explanation": "A perfect tree with height h has 2^(h+1)−1 nodes. Adding one gives 32 = 2⁵. The five levels run from depth 0 to depth 4."
+      },
+      {
+        "id": "gate_cs_m01_q032",
+        "number": 2,
+        "section": "Computer science",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "A byte-addressable system has 32-bit virtual addresses and 4 KiB pages. How many virtual page-number bits are there?",
+        "options": [
+          "32",
+          "20",
+          "10",
+          "12"
+        ],
+        "correct": 1,
+        "explanation": "A 4 KiB page contains 4096 bytes, so 12 bits encode the offset. Subtracting from 32 leaves 20 virtual page-number bits."
+      },
+      {
+        "id": "gate_cs_m01_q033",
+        "number": 3,
+        "section": "Computer science",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "A cache has hit time 2 ns, miss rate 5%, and miss penalty 40 ns. Find AMAT.",
+        "options": [
+          "2.4 ns",
+          "3 ns",
+          "42 ns",
+          "4 ns"
+        ],
+        "correct": 3,
+        "explanation": "Every access pays the 2 ns hit time. Only 5% pay the extra 40 ns. The average is 2 + 0.05 × 40 = 4 ns."
+      },
+      {
+        "id": "gate_cs_m01_q029",
+        "number": 4,
+        "section": "Computer science",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "How many usable host IPv4 addresses are available in a /28 CIDR subnet?",
+        "options": [
+          "7",
+          "4",
+          "14",
+          "16"
+        ],
+        "correct": 2,
+        "explanation": "The prefix leaves four host bits and 16 combinations. Exclude the conventional network and broadcast addresses to obtain 14 usable host addresses."
+      }
+    ],
+    "total_marks": 4,
+    "question_count": 4
+  }
+]

@@ -1,0 +1,1602 @@
+[
+  {
+    "id": "SSC_CGL-01-1",
+    "topic": "Series",
+    "en": "Follow the increasing odd gaps. What succeeds 7, 12, 19, 28, 39?",
+    "options": [
+      "50",
+      "54",
+      "51",
+      "52"
+    ],
+    "explanation": "Gaps 5,7,9,11 lead to 13. Add 13 to 39.",
+    "key": "D",
+    "marks": 2,
+    "section": "Reasoning",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-2",
+    "topic": "Analogy",
+    "en": "Which pair has the same tool-to-measurement relation as barometer : pressure?",
+    "options": [
+      "distance : odometer",
+      "litre : capacity",
+      "hygrometer : humidity",
+      "pendulum : mass"
+    ],
+    "explanation": "A hygrometer measures humidity just as a barometer measures pressure.",
+    "key": "C",
+    "marks": 2,
+    "section": "Reasoning",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-3",
+    "topic": "Position",
+    "en": "Asha is eighth from the front and twice as far in rank from the back. How many are in line?",
+    "options": [
+      "22",
+      "24",
+      "25",
+      "23"
+    ],
+    "explanation": "Her rear rank is 16. Add both ranks and subtract the double count of Asha.",
+    "key": "D",
+    "marks": 2,
+    "section": "Reasoning",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-4",
+    "topic": "Classification",
+    "en": "Which number has a different prime factor base from the other three prime powers?",
+    "options": [
+      "16",
+      "32",
+      "81",
+      "128"
+    ],
+    "explanation": "81 is 3⁴. The remaining numbers are powers of two.",
+    "key": "C",
+    "marks": 2,
+    "section": "Reasoning",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-5",
+    "topic": "Substitution",
+    "en": "In a reversed alphabet A maps to Z. What replaces GLOW?",
+    "options": [
+      "TOLD",
+      "UOLD",
+      "TOLC",
+      "TLOW"
+    ],
+    "explanation": "Complement positions to 27. G,L,O,W map to T,O,L,D respectively.",
+    "key": "A",
+    "marks": 2,
+    "section": "Reasoning",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-6",
+    "topic": "Syllogism",
+    "en": "All pearls in a tray are white. Some are drilled. Which statement must hold?",
+    "options": [
+      "All white items are pearls",
+      "No drilled item is white",
+      "Some white items are drilled",
+      "Every pearl is drilled"
+    ],
+    "explanation": "A drilled pearl supplies a witness to both properties.",
+    "key": "C",
+    "marks": 2,
+    "section": "Reasoning",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-7",
+    "topic": "Directions",
+    "en": "From east, turn 150° left then 60° right. Which way are you facing?",
+    "options": [
+      "South",
+      "West",
+      "North",
+      "East"
+    ],
+    "explanation": "Net rotation is 90 degrees anticlockwise from east.",
+    "key": "C",
+    "marks": 2,
+    "section": "Reasoning",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-8",
+    "topic": "Family",
+    "en": "R is the only daughter of K. K is father of S, a boy. How is S related to R?",
+    "options": [
+      "Son",
+      "Uncle",
+      "Brother",
+      "Father"
+    ],
+    "explanation": "Both have K as father and S is male, making S a brother.",
+    "key": "C",
+    "marks": 2,
+    "section": "Reasoning",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-9",
+    "topic": "Calendar",
+    "en": "If 2 March is Thursday, what weekday is 1 April that year?",
+    "options": [
+      "Monday",
+      "Saturday",
+      "Friday",
+      "Sunday"
+    ],
+    "explanation": "Thirty days elapse. Four weeks and two days move Thursday to Saturday.",
+    "key": "B",
+    "marks": 2,
+    "section": "Reasoning",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-10",
+    "topic": "Coding",
+    "en": "A code doubles each alphabet position then adds one. How is CAB written with separators?",
+    "options": [
+      "5-3-7",
+      "7-3-5",
+      "6-2-4",
+      "7-1-5"
+    ],
+    "explanation": "Positions 3,1,2 become 7,3,5 by applying 2n+1.",
+    "key": "B",
+    "marks": 2,
+    "section": "Reasoning",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-11",
+    "topic": "Order",
+    "en": "Five runners finish without ties. L beats M but trails P. N beats P. Q trails M. Who is third?",
+    "options": [
+      "M",
+      "N",
+      "P",
+      "L"
+    ],
+    "explanation": "The strict order is N, P, L, M, Q from fastest to slowest.",
+    "key": "D",
+    "marks": 2,
+    "section": "Reasoning",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-12",
+    "topic": "Clock",
+    "en": "At 3:40 what is the smaller angle between the hands?",
+    "options": [
+      "140°",
+      "120°",
+      "130°",
+      "150°"
+    ],
+    "explanation": "Minute hand is at 240° and hour hand at 90+20 = 110°. Subtraction gives 130°.",
+    "key": "C",
+    "marks": 2,
+    "section": "Reasoning",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-13",
+    "topic": "Spatial",
+    "en": "A cube painted on every face is cut into 64 equal small cubes. How many have exactly two painted faces?",
+    "options": [
+      "12",
+      "32",
+      "16",
+      "24"
+    ],
+    "explanation": "Each of 12 edges has two noncorner cubes in a four-per-side subdivision.",
+    "key": "D",
+    "marks": 2,
+    "section": "Reasoning",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-14",
+    "topic": "Logic",
+    "en": "Only applicants with passes may enter. No visitor has a pass. What follows under this rule?",
+    "options": [
+      "Some visitors may enter",
+      "Every pass holder is a visitor",
+      "No visitor may enter",
+      "All applicants may enter"
+    ],
+    "explanation": "A required condition for entry fails for every visitor.",
+    "key": "C",
+    "marks": 2,
+    "section": "Reasoning",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-15",
+    "topic": "Operations",
+    "en": "If ★ means add and ◆ means multiply, evaluate 7 ★ 4 ◆ 3 with normal arithmetic precedence.",
+    "options": [
+      "33",
+      "28",
+      "24",
+      "19"
+    ],
+    "explanation": "Perform the product 4 times 3 first, then add 7.",
+    "key": "D",
+    "marks": 2,
+    "section": "Reasoning",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-16",
+    "topic": "Series",
+    "en": "In the pattern AZ, CX, EV, GT, which pair follows if both shifts continue?",
+    "options": [
+      "IQ",
+      "IS",
+      "IR",
+      "HR"
+    ],
+    "explanation": "First letters advance two positions while the second letters retreat two.",
+    "key": "C",
+    "marks": 2,
+    "section": "Reasoning",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-17",
+    "topic": "Sets",
+    "en": "Out of 52 students, 33 cycle, 24 swim and 9 do neither. How many do both?",
+    "options": [
+      "19",
+      "12",
+      "5",
+      "14"
+    ],
+    "explanation": "The union is 43. The two totals add to 57 so the overlap is 14.",
+    "key": "D",
+    "marks": 2,
+    "section": "Reasoning",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-18",
+    "topic": "Dictionary",
+    "en": "Which word comes immediately after coral when these four and coral are sorted alphabetically?",
+    "options": [
+      "crane",
+      "cord",
+      "cost",
+      "copy"
+    ],
+    "explanation": "Copy precedes coral. Among the later choices cord shares the longest prefix and comes first.",
+    "key": "B",
+    "marks": 2,
+    "section": "Reasoning",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-19",
+    "topic": "Seating",
+    "en": "In a row facing north U is just left of V and W just right of V. X is just left of U. Who sits two places right of X?",
+    "options": [
+      "U",
+      "V",
+      "W",
+      "Cannot tell"
+    ],
+    "explanation": "The immediate-neighbour chain reads X U V W from left to right.",
+    "key": "B",
+    "marks": 2,
+    "section": "Reasoning",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-20",
+    "topic": "Inference",
+    "en": "A bell rings whenever a train arrives. During a quiet hour no bell rang. Assuming the rule holds, what is certain?",
+    "options": [
+      "The station was closed",
+      "The bell was broken",
+      "A train departed",
+      "No train arrived"
+    ],
+    "explanation": "An arrival would have produced a ring, contradicting the observation.",
+    "key": "D",
+    "marks": 2,
+    "section": "Reasoning",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-21",
+    "topic": "Pattern",
+    "en": "In each triple the last number is the product of the first two minus their sum. Complete (8,5,?).",
+    "options": [
+      "29",
+      "53",
+      "27",
+      "40"
+    ],
+    "explanation": "The product is 40. Subtract the sum 13 to obtain 27.",
+    "key": "C",
+    "marks": 2,
+    "section": "Reasoning",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-22",
+    "topic": "Mirror",
+    "en": "A vertical mirror shows a standard analogue clock reading 8:25. What is the actual time?",
+    "options": [
+      "3:25",
+      "3:35",
+      "4:25",
+      "4:35"
+    ],
+    "explanation": "Reflection reverses the dial. Subtract the displayed time from 12:00.",
+    "key": "B",
+    "marks": 2,
+    "section": "Reasoning",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-23",
+    "topic": "Paths",
+    "en": "A grid trip needs two east moves and two north moves. How many shortest routes start east?",
+    "options": [
+      "2",
+      "3",
+      "6",
+      "4"
+    ],
+    "explanation": "After the initial move the remaining east move has three possible positions.",
+    "key": "B",
+    "marks": 2,
+    "section": "Reasoning",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-24",
+    "topic": "Missing value",
+    "en": "A machine first subtracts 4 then triples the result. Which input produces 39?",
+    "options": [
+      "17",
+      "15",
+      "13",
+      "21"
+    ],
+    "explanation": "Undo the tripling to obtain 13 and add back 4.",
+    "key": "A",
+    "marks": 2,
+    "section": "Reasoning",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-25",
+    "topic": "Data sufficiency",
+    "en": "For positive integers a,b, is a greater than b? I. a+b=12. II. a−b=2. Which evidence suffices?",
+    "options": [
+      "Neither even together",
+      "I alone",
+      "II alone",
+      "Only together"
+    ],
+    "explanation": "A positive difference decides the comparison. The sum permits either ordering.",
+    "key": "C",
+    "marks": 2,
+    "section": "Reasoning",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-26",
+    "topic": "Polity",
+    "en": "Which constitutional body recommends division of net tax proceeds between the Union and states?",
+    "options": [
+      "UPSC",
+      "GST Council",
+      "Election Commission",
+      "Finance Commission"
+    ],
+    "explanation": "Article 280 assigns tax distribution recommendations to the Finance Commission.",
+    "key": "D",
+    "marks": 2,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-27",
+    "topic": "History",
+    "en": "What was the coastal destination of Gandhi’s 1930 Salt March?",
+    "options": [
+      "Champaran",
+      "Surat",
+      "Dandi",
+      "Bardoli"
+    ],
+    "explanation": "The march from Sabarmati culminated at Dandi in April 1930.",
+    "key": "C",
+    "marks": 2,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-28",
+    "topic": "Geography",
+    "en": "The Narmada drains into which body of water?",
+    "options": [
+      "Chilika Lake",
+      "Arabian Sea",
+      "Bay of Bengal",
+      "Gulf of Mannar"
+    ],
+    "explanation": "The west-flowing Narmada reaches the Gulf of Khambhat on the Arabian Sea.",
+    "key": "B",
+    "marks": 2,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-29",
+    "topic": "Economics",
+    "en": "What does real GDP measure differently from nominal GDP?",
+    "options": [
+      "Only agricultural wages",
+      "Output at constant prices",
+      "Only government receipts",
+      "Exports alone"
+    ],
+    "explanation": "Constant prices remove the effect of price changes when comparing production.",
+    "key": "B",
+    "marks": 2,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-30",
+    "topic": "Physics",
+    "en": "When light enters glass obliquely from air, which quantity stays unchanged at a stationary boundary?",
+    "options": [
+      "Frequency",
+      "Speed",
+      "Wavelength",
+      "Angle to the normal"
+    ],
+    "explanation": "The boundary oscillates at the incident frequency while propagation speed changes.",
+    "key": "A",
+    "marks": 2,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-31",
+    "topic": "Chemistry",
+    "en": "Which element has the ground-state shell distribution 2,8,3 in a neutral atom?",
+    "options": [
+      "Magnesium",
+      "Silicon",
+      "Aluminium",
+      "Sodium"
+    ],
+    "explanation": "The electron count is 13. The element of atomic number 13 is aluminium.",
+    "key": "C",
+    "marks": 2,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-32",
+    "topic": "Environment",
+    "en": "Which atmospheric region contains most of the ozone that absorbs solar ultraviolet radiation?",
+    "options": [
+      "Mesosphere",
+      "Troposphere",
+      "Exosphere",
+      "Stratosphere"
+    ],
+    "explanation": "The major ozone concentration occurs in the stratosphere above the weather layer.",
+    "key": "D",
+    "marks": 2,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-33",
+    "topic": "Arts",
+    "en": "The dance form Sattriya developed in monastic institutions in which state?",
+    "options": [
+      "Manipur",
+      "Odisha",
+      "Kerala",
+      "Assam"
+    ],
+    "explanation": "The Vaishnava satras of Assam sustained this performance tradition.",
+    "key": "D",
+    "marks": 2,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-34",
+    "topic": "Literature",
+    "en": "Who wrote the novel Godaan?",
+    "options": [
+      "Mulk Raj Anand",
+      "R K Narayan",
+      "Bankim Chandra Chatterjee",
+      "Premchand"
+    ],
+    "explanation": "Premchand’s Godaan follows the rural household of Hori and Dhania.",
+    "key": "D",
+    "marks": 2,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-35",
+    "topic": "History",
+    "en": "The Great Bath is associated with which Harappan site?",
+    "options": [
+      "Lothal",
+      "Dholavira",
+      "Mohenjo-daro",
+      "Kalibangan"
+    ],
+    "explanation": "The large brick-lined tank conventionally called the Great Bath was excavated at Mohenjo-daro.",
+    "key": "C",
+    "marks": 2,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-36",
+    "topic": "Polity",
+    "en": "Which part of the Indian Constitution contains the Directive Principles of State Policy?",
+    "options": [
+      "Part III",
+      "Part IVA",
+      "Part II",
+      "Part IV"
+    ],
+    "explanation": "Articles 36 to 51 in Part IV set out the Directive Principles.",
+    "key": "D",
+    "marks": 2,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-37",
+    "topic": "Geography",
+    "en": "Which one is a tributary of the Yamuna?",
+    "options": [
+      "Kosi",
+      "Chambal",
+      "Teesta",
+      "Mahanadi"
+    ],
+    "explanation": "The Chambal joins the Yamuna near the Uttar Pradesh and Madhya Pradesh border region.",
+    "key": "B",
+    "marks": 2,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-38",
+    "topic": "Science",
+    "en": "Which plant tissue conducts sugars from source leaves to growing regions?",
+    "options": [
+      "Cork",
+      "Epidermis",
+      "Xylem",
+      "Phloem"
+    ],
+    "explanation": "Phloem transports organic solutes, while xylem mainly carries water and minerals.",
+    "key": "D",
+    "marks": 2,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-39",
+    "topic": "Economics",
+    "en": "A general fall in the rate of inflation while prices continue rising is called what?",
+    "options": [
+      "Deflation",
+      "Devaluation",
+      "Depreciation",
+      "Disinflation"
+    ],
+    "explanation": "A smaller positive inflation rate means prices rise more slowly, which is disinflation.",
+    "key": "D",
+    "marks": 2,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-40",
+    "topic": "Sports",
+    "en": "Which sport uses the terms deuce, advantage and double fault together?",
+    "options": [
+      "Tennis",
+      "Basketball",
+      "Hockey",
+      "Cricket"
+    ],
+    "explanation": "Tennis scoring uses deuce and advantage, and two failed serves produce a double fault.",
+    "key": "A",
+    "marks": 2,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-41",
+    "topic": "Computing",
+    "en": "Which component normally loses its working contents when power is removed?",
+    "options": [
+      "Flash storage",
+      "DRAM",
+      "ROM",
+      "Optical disc"
+    ],
+    "explanation": "Dynamic random access memory needs continuing power and refresh to retain bits.",
+    "key": "B",
+    "marks": 2,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-42",
+    "topic": "Astronomy",
+    "en": "Which planet takes the least time to complete one orbit of the Sun?",
+    "options": [
+      "Earth",
+      "Mars",
+      "Mercury",
+      "Venus"
+    ],
+    "explanation": "Mercury has the smallest orbital radius among the planets and a period near 88 Earth days.",
+    "key": "C",
+    "marks": 2,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-43",
+    "topic": "History",
+    "en": "The inscriptions at Prayagraj praising Samudragupta were composed by whom?",
+    "options": [
+      "Kautilya",
+      "Kalidasa",
+      "Banabhatta",
+      "Harisena"
+    ],
+    "explanation": "Harisena was the court poet associated with Samudragupta’s Prayaga Prashasti.",
+    "key": "D",
+    "marks": 2,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-44",
+    "topic": "Public institutions",
+    "en": "Where is the principal seat of the International Court of Justice?",
+    "options": [
+      "The Hague",
+      "Vienna",
+      "Geneva",
+      "Paris"
+    ],
+    "explanation": "The Court sits at the Peace Palace in The Hague in the Netherlands.",
+    "key": "A",
+    "marks": 2,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-45",
+    "topic": "Culture",
+    "en": "The rock-cut caves of Ajanta are best known for paintings predominantly linked with which tradition?",
+    "options": [
+      "Zoroastrianism",
+      "Jainism",
+      "Sikhism",
+      "Buddhism"
+    ],
+    "explanation": "The Buddhist monasteries and prayer halls include paintings of Jataka narratives.",
+    "key": "D",
+    "marks": 2,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-46",
+    "topic": "Chemistry",
+    "en": "A neutral atom loses two electrons. What happens to its mass number?",
+    "options": [
+      "It stays unchanged",
+      "It increases by two",
+      "It becomes zero",
+      "It falls by two"
+    ],
+    "explanation": "Mass number counts protons and neutrons. Ionisation changes neither count.",
+    "key": "A",
+    "marks": 2,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-47",
+    "topic": "Geography",
+    "en": "Which soil is especially associated with the basaltic Deccan and cotton cultivation?",
+    "options": [
+      "Peaty soil",
+      "Desert sand",
+      "Mountain meadow soil",
+      "Black soil"
+    ],
+    "explanation": "Black regur soil develops over extensive basaltic areas and retains moisture well.",
+    "key": "D",
+    "marks": 2,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-48",
+    "topic": "Polity",
+    "en": "Who presides over a joint sitting of the two Houses of Parliament when the Lok Sabha Speaker is present?",
+    "options": [
+      "Vice-President",
+      "President",
+      "Prime Minister",
+      "Lok Sabha Speaker"
+    ],
+    "explanation": "Article 118 provides for the Speaker to preside over a joint sitting when present.",
+    "key": "D",
+    "marks": 2,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-49",
+    "topic": "Physics",
+    "en": "A sound wave travels from one region of still air to another at higher temperature. What generally happens to its speed?",
+    "options": [
+      "It falls to zero",
+      "It remains exactly fixed",
+      "It increases",
+      "It becomes negative"
+    ],
+    "explanation": "For an ideal gas of fixed composition sound speed scales with the square root of absolute temperature.",
+    "key": "C",
+    "marks": 2,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-50",
+    "topic": "Indian economy",
+    "en": "Which activity belongs to the tertiary sector?",
+    "options": [
+      "Iron extraction",
+      "Freight transport",
+      "Wheat cultivation",
+      "Textile manufacturing"
+    ],
+    "explanation": "Transport provides a service. The other activities produce or extract physical goods.",
+    "key": "B",
+    "marks": 2,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-51",
+    "topic": "Percentage",
+    "en": "A price rises by 25% and then falls by 12%. What is the net percentage change?",
+    "options": [
+      "10% rise",
+      "8% rise",
+      "13% rise",
+      "10% fall"
+    ],
+    "explanation": "The successive multipliers give 1.25 × 0.88 = 1.10.",
+    "key": "A",
+    "marks": 2,
+    "section": "Quantitative aptitude",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-52",
+    "topic": "Algebra",
+    "en": "If a positive x satisfies x+1/x=4, evaluate x³+1/x³.",
+    "options": [
+      "52",
+      "60",
+      "64",
+      "48"
+    ],
+    "explanation": "Cube the sum and remove 3(x+1/x), giving 64−12.",
+    "key": "A",
+    "marks": 2,
+    "section": "Quantitative aptitude",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-53",
+    "topic": "Work",
+    "en": "A and B finish a job together in 6 days. A alone takes 10 days. How many days would B need alone?",
+    "options": [
+      "16",
+      "20",
+      "12",
+      "15"
+    ],
+    "explanation": "B contributes 1/6−1/10 = 1/15 of the job daily.",
+    "key": "D",
+    "marks": 2,
+    "section": "Quantitative aptitude",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-54",
+    "topic": "Discount",
+    "en": "Two successive discounts of 20% and 15% equal which single discount?",
+    "options": [
+      "34%",
+      "32%",
+      "35%",
+      "30%"
+    ],
+    "explanation": "The retained fraction is 0.8 × 0.85 = 0.68, leaving 32% off.",
+    "key": "B",
+    "marks": 2,
+    "section": "Quantitative aptitude",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-55",
+    "topic": "Triangles",
+    "en": "A right triangle has legs 9 cm and 12 cm. Find its circumradius.",
+    "options": [
+      "7.5 cm",
+      "10.5 cm",
+      "15 cm",
+      "6 cm"
+    ],
+    "explanation": "Its hypotenuse is 15 cm, the diameter of its circumcircle.",
+    "key": "A",
+    "marks": 2,
+    "section": "Quantitative aptitude",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-56",
+    "topic": "Ratio",
+    "en": "Two quantities are in the ratio 3:7. Adding 12 to each makes it 5:9. Find the original larger amount.",
+    "options": [
+      "35",
+      "21",
+      "42",
+      "63"
+    ],
+    "explanation": "Solve 9(3k+12)=5(7k+12) to obtain k=6. Seven shares equal 42.",
+    "key": "C",
+    "marks": 2,
+    "section": "Quantitative aptitude",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-57",
+    "topic": "Speed",
+    "en": "A cyclist covers a fixed trip at 12 km/h and returns at 18 km/h. What is the overall average speed in km/h?",
+    "options": [
+      "16",
+      "15",
+      "14.4",
+      "13.5"
+    ],
+    "explanation": "For equal distances use 2×12×18/(12+18) = 14.4.",
+    "key": "C",
+    "marks": 2,
+    "section": "Quantitative aptitude",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-58",
+    "topic": "Compound interest",
+    "en": "Find the excess of annual compound over simple interest on ₹8000 for two years at 5% per year.",
+    "options": [
+      "₹20",
+      "₹40",
+      "₹80",
+      "₹200"
+    ],
+    "explanation": "Interest on first-year interest is 8000 × 0.05² = 20.",
+    "key": "A",
+    "marks": 2,
+    "section": "Quantitative aptitude",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-59",
+    "topic": "Mixtures",
+    "en": "A 30 L mixture is 40% milk. How many litres of pure milk must be added to reach 55% milk by volume, assuming additive volumes?",
+    "options": [
+      "15",
+      "8",
+      "12",
+      "10"
+    ],
+    "explanation": "Solve 12+x=0.55(30+x), giving 0.45x=4.5.",
+    "key": "D",
+    "marks": 2,
+    "section": "Quantitative aptitude",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-60",
+    "topic": "Average",
+    "en": "The mean of 12 scores is 35. Replacing 26 by 50 makes the mean what?",
+    "options": [
+      "38",
+      "36",
+      "39",
+      "37"
+    ],
+    "explanation": "The total rises by 24. Dividing by 12 raises the mean by 2.",
+    "key": "D",
+    "marks": 2,
+    "section": "Quantitative aptitude",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-61",
+    "topic": "Trigonometry",
+    "en": "If acute θ satisfies sin θ=7/25, what is tan θ+cot θ?",
+    "options": [
+      "625/168",
+      "168/625",
+      "576/49",
+      "25/24"
+    ],
+    "explanation": "The third side is 24. Add 7/24 and 24/7 over a common denominator.",
+    "key": "A",
+    "marks": 2,
+    "section": "Quantitative aptitude",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-62",
+    "topic": "Number systems",
+    "en": "What is the smallest positive integer divisible by 18 and 24 and leaving remainder 2 on division by 5?",
+    "options": [
+      "72",
+      "216",
+      "360",
+      "144"
+    ],
+    "explanation": "The least common multiple is 72 and it already leaves remainder 2 modulo 5.",
+    "key": "A",
+    "marks": 2,
+    "section": "Quantitative aptitude",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-63",
+    "topic": "Profit",
+    "en": "A seller gains 20% after giving 25% off the marked price. By what percentage does the marked price exceed cost?",
+    "options": [
+      "55%",
+      "45%",
+      "50%",
+      "60%"
+    ],
+    "explanation": "If cost is 100 the selling price is 120 and marked price 120/0.75=160.",
+    "key": "D",
+    "marks": 2,
+    "section": "Quantitative aptitude",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-64",
+    "topic": "Circles",
+    "en": "A chord of length 16 cm is 6 cm from the centre. Find the circle area in cm².",
+    "options": [
+      "256π",
+      "120π",
+      "100π",
+      "64π"
+    ],
+    "explanation": "Half the chord is 8. The squared radius is 8²+6²=100.",
+    "key": "C",
+    "marks": 2,
+    "section": "Quantitative aptitude",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-65",
+    "topic": "Volumes",
+    "en": "A cone and a cylinder have equal base radii and equal volumes. If the cone is 21 cm tall, find the cylinder height.",
+    "options": [
+      "21 cm",
+      "7 cm",
+      "14 cm",
+      "63 cm"
+    ],
+    "explanation": "Equating base area times height with one third base area times 21 gives 7.",
+    "key": "B",
+    "marks": 2,
+    "section": "Quantitative aptitude",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-66",
+    "topic": "Geometry",
+    "en": "A regular polygon has 35 diagonals. How many sides has it?",
+    "options": [
+      "12",
+      "10",
+      "14",
+      "9"
+    ],
+    "explanation": "Solve n(n−3)/2=35. The positive root of n²−3n−70 is 10.",
+    "key": "B",
+    "marks": 2,
+    "section": "Quantitative aptitude",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-67",
+    "topic": "Indices",
+    "en": "For 4^(x+1)=8^(x−1), find x.",
+    "options": [
+      "3",
+      "5",
+      "6",
+      "4"
+    ],
+    "explanation": "Matching powers of two gives 2x+2=3x−3, so x=5.",
+    "key": "B",
+    "marks": 2,
+    "section": "Quantitative aptitude",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-68",
+    "topic": "Surds",
+    "en": "Evaluate (√13+√7)²+(√13−√7)².",
+    "options": [
+      "40",
+      "12",
+      "26",
+      "20"
+    ],
+    "explanation": "The mixed terms cancel and twice the sum of the radicands remains.",
+    "key": "A",
+    "marks": 2,
+    "section": "Quantitative aptitude",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-69",
+    "topic": "Data interpretation",
+    "en": "A pie chart assigns 108° to rent and 72° to food. Total monthly spending is ₹25000. How much more goes to rent?",
+    "options": [
+      "₹3000",
+      "₹5000",
+      "₹2500",
+      "₹7500"
+    ],
+    "explanation": "The difference 36° is one tenth of the full circle, giving ₹2500.",
+    "key": "C",
+    "marks": 2,
+    "section": "Quantitative aptitude",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-70",
+    "topic": "Pipes",
+    "en": "An inlet fills a tank in 8 hours. A drain empties it in 24 hours. Both run for 3 hours from empty. What fraction is filled?",
+    "options": [
+      "1/4",
+      "1/2",
+      "1/3",
+      "3/8"
+    ],
+    "explanation": "The hourly net rate is 1/8−1/24=1/12. Three hours give one quarter.",
+    "key": "A",
+    "marks": 2,
+    "section": "Quantitative aptitude",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-71",
+    "topic": "Partnership",
+    "en": "M invests ₹4000 for nine months and N invests ₹6000 for five months. Divide ₹5500 by capital-time weight. What does M receive?",
+    "options": [
+      "₹3300",
+      "₹2750",
+      "₹3000",
+      "₹2500"
+    ],
+    "explanation": "Capital months are in ratio 36:30=6:5. M receives six elevenths.",
+    "key": "C",
+    "marks": 2,
+    "section": "Quantitative aptitude",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-72",
+    "topic": "Coordinate geometry",
+    "en": "A line passes through (2,7) and (5,16). Where does it cross the y-axis?",
+    "options": [
+      "3",
+      "1",
+      "−1",
+      "2"
+    ],
+    "explanation": "Slope is 9/3=3. Substituting (2,7) gives intercept 7−6=1.",
+    "key": "B",
+    "marks": 2,
+    "section": "Quantitative aptitude",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-73",
+    "topic": "Time and distance",
+    "en": "Two trains 120 m and 180 m long pass in opposite directions at 54 and 36 km/h. Find the crossing time.",
+    "options": [
+      "12 s",
+      "18 s",
+      "60 s",
+      "15 s"
+    ],
+    "explanation": "Relative speed 90 km/h is 25 m/s. Divide the combined 300 m by 25.",
+    "key": "A",
+    "marks": 2,
+    "section": "Quantitative aptitude",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-74",
+    "topic": "Statistics",
+    "en": "A frequency table lists values 2, 4, 8 with frequencies 3, 5, 2. What is their weighted mean?",
+    "options": [
+      "4.5",
+      "4.8",
+      "4",
+      "4.2"
+    ],
+    "explanation": "The weighted sum is 6+20+16=42 for ten observations.",
+    "key": "D",
+    "marks": 2,
+    "section": "Quantitative aptitude",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-75",
+    "topic": "Similarity",
+    "en": "Two similar triangles have areas 81 and 144 cm². The smaller perimeter is 36 cm. Find the larger perimeter.",
+    "options": [
+      "42 cm",
+      "64 cm",
+      "54 cm",
+      "48 cm"
+    ],
+    "explanation": "The linear scale is √(144/81)=4/3. Multiply 36 by this factor.",
+    "key": "D",
+    "marks": 2,
+    "section": "Quantitative aptitude",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-76",
+    "topic": "Agreement",
+    "en": "Complete the sentence. The quality of the samples ___ improved since April.",
+    "options": [
+      "has",
+      "have",
+      "are",
+      "were"
+    ],
+    "explanation": "Quality is the singular head and needs has in the present perfect.",
+    "key": "A",
+    "marks": 2,
+    "section": "English comprehension",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-77",
+    "topic": "Article",
+    "en": "Choose the article in “It took ___ honest effort to repair the archive.”",
+    "options": [
+      "an",
+      "a",
+      "two",
+      "no article"
+    ],
+    "explanation": "Honest starts with a vowel sound because its h is silent.",
+    "key": "A",
+    "marks": 2,
+    "section": "English comprehension",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-78",
+    "topic": "Vocabulary",
+    "en": "Which word most nearly means reluctant?",
+    "options": [
+      "Generous",
+      "Hesitant",
+      "Eager",
+      "Certain"
+    ],
+    "explanation": "A reluctant person is unwilling or hesitant to act.",
+    "key": "B",
+    "marks": 2,
+    "section": "English comprehension",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-79",
+    "topic": "Antonym",
+    "en": "Which word is the closest opposite of scarce in “Clean water was scarce”?",
+    "options": [
+      "Abundant",
+      "Rare",
+      "Clear",
+      "Costly"
+    ],
+    "explanation": "Scarcity describes limited supply, while abundance describes ample supply.",
+    "key": "A",
+    "marks": 2,
+    "section": "English comprehension",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-80",
+    "topic": "Spelling",
+    "en": "Which spelling is standard English?",
+    "options": [
+      "Accomodation",
+      "Accommadation",
+      "Accommodation",
+      "Acommodation"
+    ],
+    "explanation": "Accommodation contains both a double c and a double m before the second o.",
+    "key": "C",
+    "marks": 2,
+    "section": "English comprehension",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-81",
+    "topic": "Voice",
+    "en": "Choose the accurate passive of “They will announce the results tomorrow.”",
+    "options": [
+      "The results will be announced tomorrow.",
+      "The results were announced tomorrow.",
+      "The results have announced tomorrow.",
+      "The results are being announce tomorrow."
+    ],
+    "explanation": "Future passive uses will be followed by the past participle announced.",
+    "key": "A",
+    "marks": 2,
+    "section": "English comprehension",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-82",
+    "topic": "Reporting",
+    "en": "Report later what Jay said yesterday, “I am tired now.”",
+    "options": [
+      "Jay told that he is tired now.",
+      "Jay says he has tired then.",
+      "Jay said that I am tired yesterday.",
+      "Jay said that he was tired then."
+    ],
+    "explanation": "Shifting viewpoint changes I to he, am to was and now to then.",
+    "key": "D",
+    "marks": 2,
+    "section": "English comprehension",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-83",
+    "topic": "Idioms",
+    "en": "If a remark hit the nail on the head, what did it do?",
+    "options": [
+      "Caused a delay",
+      "Created confusion",
+      "Identified the issue exactly",
+      "Ended a friendship"
+    ],
+    "explanation": "The expression praises the precision of an observation.",
+    "key": "C",
+    "marks": 2,
+    "section": "English comprehension",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-84",
+    "topic": "Word choice",
+    "en": "A person who compiles dictionaries is a ___.",
+    "options": [
+      "biographer",
+      "cartographer",
+      "stenographer",
+      "lexicographer"
+    ],
+    "explanation": "Lexicography concerns making dictionaries and describing words.",
+    "key": "D",
+    "marks": 2,
+    "section": "English comprehension",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-85",
+    "topic": "Prepositions",
+    "en": "Supply the correct preposition. This road is parallel ___ the railway line.",
+    "options": [
+      "from",
+      "with",
+      "to",
+      "by"
+    ],
+    "explanation": "The adjective parallel conventionally takes to in this comparison.",
+    "key": "C",
+    "marks": 2,
+    "section": "English comprehension",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-86",
+    "topic": "Tense",
+    "en": "By the time I reached the stop, the last bus ___ already left.",
+    "options": [
+      "is",
+      "had",
+      "has",
+      "would"
+    ],
+    "explanation": "Past perfect marks the completed departure before a past arrival.",
+    "key": "B",
+    "marks": 2,
+    "section": "English comprehension",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-87",
+    "topic": "Syntax",
+    "en": "Select the grammatical indirect question.",
+    "options": [
+      "I wonder where the keys are.",
+      "I wonder where are the keys.",
+      "I wonder where is the keys.",
+      "I wonder where the keys be."
+    ],
+    "explanation": "The embedded question keeps statement order, with keys before are.",
+    "key": "A",
+    "marks": 2,
+    "section": "English comprehension",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-88",
+    "topic": "Pronouns",
+    "en": "Complete “The invitation was intended for Priya and ___.”",
+    "options": [
+      "me",
+      "I",
+      "mine",
+      "my"
+    ],
+    "explanation": "The preposition for requires the object form me in the coordinated phrase.",
+    "key": "A",
+    "marks": 2,
+    "section": "English comprehension",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-89",
+    "topic": "Modifiers",
+    "en": "Which sentence clearly says that Neha was walking?",
+    "options": [
+      "Walking home, a rainbow appeared to Neha.",
+      "Walking home, Neha saw a rainbow.",
+      "Walking home, the sky showed Neha a rainbow.",
+      "A rainbow walking home appeared."
+    ],
+    "explanation": "Only the construction with Neha as the subject of saw gives her the walking action.",
+    "key": "B",
+    "marks": 2,
+    "section": "English comprehension",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-90",
+    "topic": "Conjunctions",
+    "en": "___ the evidence was incomplete, the committee requested more records.",
+    "options": [
+      "Due",
+      "Unless of",
+      "Because",
+      "Despite"
+    ],
+    "explanation": "Because introduces the full clause that gives the reason for the request.",
+    "key": "C",
+    "marks": 2,
+    "section": "English comprehension",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-91",
+    "topic": "Comparisons",
+    "en": "Complete “Of the two routes, this is the ___ one” with the conventional comparative.",
+    "options": [
+      "shortest",
+      "more shorter",
+      "most short",
+      "shorter"
+    ],
+    "explanation": "Two routes invite the comparative shorter. An extra more would duplicate the comparison.",
+    "key": "D",
+    "marks": 2,
+    "section": "English comprehension",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-92",
+    "topic": "Phrasal verbs",
+    "en": "The committee put off its meeting until Friday. What did it do?",
+    "options": [
+      "Cancelled it permanently",
+      "Postponed it",
+      "Repeated it",
+      "Advanced it"
+    ],
+    "explanation": "The later specified date makes put off mean delay or postpone.",
+    "key": "B",
+    "marks": 2,
+    "section": "English comprehension",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-93",
+    "topic": "Countability",
+    "en": "Choose the standard expression for a smaller number of errors.",
+    "options": [
+      "Fewer errors",
+      "A little errors",
+      "Fewest error",
+      "Much errors"
+    ],
+    "explanation": "Errors are separate countable items, so fewer is the comparative quantifier.",
+    "key": "A",
+    "marks": 2,
+    "section": "English comprehension",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-94",
+    "topic": "Conditionals",
+    "en": "If I had known about the closure, I ___ another road.",
+    "options": [
+      "take",
+      "am taking",
+      "will take",
+      "would have taken"
+    ],
+    "explanation": "An unreal past condition calls for would have plus a past participle here.",
+    "key": "D",
+    "marks": 2,
+    "section": "English comprehension",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-95",
+    "topic": "Parallelism",
+    "en": "Complete “The job involves planning events, contacting speakers and ___.”",
+    "options": [
+      "to book venues",
+      "booked venues",
+      "book venues",
+      "booking venues"
+    ],
+    "explanation": "Booking matches the two preceding action phrases ending in ing.",
+    "key": "D",
+    "marks": 2,
+    "section": "English comprehension",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-96",
+    "topic": "Coherence",
+    "en": "Order the sentences. P It contained a handwritten note. Q Mira received a parcel. R She read the note aloud.",
+    "options": [
+      "PRQ",
+      "QRP",
+      "QPR",
+      "RQP"
+    ],
+    "explanation": "Introduce the parcel before It and introduce the note before the note is read.",
+    "key": "C",
+    "marks": 2,
+    "section": "English comprehension",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-97",
+    "topic": "Vocabulary",
+    "en": "In “The explanation was concise”, what does concise imply?",
+    "options": [
+      "Extremely elaborate",
+      "Unrelated",
+      "Brief and clear",
+      "Deliberately false"
+    ],
+    "explanation": "A concise explanation conveys its point in few words.",
+    "key": "C",
+    "marks": 2,
+    "section": "English comprehension",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-98",
+    "topic": "Reading",
+    "en": "A library extended Friday hours for a month. Friday attendance rose, while Saturday attendance was unchanged. Which conclusion is directly supported?",
+    "options": [
+      "Longer hours alone caused the increase.",
+      "Saturday visits fell.",
+      "All readers preferred Fridays.",
+      "Friday attendance increased during the trial."
+    ],
+    "explanation": "The observation establishes a rise on Fridays without identifying its sole cause.",
+    "key": "D",
+    "marks": 2,
+    "section": "English comprehension",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-99",
+    "topic": "Cloze",
+    "en": "Select the best fit. The editor checked the figures twice to ___ accuracy.",
+    "options": [
+      "assume of",
+      "insure from",
+      "ensure",
+      "assure to"
+    ],
+    "explanation": "Ensure means make certain and can take accuracy directly as its object.",
+    "key": "C",
+    "marks": 2,
+    "section": "English comprehension",
+    "type": "MCQ"
+  },
+  {
+    "id": "SSC_CGL-01-100",
+    "topic": "Usage",
+    "en": "Choose the correct replacement for “returned back” in “She returned back to the office at noon” to remove redundancy.",
+    "options": [
+      "returned",
+      "returning",
+      "had return",
+      "returns back"
+    ],
+    "explanation": "Returned already expresses going back and preserves the original simple past.",
+    "key": "A",
+    "marks": 2,
+    "section": "English comprehension",
+    "type": "MCQ"
+  }
+]

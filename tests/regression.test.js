@@ -140,6 +140,7 @@ test('PYQ catalog buttons stay synchronized with every discovered sector and cat
 
     const streams = Object.keys(catalog[sector].subStreams || {});
     assert.equal(streamContainer.children.length, streams.length);
+    assert.ok(streams.length, "Only populated authorities should be published");
     if (!streams.length) {
       assert.match(elements.papersStackContainer.innerHTML, /No question papers currently cataloged/);
       continue;
@@ -160,6 +161,8 @@ test('PYQ catalog buttons stay synchronized with every discovered sector and cat
       assert.equal(streamContainer.children.filter(button => button.classList.contains('active')).length, 1);
 
       const papers = catalog[sector].subStreams[stream];
+      assert.ok(papers.length);
+      for (const entry of papers) assert.match(entry.source, /^https:\/\//);
       assert.equal((elements.papersStackContainer.innerHTML.match(/<h4\b/g) || []).length, papers.length);
       for (const paper of papers) {
         const title = String(paper.exam || stream)
@@ -170,7 +173,7 @@ test('PYQ catalog buttons stay synchronized with every discovered sector and cat
           .replace(/'/g, '&#39;');
         assert.ok(elements.papersStackContainer.innerHTML.includes(title), `${sector} / ${stream} is displaying its catalog papers`);
       }
-      assert.match(elements.activeAuthorityCount.innerText, new RegExp(`Category: ${papers.length} Papers`));
+      assert.match(elements.activeAuthorityCount.innerText, new RegExp(`Category: ${papers.length} official source`));
       testedCategories++;
     }
 

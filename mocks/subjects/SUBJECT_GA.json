@@ -1,0 +1,148 @@
+[
+  {
+    "slug": "subject-ga-mock-01",
+    "title": "Algebra and spatial aptitude",
+    "group": "GATE · general aptitude",
+    "difficulty": "Applied",
+    "duration_mins": 10,
+    "questions_json": [
+      {
+        "id": "gate_ce_m01_q002",
+        "number": 1,
+        "section": "Algebra and spatial aptitude",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "A courier travels between two campuses at 38 km/h and returns at 56 km/h. What is the round-trip average speed?",
+        "options": [
+          "43.78 km/h",
+          "45.28 km/h",
+          "47.00 km/h",
+          "47.28 km/h"
+        ],
+        "correct": 1,
+        "explanation": "Let each leg be d km. Average speed equals 2d divided by (d/38 + d/56). This gives 4256/94 ≈ 45.28 km/h."
+      },
+      {
+        "id": "gate_ce_m01_q007",
+        "number": 2,
+        "section": "Algebra and spatial aptitude",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "If u + v = 13 and u*v = 16, find u^2 + v^2.",
+        "options": [
+          "137",
+          "169",
+          "157",
+          "127"
+        ],
+        "correct": 0,
+        "explanation": "Expand the square of u+v. Subtract 2uv from 13² to get 169−32 = 137."
+      },
+      {
+        "id": "gate_ce_m01_q008",
+        "number": 3,
+        "section": "Algebra and spatial aptitude",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "Find the 9th term of an AP with first term 5 and common difference 4.",
+        "options": [
+          "41",
+          "33",
+          "37"
+        ],
+        "correct": 2,
+        "explanation": "There are eight jumps from term one to term nine. Add eight common differences to 5 to get 5 + 8 × 4 = 37."
+      },
+      {
+        "id": "gate_ce_m01_q009",
+        "number": 4,
+        "section": "Algebra and spatial aptitude",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "What is the remainder when (5)^31 is divided by 4?",
+        "options": [
+          "3",
+          "2",
+          "1",
+          "0"
+        ],
+        "correct": 2,
+        "explanation": "Each factor of 5 leaves remainder 1 modulo 4. The product of 31 such remainders is still 1."
+      },
+      {
+        "id": "gate_ce_m01_q010",
+        "number": 5,
+        "section": "Algebra and spatial aptitude",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "A solid cylinder has radius 4 cm and height 9 cm. What is its volume in terms of π?",
+        "options": [
+          "36π cm^3",
+          "144π cm^3",
+          "72π cm^3",
+          "288π cm^3"
+        ],
+        "correct": 1,
+        "explanation": "The circular base has area π × 4² = 16π cm². Multiply by the 9 cm height to obtain 144π cm³."
+      },
+      {
+        "id": "gate_ee_m01_q004",
+        "number": 6,
+        "section": "Algebra and spatial aptitude",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "Engineer A can audit a transformer bay in 12 days and Engineer B can audit it in 18 days. Working together for 4 days, what fraction of the audit remains?",
+        "options": [
+          "4/9",
+          "5/9",
+          "1/3",
+          "2/9"
+        ],
+        "correct": 0,
+        "explanation": "Together the engineers complete 1/12 + 1/18 = 5/36 per day. In four days they finish 5/9. Subtract from one to obtain 4/9 remaining."
+      },
+      {
+        "id": "gate_ee_m01_q008",
+        "number": 7,
+        "section": "Algebra and spatial aptitude",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "The sum of squares of two consecutive positive even integers is 340. What is the sum of the two integers?",
+        "options": [
+          "24",
+          "26",
+          "28",
+          "30"
+        ],
+        "correct": 1,
+        "explanation": "The squares of 12 and 14 are 144 and 196 and sum to 340. Larger positive pairs have a greater sum of squares. The two numbers add to 26."
+      },
+      {
+        "id": "gate_ee_m01_q010",
+        "number": 8,
+        "section": "Algebra and spatial aptitude",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "A solid metallic cylinder of radius 6 cm and height 16 cm is melted and recast into identical spheres of radius 3 cm each. How many complete spheres are formed?",
+        "options": [
+          "12",
+          "14",
+          "16",
+          "18"
+        ],
+        "correct": 2,
+        "explanation": "The cylinder occupies π × 36 × 16 = 576π cubic centimetres. Each sphere occupies 4π × 27/3 = 36π. The ratio is 16 with no material lost."
+      }
+    ],
+    "total_marks": 8,
+    "question_count": 8
+  }
+]

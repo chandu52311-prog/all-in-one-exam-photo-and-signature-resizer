@@ -1,0 +1,902 @@
+[
+  {
+    "id": "SUBJECT_ENGLISH-01-1",
+    "type": "MCQ",
+    "section": "English",
+    "topic": "Agreement",
+    "en": "Choose the verb. A pair of spectacles ___ on my desk every morning.",
+    "options": [
+      "lying",
+      "lies",
+      "lie",
+      "have lain"
+    ],
+    "key": "B",
+    "marks": 1,
+    "difficulty": "Standard",
+    "review": "Author checked · independent review pending",
+    "explanation": "The singular head pair takes lies in this description of a daily routine."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-01-2",
+    "type": "MCQ",
+    "section": "English",
+    "topic": "Determiners",
+    "en": "Which phrase expresses almost no hope, using an uncountable noun?",
+    "options": [
+      "few hope",
+      "a little hope",
+      "little hope",
+      "a few hope"
+    ],
+    "key": "C",
+    "marks": 1,
+    "difficulty": "Standard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Little with a mass noun conveys scarcity. A little gives the more positive sense of some."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-01-3",
+    "type": "MCQ",
+    "section": "English",
+    "topic": "Word choice",
+    "en": "Choose the verb. A sudden change may ___ the outcome.",
+    "options": [
+      "affect",
+      "affects",
+      "affected",
+      "effected"
+    ],
+    "key": "A",
+    "marks": 1,
+    "difficulty": "Standard",
+    "review": "Author checked · independent review pending",
+    "explanation": "The modal may needs a base form. Affect means influence the result."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-01-4",
+    "type": "MCQ",
+    "section": "English",
+    "topic": "Tense",
+    "en": "Complete the statement about a continuing action. I ___ here since the gates opened and I am still waiting.",
+    "options": [
+      "waited",
+      "had waited",
+      "will wait",
+      "have been waiting"
+    ],
+    "key": "D",
+    "marks": 1,
+    "difficulty": "Standard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Present perfect continuous links the starting point with an action still in progress."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-01-5",
+    "type": "MCQ",
+    "section": "English",
+    "topic": "Vocabulary",
+    "en": "A proposal described as feasible is considered what?",
+    "options": [
+      "Practicable",
+      "Expensive",
+      "Mandatory",
+      "Unpopular"
+    ],
+    "key": "A",
+    "marks": 1,
+    "difficulty": "Standard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Feasibility concerns whether a proposal can reasonably be carried out."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-01-6",
+    "type": "MCQ",
+    "section": "English",
+    "topic": "Articles",
+    "en": "Which phrase correctly introduces a previously unmentioned university in a city?",
+    "options": [
+      "a universities",
+      "a university",
+      "an university",
+      "an universities"
+    ],
+    "key": "B",
+    "marks": 1,
+    "difficulty": "Standard",
+    "review": "Author checked · independent review pending",
+    "explanation": "University begins with the consonant sound heard at the start of you."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-01-7",
+    "type": "MCQ",
+    "section": "English",
+    "topic": "Spelling",
+    "en": "Which word correctly names a written set of questions used in a survey?",
+    "options": [
+      "Quessionnaire",
+      "Questionnaire",
+      "Questionnair",
+      "Questionaire"
+    ],
+    "key": "B",
+    "marks": 1,
+    "difficulty": "Standard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Questionnaire retains the sequence nn followed by aire."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-01-8",
+    "type": "MCQ",
+    "section": "English",
+    "topic": "Pronouns",
+    "en": "Choose the subject form in “Neither he nor ___ knew the route.”",
+    "options": [
+      "myself",
+      "I",
+      "me",
+      "mine"
+    ],
+    "key": "B",
+    "marks": 1,
+    "difficulty": "Standard",
+    "review": "Author checked · independent review pending",
+    "explanation": "The pronoun forms part of the subject of knew and takes nominative case."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-01-9",
+    "type": "MCQ",
+    "section": "English",
+    "topic": "Prepositions",
+    "en": "The final table differs ___ the draft in two entries.",
+    "options": [
+      "about",
+      "from",
+      "for",
+      "at"
+    ],
+    "key": "B",
+    "marks": 1,
+    "difficulty": "Standard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Differs from introduces the item being compared in this sentence."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-01-10",
+    "type": "MCQ",
+    "section": "English",
+    "topic": "Vocabulary",
+    "en": "A remark open to two distinct interpretations is best described as what?",
+    "options": [
+      "Ambiguous",
+      "Accurate",
+      "Anonymous",
+      "Abrupt"
+    ],
+    "key": "A",
+    "marks": 1,
+    "difficulty": "Standard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Ambiguous identifies uncertainty about the intended meaning."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-01-11",
+    "type": "MCQ",
+    "section": "English",
+    "topic": "Comparison",
+    "en": "Choose the parallel comparison. The climate of Shimla is cooler than ___.",
+    "options": [
+      "Delhi",
+      "those of Delhi",
+      "that of Delhi",
+      "Delhi does"
+    ],
+    "key": "C",
+    "marks": 1,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "That substitutes for the singular noun climate so that two climates are compared."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-01-12",
+    "type": "MCQ",
+    "section": "English",
+    "topic": "Inversion",
+    "en": "Complete “Rarely ___ such patience during a hearing.”",
+    "options": [
+      "I seen have",
+      "I have seen",
+      "have seen I",
+      "have I seen"
+    ],
+    "key": "D",
+    "marks": 1,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "A restrictive adverb at the beginning triggers auxiliary–subject inversion."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-01-13",
+    "type": "MCQ",
+    "section": "English",
+    "topic": "Conditional inversion",
+    "en": "Choose the equivalent of “If the clerk had noticed the error, she would have corrected it.”",
+    "options": [
+      "Should the clerk notice the error, she would have corrected it.",
+      "Did the clerk notice the error, she corrected it.",
+      "Had the clerk noticed the error, she would have corrected it.",
+      "Had the clerk noticed the error, she will correct it."
+    ],
+    "key": "C",
+    "marks": 1,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Moving had before the subject replaces if in the unreal past condition while preserving the result."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-01-14",
+    "type": "MCQ",
+    "section": "English",
+    "topic": "Relative clauses",
+    "en": "Complete “The candidates, ___ applications were complete, received receipts” with a possessive relative form.",
+    "options": [
+      "which",
+      "who",
+      "whose",
+      "whom"
+    ],
+    "key": "C",
+    "marks": 1,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Applications belong to the candidates. Whose establishes possession before the noun."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-01-15",
+    "type": "MCQ",
+    "section": "English",
+    "topic": "Concord",
+    "en": "In “The number of objections ___ fallen, but a number of issues ___ unresolved”, select both verbs.",
+    "options": [
+      "has, remains",
+      "have, remains",
+      "has, remain",
+      "have, remain"
+    ],
+    "key": "C",
+    "marks": 1,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "The number refers to one count. A number of issues refers to several issues and takes a plural verb."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-01-16",
+    "type": "MCQ",
+    "section": "English",
+    "topic": "Vocabulary",
+    "en": "A report calls a claim tenuous. Which additional sentence best explains that judgement?",
+    "options": [
+      "The document is too long.",
+      "The supporting evidence is very weak.",
+      "The paper is thin.",
+      "The author published twice."
+    ],
+    "key": "B",
+    "marks": 1,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Applied to a claim, tenuous describes the weakness of the support connecting it to the evidence."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-01-17",
+    "type": "MCQ",
+    "section": "English",
+    "topic": "Voice",
+    "en": "Transform “Someone must have moved the file” while preserving the inference about the past.",
+    "options": [
+      "The file must move.",
+      "The file must be moving.",
+      "The file should have moved.",
+      "The file must have been moved."
+    ],
+    "key": "D",
+    "marks": 1,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "The modal perfect passive combines must have with been and the participle moved."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-01-18",
+    "type": "MCQ",
+    "section": "English",
+    "topic": "Cohesion",
+    "en": "Which opening best links these statements? “The samples were labelled differently. ___, the two batches contained the same material.”",
+    "options": [
+      "Nevertheless",
+      "For that reason",
+      "Consequently",
+      "Similarly"
+    ],
+    "key": "A",
+    "marks": 1,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Different labels invite an expectation of different contents. Nevertheless introduces the contrast."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-01-19",
+    "type": "MCQ",
+    "section": "English",
+    "topic": "Verb meaning",
+    "en": "What does “She stopped to check the address” imply about checking?",
+    "options": [
+      "She had already checked twice.",
+      "She abandoned checking forever.",
+      "Checking forced her to leave.",
+      "It was the purpose of her pause."
+    ],
+    "key": "D",
+    "marks": 1,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "An infinitive of purpose explains why she stopped. Stopped checking would describe ending the checking itself."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-01-20",
+    "type": "MCQ",
+    "section": "English",
+    "topic": "Sequence",
+    "en": "Order the clauses P “it expanded the trial”, Q “After the council reviewed the pilot”, R “to three additional wards”.",
+    "options": [
+      "QPR",
+      "PRQ",
+      "QRP",
+      "RPQ"
+    ],
+    "key": "A",
+    "marks": 1,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Q supplies a temporal subordinate clause and antecedent. P supplies the main action and R specifies its extent."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-01-21",
+    "type": "MCQ",
+    "section": "English",
+    "topic": "Clauses",
+    "en": "Which wording unambiguously makes the driver the person who was tired?",
+    "options": [
+      "The driver thanked the passenger because he was tired.",
+      "Because the driver was tired, the passenger took over.",
+      "He was tired, the driver told the passenger.",
+      "The passenger replaced the driver when he was tired."
+    ],
+    "key": "B",
+    "marks": 1,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Naming the driver inside the causal clause fixes the referent without relying on a pronoun."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-01-22",
+    "type": "MCQ",
+    "section": "English",
+    "topic": "Concession",
+    "en": "Choose the grammatical equivalent of “Although it was expensive, it was reliable.”",
+    "options": [
+      "Although its high price, it was reliable.",
+      "Despite its high price, it was reliable.",
+      "Despite it was expensive, it was reliable.",
+      "In spite it was expensive, it was reliable."
+    ],
+    "key": "B",
+    "marks": 1,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Despite accepts the noun phrase its high price. Although normally introduces a clause here."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-01-23",
+    "type": "MCQ",
+    "section": "English",
+    "topic": "Punctuation",
+    "en": "Which sentence uses commas to mark Arun as the name of the writer’s only son?",
+    "options": [
+      "My only son Arun, lives nearby.",
+      "My only, son Arun lives nearby.",
+      "My only son, Arun lives nearby.",
+      "My only son, Arun, lives nearby."
+    ],
+    "key": "D",
+    "marks": 1,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Only son already identifies the person. The supplementary naming phrase is enclosed by two commas."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-01-24",
+    "type": "MCQ",
+    "section": "English",
+    "topic": "Reporting",
+    "en": "A teacher told Ria, “Do not open the envelope.” Which report preserves the direction and recipient?",
+    "options": [
+      "The teacher said Ria did not open it.",
+      "The teacher asked whether Ria opened it.",
+      "The teacher told Ria to not have opened the envelope.",
+      "The teacher told Ria not to open the envelope."
+    ],
+    "key": "D",
+    "marks": 1,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "A negative directive after told uses the addressee followed by not to and the base verb."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-01-25",
+    "type": "MCQ",
+    "section": "English",
+    "topic": "Mood",
+    "en": "Choose the formal mandative subjunctive in “The board recommended that the hearing ___ postponed.”",
+    "options": [
+      "is",
+      "was",
+      "be",
+      "has"
+    ],
+    "key": "C",
+    "marks": 1,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "A recommendation in the mandative subjunctive takes bare be regardless of the singular subject."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-01-26",
+    "type": "MCQ",
+    "section": "English",
+    "topic": "Idioms",
+    "en": "A witness said the two accounts were “at odds”. Which detail supports that expression?",
+    "options": [
+      "The dates agree exactly.",
+      "Both witnesses gave written evidence.",
+      "The dates given by the witnesses contradict each other.",
+      "Both accounts end in the same phrase."
+    ],
+    "key": "C",
+    "marks": 1,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "At odds describes disagreement. Contradictory dates provide direct evidence of conflict."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-01-27",
+    "type": "MCQ",
+    "section": "English",
+    "topic": "Modifiers",
+    "en": "Choose the revision that makes clear that the technician inspected the cable before disconnecting it.",
+    "options": [
+      "Having inspected the cable, it was disconnected.",
+      "Disconnected by the technician, inspection of the cable followed.",
+      "Having inspected the cable, the technician disconnected it.",
+      "The cable inspected the technician before disconnection."
+    ],
+    "key": "C",
+    "marks": 1,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "The perfect participial clause establishes prior action and attaches to the technician as its actor."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-01-28",
+    "type": "MCQ",
+    "section": "English",
+    "topic": "Correlatives",
+    "en": "Which pair correctly completes “No sooner ___ the gates opened ___ the crowd moved forward”?",
+    "options": [
+      "did, when",
+      "had, than",
+      "were, than",
+      "have, then"
+    ],
+    "key": "B",
+    "marks": 1,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Initial no sooner takes inversion with had before the subject here and pairs with than."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-01-29",
+    "type": "MCQ",
+    "section": "English",
+    "topic": "Pronoun case",
+    "en": "Supply the relative pronoun for formal written English. “The candidate to ___ the prize was awarded thanked the jury.”",
+    "options": [
+      "whoever",
+      "who",
+      "whose",
+      "whom"
+    ],
+    "key": "D",
+    "marks": 1,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "The relative pronoun is the object of the preceding preposition to. Formal usage selects whom."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-01-30",
+    "type": "MCQ",
+    "section": "English",
+    "topic": "Phrasal verbs",
+    "en": "The project was “called off” after funding ended. Which report preserves the decision?",
+    "options": [
+      "The organisers moved the project indoors.",
+      "The organisers telephoned the project staff.",
+      "The organisers approved new funds.",
+      "The organisers cancelled the project."
+    ],
+    "key": "D",
+    "marks": 1,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Call off means cancel a planned activity. No later starting date is implied."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-01-31",
+    "type": "MCQ",
+    "section": "English",
+    "topic": "Word forms",
+    "en": "Select the pair. “The panel demanded a ___ review and asked the reviewers to act ___.”",
+    "options": [
+      "thoroughness, independently",
+      "thorough, independently",
+      "thoroughly, independent",
+      "thorough, independence"
+    ],
+    "key": "B",
+    "marks": 1,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Review takes an adjective, while the manner of acting is expressed by an adverb."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-01-32",
+    "type": "MCQ",
+    "section": "English",
+    "topic": "Redundancy",
+    "en": "Which revision removes redundancy while preserving the claim “The two parties reached a mutual agreement with each other in June”?",
+    "options": [
+      "The parties negotiated throughout June.",
+      "The parties reached agreement in June.",
+      "The parties agreed to meet in June.",
+      "The parties met in June."
+    ],
+    "key": "B",
+    "marks": 1,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Agreement between the parties already implies mutuality. The alternatives change the action or its timing."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-01-33",
+    "type": "MCQ",
+    "section": "English",
+    "topic": "Register",
+    "en": "Choose the most neutral formal request for a missing supporting document.",
+    "options": [
+      "Send the thing sometime.",
+      "Your failure is obviously deliberate.",
+      "Please provide the missing certificate by Friday.",
+      "Where on earth is that certificate?"
+    ],
+    "key": "C",
+    "marks": 1,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "The request identifies the document and deadline without accusation, slang or an unsupported inference."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-01-34",
+    "type": "MCQ",
+    "section": "English",
+    "topic": "Collocation",
+    "en": "Which expression best completes “The revised timetable will ___ effect on Monday”?",
+    "options": [
+      "take",
+      "give",
+      "hold",
+      "make"
+    ],
+    "key": "A",
+    "marks": 1,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Take effect means begin operating. The subject timetable is the thing becoming operative."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-01-35",
+    "type": "MCQ",
+    "section": "English",
+    "topic": "Meaning",
+    "en": "In “The judge reserved judgement until Friday”, what remained pending?",
+    "options": [
+      "A seat in court",
+      "The decision",
+      "The identity of the judge",
+      "The filing of the claim"
+    ],
+    "key": "B",
+    "marks": 1,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Reserved judgement means deferred the decision, and the time phrase identifies the delay."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-01-36",
+    "type": "MCQ",
+    "section": "English",
+    "topic": "Scope",
+    "en": "Which paraphrase preserves the meaning of “Not every application submitted on time was accepted”?",
+    "options": [
+      "At least one timely application was not accepted.",
+      "Every late application was accepted.",
+      "Exactly one timely application was rejected.",
+      "No timely application was accepted."
+    ],
+    "key": "A",
+    "marks": 1,
+    "difficulty": "Advanced",
+    "review": "Author checked · independent review pending",
+    "explanation": "Negating a universal requires at least one counterexample. The wording does not fix how many or address late applications."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-01-37",
+    "type": "MCQ",
+    "section": "English",
+    "topic": "Reading",
+    "en": "An editor wrote, “The survey is valuable precisely because it tells us where our knowledge ends.” What quality is praised?",
+    "options": [
+      "Making the limits of available evidence clear",
+      "Confirming the editor’s predictions",
+      "Collecting the largest possible sample",
+      "Providing a conclusive answer to every question"
+    ],
+    "key": "A",
+    "marks": 1,
+    "difficulty": "Advanced",
+    "review": "Author checked · independent review pending",
+    "explanation": "The causal phrase links value to the boundary of knowledge. Neither the size nor the success of any prediction is stated."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-01-38",
+    "type": "MCQ",
+    "section": "English",
+    "topic": "Ambiguity",
+    "en": "“Only Mala reviewed the draft on Tuesday.” Which alternative explicitly restricts the day of Mala’s review while permitting others to review it?",
+    "options": [
+      "Mala reviewed only the draft on Tuesday.",
+      "Mala alone reviewed the draft on Tuesday.",
+      "Only Mala reviewed Tuesday’s draft.",
+      "Mala reviewed the draft only on Tuesday."
+    ],
+    "key": "D",
+    "marks": 1,
+    "difficulty": "Advanced",
+    "review": "Author checked · independent review pending",
+    "explanation": "Only immediately before the time phrase restricts the day. The original placement focuses on the reviewer."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-01-39",
+    "type": "MCQ",
+    "section": "English",
+    "topic": "Inference",
+    "en": "The hall was empty when the inspector entered. By the end of the inspection several visitors had arrived. Which addition would contradict both sentences taken together?",
+    "options": [
+      "The first visitor arrived five minutes after entry.",
+      "A visitor left before the inspection ended.",
+      "The inspector stayed for an hour.",
+      "No visitor arrived at any point during the inspection."
+    ],
+    "key": "D",
+    "marks": 1,
+    "difficulty": "Advanced",
+    "review": "Author checked · independent review pending",
+    "explanation": "The transition from an empty hall to several arrivals during the stated interval contradicts a denial of any arrival."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-01-40",
+    "type": "MCQ",
+    "section": "English",
+    "topic": "Causal language",
+    "en": "A report states “Longer queues were associated with fewer open desks.” Which rewrite avoids introducing a causal conclusion?",
+    "options": [
+      "Opening every desk would prevent queues.",
+      "Queues forced staff to close desks.",
+      "Closing desks always caused the queues.",
+      "Long queues tended to occur when fewer desks were open."
+    ],
+    "key": "D",
+    "marks": 1,
+    "difficulty": "Advanced",
+    "review": "Author checked · independent review pending",
+    "explanation": "Tended to occur preserves a reported association without selecting a causal direction or asserting a universal effect."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-01-41",
+    "type": "MCQ",
+    "section": "English",
+    "topic": "Sentence order",
+    "en": "Order P “This made the old scale misleading.” Q “A new printing method shrank the map.” R “The editor therefore replaced the scale bar.” S “Readers could then estimate distances correctly.”",
+    "options": [
+      "QPRS",
+      "QRSP",
+      "PQSR",
+      "SQPR"
+    ],
+    "key": "A",
+    "marks": 1,
+    "difficulty": "Advanced",
+    "review": "Author checked · independent review pending",
+    "explanation": "Q introduces the physical change. P explains its problem, R remedies that problem and S gives the consequence of the remedy."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-01-42",
+    "type": "MCQ",
+    "section": "English",
+    "topic": "Grammar",
+    "en": "Which sentence distinguishes an unreal present wish from an unreal past regret by expressing the latter?",
+    "options": [
+      "I wish I knew the answer.",
+      "I wish the office were nearer.",
+      "I wish I had kept the receipt.",
+      "I wish I could swim."
+    ],
+    "key": "C",
+    "marks": 1,
+    "difficulty": "Advanced",
+    "review": "Author checked · independent review pending",
+    "explanation": "Past perfect had kept looks back to a completed opportunity. The other wishes describe present states or abilities."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-01-43",
+    "type": "MCQ",
+    "section": "English",
+    "topic": "Cloze",
+    "en": "Complete both gaps. “The evidence was ___ sufficient to justify further inquiry ___ too limited to support a verdict.”",
+    "options": [
+      "either, and",
+      "both, and",
+      "neither, and",
+      "not only, or"
+    ],
+    "key": "B",
+    "marks": 1,
+    "difficulty": "Advanced",
+    "review": "Author checked · independent review pending",
+    "explanation": "Both and and coordinate two compatible assessments. Inquiry and verdict require different levels of support."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-01-44",
+    "type": "MCQ",
+    "section": "English",
+    "topic": "Paraphrase",
+    "en": "Which statement preserves “The library need not remain closed unless repairs continue”?",
+    "options": [
+      "The library must reopen immediately in all cases.",
+      "If repairs stop, closure becomes compulsory.",
+      "Repairs cannot continue while the library is closed.",
+      "If repairs stop, continued closure is unnecessary."
+    ],
+    "key": "D",
+    "marks": 1,
+    "difficulty": "Advanced",
+    "review": "Author checked · independent review pending",
+    "explanation": "Outside the unless condition, the sentence removes a requirement to remain closed. It does not impose immediate reopening."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-01-45",
+    "type": "MCQ",
+    "section": "English",
+    "topic": "Inference",
+    "en": "“Arun denied having seen the letter before the vote.” What follows without assuming Arun was truthful?",
+    "options": [
+      "He rejected the claim that he had seen it before voting.",
+      "He definitely saw it after voting.",
+      "He had never seen any letter.",
+      "The vote was cancelled."
+    ],
+    "key": "A",
+    "marks": 1,
+    "difficulty": "Advanced",
+    "review": "Author checked · independent review pending",
+    "explanation": "The reporting verb establishes what Arun said. It cannot independently establish the history of the letter."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-01-46",
+    "type": "MCQ",
+    "section": "English",
+    "topic": "Relative clauses",
+    "en": "Which sentence asserts that all five applicants had submitted receipts and all five were refunded?",
+    "options": [
+      "The five applicants, who had submitted receipts, were refunded.",
+      "Some applicants with receipts received refunds.",
+      "Five applicants requested refunds after submitting receipts.",
+      "Only those of the five who had receipts were eligible."
+    ],
+    "key": "A",
+    "marks": 1,
+    "difficulty": "Advanced",
+    "review": "Author checked · independent review pending",
+    "explanation": "The supplementary relative clause describes the entire identified group, and the main clause reports the refund to that group."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-01-47",
+    "type": "MCQ",
+    "section": "English",
+    "topic": "Coherence",
+    "en": "“A revision can make a sentence shorter without making it clearer.” Which example illustrates this claim most directly?",
+    "options": [
+      "Replacing two distinct names with the same ambiguous pronoun",
+      "Correcting a spelling error without altering length",
+      "Adding a definition after a technical term",
+      "Replacing a vague word with an exact longer phrase"
+    ],
+    "key": "A",
+    "marks": 1,
+    "difficulty": "Advanced",
+    "review": "Author checked · independent review pending",
+    "explanation": "Replacing names with short pronouns saves space but may make reference unclear. Both parts of the claim are illustrated."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-01-48",
+    "type": "MCQ",
+    "section": "English",
+    "topic": "Tense logic",
+    "en": "“By June the team will have been monitoring the river for a year.” Which interpretation best preserves the time relation?",
+    "options": [
+      "At the June reference point the activity will span one year.",
+      "The team stopped before the year began.",
+      "Monitoring is scheduled to begin in June.",
+      "The river will be monitored only during June."
+    ],
+    "key": "A",
+    "marks": 1,
+    "difficulty": "Advanced",
+    "review": "Author checked · independent review pending",
+    "explanation": "Future perfect continuous measures duration looking back from a future point. It need not specify a stopping date."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-01-49",
+    "type": "MCQ",
+    "section": "English",
+    "topic": "Tone",
+    "en": "A reviewer writes, “The method is ingenious, although the small sample counsels restraint.” Which tone best matches the sentence?",
+    "options": [
+      "Unreserved enthusiasm",
+      "Qualified appreciation",
+      "Complete dismissal",
+      "Personal hostility"
+    ],
+    "key": "B",
+    "marks": 1,
+    "difficulty": "Advanced",
+    "review": "Author checked · independent review pending",
+    "explanation": "The first clause praises ingenuity and the concession limits confidence in the findings. Both matter to the judgement."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-01-50",
+    "type": "MCQ",
+    "section": "English",
+    "topic": "Argument",
+    "en": "A report observes “The rule is simple to state. Applying it to borderline cases, however, requires careful judgement.” Which title preserves the contrast?",
+    "options": [
+      "A clear rule with difficult applications",
+      "Why judgement is always unnecessary",
+      "The disappearance of borderline cases",
+      "A rule nobody can describe"
+    ],
+    "key": "A",
+    "marks": 1,
+    "difficulty": "Advanced",
+    "review": "Author checked · independent review pending",
+    "explanation": "The contrast is between expression and practical use. The correct title retains both without exaggeration."
+  }
+]

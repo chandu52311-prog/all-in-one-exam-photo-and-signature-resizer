@@ -1,0 +1,115 @@
+[
+  {
+    "slug": "subject-bank-mock-01",
+    "title": "Ratios and financial arithmetic",
+    "group": "Banking · IBPS and SBI",
+    "difficulty": "Applied",
+    "duration_mins": 9,
+    "questions_json": [
+      {
+        "id": "gate_ce_m01_q001",
+        "number": 1,
+        "section": "Ratios and financial arithmetic",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "A lab budget rises by 5% in Year 1 and 7% in Year 2. What is the net percentage increase?",
+        "options": [
+          "13.75%",
+          "2.00%",
+          "12.35%",
+          "12.00%"
+        ],
+        "correct": 2,
+        "explanation": "Use the higher second-year base. A budget of 100 becomes 105 and then 105 × 1.07 = 112.35, giving growth of 12.35%."
+      },
+      {
+        "id": "gate_ce_m01_q006",
+        "number": 2,
+        "section": "Ratios and financial arithmetic",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "Find the simple interest on ₹1500 at 7% per annum for 2 years.",
+        "options": [
+          "₹1710",
+          "₹210",
+          "₹390",
+          "₹105"
+        ],
+        "correct": 1,
+        "explanation": "Simple interest uses the same principal each year. Annual interest is 1500 × 0.07 = 105 rupees, so two years earn ₹210."
+      },
+      {
+        "id": "gate_ee_m01_q002",
+        "number": 3,
+        "section": "Ratios and financial arithmetic",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "Copper and aluminium conductors are mixed in a batch in the ratio 5 : 3 by weight. If 16 kg of aluminium is replaced by an equal weight of copper, the ratio becomes 7 : 1. What is the total weight of the batch?",
+        "options": [
+          "64 kg",
+          "72 kg",
+          "80 kg",
+          "96 kg"
+        ],
+        "correct": 0,
+        "explanation": "The total stays fixed at eight ratio parts. Aluminium falls from three parts to one. Two parts weigh 16 kg, so the whole batch weighs 8 × 8 = 64 kg."
+      },
+      {
+        "id": "gate_ee_m01_q007",
+        "number": 4,
+        "section": "Ratios and financial arithmetic",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "A sum of ₹25,000 invested at 10% per annum compounded annually amounts to ₹30,250. What is the investment period?",
+        "options": [
+          "1.5 years",
+          "2 years",
+          "2.5 years",
+          "3 years"
+        ],
+        "correct": 1,
+        "explanation": "Divide the final balance by principal to obtain 1.21. Since 1.21 = 1.1², annual growth of 10% takes two years."
+      },
+      {
+        "id": "gate_ee_m01_q011",
+        "number": 5,
+        "section": "Ratios and financial arithmetic",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "A plant generated 400 MWh in Q1, 450 MWh in Q2, 360 MWh in Q3, and 590 MWh in Q4. What is the percentage share of Q4 in the total annual generation?",
+        "options": [
+          "30.0%",
+          "32.5%",
+          "32.78%",
+          "35.0%"
+        ],
+        "correct": 2,
+        "explanation": "Sum the four readings to get 1800 MWh. The fourth quarter contributes 590/1800 of the total, or about 32.78%."
+      },
+      {
+        "id": "gate_ee_m01_q015",
+        "number": 6,
+        "section": "Ratios and financial arithmetic",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "The mean score of 20 students is 62 and the mean score of 30 other students is 72. What is the combined mean of all 50 students?",
+        "options": [
+          "67.0",
+          "68.0",
+          "68.5",
+          "69.0"
+        ],
+        "correct": 1,
+        "explanation": "Recover each group total before combining. (20 × 62 + 30 × 72)/50 = 3400/50 = 68. Giving the groups equal weight would yield 67."
+      }
+    ],
+    "total_marks": 6,
+    "question_count": 6
+  }
+]

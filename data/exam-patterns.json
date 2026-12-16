@@ -1,0 +1,986 @@
+{
+  "patterns": {
+    "gateEngineering2027": {
+      "cycle": 2027,
+      "stage": "Single engineering paper",
+      "source": "https://gate2027.iitm.ac.in/question_paper_pattern",
+      "syllabus": "https://gate2027.iitm.ac.in/exam_papers_and_syllabus",
+      "checked": "2026-12-14",
+      "minutes": 180,
+      "questions": 65,
+      "marks": 100,
+      "sections": [
+        {
+          "name": "General Aptitude",
+          "questions": 10,
+          "marks": 15
+        },
+        {
+          "name": "Subject",
+          "questions": 55,
+          "marks": 85,
+          "mathMarksIncluded": 13
+        }
+      ],
+      "types": {
+        "MCQ": {
+          "values": [
+            1,
+            2
+          ],
+          "wrongFraction": "-1/3"
+        },
+        "MSQ": {
+          "values": [
+            1,
+            2
+          ],
+          "partial": false,
+          "wrongFraction": "0"
+        },
+        "NAT": {
+          "values": [
+            1,
+            2
+          ],
+          "wrongFraction": "0"
+        }
+      },
+      "optionalSections": [],
+      "navigationVerified": false,
+      "enabled": true,
+      "navigationSource": "https://gate2027.iitm.ac.in/mock_test_links",
+      "navigation": "Independent practice. Free movement and automatic saving within a single timer."
+    },
+    "practice-ssc_cgl-01": {
+      "stage": "SSC CGL Tier I",
+      "cycle": 2026,
+      "source": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=25",
+      "minutes": 60,
+      "value": 2,
+      "divisor": 4,
+      "sectionMinutes": 15,
+      "questions": 100,
+      "marks": 200,
+      "enabled": true,
+      "checked": "2026-12-14",
+      "sections": [
+        {
+          "name": "Reasoning",
+          "questions": 25,
+          "marks": 50
+        },
+        {
+          "name": "General awareness",
+          "questions": 25,
+          "marks": 50
+        },
+        {
+          "name": "Quantitative aptitude",
+          "questions": 25,
+          "marks": 50
+        },
+        {
+          "name": "English comprehension",
+          "questions": 25,
+          "marks": 50
+        }
+      ]
+    },
+    "practice-rrb_ntpc-01": {
+      "stage": "RRB NTPC UG CBT 1 · CEN 07/2025",
+      "cycle": 2025,
+      "source": "https://www.rrbcdg.gov.in/uploads/2025/07-NTPCUG/072025NTPCUG-CEN.pdf#page=19",
+      "minutes": 90,
+      "value": 1,
+      "divisor": 3,
+      "sectionMinutes": 0,
+      "questions": 100,
+      "marks": 100,
+      "enabled": true,
+      "checked": "2026-12-14",
+      "sections": [
+        {
+          "name": "General awareness",
+          "questions": 40,
+          "marks": 40
+        },
+        {
+          "name": "Mathematics",
+          "questions": 30,
+          "marks": 30
+        },
+        {
+          "name": "Reasoning",
+          "questions": 30,
+          "marks": 30
+        }
+      ]
+    },
+    "practice-banking_ibps_clerk-01": {
+      "stage": "IBPS CSA XV prelims",
+      "cycle": 2025,
+      "source": "https://www.ibps.in/wp-content/uploads/DetailedNotification_CRP_CSA_XV_Final_for_Website_12.9.2025.pdf#page=16",
+      "minutes": 60,
+      "value": 1,
+      "divisor": 4,
+      "sectionMinutes": 20,
+      "questions": 100,
+      "marks": 100,
+      "enabled": true,
+      "checked": "2026-12-14",
+      "sections": [
+        {
+          "name": "English language",
+          "questions": 30,
+          "marks": 30
+        },
+        {
+          "name": "Numerical ability",
+          "questions": 35,
+          "marks": 35
+        },
+        {
+          "name": "Reasoning ability",
+          "questions": 35,
+          "marks": 35
+        }
+      ]
+    },
+    "practice-upsc-01": {
+      "stage": "UPSC Civil Services prelims · GS II (CSAT)",
+      "cycle": 2022,
+      "source": "https://upsc.gov.in/uploads/2026/07/general-studies-paper-ii-7-1.pdf",
+      "minutes": 120,
+      "value": 2.5,
+      "divisor": 3,
+      "sectionMinutes": 0,
+      "questions": 80,
+      "marks": 200,
+      "enabled": true,
+      "checked": "2026-12-14",
+      "sections": [
+        {
+          "name": "GS II",
+          "questions": 80,
+          "marks": 200
+        }
+      ]
+    },
+    "practice-kerala_ae-01": {
+      "stage": "Kerala PSC · KSEB AE Electrical 225/2023",
+      "cycle": 2023,
+      "source": "https://www.keralapsc.gov.in/sites/default/files/2023-11/225_2023_a.pdf",
+      "minutes": 90,
+      "value": 1,
+      "divisor": 3,
+      "sectionMinutes": 0,
+      "questions": 100,
+      "marks": 100,
+      "enabled": true,
+      "checked": "2026-12-14",
+      "sections": [
+        {
+          "name": "Electrical",
+          "questions": 100,
+          "marks": 100
+        }
+      ],
+      "rules": "https://www.keralapsc.gov.in/sites/default/files/inline-files/spl_omr_eng.pdf"
+    },
+    "practice-subject_aptitude-01": {
+      "kind": "Subject practice",
+      "stage": "Quantitative aptitude · advanced subject practice",
+      "questions": 50,
+      "scope": "Independent subject set. Historical timing and scoring. No official exam cycle.",
+      "minutes": 45,
+      "marks": 50,
+      "value": 1,
+      "divisor": 4,
+      "sectionMinutes": 0,
+      "enabled": true,
+      "sections": [
+        {
+          "name": "Quantitative aptitude",
+          "questions": 50,
+          "marks": 50
+        }
+      ]
+    },
+    "practice-subject_maths-01": {
+      "kind": "Subject practice",
+      "stage": "Mathematics · advanced subject practice",
+      "questions": 50,
+      "scope": "Independent subject set. Historical timing and scoring. No official exam cycle.",
+      "minutes": 60,
+      "marks": 100,
+      "value": 2,
+      "divisor": 4,
+      "sectionMinutes": 0,
+      "enabled": true,
+      "sections": [
+        {
+          "name": "Mathematics",
+          "questions": 50,
+          "marks": 100
+        }
+      ]
+    },
+    "practice-subject_reasoning-01": {
+      "kind": "Subject practice",
+      "stage": "Reasoning · advanced subject practice",
+      "questions": 50,
+      "scope": "Independent subject set. Historical timing and scoring. No official exam cycle.",
+      "minutes": 45,
+      "marks": 50,
+      "value": 1,
+      "divisor": 4,
+      "sectionMinutes": 0,
+      "enabled": true,
+      "sections": [
+        {
+          "name": "Reasoning",
+          "questions": 50,
+          "marks": 50
+        }
+      ]
+    },
+    "practice-subject_english-01": {
+      "kind": "Subject practice",
+      "stage": "English · advanced subject practice",
+      "questions": 50,
+      "scope": "Independent subject set. Historical timing and scoring. No official exam cycle.",
+      "minutes": 40,
+      "marks": 50,
+      "value": 1,
+      "divisor": 4,
+      "sectionMinutes": 0,
+      "enabled": true,
+      "sections": [
+        {
+          "name": "English",
+          "questions": 50,
+          "marks": 50
+        }
+      ]
+    },
+    "practice-subject_gk-01": {
+      "kind": "Subject practice",
+      "stage": "General knowledge · advanced subject practice",
+      "questions": 50,
+      "scope": "Independent subject set. Historical timing and scoring. No official exam cycle.",
+      "minutes": 35,
+      "marks": 50,
+      "value": 1,
+      "divisor": 4,
+      "sectionMinutes": 0,
+      "enabled": true,
+      "sections": [
+        {
+          "name": "General knowledge",
+          "questions": 50,
+          "marks": 50
+        }
+      ]
+    },
+    "practice-banking_ibps_clerk-02": {
+      "stage": "IBPS CSA XVI prelims",
+      "cycle": 2026,
+      "source": "https://www.ibps.in/wp-content/uploads/Notification_CRP_CSA_XVI-Final.pdf#page=17",
+      "minutes": 60,
+      "value": 1,
+      "divisor": 4,
+      "sectionMinutes": 20,
+      "questions": 100,
+      "marks": 100,
+      "enabled": true,
+      "checked": "2026-12-14",
+      "sections": [
+        {
+          "name": "English language",
+          "questions": 30,
+          "marks": 30
+        },
+        {
+          "name": "Numerical ability",
+          "questions": 35,
+          "marks": 35
+        },
+        {
+          "name": "Reasoning ability",
+          "questions": 35,
+          "marks": 35
+        }
+      ],
+      "penaltySource": "https://www.ibps.in/wp-content/uploads/Notification_CRP_CSA_XVI-Final.pdf#page=19",
+      "corrigendum": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_29.09.2026.pdf"
+    },
+    "practice-rrb_alp-01": {
+      "stage": "RRB ALP CBT 1 · CEN 01/2026",
+      "cycle": 2026,
+      "source": "https://www.rrbcdg.gov.in/uploads/2026/01-ALP/012026ALP-CEN.pdf#page=14",
+      "syllabus": "https://www.rrbcdg.gov.in/uploads/2026/01-ALP/012026ALP-CEN.pdf#page=14",
+      "minutes": 60,
+      "value": 1,
+      "divisor": 3,
+      "sectionMinutes": 0,
+      "questions": 75,
+      "marks": 75,
+      "enabled": true,
+      "checked": "2026-12-16",
+      "allocation": "Editorial split. Section 12.1 gives the overall total.",
+      "sections": [
+        {
+          "name": "Mathematics",
+          "questions": 25,
+          "marks": 25
+        },
+        {
+          "name": "Mental Ability",
+          "questions": 25,
+          "marks": 25
+        },
+        {
+          "name": "General Science",
+          "questions": 25,
+          "marks": 25
+        }
+      ]
+    },
+    "practice-banking_ibps_rrb_po-01": {
+      "stage": "IBPS RRB Officer Scale I prelims · XV 2026",
+      "cycle": 2026,
+      "source": "https://www.ibps.in/wp-content/uploads/CRP-RRBs-XV-notification_Revised.pdf#page=21",
+      "syllabus": "https://www.ibps.in/wp-content/uploads/CRP-RRBs-XV-notification_Revised.pdf#page=21",
+      "minutes": 45,
+      "value": 1,
+      "divisor": 4,
+      "sectionMinutes": [
+        25,
+        20
+      ],
+      "questions": 80,
+      "enabled": true,
+      "checked": "2026-12-16",
+      "marks": 80,
+      "sections": [
+        {
+          "name": "Reasoning",
+          "questions": 40,
+          "marks": 40
+        },
+        {
+          "name": "Quantitative Aptitude",
+          "questions": 40,
+          "marks": 40
+        }
+      ]
+    },
+    "practice-ssc_gd-01": {
+      "stage": "SSC GD Constable CBE · 2026 · English",
+      "cycle": 2026,
+      "source": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf#page=15",
+      "syllabus": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf#page=15",
+      "minutes": 60,
+      "value": 2,
+      "divisor": 8,
+      "sectionMinutes": 0,
+      "questions": 80,
+      "enabled": true,
+      "checked": "2026-12-16",
+      "marks": 160,
+      "sections": [
+        {
+          "name": "General Intelligence and Reasoning",
+          "questions": 20,
+          "marks": 40
+        },
+        {
+          "name": "General Knowledge and General Awareness",
+          "questions": 20,
+          "marks": 40
+        },
+        {
+          "name": "Elementary Mathematics",
+          "questions": 20,
+          "marks": 40
+        },
+        {
+          "name": "English",
+          "questions": 20,
+          "marks": 40
+        }
+      ]
+    },
+    "practice-rrb_technician-01": {
+      "stage": "RRB Technician Grade I Signal · CEN 02/2025",
+      "cycle": 2025,
+      "source": "https://www.rrbcdg.gov.in/uploads/2025/02-TECH/022025-CEN_updated.pdf#page=20",
+      "syllabus": "https://www.rrbcdg.gov.in/uploads/2025/02-TECH/022025-CEN_updated.pdf#page=20",
+      "minutes": 90,
+      "value": 1,
+      "divisor": 3,
+      "sectionMinutes": 0,
+      "questions": 100,
+      "enabled": true,
+      "checked": "2026-12-16",
+      "marks": 100,
+      "sections": [
+        {
+          "name": "General Awareness",
+          "questions": 10,
+          "marks": 10
+        },
+        {
+          "name": "General Intelligence and Reasoning",
+          "questions": 15,
+          "marks": 15
+        },
+        {
+          "name": "Basics of Computers and Applications",
+          "questions": 20,
+          "marks": 20
+        },
+        {
+          "name": "Mathematics",
+          "questions": 20,
+          "marks": 20
+        },
+        {
+          "name": "Basic Science and Engineering",
+          "questions": 35,
+          "marks": 35
+        }
+      ]
+    },
+    "practice-rrb_group_d-01": {
+      "stage": "RRB Level 1 / Group D · CEN 09/2025 CBT",
+      "cycle": 2025,
+      "source": "https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28",
+      "syllabus": "https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28",
+      "minutes": 90,
+      "value": 1,
+      "divisor": 3,
+      "sectionMinutes": 0,
+      "questions": 100,
+      "enabled": true,
+      "checked": "2026-12-16",
+      "marks": 100,
+      "sections": [
+        {
+          "name": "General Science",
+          "questions": 25,
+          "marks": 25
+        },
+        {
+          "name": "Mathematics",
+          "questions": 25,
+          "marks": 25
+        },
+        {
+          "name": "General Intelligence and Reasoning",
+          "questions": 30,
+          "marks": 30
+        },
+        {
+          "name": "General Awareness and Current Affairs",
+          "questions": 20,
+          "marks": 20
+        }
+      ]
+    }
+  },
+  "exams": {
+    "APPSC_GROUP_1": {
+      "pattern": null,
+      "fullPapers": []
+    },
+    "APPSC_GROUP_2": {
+      "pattern": null,
+      "fullPapers": []
+    },
+    "BANKING_IBPS_CLERK": {
+      "pattern": "practice-banking_ibps_clerk-01",
+      "fullPapers": [
+        "practice-banking_ibps_clerk-01",
+        "practice-banking_ibps_clerk-02"
+      ],
+      "paperPatterns": {
+        "practice-banking_ibps_clerk-02": "practice-banking_ibps_clerk-02"
+      }
+    },
+    "BANKING_IBPS_PO": {
+      "pattern": null,
+      "fullPapers": []
+    },
+    "BANKING_IBPS_RRB_PO": {
+      "pattern": "practice-banking_ibps_rrb_po-01",
+      "fullPapers": [
+        "practice-banking_ibps_rrb_po-01"
+      ]
+    },
+    "BANKING_SBI_CLERK": {
+      "pattern": null,
+      "fullPapers": []
+    },
+    "BANKING_SBI_PO": {
+      "pattern": null,
+      "fullPapers": []
+    },
+    "GATE_CE": {
+      "pattern": "gateEngineering2027",
+      "fullPapers": [
+        "gate-ce-01"
+      ]
+    },
+    "GATE_CH": {
+      "pattern": "gateEngineering2027",
+      "fullPapers": [
+        "gate-ch-01"
+      ]
+    },
+    "GATE_CS": {
+      "pattern": "gateEngineering2027",
+      "fullPapers": [
+        "gate-cs-01",
+        "gate-cs-02",
+        "gate-cs-03",
+        "gate-cs-04",
+        "gate-cs-05",
+        "gate-cs-06",
+        "gate-cs-07",
+        "gate-cs-08",
+        "gate-cs-09",
+        "gate-cs-10",
+        "gate-cs-11",
+        "gate-cs-12",
+        "gate-cs-13",
+        "gate-cs-14",
+        "gate-cs-15",
+        "gate-cs-16",
+        "gate-cs-17",
+        "gate-cs-18",
+        "gate-cs-19",
+        "gate-cs-20"
+      ]
+    },
+    "GATE_EC": {
+      "pattern": "gateEngineering2027",
+      "fullPapers": [
+        "gate-ec-01"
+      ]
+    },
+    "GATE_EE": {
+      "pattern": "gateEngineering2027",
+      "fullPapers": [
+        "gate-ee-01",
+        "gate-ee-02",
+        "gate-ee-03"
+      ]
+    },
+    "GATE_IN": {
+      "pattern": "gateEngineering2027",
+      "fullPapers": [
+        "gate-in-01"
+      ]
+    },
+    "GATE_ME": {
+      "pattern": "gateEngineering2027",
+      "fullPapers": [
+        "gate-me-01"
+      ]
+    },
+    "POWER_PSU_EE": {
+      "pattern": null,
+      "fullPapers": []
+    },
+    "RRB_ALP": {
+      "pattern": "practice-rrb_alp-01",
+      "fullPapers": [
+        "practice-rrb_alp-01"
+      ]
+    },
+    "RRB_GROUP_D": {
+      "pattern": "practice-rrb_group_d-01",
+      "fullPapers": [
+        "practice-rrb_group_d-01"
+      ]
+    },
+    "RRB_JE_CE": {
+      "pattern": null,
+      "fullPapers": [],
+      "draftPattern": {
+        "enabled": false,
+        "stage": "RRB JE CBT 2 · Civil and Allied Engineering",
+        "cycle": 2025,
+        "source": "https://www.rrbcdg.gov.in/uploads/2025/05-JE/052025JE-CEN.pdf#page=21",
+        "reference": "CEN 05/2025 §§13.2–13.3, pp.21–22, Annexure VII-A",
+        "minutes": 120,
+        "scribeMinutes": 160,
+        "sectionMinutes": 0,
+        "questions": 150,
+        "marks": 150,
+        "value": 1,
+        "divisor": 3,
+        "type": "MCQ",
+        "indicative": true,
+        "calculator": "Virtual calculator",
+        "sections": [
+          {
+            "name": "General Awareness",
+            "questions": 15,
+            "marks": 15
+          },
+          {
+            "name": "Physics and Chemistry",
+            "questions": 15,
+            "marks": 15
+          },
+          {
+            "name": "Basics of Computers and Applications",
+            "questions": 10,
+            "marks": 10
+          },
+          {
+            "name": "Basics of Environment and Pollution Control",
+            "questions": 10,
+            "marks": 10
+          },
+          {
+            "name": "Civil and Allied Engineering",
+            "questions": 100,
+            "marks": 100
+          }
+        ]
+      }
+    },
+    "RRB_JE_EC": {
+      "pattern": null,
+      "fullPapers": [],
+      "draftPattern": {
+        "enabled": false,
+        "stage": "RRB JE CBT 2 · Electronics and Allied Engineering",
+        "cycle": 2025,
+        "source": "https://www.rrbcdg.gov.in/uploads/2025/05-JE/052025JE-CEN.pdf#page=21",
+        "reference": "CEN 05/2025 §§13.2–13.3, pp.21–22, Annexure VII-C",
+        "minutes": 120,
+        "scribeMinutes": 160,
+        "sectionMinutes": 0,
+        "questions": 150,
+        "marks": 150,
+        "value": 1,
+        "divisor": 3,
+        "type": "MCQ",
+        "indicative": true,
+        "calculator": "Virtual calculator",
+        "sections": [
+          {
+            "name": "General Awareness",
+            "questions": 15,
+            "marks": 15
+          },
+          {
+            "name": "Physics and Chemistry",
+            "questions": 15,
+            "marks": 15
+          },
+          {
+            "name": "Basics of Computers and Applications",
+            "questions": 10,
+            "marks": 10
+          },
+          {
+            "name": "Basics of Environment and Pollution Control",
+            "questions": 10,
+            "marks": 10
+          },
+          {
+            "name": "Electronics and Allied Engineering",
+            "questions": 100,
+            "marks": 100
+          }
+        ]
+      }
+    },
+    "RRB_JE_EE": {
+      "pattern": null,
+      "fullPapers": [],
+      "draftPattern": {
+        "enabled": false,
+        "stage": "RRB JE CBT 2 · Electrical and Allied Engineering",
+        "cycle": 2025,
+        "source": "https://www.rrbcdg.gov.in/uploads/2025/05-JE/052025JE-CEN.pdf#page=21",
+        "reference": "CEN 05/2025 §§13.2–13.3, pp.21–22, Annexure VII-B",
+        "minutes": 120,
+        "scribeMinutes": 160,
+        "sectionMinutes": 0,
+        "questions": 150,
+        "marks": 150,
+        "value": 1,
+        "divisor": 3,
+        "type": "MCQ",
+        "indicative": true,
+        "calculator": "Virtual calculator",
+        "sections": [
+          {
+            "name": "General Awareness",
+            "questions": 15,
+            "marks": 15
+          },
+          {
+            "name": "Physics and Chemistry",
+            "questions": 15,
+            "marks": 15
+          },
+          {
+            "name": "Basics of Computers and Applications",
+            "questions": 10,
+            "marks": 10
+          },
+          {
+            "name": "Basics of Environment and Pollution Control",
+            "questions": 10,
+            "marks": 10
+          },
+          {
+            "name": "Electrical and Allied Engineering",
+            "questions": 100,
+            "marks": 100
+          }
+        ]
+      }
+    },
+    "RRB_JE_ME": {
+      "pattern": null,
+      "fullPapers": [],
+      "draftPattern": {
+        "enabled": false,
+        "stage": "RRB JE CBT 2 · Mechanical and Allied Engineering",
+        "cycle": 2025,
+        "source": "https://www.rrbcdg.gov.in/uploads/2025/05-JE/052025JE-CEN.pdf#page=21",
+        "reference": "CEN 05/2025 §§13.2–13.3, pp.21–22, Annexure VII-D",
+        "minutes": 120,
+        "scribeMinutes": 160,
+        "sectionMinutes": 0,
+        "questions": 150,
+        "marks": 150,
+        "value": 1,
+        "divisor": 3,
+        "type": "MCQ",
+        "indicative": true,
+        "calculator": "Virtual calculator",
+        "sections": [
+          {
+            "name": "General Awareness",
+            "questions": 15,
+            "marks": 15
+          },
+          {
+            "name": "Physics and Chemistry",
+            "questions": 15,
+            "marks": 15
+          },
+          {
+            "name": "Basics of Computers and Applications",
+            "questions": 10,
+            "marks": 10
+          },
+          {
+            "name": "Basics of Environment and Pollution Control",
+            "questions": 10,
+            "marks": 10
+          },
+          {
+            "name": "Mechanical and Allied Engineering",
+            "questions": 100,
+            "marks": 100
+          }
+        ]
+      }
+    },
+    "RRB_NTPC": {
+      "pattern": "practice-rrb_ntpc-01",
+      "fullPapers": [
+        "practice-rrb_ntpc-01"
+      ]
+    },
+    "RRB_RPF_CONSTABLE": {
+      "pattern": null,
+      "fullPapers": [],
+      "draftPattern": {
+        "enabled": false,
+        "stage": "RPF Constable CBT",
+        "cycle": 2024,
+        "source": "https://www.rrbcdg.gov.in/uploads/rpf202402/CEN%202024-02%20RPF-Const.pdf#page=9",
+        "reference": "§12.1 pp.9–10",
+        "level": "Matriculation",
+        "minutes": 90,
+        "sectionMinutes": 0,
+        "questions": 120,
+        "marks": 120,
+        "value": 1,
+        "divisor": 3,
+        "type": "MCQ",
+        "sections": [
+          {
+            "name": "Arithmetic",
+            "questions": 35,
+            "marks": 35
+          },
+          {
+            "name": "General Intelligence and Reasoning",
+            "questions": 35,
+            "marks": 35
+          },
+          {
+            "name": "General Awareness",
+            "questions": 50,
+            "marks": 50
+          }
+        ]
+      }
+    },
+    "RRB_RPF_SI": {
+      "pattern": null,
+      "fullPapers": [],
+      "draftPattern": {
+        "enabled": false,
+        "stage": "RPF Sub-Inspector CBT",
+        "cycle": 2024,
+        "source": "https://www.rrbcdg.gov.in/uploads/rpf202401/CEN%202024-01%20RPF-SI.pdf#page=9",
+        "reference": "§12.1 pp.9–10",
+        "level": "Graduation",
+        "minutes": 90,
+        "sectionMinutes": 0,
+        "questions": 120,
+        "marks": 120,
+        "value": 1,
+        "divisor": 3,
+        "type": "MCQ",
+        "sections": [
+          {
+            "name": "Arithmetic",
+            "questions": 35,
+            "marks": 35
+          },
+          {
+            "name": "General Intelligence and Reasoning",
+            "questions": 35,
+            "marks": 35
+          },
+          {
+            "name": "General Awareness",
+            "questions": 50,
+            "marks": 50
+          }
+        ]
+      }
+    },
+    "RRB_TECHNICIAN": {
+      "pattern": "practice-rrb_technician-01",
+      "fullPapers": [
+        "practice-rrb_technician-01"
+      ]
+    },
+    "SSC_CGL": {
+      "pattern": "practice-ssc_cgl-01",
+      "fullPapers": [
+        "practice-ssc_cgl-01"
+      ]
+    },
+    "SSC_CHSL": {
+      "pattern": null,
+      "fullPapers": []
+    },
+    "SSC_CPO": {
+      "pattern": null,
+      "fullPapers": []
+    },
+    "SSC_GD": {
+      "pattern": "practice-ssc_gd-01",
+      "fullPapers": [
+        "practice-ssc_gd-01"
+      ]
+    },
+    "SSC_JE_CE": {
+      "pattern": null,
+      "fullPapers": []
+    },
+    "SSC_JE_EC": {
+      "pattern": null,
+      "fullPapers": []
+    },
+    "SSC_JE_EE": {
+      "pattern": null,
+      "fullPapers": []
+    },
+    "SSC_JE_ME": {
+      "pattern": null,
+      "fullPapers": []
+    },
+    "SSC_MTS": {
+      "pattern": null,
+      "fullPapers": []
+    },
+    "TGPSC_GROUP_1": {
+      "pattern": null,
+      "fullPapers": []
+    },
+    "UPSC": {
+      "pattern": "practice-upsc-01",
+      "fullPapers": [
+        "practice-upsc-01"
+      ]
+    },
+    "NEET": {
+      "pattern": null,
+      "fullPapers": []
+    },
+    "JEE_MAIN": {
+      "pattern": null,
+      "fullPapers": []
+    },
+    "KERALA_AE": {
+      "pattern": "practice-kerala_ae-01",
+      "fullPapers": [
+        "practice-kerala_ae-01"
+      ]
+    },
+    "SUBJECT_APTITUDE": {
+      "pattern": "practice-subject_aptitude-01",
+      "fullPapers": [],
+      "subjectPapers": [
+        "practice-subject_aptitude-01"
+      ]
+    },
+    "SUBJECT_MATHS": {
+      "pattern": "practice-subject_maths-01",
+      "fullPapers": [],
+      "subjectPapers": [
+        "practice-subject_maths-01"
+      ]
+    },
+    "SUBJECT_REASONING": {
+      "pattern": "practice-subject_reasoning-01",
+      "fullPapers": [],
+      "subjectPapers": [
+        "practice-subject_reasoning-01"
+      ]
+    },
+    "SUBJECT_ENGLISH": {
+      "pattern": "practice-subject_english-01",
+      "fullPapers": [],
+      "subjectPapers": [
+        "practice-subject_english-01",
+        "practice-subject_english-02"
+      ]
+    },
+    "SUBJECT_GK": {
+      "pattern": "practice-subject_gk-01",
+      "fullPapers": [],
+      "subjectPapers": [
+        "practice-subject_gk-01"
+      ]
+    }
+  }
+}

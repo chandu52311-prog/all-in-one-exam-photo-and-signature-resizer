@@ -1,3 +1,4 @@
+# Keep operational pages crawlable so their noindex directive is visible.
 User-agent: *
 Allow: /
 

@@ -1,0 +1,132 @@
+[
+  {
+    "slug": "subject-polity-mock-01",
+    "title": "Indian Constitution",
+    "group": "APPSC Groups 1 and 2 · TGPSC Group 1 · GK",
+    "difficulty": "Foundation",
+    "duration_mins": 6,
+    "questions_json": [
+      {
+        "id": "appsc_group_1_m01_q001",
+        "number": 1,
+        "section": "Indian Constitution",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "Which Article of the Constitution of India guarantees equality before the law?",
+        "options": [
+          "Article 14",
+          "Article 123",
+          "Article 23",
+          "Article 19"
+        ],
+        "correct": 0,
+        "explanation": "Article 14 protects equality before law and equal protection of laws. Article 19 instead addresses particular freedoms of citizens."
+      },
+      {
+        "id": "appsc_group_1_m01_q003",
+        "number": 2,
+        "section": "Indian Constitution",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "Which Article of the Constitution of India protects life and personal liberty?",
+        "options": [
+          "Article 40",
+          "Article 356",
+          "Article 315",
+          "Article 21"
+        ],
+        "correct": 3,
+        "explanation": "Article 21 covers life and personal liberty. Distinguish the protected interest from the remedy for enforcement under Article 32."
+      },
+      {
+        "id": "appsc_group_1_m01_q004",
+        "number": 3,
+        "section": "Indian Constitution",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "Which Article of the Constitution of India provides the right to constitutional remedies?",
+        "options": [
+          "Article 32",
+          "Article 352",
+          "Article 110",
+          "Article 40"
+        ],
+        "correct": 0,
+        "explanation": "Article 32 gives the right to move the Supreme Court to enforce fundamental rights. High Court writ jurisdiction is addressed separately in Article 226."
+      },
+      {
+        "id": "appsc_group_1_m01_q005",
+        "number": 4,
+        "section": "Indian Constitution",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "Which Article of the Constitution of India directs the State to organise village panchayats?",
+        "options": [
+          "Article 213",
+          "Article 75",
+          "Article 40",
+          "Article 44"
+        ],
+        "correct": 2,
+        "explanation": "Article 40 concerns organising village panchayats. It is a Directive Principle in Part IV, distinct from the provisions on fundamental rights."
+      },
+      {
+        "id": "appsc_group_1_m01_q007",
+        "number": 5,
+        "section": "Indian Constitution",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "Which Article of the Constitution of India lists the fundamental duties of citizens?",
+        "options": [
+          "Article 75",
+          "Article 32",
+          "Article 21",
+          "Article 51A"
+        ],
+        "correct": 3,
+        "explanation": "Look in Part IVA for fundamental duties. The letter in 51A matters because Article 51 concerns international peace and security."
+      },
+      {
+        "id": "appsc_group_1_m01_q010",
+        "number": 6,
+        "section": "Indian Constitution",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "Which Article of the Constitution of India provides for the Finance Commission?",
+        "options": [
+          "Article 213",
+          "Article 76",
+          "Article 279A",
+          "Article 280"
+        ],
+        "correct": 3,
+        "explanation": "Article 280 concerns the Finance Commission, which recommends how specified public revenues should be shared. Article 279A concerns the GST Council."
+      },
+      {
+        "id": "appsc_group_1_m01_q011",
+        "number": 7,
+        "section": "Indian Constitution",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "Which Article of the Constitution of India provides for the Election Commission?",
+        "options": [
+          "Article 324",
+          "Article 280",
+          "Article 19",
+          "Article 25"
+        ],
+        "correct": 0,
+        "explanation": "Article 324 assigns electoral supervision, direction and control to the Election Commission. Article 280 concerns financial distribution instead."
+      }
+    ],
+    "total_marks": 7,
+    "question_count": 7
+  }
+]

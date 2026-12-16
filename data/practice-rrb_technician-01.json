@@ -1,0 +1,1902 @@
+[
+  {
+    "id": "RRB_TECHNICIAN-01-1",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Space science",
+    "marks": 1,
+    "en": "A solar observatory placed near the Sun–Earth L1 point can monitor the Sun with few interruptions from Earth's shadow. Which Indian mission uses this location?",
+    "options": [
+      "Mangalyaan",
+      "AstroSat",
+      "Aditya-L1",
+      "Chandrayaan-2"
+    ],
+    "key": "C",
+    "explanation": "Aditya-L1 studies the Sun from a halo orbit around L1. The other named missions use Earth, Mars or lunar orbits.",
+    "difficulty": "Standard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-2",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Geography",
+    "marks": 1,
+    "en": "Which Indian state shares international borders with Nepal, Bhutan and China?",
+    "options": [
+      "Sikkim",
+      "Meghalaya",
+      "Arunachal Pradesh",
+      "Uttarakhand"
+    ],
+    "key": "A",
+    "explanation": "Sikkim borders Nepal on the west, Bhutan on the east and China to the north. The other states lack at least one of these neighbours.",
+    "difficulty": "Standard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-3",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Constitution",
+    "marks": 1,
+    "en": "Which amendment added the words Socialist and Secular to the Preamble of the Indian Constitution?",
+    "options": [
+      "44th",
+      "73rd",
+      "42nd",
+      "52nd"
+    ],
+    "key": "C",
+    "explanation": "The Constitution (Forty-second Amendment) Act of 1976 inserted these terms. The 44th amendment later changed other constitutional provisions.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-4",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Economics",
+    "marks": 1,
+    "en": "The nominal value of output increases by 10% while its price index rises by 10%. Under the same base year, what happens to real output?",
+    "options": [
+      "It rises by 10%.",
+      "It rises by 1%.",
+      "It stays unchanged.",
+      "It falls by 10%."
+    ],
+    "key": "C",
+    "explanation": "Real output is obtained by deflating nominal output. Both numerator and denominator gain a factor of 1.10, leaving their quotient unchanged.",
+    "difficulty": "Standard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-5",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Freedom movement",
+    "marks": 1,
+    "en": "Which 1942 resolution called for an immediate end to British rule in India?",
+    "options": [
+      "Swadeshi resolution of 1905",
+      "Karachi resolution on rights",
+      "Lahore resolution on complete independence",
+      "Quit India resolution"
+    ],
+    "key": "D",
+    "explanation": "The Quit India resolution was adopted in Bombay in August 1942. The Lahore and Karachi sessions in the alternatives belong to earlier phases.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-6",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Environment",
+    "marks": 1,
+    "en": "A refrigerator replacement programme seeks to protect the ozone layer by phasing out chlorofluorocarbons. Which international agreement directly addresses these substances?",
+    "options": [
+      "Convention on Biological Diversity",
+      "Ramsar Convention",
+      "Paris Agreement",
+      "Montreal Protocol"
+    ],
+    "key": "D",
+    "explanation": "The Montreal Protocol controls substances that deplete stratospheric ozone. The Ramsar Convention concerns wetlands, and the Paris Agreement focuses on climate.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-7",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Sports",
+    "marks": 1,
+    "en": "In a standard badminton game under the 21-point scoring system, the score reaches 29–29. What happens when the next rally is won?",
+    "options": [
+      "Play continues until a two-point margin.",
+      "Both sides receive a point.",
+      "The rally winner takes the game 30–29.",
+      "The game is replayed."
+    ],
+    "key": "C",
+    "explanation": "The two-point margin after 20–20 is subject to a cap. At 29–29 the first side reaching thirty wins.",
+    "difficulty": "Standard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-8",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Culture",
+    "marks": 1,
+    "en": "The rock-cut Kailasa temple at Ellora was excavated principally under which dynasty?",
+    "options": [
+      "Maurya",
+      "Rashtrakuta",
+      "Kushan",
+      "Lodi"
+    ],
+    "key": "B",
+    "explanation": "The monolithic Kailasa temple is associated with Rashtrakuta patronage, particularly Krishna I in the eighth century. Ellora contains monuments of several periods.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-9",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Indian polity",
+    "marks": 1,
+    "en": "Who administers the oath of office to the President of India when the Chief Justice of India is available?",
+    "options": [
+      "Vice President",
+      "Union Law Minister",
+      "Chief Justice of India",
+      "Lok Sabha Speaker"
+    ],
+    "key": "C",
+    "explanation": "Article 60 requires the oath in the presence of the Chief Justice of India, with a provision for the senior-most available Supreme Court judge in the Chief Justice's absence.",
+    "difficulty": "Standard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-10",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Technology",
+    "marks": 1,
+    "en": "An electronic payment is initiated by scanning a merchant QR code and approving the transfer through a UPI app. Which organization developed UPI?",
+    "options": [
+      "TRAI",
+      "NPCI",
+      "SEBI",
+      "IRDAI"
+    ],
+    "key": "B",
+    "explanation": "The National Payments Corporation of India developed the Unified Payments Interface. The other bodies regulate securities, telecommunications and insurance.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-11",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Data sufficiency",
+    "marks": 1,
+    "en": "A machine has three modes R, S and T. I: It is neither in S nor in the mode immediately before S in the list R,S,T. II: It is not in R. Which statement identifies the mode uniquely?",
+    "options": [
+      "Neither together",
+      "I alone",
+      "II alone",
+      "Only the two together"
+    ],
+    "key": "B",
+    "explanation": "The predecessor of S is R, so I eliminates both R and S. II leaves S and T possible. Thus I alone fixes T.",
+    "difficulty": "Standard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-12",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Sequence of operations",
+    "marks": 1,
+    "en": "Three switches X,Y,Z start off. First toggle X and Y, then Y and Z, then all three once. Which switches are on?",
+    "options": [
+      "Y only",
+      "X and Z only",
+      "None",
+      "All three"
+    ],
+    "key": "A",
+    "explanation": "X and Z each change state twice while Y changes three times. Only an odd number of toggles leaves an initially off switch on.",
+    "difficulty": "Standard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-13",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Pattern decoding",
+    "marks": 1,
+    "en": "An encoder numbers A to Z from 1 to 26. It writes the absolute differences between consecutive letter positions. Which word produces 2,3,1?",
+    "options": [
+      "ADFG",
+      "ACDF",
+      "ACFE",
+      "BCFG"
+    ],
+    "key": "C",
+    "explanation": "ACFE corresponds to 1,3,6,5. The successive absolute changes are two, three and one. The other choices fail at least one difference.",
+    "difficulty": "Advanced",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-14",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Analytical reasoning",
+    "marks": 1,
+    "en": "Four stations A,B,C,D lie on a line. AC is 10 km, AB is 4 km and BC is 6 km. D lies between B and C at equal distances from them. What is AD?",
+    "options": [
+      "13 km",
+      "7 km",
+      "8 km",
+      "3 km"
+    ],
+    "key": "B",
+    "explanation": "Since AB+BC=AC, B lies between A and C. Half the BC distance is three kilometres, so AD=4+3.",
+    "difficulty": "Advanced",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-15",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Classification",
+    "marks": 1,
+    "en": "Which ordered pair alone fails the rule that the second value equals the number of positive divisors of the first?",
+    "options": [
+      "18 and 6",
+      "16 and 4",
+      "30 and 8",
+      "25 and 3"
+    ],
+    "key": "B",
+    "explanation": "Sixteen is 2⁴ so has five divisors. The factorizations 2×3², 5² and 2×3×5 give six, three and eight divisors respectively.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-16",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Seating",
+    "marks": 1,
+    "en": "Five people face the same direction. K is at an end. M is two seats to the right of K and N is immediately left of M. L is not next to M. What is the order from left to right if P takes the remaining seat?",
+    "options": [
+      "K N M L P",
+      "K P M N L",
+      "K N M P L",
+      "L P M N K"
+    ],
+    "key": "C",
+    "explanation": "K must be at the left end for space on its right. M occupies seat three and N seat two. L cannot take four, so it takes five and P takes four.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-17",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Venn diagrams",
+    "marks": 1,
+    "en": "Every member of team X belongs to Y or Z or both. Eight X members belong to Y and nine to Z. If X has twelve members, how many belong to Z but not Y within X?",
+    "options": [
+      "7",
+      "4",
+      "5",
+      "3"
+    ],
+    "key": "B",
+    "explanation": "The overlap within X is 8+9−12=5. Of nine members in Z, subtract five shared members to obtain four.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-18",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Statements",
+    "marks": 1,
+    "en": "Only equipment carrying a green tag may enter a room. All green tags issued today bear a date. An item enters lawfully using an undated tag. What follows if each item has exactly one tag?",
+    "options": [
+      "Every green tag is undated.",
+      "The tag cannot be green.",
+      "Its green tag was issued before today.",
+      "The tag was issued today."
+    ],
+    "key": "C",
+    "explanation": "Lawful entry forces the tag to be green. Since it has no date it cannot have been issued today. It must already have been issued to be used now.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-19",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Jumbled instructions",
+    "marks": 1,
+    "en": "A process has tasks P,Q,R,S,T. R follows both P and Q. S follows Q. T follows R and S. Which order lets S occur as early as possible?",
+    "options": [
+      "Q P R S T",
+      "Q S P R T",
+      "P R Q S T",
+      "P Q S R T"
+    ],
+    "key": "B",
+    "explanation": "Q is the sole prerequisite for S. Scheduling Q first permits S second. P and R then satisfy the remaining conditions before T.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-20",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Number series",
+    "marks": 1,
+    "en": "The successive differences in a sequence double at each step. Its third and fifth terms are 17 and 53. What is its second term?",
+    "options": [
+      "5",
+      "13",
+      "9",
+      "11"
+    ],
+    "key": "D",
+    "explanation": "Let the difference from term two to three be d. The next differences 2d and 4d total 36. Thus d=6, and the second term is 17−6.",
+    "difficulty": "Advanced",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-21",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Rank reasoning",
+    "marks": 1,
+    "en": "A runner finishes ahead of exactly twice as many runners as finished ahead of her. With 28 runners and no ties, what is her rank from the front?",
+    "options": [
+      "10th",
+      "19th",
+      "18th",
+      "9th"
+    ],
+    "key": "A",
+    "explanation": "Excluding the runner leaves 27 people. Split them in a 1:2 ratio to get nine ahead and eighteen behind. Her rank is ten.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-22",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Direction tracking",
+    "marks": 1,
+    "en": "A worker walks 2 m north, 3 m east, 4 m south, 5 m west and 6 m north. What is the minimum number of metres needed to return using only north-south and east-west paths?",
+    "options": [
+      "10",
+      "8",
+      "6",
+      "4"
+    ],
+    "key": "C",
+    "explanation": "The final position is two metres west and four north of the start. Axis-aligned travel needs at least two east and four south.",
+    "difficulty": "Advanced",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-23",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Decision rules",
+    "marks": 1,
+    "en": "A parcel qualifies for express service if its mass is below 5 kg and either the destination is local or a priority fee is paid. Which parcel qualifies?",
+    "options": [
+      "4 kg, remote, no fee",
+      "4.9 kg, remote, fee paid",
+      "5 kg, local, fee paid",
+      "6 kg, local, no fee"
+    ],
+    "key": "B",
+    "explanation": "The strict mass limit excludes five and six kilograms. Only the 4.9 kg parcel also meets one of the two destination or payment conditions.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-24",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Letter grouping",
+    "marks": 1,
+    "en": "Sort the letters of the word SIGNAL alphabetically. Pair the first with the last, second with the next to last and so on. Which letters form the middle pair in this list of three pairs?",
+    "options": [
+      "A and S",
+      "G and N",
+      "G and L",
+      "I and L"
+    ],
+    "key": "B",
+    "explanation": "The sorted order is A,G,I,L,N,S. The outer pair is A/S, the second is G/N and the innermost is I/L.",
+    "difficulty": "Standard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-25",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Inference",
+    "marks": 1,
+    "en": "A report states that no blue indicator flashed before the bell and at least one blue indicator flashed before noon. Which time ordering is necessary?",
+    "options": [
+      "No indicator flashed before noon.",
+      "Every indicator flashed after noon.",
+      "The bell sounded before noon.",
+      "The bell sounded at noon."
+    ],
+    "key": "C",
+    "explanation": "Choose the blue flash that occurred before noon. The bell could be simultaneous with it or earlier, which still puts the bell before noon.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-26",
+    "section": "Basics of Computers and Applications",
+    "type": "MCQ",
+    "topic": "Computer architecture",
+    "marks": 1,
+    "en": "A 16-bit data bus transfers one full word per cycle. Ignoring overhead, how many cycles are needed to transfer 3 KiB?",
+    "options": [
+      "1536",
+      "3072",
+      "192",
+      "6144"
+    ],
+    "key": "A",
+    "explanation": "Three kibibytes are 3072 bytes. The bus carries two bytes per cycle, requiring 3072/2 cycles.",
+    "difficulty": "Standard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Basics of Computers and Applications",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-27",
+    "section": "Basics of Computers and Applications",
+    "type": "MCQ",
+    "topic": "Addressing",
+    "marks": 1,
+    "en": "A memory uses 18 address lines and each address selects a 16-bit word. What is its capacity in KiB?",
+    "options": [
+      "512",
+      "256",
+      "128",
+      "1024"
+    ],
+    "key": "A",
+    "explanation": "There are 2¹⁸ words of two bytes each. Dividing 2¹⁹ bytes by 2¹⁰ gives 512 KiB.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Basics of Computers and Applications",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-28",
+    "section": "Basics of Computers and Applications",
+    "type": "MCQ",
+    "topic": "Storage devices",
+    "marks": 1,
+    "en": "A technician needs repeated direct access to widely separated records without winding a medium or moving a mechanical head. Which storage device best fits?",
+    "options": [
+      "Optical disc drive",
+      "Magnetic tape",
+      "Mechanical hard disk",
+      "Solid-state drive"
+    ],
+    "key": "D",
+    "explanation": "A solid-state drive addresses electronic storage without moving read heads. Tape requires sequential movement and both listed disc mechanisms involve moving parts.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Basics of Computers and Applications",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-29",
+    "section": "Basics of Computers and Applications",
+    "type": "MCQ",
+    "topic": "Operating systems",
+    "marks": 1,
+    "en": "When many applications are open, a computer repeatedly transfers memory pages between RAM and secondary storage and spends little time on useful work. What is this condition called?",
+    "options": [
+      "Spooling",
+      "Compiling",
+      "Formatting",
+      "Thrashing"
+    ],
+    "key": "D",
+    "explanation": "Thrashing describes excessive paging when active memory requirements outrun available frames. Spooling queues work for a device such as a printer.",
+    "difficulty": "Standard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Basics of Computers and Applications",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-30",
+    "section": "Basics of Computers and Applications",
+    "type": "MCQ",
+    "topic": "Spreadsheets",
+    "marks": 1,
+    "en": "In a spreadsheet, D4 contains =$A4+B$2. What formula results when it is copied to F7?",
+    "options": [
+      "=$A7+B$5",
+      "=$A7+D$2",
+      "=$A4+B$2",
+      "=$C7+D$5"
+    ],
+    "key": "B",
+    "explanation": "The move is two columns right and three rows down. Column A and row 2 stay fixed. Relative row 4 becomes 7 and column B becomes D.",
+    "difficulty": "Advanced",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Basics of Computers and Applications",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-31",
+    "section": "Basics of Computers and Applications",
+    "type": "MCQ",
+    "topic": "Data representation",
+    "marks": 1,
+    "en": "An 8-bit two's complement register contains 11110110. Which decimal integer is stored?",
+    "options": [
+      "−9",
+      "−118",
+      "246",
+      "−10"
+    ],
+    "key": "D",
+    "explanation": "The unsigned value is 246. The high bit is set, so subtract 256 to obtain −10.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Basics of Computers and Applications",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-32",
+    "section": "Basics of Computers and Applications",
+    "type": "MCQ",
+    "topic": "Input and output",
+    "marks": 1,
+    "en": "A user taps an icon on a touchscreen and the same panel displays a menu. How should the panel be classified for these operations?",
+    "options": [
+      "Input only",
+      "Both input and output",
+      "Output only",
+      "Secondary storage"
+    ],
+    "key": "B",
+    "explanation": "The touch sensor reports the selected position to the computer. The display returns visual information to the user, supplying both functions.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Basics of Computers and Applications",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-33",
+    "section": "Basics of Computers and Applications",
+    "type": "MCQ",
+    "topic": "Email",
+    "marks": 1,
+    "en": "A coordinator wants recipients of a group email to be unable to see one another's addresses in the message headers. Which field should contain the recipient list?",
+    "options": [
+      "Subject",
+      "Bcc",
+      "Reply-To",
+      "Cc"
+    ],
+    "key": "B",
+    "explanation": "Blind carbon copy omits the other blind recipients from each delivered copy's visible recipient list. Cc addresses are normally visible.",
+    "difficulty": "Standard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Basics of Computers and Applications",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-34",
+    "section": "Basics of Computers and Applications",
+    "type": "MCQ",
+    "topic": "File systems",
+    "marks": 1,
+    "en": "Two files named report.txt are in different directories on a Linux system. What allows the operating system to distinguish the names?",
+    "options": [
+      "Their directory paths",
+      "Only the longer file can be opened.",
+      "Different filename extensions are compulsory.",
+      "One must be converted to a folder."
+    ],
+    "key": "A",
+    "explanation": "A name is interpreted in its directory. The full paths differ even if the last component is identical.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Basics of Computers and Applications",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-35",
+    "section": "Basics of Computers and Applications",
+    "type": "MCQ",
+    "topic": "Word processing",
+    "marks": 1,
+    "en": "A long manual needs an automatically generated table of contents that updates when chapter titles change. Which approach is most reliable?",
+    "options": [
+      "Save each paragraph as an image.",
+      "Make all titles bold manually.",
+      "Insert tabs before every title.",
+      "Apply heading styles and update the contents field."
+    ],
+    "key": "D",
+    "explanation": "Heading styles supply structural levels to the contents generator. Bold text alone need not carry any document outline information.",
+    "difficulty": "Standard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Basics of Computers and Applications",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-36",
+    "section": "Basics of Computers and Applications",
+    "type": "MCQ",
+    "topic": "Networks",
+    "marks": 1,
+    "en": "A laptop can print to a local network printer during an internet outage. Which explanation is consistent with this observation?",
+    "options": [
+      "A printer always stores the whole internet.",
+      "Local network traffic can stay within the LAN.",
+      "The laptop cannot have a network interface.",
+      "Every print job must travel through an external server."
+    ],
+    "key": "B",
+    "explanation": "A local printer can receive data over a working switch or wireless access point. Loss of upstream connectivity does not necessarily interrupt local communication.",
+    "difficulty": "Standard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Basics of Computers and Applications",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-37",
+    "section": "Basics of Computers and Applications",
+    "type": "MCQ",
+    "topic": "Binary arithmetic",
+    "marks": 1,
+    "en": "An unsigned 8-bit counter starts at 250 and increments 15 times with wraparound. What is its final decimal value?",
+    "options": [
+      "9",
+      "10",
+      "15",
+      "255"
+    ],
+    "key": "A",
+    "explanation": "An eight-bit counter repeats every 256 counts. The mathematical sum is 265, leaving nine after subtracting 256.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Basics of Computers and Applications",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-38",
+    "section": "Basics of Computers and Applications",
+    "type": "MCQ",
+    "topic": "Presentation software",
+    "marks": 1,
+    "en": "A logo must appear in a consistent position on all slides using a shared layout, including future slides. Where should it be placed?",
+    "options": [
+      "Speaker notes",
+      "A separate spreadsheet",
+      "Slide master or shared layout",
+      "Slide sorter zoom control"
+    ],
+    "key": "C",
+    "explanation": "The master or common layout supplies recurring visual elements to slides based on it. Speaker notes are not part of the projected slide.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Basics of Computers and Applications",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-39",
+    "section": "Basics of Computers and Applications",
+    "type": "MCQ",
+    "topic": "Internet",
+    "marks": 1,
+    "en": "In the address https://example.org/train/index.html, which text is the host name?",
+    "options": [
+      "index.html",
+      "example.org",
+      "https",
+      "train"
+    ],
+    "key": "B",
+    "explanation": "The scheme precedes the double slash. The host follows it up to the next slash. The remaining components describe the path.",
+    "difficulty": "Standard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Basics of Computers and Applications",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-40",
+    "section": "Basics of Computers and Applications",
+    "type": "MCQ",
+    "topic": "Spreadsheets",
+    "marks": 1,
+    "en": "Cells A1:A5 contain 8, a genuinely empty cell, 0, text marked absent and 12. What does AVERAGE(A1:A5) return, rounded to two decimals?",
+    "options": [
+      "6.67",
+      "10.00",
+      "5.00",
+      "4.00"
+    ],
+    "key": "A",
+    "explanation": "The reference contains three numeric cells, including zero. Blank and text cells are ignored. Divide twenty by three.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Basics of Computers and Applications",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-41",
+    "section": "Basics of Computers and Applications",
+    "type": "MCQ",
+    "topic": "Computer architecture",
+    "marks": 1,
+    "en": "Which register normally supplies the address of the next instruction to fetch in a simple sequential processor?",
+    "options": [
+      "Instruction register",
+      "Accumulator",
+      "Status register",
+      "Program counter"
+    ],
+    "key": "D",
+    "explanation": "The program counter tracks the fetch address. The instruction register holds the instruction being processed, while the accumulator stores operands or results.",
+    "difficulty": "Standard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Basics of Computers and Applications",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-42",
+    "section": "Basics of Computers and Applications",
+    "type": "MCQ",
+    "topic": "Data transfer",
+    "marks": 1,
+    "en": "A 12 MB file is transferred over a link delivering 8 Mbit/s. Assume decimal units and no overhead. How many seconds does the transfer require?",
+    "options": [
+      "12",
+      "1.5",
+      "8",
+      "96"
+    ],
+    "key": "A",
+    "explanation": "Each byte contains eight bits, so 12 MB equals 96 Mbit. Dividing by eight megabits per second gives twelve seconds.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Basics of Computers and Applications",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-43",
+    "section": "Basics of Computers and Applications",
+    "type": "MCQ",
+    "topic": "Printing",
+    "marks": 1,
+    "en": "Several programs send documents to a busy printer. What operating-system mechanism lets them finish submitting jobs without waiting for each printed page?",
+    "options": [
+      "File compression",
+      "Screen mirroring",
+      "Disk partitioning",
+      "Print spooling"
+    ],
+    "key": "D",
+    "explanation": "The spooler holds documents in a queue and feeds the printer as it becomes free. Applications can finish their submissions independently of physical printing.",
+    "difficulty": "Standard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Basics of Computers and Applications",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-44",
+    "section": "Basics of Computers and Applications",
+    "type": "MCQ",
+    "topic": "Number representation",
+    "marks": 1,
+    "en": "A hexadecimal byte 3C is combined with 0F using bitwise AND. What is the result in hexadecimal?",
+    "options": [
+      "30",
+      "F0",
+      "0C",
+      "3F"
+    ],
+    "key": "C",
+    "explanation": "The high nibble is ANDed with zero and vanishes. The low nibble is ANDed with all ones so C remains.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Basics of Computers and Applications",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-45",
+    "section": "Basics of Computers and Applications",
+    "type": "MCQ",
+    "topic": "File sizes",
+    "marks": 1,
+    "en": "A monochrome bitmap uses exactly one bit per pixel. At 1024 by 512 pixels with no padding or header, how many KiB does it occupy?",
+    "options": [
+      "32",
+      "128",
+      "512",
+      "64"
+    ],
+    "key": "D",
+    "explanation": "The bitmap contains 524288 bits. Divide by eight for bytes and by 1024 for KiB to obtain 64.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Basics of Computers and Applications",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-46",
+    "section": "Mathematics",
+    "type": "MCQ",
+    "topic": "Rational numbers",
+    "marks": 1,
+    "en": "Which positive number must be added to √50−√8 to give 5√2?",
+    "options": [
+      "2√2",
+      "4√2",
+      "√2",
+      "3√2"
+    ],
+    "key": "A",
+    "explanation": "Simplify √50 to 5√2 and √8 to 2√2. Their difference is 3√2, which needs another 2√2.",
+    "difficulty": "Standard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-47",
+    "section": "Mathematics",
+    "type": "MCQ",
+    "topic": "Quadratics",
+    "marks": 1,
+    "en": "The roots of x²−kx+24=0 are positive integers differing by two. Find k.",
+    "options": [
+      "11",
+      "10",
+      "14",
+      "12"
+    ],
+    "key": "B",
+    "explanation": "The roots multiply to 24. Its positive factor pair differing by two is four and six. Their sum equals k.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-48",
+    "section": "Mathematics",
+    "type": "MCQ",
+    "topic": "Progressions",
+    "marks": 1,
+    "en": "In an arithmetic progression the fourth and tenth terms sum to 54. Find the sum of the first thirteen terms.",
+    "options": [
+      "378",
+      "351",
+      "702",
+      "324"
+    ],
+    "key": "B",
+    "explanation": "The two given terms are symmetric about the seventh term, which therefore equals 27. Thirteen terms have the same mean as the central term, so their sum is 351.",
+    "difficulty": "Advanced",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-49",
+    "section": "Mathematics",
+    "type": "MCQ",
+    "topic": "Similar triangles",
+    "marks": 1,
+    "en": "A line parallel to the base of a triangle cuts off a smaller triangle whose area is 36% of the original. The smaller perimeter is 42 cm. Find the original perimeter.",
+    "options": [
+      "63 cm",
+      "116.67 cm",
+      "84 cm",
+      "70 cm"
+    ],
+    "key": "D",
+    "explanation": "The linear ratio is the square root of 0.36, or 0.6. Similar perimeters follow the linear ratio, so 42/0.6 gives 70 cm.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-50",
+    "section": "Mathematics",
+    "type": "MCQ",
+    "topic": "Coordinate geometry",
+    "marks": 1,
+    "en": "The midpoint of AB is (3,−1) and A is (−2,4). What is the distance from B to the origin?",
+    "options": [
+      "√80",
+      "√52",
+      "10",
+      "8"
+    ],
+    "key": "C",
+    "explanation": "Twice the midpoint minus A gives B=(8,−6). The distance is √(64+36)=10.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-51",
+    "section": "Mathematics",
+    "type": "MCQ",
+    "topic": "Trigonometry",
+    "marks": 1,
+    "en": "If θ is acute and tan θ=3/4, find (1−sin θ)/(1+sin θ).",
+    "options": [
+      "1/4",
+      "4/7",
+      "1/7",
+      "1/3"
+    ],
+    "key": "A",
+    "explanation": "The corresponding right triangle has sides 3,4,5. Substituting sin θ=3/5 gives (2/5)/(8/5)=1/4.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-52",
+    "section": "Mathematics",
+    "type": "MCQ",
+    "topic": "Mensuration",
+    "marks": 1,
+    "en": "A cube and a sphere have equal surface areas. If the cube's edge is a, what is the radius of the sphere?",
+    "options": [
+      "a√(3/π)",
+      "a/2",
+      "a√(3/(2π))",
+      "a√(2π/3)"
+    ],
+    "key": "C",
+    "explanation": "Set 6a² equal to 4πr². Solving for the positive radius yields a times the square root of 3/(2π).",
+    "difficulty": "Hard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-53",
+    "section": "Mathematics",
+    "type": "MCQ",
+    "topic": "Set theory",
+    "marks": 1,
+    "en": "For U={1,…,12}, let A contain the even numbers and B the multiples of three. Which set is the complement of A union B, meaning U minus (A ∪ B)?",
+    "options": [
+      "{6,12}",
+      "{1,5,7,11}",
+      "{2,4,8,10}",
+      "{1,3,5,7,9,11}"
+    ],
+    "key": "B",
+    "explanation": "Eliminate every even number and then the remaining multiples of three, namely 3 and 9. Four members survive.",
+    "difficulty": "Standard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-54",
+    "section": "Mathematics",
+    "type": "MCQ",
+    "topic": "Variance",
+    "marks": 1,
+    "en": "A population has three values 2, 4 and 9. A fourth value equal to their mean is added. What is the new population variance?",
+    "options": [
+      "6.5",
+      "8.67",
+      "7.5",
+      "5"
+    ],
+    "key": "A",
+    "explanation": "The old mean is five and remains five. The squared deviations total 9+1+16+0=26. Divide by the new population size four.",
+    "difficulty": "Advanced",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-55",
+    "section": "Mathematics",
+    "type": "MCQ",
+    "topic": "Dispersion",
+    "marks": 1,
+    "en": "A frequency table gives values 1,3,5 with frequencies 2,4,2. What is the mean absolute deviation about the mean?",
+    "options": [
+      "0.5",
+      "1.5",
+      "2",
+      "1"
+    ],
+    "key": "D",
+    "explanation": "By symmetry the mean is three. The outer four observations each deviate by two and the central four by zero. The average deviation is 8/8.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-56",
+    "section": "Mathematics",
+    "type": "MCQ",
+    "topic": "Probability",
+    "marks": 1,
+    "en": "A number is chosen uniformly from 1 through 20. Events A and B are selecting a prime and selecting a multiple of four. Find P(A ∪ B).",
+    "options": [
+      "13/20",
+      "9/20",
+      "12/20",
+      "14/20"
+    ],
+    "key": "A",
+    "explanation": "There are eight primes including two and five multiples of four. The events cannot overlap since each multiple of four is composite. Add the counts.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-57",
+    "section": "Mathematics",
+    "type": "MCQ",
+    "topic": "Sets",
+    "marks": 1,
+    "en": "A set has 32 subsets including itself and the empty set. How many of its subsets contain one specified element but exclude another specified distinct element?",
+    "options": [
+      "10",
+      "16",
+      "8",
+      "4"
+    ],
+    "key": "C",
+    "explanation": "Five elements produce 32 subsets. Two membership decisions are fixed. Each of the remaining three is free, giving 2³ choices.",
+    "difficulty": "Advanced",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-58",
+    "section": "Mathematics",
+    "type": "MCQ",
+    "topic": "Algebra",
+    "marks": 1,
+    "en": "If the roots of 2x²−7x+3=0 are p and q, find 1/p+1/q.",
+    "options": [
+      "3/7",
+      "7/3",
+      "2/3",
+      "7/2"
+    ],
+    "key": "B",
+    "explanation": "The reciprocal sum is (p+q)/(pq). Use the coefficients to obtain (7/2)/(3/2)=7/3.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-59",
+    "section": "Mathematics",
+    "type": "MCQ",
+    "topic": "Pythagoras",
+    "marks": 1,
+    "en": "The side lengths of a right triangle are three consecutive even positive integers. Find its perimeter.",
+    "options": [
+      "18",
+      "36",
+      "24",
+      "30"
+    ],
+    "key": "C",
+    "explanation": "Set the lengths to x−2,x,x+2. The right-triangle condition reduces to x²−8x=0. The positive middle side is eight, giving 6+8+10.",
+    "difficulty": "Advanced",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-60",
+    "section": "Mathematics",
+    "type": "MCQ",
+    "topic": "Heights",
+    "marks": 1,
+    "en": "From level ground, the angle of elevation to the top of a pole is 45°. Moving 12 m directly away reduces its tangent to 0.6. Find the height.",
+    "options": [
+      "30 m",
+      "12 m",
+      "18 m",
+      "20 m"
+    ],
+    "key": "C",
+    "explanation": "Initially distance equals height h. The second ratio is h/(h+12)=0.6. Solving 0.4h=7.2 gives eighteen metres.",
+    "difficulty": "Advanced",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-61",
+    "section": "Mathematics",
+    "type": "MCQ",
+    "topic": "Statistics",
+    "marks": 1,
+    "en": "Two populations each contain four observations with means 5 and 9 and population variances 1 and 1. Find the variance after pooling them.",
+    "options": [
+      "9",
+      "2",
+      "1",
+      "5"
+    ],
+    "key": "D",
+    "explanation": "The combined mean is seven. The average within-group variance is one. Both means lie two units from seven, contributing another four to the pooled variance.",
+    "difficulty": "Advanced",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-62",
+    "section": "Mathematics",
+    "type": "MCQ",
+    "topic": "Coordinate geometry",
+    "marks": 1,
+    "en": "A point on the x-axis is equally distant from (2,3) and (8,5). Find its x-coordinate.",
+    "options": [
+      "19/3",
+      "11/3",
+      "7",
+      "5"
+    ],
+    "key": "A",
+    "explanation": "Equate (x−2)²+9 and (x−8)²+25. The quadratic terms cancel, leaving 12x=76 and x=19/3.",
+    "difficulty": "Advanced",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-63",
+    "section": "Mathematics",
+    "type": "MCQ",
+    "topic": "Volume",
+    "marks": 1,
+    "en": "A solid cylinder of radius 3 cm and height 8 cm is melted into spheres of radius 1 cm. Ignoring loss, how many complete spheres result?",
+    "options": [
+      "54",
+      "36",
+      "48",
+      "72"
+    ],
+    "key": "A",
+    "explanation": "Cylinder volume is 72π cm³. One sphere occupies 4π/3 cm³. Their quotient is 54.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-64",
+    "section": "Mathematics",
+    "type": "MCQ",
+    "topic": "Probability",
+    "marks": 1,
+    "en": "An experiment has three mutually exclusive and exhaustive outcomes with probabilities proportional to 2,3,5. If the first outcome is ruled out, what is the conditional probability of the second?",
+    "options": [
+      "2/5",
+      "5/8",
+      "3/8",
+      "3/10"
+    ],
+    "key": "C",
+    "explanation": "Only the second and third outcomes remain possible. Renormalize their weights by dividing three by their combined weight eight.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-65",
+    "section": "Mathematics",
+    "type": "MCQ",
+    "topic": "Number systems",
+    "marks": 1,
+    "en": "Find the smallest positive integer n for which √(72/n) is an integer and n is divisible by 3.",
+    "options": [
+      "18",
+      "3",
+      "12",
+      "6"
+    ],
+    "key": "A",
+    "explanation": "The possible square divisors of 72 are 1,4,9,36. They give n values 72,18,8,2. The smallest qualifying multiple of three is 18.",
+    "difficulty": "Advanced",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-66",
+    "section": "Basic Science and Engineering",
+    "type": "MCQ",
+    "topic": "Units",
+    "marks": 1,
+    "en": "An instrument reads 0.0036 A. Its display is switched to microamperes without changing the circuit. What number should appear?",
+    "options": [
+      "36",
+      "3600",
+      "360",
+      "3.6"
+    ],
+    "key": "B",
+    "explanation": "One ampere equals one million microamperes. Multiplication by 10⁶ gives 3600.",
+    "difficulty": "Standard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Basic Science and Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-67",
+    "section": "Basic Science and Engineering",
+    "type": "MCQ",
+    "topic": "Density",
+    "marks": 1,
+    "en": "A 540 g metal piece sinks in a measuring cylinder and raises the volume reading from 75 to 135 mL. What is its density in g/cm³?",
+    "options": [
+      "7.2",
+      "9",
+      "4",
+      "6"
+    ],
+    "key": "B",
+    "explanation": "The displacement is 60 mL, equivalent to 60 cubic centimetres. Divide 540 g by this volume.",
+    "difficulty": "Standard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Basic Science and Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-68",
+    "section": "Basic Science and Engineering",
+    "type": "MCQ",
+    "topic": "Work and power",
+    "marks": 1,
+    "en": "A motor lifts 120 kg through 5 m in 10 seconds. With g=10 m/s² and efficiency 75%, what electrical input power is needed?",
+    "options": [
+      "900 W",
+      "600 W",
+      "800 W",
+      "450 W"
+    ],
+    "key": "C",
+    "explanation": "The useful work is 6000 J, so the output is 600 W. Divide by 0.75 for the electrical input.",
+    "difficulty": "Advanced",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Basic Science and Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-69",
+    "section": "Basic Science and Engineering",
+    "type": "MCQ",
+    "topic": "Velocity",
+    "marks": 1,
+    "en": "An object moves 40 m east in 5 s and 40 m west in 15 s. Which pair gives average speed and magnitude of average velocity over the full trip?",
+    "options": [
+      "4 m/s and 4 m/s",
+      "0 m/s and 4 m/s",
+      "8 m/s and 4 m/s",
+      "4 m/s and 0 m/s"
+    ],
+    "key": "D",
+    "explanation": "Distance is 80 m but displacement is zero. Dividing both by twenty seconds gives the two required averages.",
+    "difficulty": "Standard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Basic Science and Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-70",
+    "section": "Basic Science and Engineering",
+    "type": "MCQ",
+    "topic": "Heat",
+    "marks": 1,
+    "en": "Equal heat is supplied to two insulated samples of the same mass. The temperature rises are 8°C for A and 12°C for B. Find the ratio of specific heats cA:cB with no phase change.",
+    "options": [
+      "3:2",
+      "1:1",
+      "2:3",
+      "9:4"
+    ],
+    "key": "A",
+    "explanation": "For a fixed heat input and equal masses, specific heat is inversely proportional to temperature rise. Thus cA/cB=12/8.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Basic Science and Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-71",
+    "section": "Basic Science and Engineering",
+    "type": "MCQ",
+    "topic": "Temperature",
+    "marks": 1,
+    "en": "A thermometer reads 5 divisions at the ice point and 205 at the steam point at standard pressure. Assuming linear response, what Celsius temperature corresponds to 85 divisions?",
+    "options": [
+      "42.5°C",
+      "40°C",
+      "80°C",
+      "45°C"
+    ],
+    "key": "B",
+    "explanation": "The useful span is 200 divisions for 100°C. The reading is 80 divisions above zero, equivalent to 40°C.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Basic Science and Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-72",
+    "section": "Basic Science and Engineering",
+    "type": "MCQ",
+    "topic": "Electrical charge",
+    "marks": 1,
+    "en": "A current falls uniformly from 6 A to 2 A over 12 seconds. How much charge passes during that interval?",
+    "options": [
+      "72 C",
+      "24 C",
+      "48 C",
+      "96 C"
+    ],
+    "key": "C",
+    "explanation": "For a linear change the mean current is (6+2)/2=4 A. Multiply by twelve seconds to get 48 coulombs.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Basic Science and Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-73",
+    "section": "Basic Science and Engineering",
+    "type": "MCQ",
+    "topic": "Electric field",
+    "marks": 1,
+    "en": "Two equal positive point charges are fixed symmetrically on either side of a midpoint. Take potential zero at infinity. Which statement applies at the midpoint?",
+    "options": [
+      "Positive field magnitude and zero potential",
+      "Zero field and zero potential",
+      "Zero field and negative potential",
+      "Zero field and positive potential"
+    ],
+    "key": "D",
+    "explanation": "The electric fields are equal and opposite vectors. Electric potentials are positive scalars and add rather than cancel.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Basic Science and Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-74",
+    "section": "Basic Science and Engineering",
+    "type": "MCQ",
+    "topic": "Potential difference",
+    "marks": 1,
+    "en": "Moving 250 mC of positive charge through a potential rise requires 3 J of external work with no kinetic energy change. What is the potential rise?",
+    "options": [
+      "750 V",
+      "1.2 V",
+      "12 V",
+      "0.75 V"
+    ],
+    "key": "C",
+    "explanation": "Convert 250 mC to 0.25 C. The potential rise is work per charge, 3/0.25 volts.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Basic Science and Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-75",
+    "section": "Basic Science and Engineering",
+    "type": "MCQ",
+    "topic": "Circuits",
+    "marks": 1,
+    "en": "A 6 Ω and a 3 Ω resistor are in parallel. This pair is in series with 4 Ω across 18 V. What current flows through the 3 Ω branch?",
+    "options": [
+      "1 A",
+      "3 A",
+      "2 A",
+      "6 A"
+    ],
+    "key": "C",
+    "explanation": "The parallel pair is 2 Ω, making 6 Ω total. The line current is 3 A and the parallel voltage is 6 V. Dividing by 3 Ω gives 2 A.",
+    "difficulty": "Advanced",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Basic Science and Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-76",
+    "section": "Basic Science and Engineering",
+    "type": "MCQ",
+    "topic": "Resistivity",
+    "marks": 1,
+    "en": "Two wires of the same metal have equal resistance at the same temperature. Wire A is nine times as long as B. What is the ratio of circular diameters dA:dB?",
+    "options": [
+      "1:9",
+      "1:3",
+      "9:1",
+      "3:1"
+    ],
+    "key": "D",
+    "explanation": "Equal resistance requires cross-sectional area proportional to length. An area ratio of nine gives a diameter ratio of three.",
+    "difficulty": "Advanced",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Basic Science and Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-77",
+    "section": "Basic Science and Engineering",
+    "type": "MCQ",
+    "topic": "Ohmic behaviour",
+    "marks": 1,
+    "en": "At a fixed temperature a device draws 2 mA at 1 V and 10 mA at 2 V. Which conclusion follows?",
+    "options": [
+      "Its resistance is fixed at 200 Ω.",
+      "It is non-ohmic over the measured range.",
+      "It is an ideal short circuit.",
+      "Its resistance is fixed at 500 Ω."
+    ],
+    "key": "B",
+    "explanation": "The voltage-current ratios at the two points are 500 Ω and 200 Ω. A single constant resistance cannot account for both.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Basic Science and Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-78",
+    "section": "Basic Science and Engineering",
+    "type": "MCQ",
+    "topic": "Electrical power",
+    "marks": 1,
+    "en": "Two resistors of 8 Ω and 12 Ω are connected separately across the same fixed voltage for equal times. What is the ratio of energies dissipated by the 8 Ω and 12 Ω resistors respectively?",
+    "options": [
+      "3:2",
+      "2:3",
+      "9:4",
+      "4:9"
+    ],
+    "key": "A",
+    "explanation": "At fixed voltage and duration energy is V²t/R, so the smaller resistance dissipates more. The ratio is 12/8.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Basic Science and Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-79",
+    "section": "Basic Science and Engineering",
+    "type": "MCQ",
+    "topic": "Magnetic fields",
+    "marks": 1,
+    "en": "The magnetic field 5 cm from a long straight wire is 40 μT. What field results at 10 cm if current becomes three times as large in the same medium?",
+    "options": [
+      "20 μT",
+      "120 μT",
+      "240 μT",
+      "60 μT"
+    ],
+    "key": "D",
+    "explanation": "The field is proportional to current and inversely proportional to distance. Multiplying the current by three and distance by two scales the field by 1.5.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Basic Science and Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-80",
+    "section": "Basic Science and Engineering",
+    "type": "MCQ",
+    "topic": "Magnetic force",
+    "marks": 1,
+    "en": "A particle of charge magnitude 2 μC travels at 300 m/s at 30° to a uniform 0.5 T field. What is the magnetic force magnitude?",
+    "options": [
+      "75 μN",
+      "150 μN",
+      "600 μN",
+      "300 μN"
+    ],
+    "key": "B",
+    "explanation": "Only the perpendicular speed 300 sin30°=150 m/s contributes. Multiplying by charge and flux density gives 150 microNewtons.",
+    "difficulty": "Advanced",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Basic Science and Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-81",
+    "section": "Basic Science and Engineering",
+    "type": "MCQ",
+    "topic": "Magnetic flux",
+    "marks": 1,
+    "en": "A coil of area 0.2 m² has its plane at 30° to a uniform 0.4 T field. Find the magnitude of flux through one turn.",
+    "options": [
+      "0.04 Wb",
+      "0.16 Wb",
+      "0.08 Wb",
+      "0.02 Wb"
+    ],
+    "key": "A",
+    "explanation": "The normal is at 60° to the field. Flux is BA cos60°=0.4×0.2×0.5 weber.",
+    "difficulty": "Advanced",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Basic Science and Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-82",
+    "section": "Basic Science and Engineering",
+    "type": "MCQ",
+    "topic": "Induction",
+    "marks": 1,
+    "en": "A coil links a steady external flux. Which change produces a nonzero average induced EMF over the stated interval?",
+    "options": [
+      "Changing flux and restoring its initial value by the end",
+      "Moving the coil without any change in linkage",
+      "Holding the coil fixed in a constant field",
+      "Reversing the flux from +Φ to −Φ with Φ nonzero"
+    ],
+    "key": "D",
+    "explanation": "Average EMF depends on the net change in linkage. Reversal changes the signed flux by twice its initial magnitude, while the other choices have zero net change.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Basic Science and Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-83",
+    "section": "Basic Science and Engineering",
+    "type": "MCQ",
+    "topic": "Electronic devices",
+    "marks": 1,
+    "en": "A silicon diode in series with 430 Ω and a 5 V source is forward biased. Using a fixed 0.7 V drop, what current flows?",
+    "options": [
+      "1.63 mA",
+      "100 mA",
+      "10 mA",
+      "11.63 mA"
+    ],
+    "key": "C",
+    "explanation": "The resistor sees 5−0.7=4.3 V. Ohm's law gives 4.3/430=0.010 A, or ten milliamperes.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Basic Science and Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-84",
+    "section": "Basic Science and Engineering",
+    "type": "MCQ",
+    "topic": "Digital logic",
+    "marks": 1,
+    "en": "A two-input gate is used with both inputs connected to the same signal X. Which listed gate then gives the complement of X?",
+    "options": [
+      "AND",
+      "NAND",
+      "XOR",
+      "OR"
+    ],
+    "key": "B",
+    "explanation": "NAND gives NOT(X AND X)=NOT X. OR and AND reproduce X, whereas XOR of equal inputs is always zero.",
+    "difficulty": "Standard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Basic Science and Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-85",
+    "section": "Basic Science and Engineering",
+    "type": "MCQ",
+    "topic": "Logic minimization",
+    "marks": 1,
+    "en": "A digital output equals A when B is zero and also equals A when B is one. Which expression implements this directly in sum-of-products form?",
+    "options": [
+      "AB + A′B",
+      "AB + AB′",
+      "A′B′ + AB",
+      "A + B"
+    ],
+    "key": "B",
+    "explanation": "Factoring A yields A(B+B′)=A. The expression covers both states of B without altering the required dependence on A.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Basic Science and Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-86",
+    "section": "Basic Science and Engineering",
+    "type": "MCQ",
+    "topic": "Counters",
+    "marks": 1,
+    "en": "A counter cycles through exactly 25 distinct states. What is the minimum number of binary storage elements needed?",
+    "options": [
+      "5",
+      "25",
+      "4",
+      "6"
+    ],
+    "key": "A",
+    "explanation": "Four binary elements represent only 16 states. Five represent 32, enough for 25 with seven encodings unused.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Basic Science and Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-87",
+    "section": "Basic Science and Engineering",
+    "type": "MCQ",
+    "topic": "Microprocessor",
+    "marks": 1,
+    "en": "A processor clock is 4 MHz. An instruction takes six cycles and repeats 2000 times without stalls. What is the total time?",
+    "options": [
+      "0.5 ms",
+      "6 ms",
+      "12 ms",
+      "3 ms"
+    ],
+    "key": "D",
+    "explanation": "There are 12000 clock periods. Dividing by four million periods per second gives 0.003 seconds.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Basic Science and Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-88",
+    "section": "Basic Science and Engineering",
+    "type": "MCQ",
+    "topic": "Microcontrollers",
+    "marks": 1,
+    "en": "A controller must respond to a short input pulse while its main loop is busy computing a display update. Which feature can request immediate service without continuous polling when enabled?",
+    "options": [
+      "Stack pointer alone",
+      "Output latch",
+      "Program memory checksum",
+      "External interrupt input"
+    ],
+    "key": "D",
+    "explanation": "An enabled edge-triggered interrupt records the event and requests service at an eligible instruction boundary. The stack pointer stores an address and cannot detect the pulse.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Basic Science and Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-89",
+    "section": "Basic Science and Engineering",
+    "type": "MCQ",
+    "topic": "Microcontrollers",
+    "marks": 1,
+    "en": "Which integrated feature lets a microcontroller read the changing voltage from an analog temperature sensor as a number?",
+    "options": [
+      "Crystal oscillator",
+      "Digital-to-analog converter",
+      "Analog-to-digital converter",
+      "Output latch only"
+    ],
+    "key": "C",
+    "explanation": "The required operation samples and quantizes a voltage to produce a digital code. A DAC performs the reverse conversion.",
+    "difficulty": "Standard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Basic Science and Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-90",
+    "section": "Basic Science and Engineering",
+    "type": "MCQ",
+    "topic": "Range extension",
+    "marks": 1,
+    "en": "A meter movement reaches full scale at 1 mA and has resistance 100 Ω. What series resistance extends its full-scale voltage to 10 V?",
+    "options": [
+      "10 kΩ",
+      "0.1 kΩ",
+      "9.9 kΩ",
+      "1 kΩ"
+    ],
+    "key": "C",
+    "explanation": "The total resistance must be 10/0.001=10000 Ω. The movement supplies 100 Ω, leaving 9900 Ω to add in series.",
+    "difficulty": "Advanced",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Basic Science and Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-91",
+    "section": "Basic Science and Engineering",
+    "type": "MCQ",
+    "topic": "Current measurement",
+    "marks": 1,
+    "en": "A 50 mV full-scale movement draws 5 mA. To measure a total of 1 A, what current must the parallel shunt carry at full scale?",
+    "options": [
+      "995 mA",
+      "950 mA",
+      "5 mA",
+      "1005 mA"
+    ],
+    "key": "A",
+    "explanation": "The line current divides between the movement and the shunt. Subtract the movement's 5 mA from the 1000 mA total.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Basic Science and Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-92",
+    "section": "Basic Science and Engineering",
+    "type": "MCQ",
+    "topic": "Oscilloscope",
+    "marks": 1,
+    "en": "An oscilloscope at 0.5 V per division shows a sine wave spanning six divisions peak to peak. With a 10× probe and no automatic probe compensation in the displayed scale, what is the actual peak amplitude?",
+    "options": [
+      "30 V",
+      "15 V",
+      "1.5 V",
+      "3 V"
+    ],
+    "key": "B",
+    "explanation": "The displayed peak-to-peak value is 3 V at the input. The probe divides by ten, so the original peak-to-peak voltage is 30 V. Halving gives the peak.",
+    "difficulty": "Advanced",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Basic Science and Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-93",
+    "section": "Basic Science and Engineering",
+    "type": "MCQ",
+    "topic": "Measurement errors",
+    "marks": 1,
+    "en": "A length is recorded as 19.8 mm and a reference gives 20.0 mm. Define signed relative error as indicated minus reference, divided by reference. What is it in percent?",
+    "options": [
+      "−1%",
+      "+0.2%",
+      "−0.2%",
+      "+1%"
+    ],
+    "key": "A",
+    "explanation": "The signed difference is −0.2 mm. Dividing by the reference 20.0 mm gives −0.01, or minus one percent.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Basic Science and Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-94",
+    "section": "Basic Science and Engineering",
+    "type": "MCQ",
+    "topic": "Transducers",
+    "marks": 1,
+    "en": "A resistance thermometer has 100 Ω at 0°C and a constant temperature coefficient 0.004 per °C referenced to zero. What temperature corresponds to 124 Ω?",
+    "options": [
+      "24°C",
+      "40°C",
+      "96°C",
+      "60°C"
+    ],
+    "key": "D",
+    "explanation": "The rise is 24 Ω and the linear sensitivity is 100×0.004=0.4 Ω per degree. Dividing the change by this sensitivity gives 60°C.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Basic Science and Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-95",
+    "section": "Basic Science and Engineering",
+    "type": "MCQ",
+    "topic": "Transducers",
+    "marks": 1,
+    "en": "A strain gauge has gauge factor 2. Its resistance changes by 0.1% under tension. Find the tensile strain in microstrain.",
+    "options": [
+      "1000",
+      "2000",
+      "50",
+      "500"
+    ],
+    "key": "D",
+    "explanation": "Gauge factor equals fractional resistance change divided by strain. The fractional change is 0.001 and dividing by two gives 0.0005, equivalent to 500 microstrain.",
+    "difficulty": "Advanced",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Basic Science and Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-96",
+    "section": "Basic Science and Engineering",
+    "type": "MCQ",
+    "topic": "Display technology",
+    "marks": 1,
+    "en": "How does a conventional backlit liquid-crystal display produce a dark or bright pixel?",
+    "options": [
+      "It modulates transmission of light from a backlight.",
+      "It deflects an electron beam onto phosphor.",
+      "Liquid crystals generate every photon by direct emission.",
+      "Each liquid-crystal cell burns fuel."
+    ],
+    "key": "A",
+    "explanation": "Liquid crystals alter how polarized light passes through the pixel. The backlight supplies illumination while the cell controls transmission.",
+    "difficulty": "Standard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Basic Science and Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-97",
+    "section": "Basic Science and Engineering",
+    "type": "MCQ",
+    "topic": "LED circuits",
+    "marks": 1,
+    "en": "Three LEDs each drop 2 V in a series string. A resistor limits current to 15 mA from a 9 V supply. What power is dissipated by the resistor?",
+    "options": [
+      "15 mW",
+      "90 mW",
+      "45 mW",
+      "135 mW"
+    ],
+    "key": "C",
+    "explanation": "The LEDs take a combined 6 V. The remaining 3 V across the resistor times 0.015 A gives 0.045 W.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Basic Science and Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-98",
+    "section": "Basic Science and Engineering",
+    "type": "MCQ",
+    "topic": "Resolution",
+    "marks": 1,
+    "en": "A digital voltmeter has a display from 0.00 to 19.99 V on the selected range. What is the change in displayed value for one least significant count?",
+    "options": [
+      "0.1 mV",
+      "1 mV",
+      "10 mV",
+      "100 mV"
+    ],
+    "key": "C",
+    "explanation": "The last digit represents hundredths of a volt. One step is 0.01 V, or ten millivolts. This describes resolution and does not guarantee measurement accuracy.",
+    "difficulty": "Standard",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Basic Science and Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-99",
+    "section": "Basic Science and Engineering",
+    "type": "MCQ",
+    "topic": "Circuit diagnosis",
+    "marks": 1,
+    "en": "A 12 V source supplies a 2 Ω resistor in series with a parallel pair of two 4 Ω resistors. One parallel branch becomes open. How does the total current change?",
+    "options": [
+      "It remains 3 A.",
+      "It falls to zero.",
+      "It rises from 2 A to 3 A.",
+      "It falls from 3 A to 2 A."
+    ],
+    "key": "D",
+    "explanation": "The healthy parallel pair is 2 Ω, giving 4 Ω overall. After opening one branch the total becomes 6 Ω. The current changes from 12/4 to 12/6.",
+    "difficulty": "Advanced",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Basic Science and Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_TECHNICIAN-01-100",
+    "section": "Basic Science and Engineering",
+    "type": "MCQ",
+    "topic": "Energy conversion",
+    "marks": 1,
+    "en": "A 24 V battery supplies 2 A continuously for 15 minutes. A converter delivers 80% of the input energy to a load. How much energy reaches the load in watt-hours?",
+    "options": [
+      "576 Wh",
+      "9.6 Wh",
+      "12 Wh",
+      "38.4 Wh"
+    ],
+    "key": "B",
+    "explanation": "The input power is 48 W for one quarter hour, giving 12 Wh. Multiplying by 0.8 gives 9.6 Wh at the load.",
+    "difficulty": "Advanced",
+    "syllabus": "RRB Technician Grade I Signal · CEN 02/2025 · Basic Science and Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  }
+]

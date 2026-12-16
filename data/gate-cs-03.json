@@ -1,0 +1,1035 @@
+[
+  {
+    "id": "CS03-1",
+    "section": "GA",
+    "math": false,
+    "marks": 1,
+    "topic": "Grammar",
+    "en": "Choose the sentence in which the opening phrase clearly modifies the person who performed the action.",
+    "options": [
+      "After inspecting the bridge, a crack was recorded by Tara.",
+      "After inspecting the bridge, Tara recorded a crack.",
+      "After inspecting the bridge, the report described a crack.",
+      "After inspecting the bridge, a crack appeared in the report."
+    ],
+    "key": "B",
+    "explanation": "The implied subject of inspecting must be the following subject. Tara inspected the bridge. A crack or report cannot perform that action.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS03-2",
+    "section": "GA",
+    "math": false,
+    "marks": 1,
+    "topic": "Vocabulary",
+    "en": "The evidence is consistent with the hypothesis but does not establish it. Which adjective best describes the evidence with respect to proving the hypothesis?",
+    "options": [
+      "Conclusive",
+      "Contradictory",
+      "Irrelevant",
+      "Inconclusive"
+    ],
+    "key": "D",
+    "explanation": "Compatibility rules out contradiction but leaves room for other explanations. Inconclusive means the evidence has not settled the question.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS03-3",
+    "section": "GA",
+    "math": false,
+    "marks": 1,
+    "topic": "Ratio",
+    "en": "A map is enlarged by 25% along both axes. A region originally occupies 48 square centimetres on the map. What is its new area in square centimetres?",
+    "options": [
+      "60",
+      "72",
+      "75",
+      "96"
+    ],
+    "key": "C",
+    "explanation": "Both linear dimensions scale by 5/4. The area becomes 48 times 25/16, or 75.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS03-4",
+    "section": "GA",
+    "math": false,
+    "marks": 1,
+    "topic": "Logic",
+    "en": "Only registered readers can borrow books. Registration is free for residents. Which claim necessarily follows?",
+    "options": [
+      "Anyone who borrowed a book was registered",
+      "All residents borrowed books",
+      "Only residents borrowed books",
+      "Every registered reader borrowed a book"
+    ],
+    "key": "A",
+    "explanation": "Registration is a necessary condition for borrowing. Its price for residents says nothing about who actually borrowed.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS03-5",
+    "section": "GA",
+    "math": false,
+    "marks": 1,
+    "topic": "Arithmetic",
+    "en": "A three-digit number has hundreds digit twice its units digit. Reversing the digits decreases the number by 297. What is the hundreds digit?",
+    "options": [
+      "2",
+      "3",
+      "6",
+      "8"
+    ],
+    "key": "C",
+    "explanation": "The difference is 99 times the difference of the outer digits. They differ by 3 and one is twice the other, giving 6 and 3.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS03-6",
+    "section": "GA",
+    "math": false,
+    "marks": 2,
+    "topic": "Data interpretation",
+    "en": "A museum sold 300 tickets on Saturday and 200 on Sunday. Adult tickets cost twice as much as child tickets. Adults bought 40% of Saturday tickets. If Sunday revenue was 80% of Saturday revenue, what percentage of Sunday tickets were adult tickets?",
+    "options": [
+      "48%",
+      "60%",
+      "68%",
+      "72%"
+    ],
+    "key": "C",
+    "explanation": "Measure revenue in child fares. Saturday yielded 300+120=420. Sunday yielded 336, with 136 extra fares from adults. Thus 136 of 200 tickets were adult tickets.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS03-7",
+    "section": "GA",
+    "math": false,
+    "marks": 2,
+    "topic": "Geometric reasoning",
+    "en": "A rectangular sheet measuring 24 cm by 18 cm is folded once along a line joining the midpoints of the longer sides. A semicircle of radius 3 cm is cut out through both layers with its diameter centred along the fold. Neither end of the fold is cut. What area remains after unfolding, in square centimetres?",
+    "options": [
+      "432−9π",
+      "432−18π",
+      "216−9π",
+      "432−4.5π"
+    ],
+    "key": "A",
+    "explanation": "The original rectangle has area 432. The two semicircles meet at their diameter to produce one circular hole with area 9π.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS03-8",
+    "section": "GA",
+    "math": false,
+    "marks": 2,
+    "topic": "Counting",
+    "en": "Five people including two siblings sit at a round table. Each arrangement and its rotations count as one, but reflections are distinct. How many arrangements put exactly one person between the siblings along their shorter arc?",
+    "options": [
+      "6",
+      "8",
+      "10",
+      "12"
+    ],
+    "key": "D",
+    "explanation": "Fix the first sibling to remove rotation. The other can occupy either of two nonadjacent seats. Arrange the remaining three in six ways.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS03-9",
+    "section": "GA",
+    "math": false,
+    "marks": 2,
+    "topic": "Reading",
+    "en": "A survey sampled only passengers on express buses. Most respondents preferred fewer stops even at a higher fare. The operator concludes that most city residents prefer that trade-off. Which fact most directly challenges the inference?",
+    "options": [
+      "The survey used paper forms",
+      "Those needing frequent stops usually take local buses instead",
+      "Express routes use larger buses",
+      "The survey included several express routes"
+    ],
+    "key": "B",
+    "explanation": "The sample excludes a group whose transport choices are closely related to the preference being measured. Route variety within the express network cannot eliminate this selection effect.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS03-10",
+    "section": "GA",
+    "math": false,
+    "marks": 2,
+    "topic": "Motion",
+    "en": "Two cyclists start together on a circular track, travel in opposite directions at constant speeds and meet every 72 seconds. If they travel in the same direction they meet every 360 seconds. How many seconds does the faster cyclist need for one lap?",
+    "options": [
+      "90",
+      "100",
+      "120",
+      "180"
+    ],
+    "key": "C",
+    "explanation": "In laps per second the sum of speeds is 1/72 and their difference is 1/360. Half their sum gives the faster speed 1/120.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS03-11",
+    "section": "CS",
+    "math": true,
+    "marks": 1,
+    "topic": "Propositional logic",
+    "en": "How many truth assignments to p,q,r make (p implies q) AND (q implies r) true?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "6"
+    ],
+    "key": "C",
+    "explanation": "The values must be nondecreasing from p to r when false precedes true. The possibilities are 000,001,011,111.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS03-12",
+    "section": "CS",
+    "math": true,
+    "marks": 1,
+    "topic": "Order theory",
+    "en": "Order the positive divisors of 30 by divisibility. Which pairs are incomparable?",
+    "options": [
+      "2 and 15",
+      "3 and 6",
+      "6 and 10",
+      "5 and 30"
+    ],
+    "key": "AC",
+    "explanation": "Neither 2 nor 15 divides the other, and neither 6 nor 10 divides the other. In the other pairs the smaller divides the larger.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS03-13",
+    "section": "CS",
+    "math": true,
+    "marks": 1,
+    "topic": "Probability",
+    "en": "X has density cx for 0<x<2 and zero elsewhere. Find the probability that X exceeds 1.",
+    "options": [
+      "0.25",
+      "0.75",
+      "0.5",
+      "0.875"
+    ],
+    "key": "B",
+    "explanation": "The integral over the support is 2c, so c=1/2. The integral from 1 to 2 is (4−1)/4.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS03-14",
+    "section": "CS",
+    "math": true,
+    "marks": 1,
+    "topic": "Linear algebra",
+    "en": "A real 4 by 6 matrix A has four independent rows. Which assertions always hold?",
+    "options": [
+      "Ax=b is solvable for every real four-vector b",
+      "The null space has dimension 4",
+      "A times its transpose is invertible",
+      "The columns are independent"
+    ],
+    "key": "AC",
+    "explanation": "Full row rank gives surjectivity and a positive definite row Gram matrix. Nullity is 6−4=2, so the six columns cannot be independent.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS03-15",
+    "section": "CS",
+    "math": true,
+    "marks": 1,
+    "topic": "Calculus",
+    "en": "Let F(x) be the integral of cos(t²) from 1 to x². Find F′(0).",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "-1"
+    ],
+    "key": "A",
+    "explanation": "The chain rule gives 2x cos(x⁴). At x=0 the leading factor vanishes.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS03-16",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Digital logic",
+    "en": "A 4-to-1 multiplexer uses A as the high select bit and B as the low select bit. Inputs in index order are 0,C,C′,1. For which input ABC is the output 1?",
+    "options": [
+      "001",
+      "010",
+      "100",
+      "101"
+    ],
+    "key": "C",
+    "explanation": "Select 10 routes C complemented. At 100 the low data bit C is zero, so the selected signal is one. The other three inputs produce zero.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS03-17",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Arithmetic circuits",
+    "en": "For signed eight-bit two's complement addition, which operand pairs produce signed overflow? Operands are hexadecimal.",
+    "options": [
+      "7F and 01",
+      "FF and 01",
+      "80 and FF",
+      "80 and 7F"
+    ],
+    "key": "AC",
+    "explanation": "127+1 exceeds 127 and −128−1 is below −128. The mixed-sign sums 0 and −1 are representable.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS03-18",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Memory organization",
+    "en": "How many 2K by 8 memory chips are required to build an 8K by 32 memory without unused locations?",
+    "options": [
+      "4",
+      "8",
+      "12",
+      "16"
+    ],
+    "key": "D",
+    "explanation": "Four chips in parallel provide one 32-bit word. Four such banks supply the address depth, giving sixteen chips.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS03-19",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "C control flow",
+    "en": "In C, int x=0,y=3. Evaluate (x++ && ++y) as a statement and then evaluate the logical OR of x and ++y (in that order). What is 10*x+y after both statements?",
+    "options": [
+      "4",
+      "13",
+      "14",
+      "24"
+    ],
+    "key": "B",
+    "explanation": "The first left operand yields zero before incrementing x to one, so the right operand is skipped. The second left operand is true and skips its right operand too. Thus y remains three.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS03-20",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Data structures",
+    "en": "A singly linked list stores both head and tail pointers and has no sentinel or back links. Which operations always take constant time given just these pointers?",
+    "options": [
+      "Append at tail",
+      "Remove tail",
+      "Insert at head",
+      "Remove head"
+    ],
+    "key": "ACD",
+    "explanation": "The tail pointer permits direct append. Both head operations change a fixed number of links. Deleting the last node of a long list requires finding its predecessor.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS03-21",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Sorting",
+    "en": "An array of distinct keys is 5,1,4,2,3. What is the minimum number of adjacent swaps needed to sort it in ascending order?",
+    "options": [
+      "3",
+      "4",
+      "6",
+      "7"
+    ],
+    "key": "C",
+    "explanation": "The leading 5 contributes four inversions and 4 contributes two more. One adjacent swap can remove at most one inversion. Swapping inverted neighbours achieves the bound.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS03-22",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Algorithms",
+    "en": "For arrays of length n with keys drawn from 0 through n²−1, which approach sorts in worst-case linear time on a word RAM with O(n) extra words?",
+    "options": [
+      "Comparison merge sort",
+      "Two stable counting passes in base n, least significant digit first",
+      "One counting array indexed by the entire key",
+      "Insertion sort on the original keys"
+    ],
+    "key": "B",
+    "explanation": "Each key has two base n digits. Counting one digit costs O(n) and stability retains the order of the earlier digit. Direct counting uses quadratic space.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS03-23",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Regular expressions",
+    "en": "Which strings belong to the language (ab or b)*a over {a,b}?",
+    "options": [
+      "a",
+      "abba",
+      "aba",
+      "aa"
+    ],
+    "key": "ABC",
+    "explanation": "Before the final a, the prefixes are respectively empty, ab followed by b, ab, and a. Only the last prefix cannot be formed from whole blocks ab and b.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS03-24",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Computability",
+    "en": "A machine enumerates the strings belonging to L. A second machine accepts exactly the strings outside L but may loop on members of L. Which conclusion always holds?",
+    "options": [
+      "L must be finite",
+      "L must be regular",
+      "L must be context-free",
+      "L is decidable"
+    ],
+    "key": "D",
+    "explanation": "For input w, alternate enumeration steps with steps of the second machine on w. Accept if w is printed and reject if the second machine accepts. One event must occur. Any decidable language has such machines, including languages beyond the context-free class.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS03-25",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Optimization",
+    "en": "A loop initializes i=2, uses 7*i at the start of each iteration and updates i by adding 3 at the end. Assuming unbounded arithmetic, which replacement removes the multiplication and preserves each value?",
+    "options": [
+      "Initialize t=14 and add 7 per iteration",
+      "Initialize t=14 and add 21 per iteration",
+      "Initialize t=7 and add 21 per iteration",
+      "Initialize t=21 and add 14 per iteration"
+    ],
+    "key": "B",
+    "explanation": "The invariant t=7i requires an initial value of 14. Raising i by three raises t by 21. This is strength reduction using a derived induction variable.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS03-26",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Operating systems",
+    "en": "After a successful fork on a system with ordinary private process memory, which items can parent and child still share immediately afterward?",
+    "options": [
+      "The same open file description for an inherited descriptor",
+      "One logical stack whose writes are visible to both",
+      "Read-only physical code pages",
+      "A single process ID"
+    ],
+    "key": "AC",
+    "explanation": "Inherited descriptors can refer to the same open file description and immutable code pages may be shared. The processes have different IDs and private stack semantics even with copy on write.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS03-27",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Synchronization",
+    "en": "A bounded buffer of capacity 7 initially contains 3 items. Producers have successfully reserved 2 empty slots but have not inserted anything. No consumer is active. What is the current value of the semaphore counting unreserved empty slots?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "key": "A",
+    "explanation": "Four slots were free before reservation. Each successful wait takes one permit, leaving two available even though those writes have not happened.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS03-28",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Database indexing",
+    "en": "An internal B+ tree node has 512 usable bytes. A child pointer needs 8 bytes and a separator key needs 12 bytes. With one fewer key than pointers, what is the largest possible fanout?",
+    "options": [],
+    "key": "26",
+    "explanation": "For fanout f, storage is 8f+12(f−1)≤512. Thus 20f≤524 and f can be at most 26.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS03-29",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "SQL",
+    "en": "R(x) contains 1,2,3 and S(y) contains 2 and NULL. Under SQL three-valued logic, how many rows does SELECT x FROM R WHERE x NOT IN (SELECT y FROM S) return?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "0"
+    ],
+    "key": "D",
+    "explanation": "The matching 2 fails the predicate. For 1 and 3, comparing against NULL makes the predicate unknown. WHERE retains only true predicates.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS03-30",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Networking",
+    "en": "Which mechanisms are normally implemented at the data link layer?",
+    "options": [
+      "Ethernet frame error detection",
+      "IP longest prefix matching",
+      "Medium access arbitration on a shared LAN",
+      "End-to-end TCP retransmission"
+    ],
+    "key": "AC",
+    "explanation": "A frame checksum and access to the local medium belong to the link layer. Routing is a network function and TCP reliability is a transport function.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS03-31",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Addressing",
+    "en": "An IPv4 forwarding table has 10.0.0.0/8 via P, 10.64.0.0/10 via Q, 10.80.0.0/12 via R and a default via S. Which next hop serves 10.95.1.2?",
+    "options": [
+      "P",
+      "Q",
+      "R",
+      "S"
+    ],
+    "key": "C",
+    "explanation": "The /12 covers second octets 80 through 95. All three explicit routes match, but the twelve-bit prefix is longest.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS03-32",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Compiler parsing",
+    "en": "For grammar S → a S b or c, a bottom-up parser accepts aaacbbb. How many reductions use a production of S?",
+    "options": [],
+    "key": "4",
+    "explanation": "Reduce the central c once. Each of the three surrounding a and b pairs requires one additional reduction.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS03-33",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Cache locality",
+    "en": "A byte-addressed array of 256 consecutive 4-byte integers begins 16 bytes into a cache line. Each line holds 64 bytes. How many distinct cache lines contain array data?",
+    "options": [],
+    "key": "17",
+    "explanation": "The array occupies 1024 bytes. Including the 16-byte displacement requires rounding 1040/64 upward to 17 lines.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS03-34",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Graph algorithms",
+    "en": "A directed acyclic graph has edges p→r, q→r, q→s, r→t, s→t. Which of these are valid topological orders?",
+    "options": [
+      "q,s,p,r,t",
+      "p,r,q,s,t",
+      "p,q,r,s,t",
+      "q,p,t,r,s"
+    ],
+    "key": "AC",
+    "explanation": "Both p and q precede r, q precedes s and t follows both r and s. The second order places r before q and the last places t too early.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS03-35",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Complexity",
+    "en": "Let f(n)=log₂(n!) and g(n)=n log₂ n. What is the limit of f(n)/g(n) as n tends to infinity?",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "0.5"
+    ],
+    "key": "B",
+    "explanation": "Stirling's estimate gives log₂(n!)=n log₂ n−n log₂ e+O(log n). Dividing by n log₂ n leaves a limit of one.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS03-36",
+    "section": "CS",
+    "math": true,
+    "marks": 2,
+    "topic": "Discrete probability",
+    "en": "Choose a permutation of 1,2,3,4,5 uniformly at random. Let X count the adjacent positions i for which the value in position i exceeds the value in position i+1 by exactly one. Find E[X].",
+    "options": [
+      "0.2",
+      "0.4",
+      "0.8",
+      "1"
+    ],
+    "key": "C",
+    "explanation": "For any particular neighbouring positions, four of the twenty ordered pairs qualify. Summing the four indicator expectations gives 4×4/20. Independence is unnecessary.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS03-37",
+    "section": "CS",
+    "math": true,
+    "marks": 2,
+    "topic": "Linear algebra",
+    "en": "Let u=(1,2,2)ᵀ and A=I+uuᵀ, where I has order three. What is the trace of the inverse of A?",
+    "options": [
+      "2.1",
+      "1.1",
+      "3",
+      "12"
+    ],
+    "key": "A",
+    "explanation": "The vector u has squared norm nine, so A has eigenvalue ten along u and eigenvalue one in two perpendicular directions. The inverse has trace 1/10+1+1.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS03-38",
+    "section": "CS",
+    "math": true,
+    "marks": 2,
+    "topic": "Graph theory",
+    "en": "An undirected simple graph on 12 labelled vertices has exactly three connected components, each containing at least two vertices. What is the maximum possible number of edges?",
+    "options": [
+      "18",
+      "28",
+      "29",
+      "30"
+    ],
+    "key": "D",
+    "explanation": "Complete each component. Transferring one vertex from a smaller component of size above two to a largest component increases the sum of pair counts. Sizes 8,2,2 maximize it, giving 28+1+1.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS03-39",
+    "section": "CS",
+    "math": true,
+    "marks": 2,
+    "topic": "Calculus",
+    "en": "For real a, define f(x)=ax² for x≤1 and f(x)=3x+b for x>1. If f is differentiable at 1, find the integral of f from 0 to 2.",
+    "options": [],
+    "key": "3.5",
+    "explanation": "Slope matching gives 2a=3, then continuity gives b=−1.5. The left integral is 0.5 and the right integral is the mean of 1.5 and 4.5 over a unit interval, namely 3.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS03-40",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Digital circuits",
+    "en": "A synchronous three-bit counter cycles through 000,001,011,111,110,100 and back to 000. Treat other states as don't-cares. With present bits A,B,C from high to low, which D input functions individually agree with all specified transitions?",
+    "options": [
+      "D_A=B",
+      "D_B=C",
+      "D_C=NOT A",
+      "D_C=A XOR C"
+    ],
+    "key": "ABC",
+    "explanation": "The sequence shifts B to A and C to B, then loads the complemented old A into C. The XOR alternative gives zero instead of one at 000.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS03-41",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Logic minimization",
+    "en": "For inputs A,B,C,D in descending significance a function is 1 at minterms 0,1,2,3,6,7,12,13,14,15 and zero elsewhere. What is the minimum total number of literal occurrences in a two-level sum of products?",
+    "options": [],
+    "key": "6",
+    "explanation": "Use A′B′, A′C and AB. There is no eight-cell implicant since every one-literal region includes a zero. Two four-cell groups cannot cover ten cells. Three products with two literals each attain six.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS03-42",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Instruction scheduling",
+    "en": "A single-issue machine issues instructions in order starting in cycle 1. A result issued in cycle t can first be read in cycle t+3 for a load and t+2 for an addition. Memory has no other stalls. Instructions are load R1, load R2, add R3=R1+R2, add R4=R1+R1, add R5=R3+R4, store R5. In which cycle can the store first issue?",
+    "options": [],
+    "key": "10",
+    "explanation": "Loads issue in cycles 1 and 2. The first add waits until 5. The second issues at 6. Their results are ready in 7 and 8, so R5 is produced by an add issued in 8 and is readable in 10.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS03-43",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Cache design",
+    "en": "A virtually indexed, physically tagged cache must select the set entirely from a 4 KiB page offset. Cache capacity is 64 KiB and lines hold 64 bytes. What is the minimum associativity that allows indexing without page colouring?",
+    "options": [
+      "4",
+      "16",
+      "32",
+      "64"
+    ],
+    "key": "B",
+    "explanation": "There are six block-offset bits and twelve page-offset bits. At most six bits address sets, allowing 64 sets. The 1024 lines therefore need at least 16 ways.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS03-44",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Memory hierarchy",
+    "en": "A two-level cache is accessed serially. L1 takes 1 ns and misses on 8% of accesses. L2 lookup adds 5 ns on an L1 miss. Of requests reaching L2, 25% require a further 80 ns memory access. Ignoring other costs, what is the mean time in ns?",
+    "options": [],
+    "key": "3",
+    "explanation": "All requests pay one. L2 contributes 0.08×5 and memory contributes 0.08×0.25×80. The sum is 3 ns.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS03-45",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "C recursion",
+    "en": "Consider int g(int n){ static int s=0; if(n==0) return s; s+=n; int a=g(n-1); s-=1; return a+s; }. Starting with s=0, what is returned by g(4)?",
+    "options": [],
+    "key": "40",
+    "explanation": "On descent s reaches 10 and g(0) returns 10. Unwinding adds 9,8,7 and 6 in order. The total is 40.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS03-46",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Tree traversal",
+    "en": "A binary tree with distinct labels has preorder M,F,B,H,G,T,P,R,W and inorder B,F,G,H,M,P,R,T,W. Which is the postorder?",
+    "options": [
+      "B,G,H,F,R,P,W,T,M",
+      "B,H,G,F,P,R,W,T,M",
+      "G,B,H,F,R,P,T,W,M",
+      "B,G,H,F,P,R,W,T,M"
+    ],
+    "key": "A",
+    "explanation": "Split at M. The left subtree is rooted at F with B on the left and H above G on the right. The right subtree is rooted at T with P above right child R and W on the right. Visit both children before each root.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS03-47",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Heaps",
+    "en": "Insert 8,3,10,1,6,14,4,7 in order into an empty binary min-heap by upward percolation. Perform two delete-min operations using the last element to replace the root and then sift down. What is the sum of the two children of the final root?",
+    "options": [],
+    "key": "16",
+    "explanation": "The initial heap in level order is 1,3,4,7,6,14,10,8. Removing 1 gives 3,6,4,7,8,14,10. Removing 3 gives 4,6,10,7,8,14. The children sum to 16.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS03-48",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Algorithm design",
+    "en": "A sequence of requests uses disk blocks a,b,c,a,d,b,a,c,b,d. A cache initially empty holds three blocks. On a miss it loads the requested block and, if full, may evict any resident block. With the whole sequence known, what is the fewest possible misses?",
+    "options": [
+      "4",
+      "6",
+      "5",
+      "7"
+    ],
+    "key": "C",
+    "explanation": "The first three distinct requests miss. At d evict c, whose next use is furthest. At the second c evict a because it will not recur. Both remaining requests hit. Four misses are impossible since all three initial blocks are reused after d.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS03-49",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Dynamic programming",
+    "en": "A path has vertices in order with weights 6,10,4,7,8,5,9. Select exactly three pairwise nonadjacent vertices to maximize total weight. Find that weight.",
+    "options": [],
+    "key": "27",
+    "explanation": "For each prefix use the better of skipping the last vertex and taking it plus the optimum with one fewer choice two positions earlier. The best pair through position five is 10+8. Adding 9 gives 27. Without 9 the best triple is 10+7+5=22.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS03-50",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Divide and conquer",
+    "en": "For n a power of two let T(1)=0 and T(n)=2T(n/2)+n log₂ n. What is T(64)/64?",
+    "options": [],
+    "key": "21",
+    "explanation": "Dividing the recurrence by n makes successive differences equal to log₂ n. The normalized cost is 6+5+4+3+2+1=21.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS03-51",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Graph algorithms",
+    "en": "In a directed graph the edges are a→b, b→c, c→a, c→d, d→e, e→d, b→f, f→g, g→f, e→h and g→h. What is the minimum number of additional directed edges needed for strong connectivity?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "key": "A",
+    "explanation": "The condensation graph has source {a,b,c} and sink {h}. Every component is reached from the source and reaches h. Adding h→a closes all paths. The original graph lacks a return path.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS03-52",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Automata",
+    "en": "An NFA starts at p. On 0, p goes to both p and q. On 1, p goes to p. State q goes to r on 1 only. State r loops on either symbol and is the sole final state. How many reachable states are in the subset construction before minimization?",
+    "options": [],
+    "key": "4",
+    "explanation": "The initial subset is {p}. A zero adds q and the next one yields {p,r}. A later zero yields {p,q,r}. Since p never disappears, these exhaust all possible subsets.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS03-53",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Formal languages",
+    "en": "Let L consist of binary strings with an equal number of 0s and 1s, in any order. Which statements hold?",
+    "options": [
+      "L is closed under concatenation",
+      "L is regular",
+      "L can be recognized by a deterministic pushdown automaton",
+      "Intersecting L with 0*1* yields a nonregular language"
+    ],
+    "key": "ACD",
+    "explanation": "Counts add under concatenation. A stack can store the unmatched copies of one symbol, cancelling a top of the opposite kind deterministically. The intersection is the classic equal-block language. If L were regular the intersection would be regular too.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS03-54",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Compiler design",
+    "en": "A grammar has S → a A d or b A e or a B e or b B d, with A → c and B → c. Which statements about parsing are true?",
+    "options": [
+      "The grammar is LL(1)",
+      "Canonical LR(1) can distinguish the reductions after ac",
+      "Merging LR(1) states with identical LR(0) cores can introduce a reduce-reduce conflict here",
+      "The grammar is ambiguous"
+    ],
+    "key": "BC",
+    "explanation": "After ac, lookahead d chooses A and e chooses B. After bc the choices reverse. Merging these states loses the distinction. Alternatives share first terminals but each of the four complete strings has one derivation.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS03-55",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Code generation",
+    "en": "A register machine evaluates (a+b)×((c+d)−(e×f)). Each leaf must be loaded into a register. Each binary operation consumes two register values and overwrites one. Subtrees can be evaluated in either order without algebraic rewriting. What is the minimum register count without spilling?",
+    "options": [
+      "2",
+      "4",
+      "5",
+      "3"
+    ],
+    "key": "D",
+    "explanation": "Each pair of leaves needs two registers. Combining the two right pairs requires a third register to hold one result. Evaluate this larger subtree first, then use the remaining two for a+b before the final product.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS03-56",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Data flow",
+    "en": "A control flow graph has edges entry→A, A→B, A→C, B→D, C→D, D→B, D→E and E→exit. Which nodes strictly dominate E? Include entry among the possible nodes. How many such nodes are there?",
+    "options": [],
+    "key": "3",
+    "explanation": "Every entry-to-E path passes entry, A and D. One branch avoids B and another avoids C. E is excluded by strict dominance, leaving three.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS03-57",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Concurrency",
+    "en": "Three threads run once. T1 executes wait(a), print X, signal(b). T2 executes wait(b), print Y, signal(a). T3 executes wait(a), print Z, signal(a). Initially semaphore a is 1 and b is 0. Which complete print orders are possible?",
+    "options": [
+      "XYZ",
+      "XZY",
+      "ZXY",
+      "YZX"
+    ],
+    "key": "AC",
+    "explanation": "If T1 takes a first, T3 cannot print until T2 returns a after Y. If T3 goes first it releases a for T1, which then enables T2. Y cannot precede X.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS03-58",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Virtual memory",
+    "en": "A TLB lookup takes 10 ns and precedes every memory reference by the CPU. A hit needs one 90 ns memory access. A miss needs two additional 90 ns page-table accesses before the data access. Page faults are absent. What minimum hit percentage gives mean access time at most 109 ns?",
+    "options": [],
+    "key": "95",
+    "explanation": "A hit costs 100 ns and a miss 280 ns. The extra expected cost 180 times the miss probability must not exceed 9. At most 5% can miss.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS03-59",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Scheduling",
+    "en": "Three CPU-only jobs A,B,C are initially ready in that order with bursts 5,9,4 ms. Round robin uses a 3 ms quantum. Switching between different jobs costs 1 ms, with no initial dispatch cost and no charge if the same job continues. At what time in ms does C finish?",
+    "options": [],
+    "key": "20",
+    "explanation": "A runs 0–3, B 4–7, C 8–11, A 12–14, B 15–18 and C 19–20. C then has no work left.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS03-60",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Transactions",
+    "en": "Two transactions use shared locks for reads and exclusive locks for writes. T1 takes a shared lock on X, T2 takes a shared lock on Y, T1 requests exclusive Y and T2 requests exclusive X. Both hold all granted locks until completion. Which statements hold?",
+    "options": [
+      "There is a wait-for cycle",
+      "Both requests can be granted because the current locks are shared",
+      "Aborting either transaction and releasing its locks can break the cycle",
+      "The protocol guarantees deadlock freedom"
+    ],
+    "key": "AC",
+    "explanation": "Each exclusive request conflicts with the other transaction's shared lock. Both transactions wait for each other. Releasing either victim's locks removes an edge. Holding locks until commit does not preclude deadlock.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS03-61",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Relational design",
+    "en": "For R(A,B,C,D) the dependencies are A→B, B→C and C→D and their consequences. Decompose into AB, BC and AD. Which assertions hold?",
+    "options": [
+      "The decomposition is lossless",
+      "All given dependencies are preserved",
+      "Each component is in BCNF",
+      "C→D follows from the union of projected dependencies"
+    ],
+    "key": "AC",
+    "explanation": "Split off BC using B→C, then split ABD into AB and AD using A→B. Both steps are lossless. Each component determinant is a key. Projected A→B, B→C and A→D cannot derive D from C.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS03-62",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "SQL grouping",
+    "en": "Table T(g,v) has rows (a,1),(a,1),(a,4),(b,2),(b,NULL),(c,3),(c,5). Evaluate SELECT SUM(s) FROM (SELECT g,SUM(DISTINCT v) AS s FROM T GROUP BY g HAVING COUNT(v)>=2) AS U. What is the result?",
+    "options": [],
+    "key": "13",
+    "explanation": "Group b has only one non-null value and is excluded. Group a contributes 1+4 and group c contributes 3+5, giving 13.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS03-63",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Networks",
+    "en": "A 24000-bit message is split into k equal packets, each with an extra 200-bit header. It crosses three identical store-and-forward links of rate 1 Mbit/s. Ignore propagation and processing. With pipelining, which k gives the smallest time among the choices?",
+    "options": [
+      "4",
+      "8",
+      "16",
+      "32"
+    ],
+    "key": "C",
+    "explanation": "The time in microseconds is (k+2)(24000/k+200). For 4,8,16,32 it is respectively 37200,32000,30600,32300. Sixteen wins despite its larger total header cost.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS03-64",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Error detection",
+    "en": "In polynomial arithmetic over GF(2), a CRC generator is x³+x+1. The information bits are 1101, most significant first. Find the decimal value of the three check bits obtained by appending three zeros and taking the remainder.",
+    "options": [],
+    "key": "1",
+    "explanation": "The dividend is x⁶+x⁵+x³. XOR with x³ times the generator leaves x⁵+x⁴. XOR with x² times the generator leaves x⁴+x³+x². XOR with x times the generator leaves x³+x. One final XOR with the generator leaves 1.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS03-65",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Transport",
+    "en": "A TCP sender starts with congestion window 2 MSS and slow-start threshold 8 MSS. With no losses, assume the window doubles after each full round below the threshold and grows by exactly 1 MSS after each full round at or above it. Ignoring other limits, in which round, numbered from one, can it first send the 50th full segment?",
+    "options": [],
+    "key": "7",
+    "explanation": "The budgets are 2,4,8,9,10,11,12. Their cumulative counts are 2,6,14,23,33,44,56. Segment 50 falls in round seven.",
+    "type": "NAT",
+    "tolerance": 0
+  }
+]

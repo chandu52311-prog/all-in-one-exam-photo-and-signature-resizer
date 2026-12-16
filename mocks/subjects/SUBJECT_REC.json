@@ -1,0 +1,132 @@
+[
+  {
+    "slug": "subject-rec-mock-01",
+    "title": "Electronics fundamentals",
+    "group": "RRB JE · EC",
+    "difficulty": "Foundation",
+    "duration_mins": 6,
+    "questions_json": [
+      {
+        "id": "rrb_je_ec_m01_q006",
+        "number": 1,
+        "section": "Electronics fundamentals",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "In a series voltage divider with R1 = 16 kΩ and R2 = 38 kΩ across 18 V, find the voltage across R2.",
+        "options": [
+          "18.00 V",
+          "6.33 V",
+          "12.67 V",
+          "5.33 V"
+        ],
+        "correct": 2,
+        "explanation": "Series resistances add to 54 kΩ. With no other load the second resistor takes 38/54 of 18 V, which is about 12.67 V."
+      },
+      {
+        "id": "rrb_je_ec_m01_q016",
+        "number": 2,
+        "section": "Electronics fundamentals",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "The SI unit of capacitance is:",
+        "options": [
+          "weber",
+          "siemens",
+          "farad",
+          "henry"
+        ],
+        "correct": 2,
+        "explanation": "Capacitance is charge per potential difference. One coulomb stored per volt corresponds to one farad."
+      },
+      {
+        "id": "rrb_je_ec_m01_q026",
+        "number": 3,
+        "section": "Electronics fundamentals",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "An ideal diode conducts when it is:",
+        "options": [
+          "connected in parallel",
+          "forward biased",
+          "reverse biased",
+          "unbiased only"
+        ],
+        "correct": 1,
+        "explanation": "In the ideal model the forward direction permits current with zero voltage drop. Reverse bias blocks current."
+      },
+      {
+        "id": "rrb_je_ec_m01_q036",
+        "number": 4,
+        "section": "Electronics fundamentals",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "How many values can one binary bit represent?",
+        "options": [
+          "1",
+          "4",
+          "8",
+          "2"
+        ],
+        "correct": 3,
+        "explanation": "A binary digit has two possible states, labelled 0 and 1. A group of n bits can encode 2ⁿ states."
+      },
+      {
+        "id": "rrb_je_ec_m01_q046",
+        "number": 5,
+        "section": "Electronics fundamentals",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "The SI unit of frequency is:",
+        "options": [
+          "hertz",
+          "tesla",
+          "henry",
+          "farad"
+        ],
+        "correct": 0,
+        "explanation": "Frequency counts cycles per second. One complete cycle per second is one hertz."
+      },
+      {
+        "id": "rrb_je_ec_m01_q056",
+        "number": 6,
+        "section": "Electronics fundamentals",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "A common-emitter amplifier provides a voltage output that is approximately what phase relative to input?",
+        "options": [
+          "180° inverted",
+          "0°",
+          "90° leading",
+          "270° leading"
+        ],
+        "correct": 0,
+        "explanation": "In a midband common-emitter stage a higher base signal raises collector current. This increases the collector resistor drop and lowers output voltage, giving inversion."
+      },
+      {
+        "id": "rrb_je_ec_m01_q066",
+        "number": 7,
+        "section": "Electronics fundamentals",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "Which logic gate produces 1 only when all inputs are 1?",
+        "options": [
+          "NOR",
+          "AND",
+          "OR",
+          "XOR"
+        ],
+        "correct": 1,
+        "explanation": "AND requires every input to be high. An OR gate also accepts a single high input and a NOR gate rejects it."
+      }
+    ],
+    "total_marks": 7,
+    "question_count": 7
+  }
+]

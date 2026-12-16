@@ -1,0 +1,83 @@
+{
+  "XR": [
+    "RRB NTPC",
+    "Undergraduate",
+    "Mathematics",
+    "https://www.rrbcdg.gov.in/uploads/2025/07-NTPCUG/072025NTPCUG-CEN.pdf#page=19",
+    "CEN 07/2025",
+    "https://openstax.org/details/books/prealgebra-2e",
+    "OpenStax Prealgebra 2e"
+  ],
+  "XU": [
+    "UPSC",
+    "Civil Services Preliminary",
+    "Data interpretation",
+    "https://www.upsc.gov.in/uploads/2026/05/Civil-Services-Preliminary-Examination-2026-Notice-E.pdf#page=32",
+    "2026 Paper II",
+    "https://openstax.org/details/books/introductory-statistics-2e",
+    "OpenStax Introductory Statistics 2e"
+  ],
+  "XNP": [
+    "NEET UG",
+    "Science",
+    "Physics",
+    "https://neet.nta.nic.in/document/syllabus-for-neet-ug-2026-examination/",
+    "NTA 2026 syllabus",
+    "https://openstax.org/details/books/college-physics-2e",
+    "OpenStax Physics"
+  ],
+  "XNC": [
+    "NEET UG",
+    "Science",
+    "Chemistry",
+    "https://neet.nta.nic.in/document/syllabus-for-neet-ug-2026-examination/",
+    "NTA 2026 syllabus",
+    "https://openstax.org/details/books/chemistry-2e",
+    "OpenStax Chemistry"
+  ],
+  "XJ": [
+    "JEE Main",
+    "Paper 1",
+    "Mathematics",
+    "https://jeemain.nta.nic.in/document/syllabus-2026/",
+    "NTA 2026 syllabus",
+    "https://openstax.org/details/books/precalculus-2e",
+    "OpenStax Precalculus 2e"
+  ],
+  "XSE": [
+    "SSC CGL",
+    "Tier I",
+    "English",
+    "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf",
+    "SSC CGL 2026 §13.10",
+    "https://openstax.org/details/books/writing-guide",
+    "OpenStax Writing Guide"
+  ],
+  "XSQ": [
+    "SSC CGL",
+    "Tier I",
+    "Quantitative aptitude",
+    "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf",
+    "SSC CGL 2026 §13.10",
+    "https://openstax.org/details/books/prealgebra-2e",
+    "OpenStax Prealgebra 2e"
+  ],
+  "XRR": [
+    "RRB NTPC",
+    "Undergraduate",
+    "General intelligence and reasoning",
+    "https://www.rrbcdg.gov.in/uploads/2025/07-NTPCUG/072025NTPCUG-CEN.pdf#page=19",
+    "CEN 07/2025",
+    "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/",
+    "MIT Mathematics for Computer Science"
+  ],
+  "XSG": [
+    "SSC CGL",
+    "Tier I",
+    "English",
+    "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf",
+    "SSC CGL 2026 §13.10",
+    "https://owl.purdue.edu/owl/general_writing/grammar/index.html",
+    "Purdue OWL Grammar"
+  ]
+}

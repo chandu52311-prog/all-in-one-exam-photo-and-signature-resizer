@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Real Google Search Console Verification -->
+  <meta name="google-site-verification" content="iId_f8e82ivBzeD_5ya7rZTJa2ama4Mkf80pJc08fws" />
+  <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#03060c">
+
+<title>Previous year papers | ExamResizer</title>
+<meta name="description" content="Find a paper on the issuing institution’s website. Open your own PDF here to read it locally.">
+<link rel="canonical" href="https://www.examresizer.me/pyq.html">
+<meta property="og:title" content="Previous year papers | ExamResizer">
+<meta property="og:image" content="https://www.examresizer.me/og-image.png">
+<link rel="stylesheet" href="/utilities.css">
+<link rel="stylesheet" href="/brand.css">
+<link rel="stylesheet" href="/site.css">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.examresizer.me/og-image.png">
+</head>
+<body class="min-h-screen flex flex-col selection:bg-amber-500 selection:text-black">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast"><a href="/" class="wordmark"><img src="/favicon-192.png" width="46" height="46" alt="" style="margin-right:10px"> EXAM<span>RESIZER</span></a>
+<nav aria-label="Main"><a href="/library.html">Study Library</a><a href="/iq.html">Daily practice</a><a href="/mock.html">Mock test</a><a href="/pyq.html">Previous papers</a><a href="/resizer.html">Photo & signature</a><a href="/pdf.html">PDF tools</a></nav><button id="pwa-install-btn" class="hidden">Install</button>
+<details class="navmenu"><summary>Menu <span aria-hidden="true">☰</span></summary><nav aria-label="Mobile"><a href="/library.html">Study Library</a><a href="/iq.html">Daily practice</a><a href="/mock.html">Mock test</a><a href="/pyq.html">Previous papers</a><a href="/resizer.html">Photo & signature</a><a href="/pdf.html">PDF tools</a></nav></details></header>
+<main id="main"><h1>Previous year papers</h1><p class="lead">Find a paper on the issuing institution’s website. Open your own PDF here to read it locally.</p>
+<section id="pyq-zone" class="space-y-5">
+      <div class="flex items-center justify-between gap-3 pb-2 border-b border-white/10">
+        <button type="button" onclick="navBack()" class="exam-btn px-4 py-2 text-xs text-amber-400 border-amber-500/40 flex items-center gap-1.5">
+          <span>← Back to Main Menu</span>
+        </button>
+        <span class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Workspace • Question Papers Hub</span>
+      </div>
+
+      <div class="glass-card gold-border rounded-2xl p-6 space-y-6">
+        <div class="flex items-center justify-between pb-4 border-b border-white/10">
+          <div>
+            <h2 class="font-black text-xl text-white">🏛️ Examination Question Paper Repository</h2>
+          </div>
+          <button type="button" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="text-xs text-amber-400 hover:text-amber-300 font-bold transition">↑ Top of Hub</button>
+        </div>
+
+        <div>
+          <label class="block text-[11px] font-bold text-slate-400 uppercase tracking-wider mb-2.5">Select Examination Sector</label>
+          <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-7 gap-2" id="authorityTabsNav" role="group" aria-label="Examination sectors">
+          </div>
+        </div>
+
+        <div class="p-4 rounded-xl bg-[#05070e] border border-white/10 space-y-2.5">
+          <label class="block text-[11px] font-extrabold text-amber-400 uppercase tracking-wider">Select Stream / Discipline / Post Cadre</label>
+          <div class="flex flex-wrap gap-2 items-center" id="streamSubButtonsContainer" role="group" aria-label="Sector categories"></div>
+        </div>
+
+        <div class="p-4 rounded-xl bg-amber-500/10 border border-amber-500/30 flex flex-col md:flex-row md:items-center justify-between gap-3">
+          <div>
+            <h3 class="font-bold text-white text-base" id="activeAuthorityTitle">Graduate Aptitude Test in Engineering (GATE)</h3>
+            <p class="text-xs text-slate-300" id="activeAuthorityDesc">Curated Past Question Papers & Reference Answer Keys.</p>
+          </div>
+          <span class="px-3 py-1 rounded-md bg-black/60 border border-white/10 text-slate-300 font-bold text-xs" id="activeAuthorityCount" aria-live="polite">Source directory</span>
+        </div>
+
+        <div class="filters"><label>Paper year <select id="paperYear"></select></label>
+<label>Search this category <input type="search" id="paperQuery" placeholder="Paper or session"></label></div>
+<div class="space-y-3" id="papersStackContainer" aria-live="polite"></div>
+
+</div><section class="panel"><h2>Pair a paper with the right key</h2>
+<p>For <a href="https://gate2026.iitg.ac.in/QPs-answer-keys.html">GATE 2026 master papers and keys</a>, check CE-1 versus CE-2 and CS-1 versus CS-2. Match question text to the master version before comparing letters. Your console may have shown a different option order.</p>
+<p>In the 2026 scheme, an incorrect one-mark MCQ costs one third of a mark. Three such errors cancel one correct one-mark MCQ. A multiple-select question needs the exact set, with no partial credit. Wrong MSQ and numerical responses incur no negative marks.</p>
+<p>For SSC, use the <a href="https://ssc.gov.in/home/answer-key">commission’s answer-key notices</a> to check access dates. A response link can expire. Save your own permitted copy during the window.</p></section>
+<section class="panel"><h2>Read your copy</h2><label>Choose a PDF <input id="paperFile" type="file" accept="application/pdf"></label>
+<p>Use the <a href="https://gate2026.iitg.ac.in/download.html">GATE archive</a> or <a href="https://www.upsc.gov.in/previous-exam-details/?q=Civil+Services+%28Preliminary%29+Examination">UPSC Civil Services archive</a>. Check the paper code, session and language against the key. A memory-based reconstruction may reorder options, so compare the answer text before scoring.</p>
+<h2>Separate timing errors from knowledge gaps</h2><p>Attempt a section under time pressure. Before opening the key, redo skipped items without a clock. If you recover three out of five, revisit the other two concepts first. Practise pacing on the three you could solve alone.</p></section>
+      <div id="pyqReaderModal" role="dialog" aria-labelledby="readerPaperTitle" aria-modal="true" class="hidden fixed inset-0 z-50 bg-black/90 backdrop-blur-md flex items-center justify-center p-2 md:p-6">
+        <div class="glass-card w-full max-w-5xl h-[94vh] rounded-2xl border border-white/20 overflow-hidden flex flex-col shadow-2xl bg-[#090d16]">
+          <div class="p-3.5 md:p-4 border-b border-white/10 flex items-center justify-between bg-black/80">
+            <div class="space-y-0.5">
+              <span class="px-2 py-0.5 rounded bg-amber-500/20 text-amber-400 text-[10px] font-extrabold uppercase border border-amber-500/30" id="readerPaperTag">ARCHIVE VAULT</span>
+              <h3 class="font-bold text-sm md:text-base text-white line-clamp-1" id="readerPaperTitle">Question Paper</h3>
+            </div>
+            <div class="flex items-center space-x-2">
+              <button type="button" aria-label="Close" onclick="closePyqReader()" class="p-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-slate-300 hover:text-white transition">✕</button>
+            </div>
+          </div>
+          <div id="readerScrollArea" class="flex-grow overflow-y-auto p-4 md:p-6 space-y-4 text-slate-200 text-xs md:text-sm bg-[#070a12] relative">
+            <div class="relative z-10 border border-white/10 rounded-xl p-4 bg-white/[0.02] text-center space-y-1">
+              <p class="text-[10px] tracking-widest text-slate-400 font-bold uppercase">Examination Archive Record</p>
+              <h2 class="text-base md:text-lg font-extrabold text-white" id="readerMainSubject">Examination Paper Title</h2>
+              <p class="text-xs text-amber-400 font-semibold" id="readerSessionInfo">Reference Answer Keys Attached</p>
+            </div>
+            <div class="relative z-10 w-full" id="readerQuestionsBody"></div>
+          </div>
+          <div class="p-3 border-t border-white/10 bg-black/80 text-center text-[11px] text-slate-400 flex items-center justify-between px-6">
+            <span>Academic Reference Suite | ExamResizer Hub</span>
+            <span class="text-amber-400 font-semibold">www.examresizer.me</span>
+          </div>
+        </div>
+      </div>
+    </section></main>
+  <footer class="w-full text-center py-8 px-4 text-xs text-slate-500 border-t border-white/10 mt-10 space-y-3 bg-[#020408]"><img src="/favicon.png" alt="" width="42" height="42" style="display:block;margin:0 auto 12px">
+    <div class="max-w-4xl mx-auto flex flex-wrap justify-center items-center gap-x-6 gap-y-2 text-[12px] text-slate-400 font-semibold">
+      <a href="/about.html" class="hover:text-amber-400 transition">About Us</a>
+      <span>•</span>
+      <a href="/contact.html" class="hover:text-amber-400 transition">Contact Us</a>
+      <span>•</span>
+      <a href="/privacy-policy.html" class="hover:text-amber-400 transition">Privacy Policy</a>
+      <span>•</span>
+      <a href="/terms-and-conditions.html" class="hover:text-amber-400 transition">Terms & Conditions</a>
+      <span>•</span>
+      <a href="/disclaimer.html" class="hover:text-amber-400 transition">Disclaimer</a>
+    </div>
+    <p class="text-[11px] text-slate-500">© 2026 Exam Resizer Pro. Independent candidate utility. All examination acronyms belong to their respective regulatory conducting bodies.</p>
+  </footer>
+<script src="/vendor/lucide.min.js"></script>
+<script src="/js/app.js"></script>
+<script src="/vendor/pdf.min.js"></script>
+<script src="/js/pyq-hub.js"></script></body></html>

@@ -1,0 +1,98 @@
+[
+  {
+    "slug": "subject-words-mock-01",
+    "title": "English vocabulary",
+    "question_count": 5,
+    "duration_mins": 6,
+    "total_marks": 5,
+    "questions_json": [
+      {
+        "id": "english_m01_q001",
+        "number": 1,
+        "section": "English Language",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "Select the word nearest in meaning (synonym) to 'PRUDENT':",
+        "options": [
+          "Reckless",
+          "Impulsive",
+          "Careless",
+          "Judicious"
+        ],
+        "correct": 3,
+        "explanation": "Prudent means acting with care and thought for the future, matching 'judicious'."
+      },
+      {
+        "id": "english_m01_q002",
+        "number": 2,
+        "section": "English Language",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "Choose the most appropriate antonym for 'AMBIGUOUS':",
+        "options": [
+          "Vague",
+          "Obscure",
+          "Explicit",
+          "Equivocal"
+        ],
+        "correct": 2,
+        "explanation": "Ambiguous means unclear or open to multiple interpretations; 'explicit' is clear and direct."
+      },
+      {
+        "id": "english_m01_q003",
+        "number": 3,
+        "section": "English Language",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "Choose the word closest in meaning to 'ABATE'.",
+        "options": [
+          "reduce",
+          "increase",
+          "divide",
+          "conceal"
+        ],
+        "correct": 0,
+        "explanation": "“Abate” means to become less intense or to reduce."
+      },
+      {
+        "id": "english_m01_q004",
+        "number": 4,
+        "section": "English Language",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "Select the antonym of 'ABUNDANT'.",
+        "options": [
+          "plentiful",
+          "ample",
+          "scarce",
+          "copious"
+        ],
+        "correct": 2,
+        "explanation": "“Abundant” means plentiful; its opposite is “scarce.”"
+      },
+      {
+        "id": "english_m01_q007",
+        "number": 5,
+        "section": "English Language",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "Choose the word closest in meaning to 'ARDUOUS'.",
+        "options": [
+          "brief",
+          "difficult",
+          "gentle",
+          "ordinary"
+        ],
+        "correct": 1,
+        "explanation": "“Arduous” describes something requiring considerable effort; it means difficult."
+      }
+    ],
+    "group": "Subject practice",
+    "difficulty": "Foundation"
+  }
+]

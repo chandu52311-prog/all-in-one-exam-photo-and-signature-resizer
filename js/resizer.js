@@ -1,121 +1,19 @@
-/**
- * ExamResizer Pro - Core Photo & Signature Engine (js/resizer.js)
- * 100% Client-Side HTML5 Canvas Binary Search Compression
- * Zero server uploads | Exact official KB & dimension presets
- */
-
+const MAX_SOURCE_DIM = 2200;
+const railwaySignature = {sign:{minKb:30,maxKb:49,width:560,height:320}};
 const EXAM_PRESETS = {
-  SSC: {
-    photo: { minKb: 20, maxKb: 45, width: 350, height: 450, desc: "20 KB to 50 KB | 3.5 cm × 4.5 cm" },
-    sign:  { minKb: 10, maxKb: 18, width: 400, height: 200, desc: "10 KB to 20 KB | 4.0 cm × 2.0 cm" }
-  },
-  UPSC: {
-    photo: { minKb: 20, maxKb: 250, width: 550, height: 550, desc: "20 KB to 300 KB | Minimum 350×350 px" },
-    sign:  { minKb: 20, maxKb: 250, width: 550, height: 550, desc: "20 KB to 300 KB | Minimum 350×350 px" }
-  },
-  IBPS: {
-    photo: { minKb: 20, maxKb: 45, width: 200, height: 230, desc: "20 KB to 50 KB | 200×230 px" },
-    sign:  { minKb: 10, maxKb: 18, width: 400, height: 200, desc: "10 KB to 20 KB | Black Ink on White" }
-  },
-  RRB: {
-    photo: { minKb: 30, maxKb: 65, width: 350, height: 450, desc: "30 KB to 70 KB | Clear Plain Background" },
-    sign:  { minKb: 15, maxKb: 28, width: 400, height: 200, desc: "15 KB to 30 KB | Running Handwriting" }
-  },
-  NTA: {
-    photo: { minKb: 10, maxKb: 180, width: 400, height: 500, desc: "10 KB to 200 KB | 80% Face Coverage" },
-    sign:  { minKb: 4,  maxKb: 28,  width: 400, height: 180, desc: "4 KB to 30 KB | Clear White Paper" }
-  },
+  ALP:railwaySignature, JE:railwaySignature, NTPCG:railwaySignature, NTPCUG:railwaySignature, LEVEL1:railwaySignature, TECH25:railwaySignature,
+  KERALAPSC: {photo:{width:150,height:200,minKb:0,maxKb:30},sign:{width:150,height:100,minKb:0,maxKb:30}},
+  SBIJA25: {photo:{width:200,height:230,minKb:20,maxKb:50},sign:{width:140,height:60,minKb:10,maxKb:20}},
+  CSA16: {photo:{width:200,height:230,minKb:20,maxKb:50},sign:{width:140,height:60,minKb:10,maxKb:20}},
+  RRB15: {photo:{width:200,height:230,minKb:20,maxKb:50},sign:{width:140,height:60,minKb:10,maxKb:20}},
+  IBPS16: {photo:{width:200,height:230,minKb:20,maxKb:50},sign:{width:140,height:60,minKb:10,maxKb:20}},
+  TNPSC: {photo:{width:130,height:170,minKb:20,maxKb:50},sign:{width:230,height:75,minKb:10,maxKb:20}},
   GATE: {
-    photo: { minKb: 10, maxKb: 180, width: 350, height: 450, desc: "10 KB to 200 KB | Formal Attire" },
-    sign:  { minKb: 5,  maxKb: 85,  width: 400, height: 200, desc: "5 KB to 100 KB | Crisp Dark Ink" }
-  },
-  APPSC: {
-    photo: { minKb: 20, maxKb: 48, width: 350, height: 450, desc: "20 KB to 50 KB | 3.5 cm × 4.5 cm" },
-    sign:  { minKb: 10, maxKb: 28, width: 350, height: 150, desc: "10 KB to 30 KB | 3.5 cm × 1.5 cm" }
-  },
-  TGPSC: {
-    photo: { minKb: 20, maxKb: 48, width: 350, height: 450, desc: "20 KB to 50 KB | 3.5 cm × 4.5 cm" },
-    sign:  { minKb: 10, maxKb: 28, width: 350, height: 150, desc: "10 KB to 30 KB | 3.5 cm × 1.5 cm" }
-  },
-  TNPSC: {
-    photo: { minKb: 20, maxKb: 50, width: 350, height: 450, desc: "20 KB to 50 KB | 3.5 cm × 4.5 cm" },
-    sign:  { minKb: 10, maxKb: 20, width: 400, height: 150, desc: "10 KB to 20 KB | 3.5 cm × 1.5 cm" }
-  },
-  KPSC: {
-    photo: { minKb: 20, maxKb: 50, width: 350, height: 450, desc: "20 KB to 50 KB | 3.5 cm × 4.5 cm" },
-    sign:  { minKb: 10, maxKb: 40, width: 400, height: 150, desc: "10 KB to 40 KB | 3.5 cm × 1.5 cm" }
-  },
-  KERALAPSC: {
-    photo: { minKb: 15, maxKb: 30, width: 150, height: 200, desc: "Up to 30 KB | 150×200 px" },
-    sign:  { minKb: 10, maxKb: 30, width: 150, height: 100, desc: "Up to 30 KB | 150×100 px" }
-  },
-  MPSC: {
-    photo: { minKb: 20, maxKb: 48, width: 350, height: 450, desc: "20 KB to 50 KB | 3.5 cm × 4.5 cm" },
-    sign:  { minKb: 10, maxKb: 20, width: 400, height: 150, desc: "10 KB to 20 KB | 3.5 cm × 1.5 cm" }
-  },
-  UPPSC: {
-    photo: { minKb: 20, maxKb: 48, width: 350, height: 450, desc: "20 KB to 50 KB | White Background" },
-    sign:  { minKb: 10, maxKb: 20, width: 350, height: 150, desc: "10 KB to 20 KB | Dark Ink" }
-  },
-  BPSC: {
-    photo: { minKb: 15, maxKb: 25, width: 350, height: 450, desc: "Up to 25 KB | Official Format" },
-    sign:  { minKb: 8,  maxKb: 15, width: 400, height: 150, desc: "Up to 15 KB | Running Handwriting" }
-  },
-  RPSC: {
-    photo: { minKb: 50, maxKb: 95, width: 350, height: 450, desc: "50 KB to 100 KB | Color Photo" },
-    sign:  { minKb: 20, maxKb: 48, width: 400, height: 150, desc: "20 KB to 50 KB | Crisp Signature" }
-  },
-  WBPSC: {
-    photo: { minKb: 20, maxKb: 95, width: 350, height: 450, desc: "20 KB to 100 KB | Standard Size" },
-    sign:  { minKb: 10, maxKb: 20, width: 400, height: 150, desc: "10 KB to 20 KB | Clear Background" }
-  },
-  OPSC: {
-    photo: { minKb: 20, maxKb: 95, width: 350, height: 450, desc: "20 KB to 100 KB | Clear Passport Photo" },
-    sign:  { minKb: 20, maxKb: 48, width: 400, height: 150, desc: "20 KB to 50 KB | Blue/Black Ink" }
-  },
-  GENERIC_PSC: {
-    photo: { minKb: 20, maxKb: 95, width: 350, height: 450, desc: "20 KB to 100 KB | 3.5 cm × 4.5 cm" },
-    sign:  { minKb: 10, maxKb: 48, width: 400, height: 150, desc: "10 KB to 50 KB | 3.5 cm × 1.5 cm" }
-  },
-  AP_PSU: {
-    photo: { minKb: 20, maxKb: 48, width: 350, height: 450, desc: "20 KB to 50 KB | AP Power Utility Standard" },
-    sign:  { minKb: 10, maxKb: 28, width: 350, height: 150, desc: "10 KB to 30 KB | 3.5 cm × 1.5 cm" }
-  },
-  TG_PSU: {
-    photo: { minKb: 20, maxKb: 48, width: 350, height: 450, desc: "20 KB to 50 KB | TS Power Utility Standard" },
-    sign:  { minKb: 10, maxKb: 28, width: 350, height: 150, desc: "10 KB to 30 KB | 3.5 cm × 1.5 cm" }
-  },
-  PGCIL_NTPC: {
-    photo: { minKb: 20, maxKb: 48, width: 350, height: 450, desc: "20 KB to 50 KB | Formal White Background" },
-    sign:  { minKb: 10, maxKb: 28, width: 350, height: 150, desc: "10 KB to 30 KB | Black Ink" }
-  },
-  BHEL_ONGC: {
-    photo: { minKb: 20, maxKb: 48, width: 350, height: 450, desc: "20 KB to 50 KB | Central PSU Standard" },
-    sign:  { minKb: 10, maxKb: 28, width: 350, height: 150, desc: "10 KB to 30 KB | Crisp Signature" }
-  },
-  GENERIC_PSU: {
-    photo: { minKb: 20, maxKb: 95, width: 350, height: 450, desc: "20 KB to 100 KB | Standard PSU Format" },
-    sign:  { minKb: 10, maxKb: 48, width: 400, height: 150, desc: "10 KB to 50 KB | Plain White Sheet" }
+    photo: {minKb:5,maxKb:600,width:350,height:450},
+    sign: {minKb:3,maxKb:300,width:480,height:150}
   }
 };
-
-const EXAM_LABELS = {
-  SSC: 'SSC', UPSC: 'UPSC', IBPS: 'IBPS / SBI',
-  RRB: 'Railway RRB', NTA: 'NTA NEET/JEE', GATE: 'GATE',
-  STATE_PSC: 'State PSC', PSU_HUB: 'Power PSUs',
-  APPSC: 'APPSC', TGPSC: 'TGPSC / TSPSC', TNPSC: 'TNPSC', KPSC: 'KPSC', KERALAPSC: 'Kerala PSC',
-  MPSC: 'Maharashtra MPSC', UPPSC: 'UPPSC', BPSC: 'Bihar BPSC', RPSC: 'Rajasthan RPSC',
-  WBPSC: 'West Bengal PSC', OPSC: 'Odisha OPSC', GENERIC_PSC: 'State PSC Exam',
-  AP_PSU: 'APTRANSCO / APGENCO', TG_PSU: 'TSTRANSCO / TSGENCO',
-  PGCIL_NTPC: 'PowerGrid / NTPC', BHEL_ONGC: 'BHEL / ONGC / Maharatna',
-  GENERIC_PSU: 'Public Sector Enterprise'
-};
-
-const MAX_SOURCE_DIM = 2200;
-
-let currentExam = 'SSC';
-let currentState = 'APPSC';
-let currentPsu = 'AP_PSU';
+let currentExam = 'GATE';
 let currentMode = 'photo';
 let rawImage = null;
 let outputBlob = null;
@@ -124,12 +22,14 @@ let outputExceedsMax = false;
 
 const $ = (id) => document.getElementById(id);
 
-function getActivePresetKey() {
-  if (currentExam === 'STATE_PSC') return currentState;
-  if (currentExam === 'PSU_HUB') return currentPsu;
-  return currentExam;
+function getActivePresetKey() {return currentExam;}
+function selectedSpec() {
+  if (currentExam !== 'CUSTOM') return EXAM_PRESETS[currentExam][currentMode];
+  const [width,height,minKb,maxKb] = [...document.querySelectorAll('#customSpec input')].map(el=>el.valueAsNumber);
+  if (![width,height,minKb,maxKb].every(Number.isInteger) || Math.min(width,height,maxKb)<1 ||
+      Math.max(width,height)>4096 || minKb<0 || maxKb<minKb || maxKb>20000) return null;
+  return {width,height,minKb,maxKb};
 }
-
 function updateDownloadBtn() {
   const btn = $('downloadBtn');
   if (btn) {
@@ -145,7 +45,7 @@ function triggerDownload() {
   const ext = outputBlob.type === 'image/png' ? '.png' : '.jpg';
   const a = document.createElement('a');
   a.href = outputUrl;
-  a.download = `examresizer.me_${key}_${currentMode}${ext}`;
+  a.download = currentExam === 'TNPSC' ? (currentMode === 'photo' ? 'Photograph.jpg' : 'Signature.jpg') : `examresizer.me_${key}_${currentMode}${ext}`;
   document.body.appendChild(a);
   a.click();
   setTimeout(() => {
@@ -166,17 +66,13 @@ function resetOutput() {
 }
 
 function updateUI() {
-  const activeKey = getActivePresetKey();
-  const presetGroup = EXAM_PRESETS[activeKey] || EXAM_PRESETS.SSC;
-  const spec = presetGroup[currentMode];
+
+  const spec = selectedSpec();
+  for (const note of document.querySelectorAll('[data-rule]')) note.hidden = note.dataset.rule !== currentExam;
+  $('customSpec').hidden = currentExam !== 'CUSTOM';
+  $('generateBtn').disabled = !spec;
+  $('specInfo').textContent = spec ? spec.width+' × '+spec.height+' px · '+(spec.minKb ? spec.minKb+'–' : 'up to ')+spec.maxKb+' KB · JPEG' : 'Use whole pixels (1–4096) and a valid KB range up to 20000.';
   const modeLabel = currentMode === 'photo' ? 'Passport Photo' : 'Signature';
-  const examLabel = EXAM_LABELS[activeKey] || activeKey;
-
-  const indicator = $('activeExamIndicator');
-  if (indicator) indicator.innerText = examLabel;
-
-  const specInfo = $('specInfo');
-  if (specInfo) specInfo.innerText = '⚡ ' + examLabel + ' ' + modeLabel + ': ' + spec.desc;
 
   const modeIcon = $('modeIcon');
   if (modeIcon) modeIcon.innerText = currentMode === 'photo' ? '📷' : '✍️';
@@ -188,18 +84,18 @@ function updateUI() {
   if (genBtn) genBtn.innerText = currentMode === 'photo' ? '⚡ Generate Your Photo' : '⚡ Generate Your Signature';
 
   document.querySelectorAll('.exam-btn').forEach((b) => {
-    b.classList.toggle('active', b.getAttribute('data-exam') === currentExam);
+    if (b.dataset.exam) {
+      b.classList.toggle('active', b.dataset.exam === currentExam);
+      b.setAttribute('aria-pressed',String(b.dataset.exam === currentExam));
+    }
   });
 
   const tabPhoto = $('tabPhoto');
   const tabSign = $('tabSign');
+  tabPhoto.setAttribute('aria-pressed',String(currentMode==='photo'));
+  tabSign.setAttribute('aria-pressed',String(currentMode==='sign'));
   if (tabPhoto) tabPhoto.classList.toggle('active', currentMode === 'photo');
   if (tabSign) tabSign.classList.toggle('active', currentMode === 'sign');
-
-  const stateBox = $('stateSelectorBox');
-  const psuBox = $('psuSelectorBox');
-  if (stateBox) stateBox.style.display = (currentExam === 'STATE_PSC') ? 'block' : 'none';
-  if (psuBox) psuBox.style.display = (currentExam === 'PSU_HUB') ? 'block' : 'none';
 
   resetOutput();
 }
@@ -291,8 +187,8 @@ function toBlobAsync(canvas, quality) {
 }
 
 async function compressToTarget(img, spec) {
-  const maxBytes = spec.maxKb * 1024;
-  const minBytes = spec.minKb * 1024;
+  const maxBytes = spec.maxKb * 1000;
+
   const w = spec.width;
   const h = spec.height;
 
@@ -327,9 +223,6 @@ async function compressToTarget(img, spec) {
     }
 
     const chosen = bestUnderMax || smallestSeen;
-    if (chosen.size < minBytes && bestUnderMax) {
-      return { blob: bestUnderMax, w, h };
-    }
     return { blob: chosen, w, h };
   } finally {
     releaseCanvas(canvas);
@@ -342,26 +235,13 @@ function initResizerEngine() {
       const target = e.currentTarget || e.target.closest('.exam-btn');
       if (target && target.dataset.exam) {
         currentExam = target.dataset.exam;
+        $('tabPhoto').disabled = EXAM_PRESETS[currentExam] === railwaySignature;
+        if (EXAM_PRESETS[currentExam] === railwaySignature) currentMode = 'sign';
         updateUI();
       }
     });
   });
 
-  const stateDrop = $('stateDropdown');
-  if (stateDrop) {
-    stateDrop.addEventListener('change', (e) => {
-      currentState = e.target.value;
-      updateUI();
-    });
-  }
-
-  const psuDrop = $('psuDropdown');
-  if (psuDrop) {
-    psuDrop.addEventListener('change', (e) => {
-      currentPsu = e.target.value;
-      updateUI();
-    });
-  }
 
   const tabP = $('tabPhoto');
   if (tabP) tabP.addEventListener('click', () => setMode('photo'));
@@ -418,26 +298,26 @@ function initResizerEngine() {
       genBtn.disabled = true;
       genBtn.innerText = '⏳ Processing...';
       try {
-        const activeKey = getActivePresetKey();
-        const presetGroup = EXAM_PRESETS[activeKey] || EXAM_PRESETS.SSC;
-        const spec = presetGroup[currentMode];
+
+        const spec = selectedSpec();
+        if (!spec) return;
         const result = await compressToTarget(rawImage, spec);
         if (!result || !result.blob) throw new Error('Compression failed');
 
         resetOutput();
         outputBlob = result.blob;
-        outputExceedsMax = outputBlob.size > spec.maxKb * 1024;
+        outputExceedsMax = outputBlob.size > spec.maxKb * 1000;
         outputUrl = URL.createObjectURL(outputBlob);
         const outImg = $('outputImg');
         if (outImg) outImg.src = outputUrl;
 
-        const kb = (outputBlob.size / 1024).toFixed(1);
+        const kb = (outputBlob.size / 1000).toFixed(1);
         const pill = $('verifiedPill');
         if (pill) {
           if (outputExceedsMax) {
             pill.className = 'verified-pill warn';
             pill.innerText = '⚠️ ' + kb + ' KB — above the ' + spec.maxKb + ' KB maximum. This file does not meet the selected size limit.';
-          } else if (outputBlob.size < spec.minKb * 1024) {
+          } else if (outputBlob.size < spec.minKb * 1000) {
             pill.className = 'verified-pill warn';
             pill.innerText = '⚠️ ' + kb + ' KB — below the ' + spec.minKb + ' KB minimum. Try a sharper source photo.';
           } else {
@@ -449,7 +329,7 @@ function initResizerEngine() {
         const card = $('outputCard');
         if (card) {
           card.style.display = 'flex';
-          card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          card.scrollIntoView({ behavior: window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block: 'center' });
         }
       } catch (err) {
         alert('Something went wrong while resizing. Please try a different image.');
@@ -476,3 +356,5 @@ if (document.readyState === 'loading') {
 } else {
   initResizerEngine();
 }
+
+document.getElementById('customSpec').oninput = () => {resetOutput();updateUI();};

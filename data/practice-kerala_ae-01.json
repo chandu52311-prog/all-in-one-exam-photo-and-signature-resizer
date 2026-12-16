@@ -1,0 +1,1602 @@
+[
+  {
+    "id": "KERALA_AE-01-1",
+    "topic": "Circuit theory",
+    "en": "A 24 V source feeds 4 Ω in series with a parallel combination of 6 Ω and 3 Ω. Find the current in the 3 Ω branch.",
+    "options": [
+      "8/3 A",
+      "4 A",
+      "2 A",
+      "4/3 A"
+    ],
+    "explanation": "The parallel pair is 2 Ω and total current is 4 A. Branch voltage is 8 V, so current is 8/3 A.",
+    "key": "A",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-2",
+    "topic": "Network analysis",
+    "en": "A node receives 5 A and connects to ground through 4 Ω and 6 Ω. What is its potential?",
+    "options": [
+      "15 V",
+      "10 V",
+      "12 V",
+      "24 V"
+    ],
+    "explanation": "Total conductance is 1/4+1/6=5/12 S. Divide 5 A by this conductance.",
+    "key": "C",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-3",
+    "topic": "Source conversion",
+    "en": "Find the Norton equivalent of a 15 V ideal source in series with 5 Ω.",
+    "options": [
+      "5 A in parallel with 3 Ω",
+      "3 A in parallel with 5 Ω",
+      "75 A in parallel with 5 Ω",
+      "3 A in series with 5 Ω"
+    ],
+    "explanation": "Short circuit current is 15/5=3 A. The resistance remains 5 Ω across the current source.",
+    "key": "B",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-4",
+    "topic": "Network theorems",
+    "en": "Which statement about superposition in a linear resistive network is valid?",
+    "options": [
+      "Individual dissipated powers always add",
+      "Signed branch currents can be added across independent excitations",
+      "A dependent source must always be removed",
+      "A voltage source is suppressed by opening it"
+    ],
+    "explanation": "Linear response permits addition of currents. Squaring the total current for power introduces cross terms.",
+    "key": "B",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-5",
+    "topic": "Maximum power",
+    "en": "A load sees Thevenin impedance 6+j8 Ω at a fixed frequency. Which complex load maximises average power?",
+    "options": [
+      "10 Ω",
+      "−6+j8 Ω",
+      "6+j8 Ω",
+      "6−j8 Ω"
+    ],
+    "explanation": "Conjugate matching cancels the reactive part and matches the resistive part when the complex load is adjustable.",
+    "key": "D",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-6",
+    "topic": "Transients",
+    "en": "A 50 μF capacitor discharges from 20 V through 20 kΩ. Approximately what voltage remains after two seconds?",
+    "options": [
+      "10 V",
+      "7.36 V",
+      "2.71 V",
+      "0.37 V"
+    ],
+    "explanation": "The time constant is 1 s. Multiply 20 by exp(−2) to obtain 2.71 V.",
+    "key": "C",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-7",
+    "topic": "Transients",
+    "en": "In a series RL circuit connected to a DC step, which quantity stays continuous through the switching instant for finite applied voltage?",
+    "options": [
+      "Inductor current",
+      "Derivative of current",
+      "Supply voltage",
+      "Inductor voltage"
+    ],
+    "explanation": "An instantaneous change in current would require an impulse of inductor voltage since v=L di/dt.",
+    "key": "A",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-8",
+    "topic": "Resonance",
+    "en": "A series resonant circuit has inductance 0.2 H and total resistance 10 Ω. What is its half-power bandwidth in rad/s?",
+    "options": [
+      "20",
+      "5",
+      "100",
+      "50"
+    ],
+    "explanation": "For a series RLC circuit the angular bandwidth is R/L=10/0.2=50.",
+    "key": "D",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-9",
+    "topic": "AC power",
+    "en": "An inductive load draws 10 A rms from 230 V rms at power factor 0.8. Find reactive power.",
+    "options": [
+      "2.30 kvar",
+      "0.46 kvar",
+      "1.38 kvar",
+      "1.84 kvar"
+    ],
+    "explanation": "Sine of the phase angle is 0.6. Reactive power is 230×10×0.6 var.",
+    "key": "C",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-10",
+    "topic": "Balanced systems",
+    "en": "A balanced delta load has 400 V line voltage and 40 Ω resistance per branch. What is the line current magnitude?",
+    "options": [
+      "10√3 A",
+      "10 A",
+      "10/√3 A",
+      "30 A"
+    ],
+    "explanation": "Each branch sees 400 V and carries 10 A. Delta line current is √3 times branch current.",
+    "key": "A",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-11",
+    "topic": "Phasors",
+    "en": "A current phasor 3−j4 A is measured relative to a real positive voltage. What is its power factor?",
+    "options": [
+      "0.6 leading",
+      "0.8 lagging",
+      "0.8 leading",
+      "0.6 lagging"
+    ],
+    "explanation": "Magnitude is 5 A and in-phase component is 3 A. The negative imaginary component indicates lag.",
+    "key": "D",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-12",
+    "topic": "Two-port networks",
+    "en": "For transmission parameters using the standard outgoing load-current convention, which condition characterises reciprocity?",
+    "options": [
+      "B=C always",
+      "AD+BC=0",
+      "AD−BC=1",
+      "A=D always"
+    ],
+    "explanation": "A reciprocal two-port has a unit transmission matrix determinant under this convention.",
+    "key": "C",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-13",
+    "topic": "Electrostatics",
+    "en": "A parallel plate capacitor has its plate area tripled and separation doubled with material unchanged. What is the new capacitance relative to the old?",
+    "options": [
+      "2/3",
+      "6",
+      "1.5",
+      "3"
+    ],
+    "explanation": "Capacitance is proportional to area divided by separation. The factor is 3/2.",
+    "key": "C",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-14",
+    "topic": "Field theory",
+    "en": "Which boundary component of electric flux density has a jump equal to free surface charge density?",
+    "options": [
+      "Tangential",
+      "Neither",
+      "Normal",
+      "Both independently"
+    ],
+    "explanation": "A thin Gaussian pillbox across the interface relates the normal flux difference to free surface charge.",
+    "key": "C",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-15",
+    "topic": "Magnetic circuits",
+    "en": "When core reluctance is negligible, doubling a single air gap while keeping flux and area fixed does what to required ampere-turns, ignoring fringing?",
+    "options": [
+      "Doubles them",
+      "Halves them",
+      "Quadruples them",
+      "Leaves them unchanged"
+    ],
+    "explanation": "Gap reluctance is proportional to length. Fixed flux needs proportionally greater magnetomotive force.",
+    "key": "A",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-16",
+    "topic": "Inductance",
+    "en": "Two aiding series coils of 4 H and 9 H have coupling coefficient 0.5. Determine their combined inductance.",
+    "options": [
+      "7 H",
+      "19 H",
+      "13 H",
+      "16 H"
+    ],
+    "explanation": "Mutual inductance is 0.5√36=3 H. Aiding connection adds 2M to 4+9.",
+    "key": "B",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-17",
+    "topic": "Electromagnetism",
+    "en": "A coil of 120 turns experiences a uniform flux decrease of 3 mWb per turn over 20 ms. Find the induced emf magnitude.",
+    "options": [
+      "18 V",
+      "6 V",
+      "0.18 V",
+      "180 V"
+    ],
+    "explanation": "Multiply 120 by 0.003 Wb and divide by 0.020 s using Faraday’s law.",
+    "key": "A",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-18",
+    "topic": "Energy storage",
+    "en": "What energy is stored in a linear 80 mH inductor carrying 5 A?",
+    "options": [
+      "0.2 J",
+      "10 J",
+      "1 J",
+      "2 J"
+    ],
+    "explanation": "Magnetic energy is LI²/2 = 0.08×25/2 joules.",
+    "key": "C",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-19",
+    "topic": "Field theory",
+    "en": "Which vector describes electromagnetic power flow density?",
+    "options": [
+      "E cross H",
+      "H cross E",
+      "D dot B",
+      "E dot H"
+    ],
+    "explanation": "The instantaneous Poynting vector is the cross product of electric and magnetic field intensities in that order.",
+    "key": "A",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-20",
+    "topic": "Conduction",
+    "en": "A wire’s resistance at 20°C is 25 Ω. With a constant coefficient 0.004 per °C referenced to 20°C, find resistance at 80°C.",
+    "options": [
+      "33 Ω",
+      "31 Ω",
+      "29 Ω",
+      "30 Ω"
+    ],
+    "explanation": "The increase is 25×0.004×60=6 Ω above the starting resistance.",
+    "key": "B",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-21",
+    "topic": "Transformers",
+    "en": "An ideal 2200/220 V transformer delivers 40 A on the secondary. Find the primary current magnitude.",
+    "options": [
+      "400 A",
+      "4 A",
+      "40 A",
+      "0.4 A"
+    ],
+    "explanation": "Conservation of apparent power gives 220×40/2200=4 A.",
+    "key": "B",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-22",
+    "topic": "Transformers",
+    "en": "Which test chiefly estimates core loss when the rated voltage is applied at rated frequency with negligible load current?",
+    "options": [
+      "Short-circuit test",
+      "Open-circuit test",
+      "Polarity test",
+      "DC resistance test"
+    ],
+    "explanation": "With the secondary open, primary copper loss is small and measured power approximates core loss.",
+    "key": "B",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-23",
+    "topic": "Efficiency",
+    "en": "A transformer has 400 W constant loss and 900 W full-load copper loss. At what per-unit load is efficiency highest for fixed power factor?",
+    "options": [
+      "3/4",
+      "1",
+      "2/3",
+      "4/9"
+    ],
+    "explanation": "Set x²×900=400 because maximum efficiency occurs when variable and constant losses match.",
+    "key": "C",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-24",
+    "topic": "Voltage regulation",
+    "en": "Which load condition can give negative transformer voltage regulation at normal series impedance?",
+    "options": [
+      "Sufficiently leading power factor",
+      "Unity power factor with positive resistance",
+      "Purely lagging current",
+      "Resistive load only"
+    ],
+    "explanation": "With leading current the reactive voltage term subtracts and can exceed the resistive drop.",
+    "key": "A",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-25",
+    "topic": "Transformers",
+    "en": "Two ideal single-phase transformers have identical 230 V primaries on a common source. Their isolated 24 V and 18 V secondaries are connected in series opposition. A 3 Ω resistor spans the free terminals. What is its power?",
+    "options": [
+      "588 W",
+      "6 W",
+      "12 W",
+      "36 W"
+    ],
+    "explanation": "Opposing secondary polarities give a net rms voltage of 24−18=6 V. Current is 6/3=2 A and resistor power is 6×2=12 W. Series aiding would instead give 42 V.",
+    "key": "C",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-26",
+    "topic": "DC machines",
+    "en": "A 220 V DC motor draws armature current 30 A through 0.4 Ω. Ignoring brush drop, find back emf.",
+    "options": [
+      "208 V",
+      "220 V",
+      "198 V",
+      "232 V"
+    ],
+    "explanation": "Subtract armature resistance drop 30×0.4=12 V from terminal voltage.",
+    "key": "A",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-27",
+    "topic": "DC machines",
+    "en": "In an unsaturated DC series motor below saturation, doubling armature current approximately multiplies torque by what factor?",
+    "options": [
+      "4",
+      "1",
+      "√2",
+      "2"
+    ],
+    "explanation": "Flux is nearly proportional to current and torque is proportional to flux times current.",
+    "key": "A",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-28",
+    "topic": "DC generation",
+    "en": "A simplex lap winding on a six-pole DC generator has how many parallel paths?",
+    "options": [
+      "3",
+      "12",
+      "2",
+      "6"
+    ],
+    "explanation": "For simplex lap the number of paths equals the pole count. Simplex wave would give two.",
+    "key": "D",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-29",
+    "topic": "DC drives",
+    "en": "At unchanged back emf a separately excited DC motor’s flux is reduced to 80% of its value. What is the approximate new speed if originally 960 rpm?",
+    "options": [
+      "768 rpm",
+      "1152 rpm",
+      "1000 rpm",
+      "1200 rpm"
+    ],
+    "explanation": "Back emf scales with flux times speed. Divide 960 by 0.8 for unchanged emf.",
+    "key": "D",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-30",
+    "topic": "Induction motor",
+    "en": "An eight-pole induction motor operates on 50 Hz with shaft speed 720 rpm. Find rotor electrical frequency.",
+    "options": [
+      "12 Hz",
+      "48 Hz",
+      "2 Hz",
+      "4 Hz"
+    ],
+    "explanation": "Synchronous speed is 750 rpm. Slip is 30/750=0.04, giving 2 Hz rotor frequency.",
+    "key": "C",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-31",
+    "topic": "Power flow",
+    "en": "An induction machine absorbs 36 kW across the air gap at 5% slip in motor operation. How much becomes mechanical power before rotational loss?",
+    "options": [
+      "1.8 kW",
+      "32.4 kW",
+      "36 kW",
+      "34.2 kW"
+    ],
+    "explanation": "Mechanical conversion uses (1−s) times air-gap power, or 0.95×36 kW.",
+    "key": "D",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-32",
+    "topic": "Motor characteristics",
+    "en": "Neglecting stator impedance, rotor resistance doubles in a wound rotor motor at constant supply. What happens to the slip at peak torque?",
+    "options": [
+      "It is unchanged",
+      "It becomes zero",
+      "It halves",
+      "It doubles"
+    ],
+    "explanation": "Peak torque occurs near slip R₂/X₂ with standstill reactance fixed.",
+    "key": "D",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-33",
+    "topic": "Starting",
+    "en": "Compared with direct delta starting at identical line voltage, an ideal star-delta starter in star gives what fraction of direct starting line current?",
+    "options": [
+      "1/3",
+      "√3",
+      "1/√3",
+      "1/9"
+    ],
+    "explanation": "Star winding voltage falls by √3 and line current no longer has the delta √3 multiplier.",
+    "key": "A",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-34",
+    "topic": "Induction machines",
+    "en": "What is the slip of a three-phase induction machine running 3% above synchronous speed in the rotating field direction?",
+    "options": [
+      "+0.03",
+      "−0.03",
+      "1.03",
+      "0.97"
+    ],
+    "explanation": "Slip equals one minus rotor speed divided by synchronous speed, giving −0.03.",
+    "key": "B",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-35",
+    "topic": "Synchronous machines",
+    "en": "An alternator delivers 60 Hz while running at 900 rpm. How many poles are required?",
+    "options": [
+      "8",
+      "4",
+      "6",
+      "10"
+    ],
+    "explanation": "Use P=120f/N=7200/900=8 poles.",
+    "key": "A",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-36",
+    "topic": "Windings",
+    "en": "A winding has a short-pitch angle of 60 electrical degrees. Find its fundamental pitch factor.",
+    "options": [
+      "√2/2",
+      "√3/2",
+      "1/2",
+      "1"
+    ],
+    "explanation": "Fundamental pitch factor equals the cosine of half the short-pitch angle, cos 30°.",
+    "key": "B",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-37",
+    "topic": "Synchronous machines",
+    "en": "When a synchronous motor at fixed mechanical load is overexcited beyond unity power factor, its stator current is generally what?",
+    "options": [
+      "Purely resistive at all excitations",
+      "Leading",
+      "Zero",
+      "Lagging"
+    ],
+    "explanation": "An overexcited synchronous motor supplies reactive power to the system and draws leading current.",
+    "key": "B",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-38",
+    "topic": "Single-phase motors",
+    "en": "Why is an ideal single-phase induction motor with only a main winding unable to develop net starting torque?",
+    "options": [
+      "Zero air-gap flux",
+      "Equal opposing rotating-field torques at rest",
+      "Infinite synchronous speed",
+      "Zero rotor resistance"
+    ],
+    "explanation": "The pulsating field resolves into equal counter-rotating components producing opposite torques at standstill.",
+    "key": "B",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-39",
+    "topic": "Machines",
+    "en": "A reluctance rotor under magnetic excitation tends toward which position?",
+    "options": [
+      "Minimum inductance",
+      "Minimum magnetic reluctance",
+      "Maximum magnetic resistance",
+      "Maximum air gap"
+    ],
+    "explanation": "For a given current alignment that raises inductance also lowers magnetic reluctance.",
+    "key": "B",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-40",
+    "topic": "Power systems",
+    "en": "A plant produces 360 MWh daily with peak demand 24 MW. What is its daily load factor?",
+    "options": [
+      "66.7%",
+      "75%",
+      "40%",
+      "62.5%"
+    ],
+    "explanation": "Mean demand is 360/24=15 MW. Divide 15 MW by the 24 MW peak.",
+    "key": "D",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-41",
+    "topic": "Demand",
+    "en": "Separate maximum demands total 75 MW while simultaneous group maximum is 60 MW. Find diversity factor.",
+    "options": [
+      "0.8",
+      "1.8",
+      "1.25",
+      "0.25"
+    ],
+    "explanation": "Diversity factor divides the sum of individual maxima by the coincident maximum.",
+    "key": "C",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-42",
+    "topic": "Per unit",
+    "en": "Choose the base impedance on a 100 MVA three-phase base with 110 kV line voltage.",
+    "options": [
+      "1.21 Ω",
+      "363 Ω",
+      "121 Ω",
+      "110 Ω"
+    ],
+    "explanation": "Using line voltage squared over three-phase apparent power gives 110²/100 Ω.",
+    "key": "C",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-43",
+    "topic": "Transmission",
+    "en": "For a fixed three-phase real power and power factor, doubling transmission voltage with unchanged conductor resistance produces what copper loss ratio?",
+    "options": [
+      "1/4",
+      "2",
+      "1/2",
+      "4"
+    ],
+    "explanation": "Current halves and I²R loss falls to a quarter of its former value.",
+    "key": "A",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-44",
+    "topic": "Transmission",
+    "en": "The receiving voltage of a long lightly loaded AC line exceeds the sending voltage. Which phenomenon is observed?",
+    "options": [
+      "Ferranti effect",
+      "Hysteresis",
+      "Proximity effect",
+      "Skin effect"
+    ],
+    "explanation": "Line capacitance draws charging current that can raise the remote-end voltage under light load.",
+    "key": "A",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-45",
+    "topic": "Power flow",
+    "en": "In the lossless two-bus model with fixed voltage magnitudes, how does real power at 30° compare with its theoretical maximum?",
+    "options": [
+      "One half",
+      "Equal",
+      "One quarter",
+      "√3/2"
+    ],
+    "explanation": "Power is proportional to sin δ. At 30° the sine is one half of its maximum.",
+    "key": "A",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-46",
+    "topic": "Distribution",
+    "en": "A radial two-wire DC feeder has total loop resistance 0.25 Ω. A single far-end load draws 80 A at 220 V. What is the sending voltage?",
+    "options": [
+      "240 V",
+      "260 V",
+      "230 V",
+      "200 V"
+    ],
+    "explanation": "The stated resistance already includes the return path. Add 80×0.25 to 220.",
+    "key": "A",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-47",
+    "topic": "Correction",
+    "en": "A 60 kW load is corrected from 0.6 lagging to unity power factor. Find the required ideal shunt capacitor rating.",
+    "options": [
+      "48 kvar",
+      "36 kvar",
+      "100 kvar",
+      "80 kvar"
+    ],
+    "explanation": "The original phase tangent is 0.8/0.6. Multiply by 60 kW to cancel 80 kvar.",
+    "key": "D",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-48",
+    "topic": "Components",
+    "en": "Which symmetrical component has three equal phasors with zero relative phase displacement?",
+    "options": [
+      "Balanced direct sequence",
+      "Negative sequence",
+      "Positive sequence",
+      "Zero sequence"
+    ],
+    "explanation": "All zero-sequence phase quantities coincide in magnitude and phase.",
+    "key": "D",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-49",
+    "topic": "Generation",
+    "en": "A hydraulic turbine-generator receives water at 5 m³/s under 20 m net head. At combined efficiency 80%, take g=10 m/s² and density 1000 kg/m³. Find output.",
+    "options": [
+      "1000 kW",
+      "400 kW",
+      "800 kW",
+      "80 kW"
+    ],
+    "explanation": "Compute ρgQHη=1000×10×5×20×0.8 W.",
+    "key": "C",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-50",
+    "topic": "Energy tariffs",
+    "en": "A consumer pays ₹150 per kW of monthly maximum demand and ₹5 per kWh. With 12 kW peak and 1800 kWh consumption, what is the bill excluding other charges?",
+    "options": [
+      "₹12600",
+      "₹9000",
+      "₹11800",
+      "₹10800"
+    ],
+    "explanation": "Demand charge is ₹1800 and energy charge ₹9000. Their sum is ₹10800.",
+    "key": "D",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-51",
+    "topic": "Measurements",
+    "en": "A 100 μA movement of resistance 1 kΩ is extended to 10 V full scale. What series resistance is needed?",
+    "options": [
+      "99 kΩ",
+      "101 kΩ",
+      "100 kΩ",
+      "9 kΩ"
+    ],
+    "explanation": "The required total is 10/0.0001=100 kΩ. Remove the 1 kΩ internal resistance.",
+    "key": "A",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-52",
+    "topic": "Instruments",
+    "en": "Which basic movement has deflecting torque proportional to the square of current and works on AC and DC?",
+    "options": [
+      "Moving iron",
+      "DC potentiometer",
+      "Unrectified PMMC",
+      "Electrolytic meter only"
+    ],
+    "explanation": "Moving iron torque depends on current squared times the inductance gradient, so polarity reversal preserves direction.",
+    "key": "A",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-53",
+    "topic": "Wattmeters",
+    "en": "A balanced three-phase load has two wattmeter readings of 7 kW and 3 kW. What is the magnitude of reactive power?",
+    "options": [
+      "10 kvar",
+      "4√3 kvar",
+      "10√3 kvar",
+      "4 kvar"
+    ],
+    "explanation": "For a balanced load reactive power magnitude is √3 times the absolute reading difference.",
+    "key": "B",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-54",
+    "topic": "Measurement error",
+    "en": "A 0–300 V meter is accurate to ±1% of full scale. At 60 V indication, what is maximum error as a percentage of that reading?",
+    "options": [
+      "0.2%",
+      "3%",
+      "5%",
+      "1%"
+    ],
+    "explanation": "The full-scale specification gives ±3 V, which is 5% of 60 V.",
+    "key": "C",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-55",
+    "topic": "Energy metering",
+    "en": "An energy meter has constant 1200 revolutions per kWh. A steady load produces 30 revolutions in 45 seconds. Estimate load power.",
+    "options": [
+      "2 kW",
+      "1 kW",
+      "0.5 kW",
+      "4 kW"
+    ],
+    "explanation": "Energy is 30/1200 kWh over 45/3600 hours. Their ratio is 2 kW.",
+    "key": "A",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-56",
+    "topic": "Bridge circuits",
+    "en": "A Wheatstone bridge has arms P,Q,R,S with balance P/Q=R/S. For P=60, Q=90 and R=100 Ω find S.",
+    "options": [
+      "135 Ω",
+      "150 Ω",
+      "66.7 Ω",
+      "180 Ω"
+    ],
+    "explanation": "Cross multiplication gives S=RQ/P=100×90/60 Ω.",
+    "key": "B",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-57",
+    "topic": "Transducers",
+    "en": "A strain gauge of nominal 120 Ω has gauge factor 2. Find the change in resistance for tensile strain 500 microstrain.",
+    "options": [
+      "1.2 Ω",
+      "0.12 Ω",
+      "12 Ω",
+      "0.06 Ω"
+    ],
+    "explanation": "Fractional change equals 2×500×10⁻⁶. Multiplication by 120 Ω gives 0.12 Ω.",
+    "key": "B",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-58",
+    "topic": "Oscilloscope",
+    "en": "A sine wave occupies 2.5 horizontal divisions per cycle at 0.2 ms per division. What is its frequency?",
+    "options": [
+      "1.25 kHz",
+      "500 Hz",
+      "5 kHz",
+      "2 kHz"
+    ],
+    "explanation": "The period is 0.5 ms. Its reciprocal equals 2000 cycles per second.",
+    "key": "D",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-59",
+    "topic": "Sensors",
+    "en": "An ideal LVDT at its central null has which output?",
+    "options": [
+      "No primary excitation",
+      "Maximum differential voltage",
+      "Maximum secondary difference current by definition",
+      "Zero differential secondary voltage"
+    ],
+    "explanation": "Equal opposing secondary voltages cancel when the core is centred.",
+    "key": "D",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-60",
+    "topic": "Feedback",
+    "en": "A forward gain of 120 has negative feedback factor 0.025. Determine the closed-loop gain.",
+    "options": [
+      "30",
+      "40",
+      "90",
+      "123"
+    ],
+    "explanation": "Use A/(1+Aβ)=120/(1+3), giving 30.",
+    "key": "A",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-61",
+    "topic": "Control response",
+    "en": "For transfer function 1/(0.4s+1), approximately how long to reach 95% of the final unit-step value?",
+    "options": [
+      "0.4 s",
+      "0.2 s",
+      "2.0 s",
+      "1.2 s"
+    ],
+    "explanation": "Solve exp(−t/0.4)=0.05, giving t≈1.198 seconds.",
+    "key": "D",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-62",
+    "topic": "Stability",
+    "en": "The characteristic polynomial is s³+5s²+6s+K. Which range gives strict asymptotic stability?",
+    "options": [
+      "−30<K<0",
+      "All positive K",
+      "0<K<30",
+      "K>30"
+    ],
+    "explanation": "The Routh first column is 1,5,(30−K)/5,K. All entries must be positive.",
+    "key": "C",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-63",
+    "topic": "Root locus",
+    "en": "An open loop with four poles and one finite zero has how many branches ending at infinity as gain increases?",
+    "options": [
+      "1",
+      "5",
+      "4",
+      "3"
+    ],
+    "explanation": "There are four branches in all. One terminates at the finite zero, leaving three.",
+    "key": "D",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-64",
+    "topic": "Steady-state error",
+    "en": "For stable unity negative feedback with G(s)=12/[s(s+3)], find unit-ramp steady-state error.",
+    "options": [
+      "1/12",
+      "0.25",
+      "4",
+      "0"
+    ],
+    "explanation": "Velocity constant is lim sG(s)=4 as s tends to zero. Ramp error is its reciprocal.",
+    "key": "B",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-65",
+    "topic": "Frequency response",
+    "en": "An open-loop response has phase −145° at its single unity gain crossover. What is phase margin?",
+    "options": [
+      "45°",
+      "145°",
+      "35°",
+      "55°"
+    ],
+    "explanation": "Phase margin measures the remaining angle to −180°, here 180−145=35°.",
+    "key": "C",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-66",
+    "topic": "State space",
+    "en": "A state matrix is upper triangular with diagonal entries −2 and −5. What are its natural poles?",
+    "options": [
+      "0 and −7",
+      "−7 and 10",
+      "−2 and −5",
+      "2 and 5"
+    ],
+    "explanation": "The characteristic determinant of a triangular matrix factors using its diagonal entries.",
+    "key": "C",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-67",
+    "topic": "Second-order response",
+    "en": "For characteristic factor s²+8s+64, find the damping ratio.",
+    "options": [
+      "0.5",
+      "1",
+      "0.25",
+      "0.707"
+    ],
+    "explanation": "Compare with s²+2ζωₙs+ωₙ². Since ωₙ=8, solve 16ζ=8.",
+    "key": "A",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-68",
+    "topic": "Signals",
+    "en": "Which operation in time corresponds to multiplication of two bilateral Laplace transforms in a common convergence region?",
+    "options": [
+      "Time reversal",
+      "Pointwise addition",
+      "Convolution",
+      "Complex conjugation alone"
+    ],
+    "explanation": "The convolution theorem turns the convolution integral into a transform-domain product.",
+    "key": "C",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-69",
+    "topic": "Sampling",
+    "en": "A baseband signal has no frequency above 3.4 kHz. Which is the lowest listed sampling rate strictly above the Nyquist rate?",
+    "options": [
+      "6.8 kHz",
+      "6 kHz",
+      "3.4 kHz",
+      "8 kHz"
+    ],
+    "explanation": "Twice the highest frequency is 6.8 kHz. The question requires a strictly higher rate.",
+    "key": "D",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-70",
+    "topic": "Digital systems",
+    "en": "How many distinct output codes can an ideal 10-bit ADC produce?",
+    "options": [
+      "1023",
+      "512",
+      "1024",
+      "1000"
+    ],
+    "explanation": "Ten binary positions give 2¹⁰ possibilities. The largest unsigned value is one less than the count.",
+    "key": "C",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-71",
+    "topic": "Boolean algebra",
+    "en": "Simplify X + X′Y, with + denoting OR.",
+    "options": [
+      "Y",
+      "X′+Y",
+      "XY",
+      "X+Y"
+    ],
+    "explanation": "Distribute to (X+X′)(X+Y). The first factor is always one.",
+    "key": "D",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-72",
+    "topic": "Flip-flops",
+    "en": "A JK flip-flop has both inputs high for each active clock edge. Starting at zero, what is the output after five active edges?",
+    "options": [
+      "Indeterminate for an ideal edge-triggered device",
+      "1",
+      "0",
+      "High impedance"
+    ],
+    "explanation": "The output toggles at every active edge. An odd number of toggles changes zero to one.",
+    "key": "B",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-73",
+    "topic": "Counters",
+    "en": "Find the minimum binary flip-flop count for a mod-23 counter.",
+    "options": [
+      "4",
+      "23",
+      "6",
+      "5"
+    ],
+    "explanation": "Four bits represent only 16 states. Five represent 32 and can accommodate 23.",
+    "key": "D",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-74",
+    "topic": "Binary arithmetic",
+    "en": "Which value is represented by 11101010 as an eight-bit two’s complement integer?",
+    "options": [
+      "−21",
+      "−22",
+      "234",
+      "−106"
+    ],
+    "explanation": "Unsigned value is 234. Subtract 256 because the sign bit is set.",
+    "key": "B",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-75",
+    "topic": "Logic gates",
+    "en": "Which gate outputs one exactly when its two binary inputs differ?",
+    "options": [
+      "XOR",
+      "NOR",
+      "XNOR",
+      "AND"
+    ],
+    "explanation": "The two unequal combinations 01 and 10 are the high entries in the exclusive OR truth table.",
+    "key": "A",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-76",
+    "topic": "Amplifiers",
+    "en": "An ideal inverting op amp uses 15 kΩ input resistance and 90 kΩ feedback resistance. For a 0.25 V input in linear operation, find output.",
+    "options": [
+      "−1.75 V",
+      "+0.25 V",
+      "−1.5 V",
+      "+1.5 V"
+    ],
+    "explanation": "Gain equals −90/15=−6. Multiply by the applied 0.25 V.",
+    "key": "C",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-77",
+    "topic": "Operational amplifiers",
+    "en": "An ideal op amp has its non-inverting input at 1 V. Its inverting node connects to a 2 V source through 10 kΩ and to the output through 30 kΩ. With ±12 V supplies and linear negative feedback, find the output.",
+    "options": [
+      "−6 V",
+      "−2 V",
+      "3 V",
+      "4 V"
+    ],
+    "explanation": "Feedback holds the inverting node at 1 V. The source delivers (2−1)/10 kΩ=0.1 mA, all of which flows through the feedback resistor. The resulting drop is 3 V, so output is 1−3=−2 V within the supply limits.",
+    "key": "B",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-78",
+    "topic": "Transistors",
+    "en": "A BJT in forward active operation has β=99 and emitter current 5 mA. Find collector current.",
+    "options": [
+      "5.05 mA",
+      "4.95 mA",
+      "4.90 mA",
+      "0.05 mA"
+    ],
+    "explanation": "The common-base current gain is 99/100. Multiply by 5 mA to get 4.95 mA.",
+    "key": "B",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-79",
+    "topic": "MOS devices",
+    "en": "An ideal long-channel enhancement NMOS in saturation has its overdrive voltage doubled. What is the drain current multiplier, neglecting channel length modulation?",
+    "options": [
+      "1/2",
+      "2",
+      "4",
+      "√2"
+    ],
+    "explanation": "The square law gives drain current proportional to the square of gate overdrive.",
+    "key": "C",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-80",
+    "topic": "Rectification",
+    "en": "A full-wave diode bridge is fed by a 60 Hz single-phase source. What is the fundamental ripple frequency before smoothing?",
+    "options": [
+      "240 Hz",
+      "30 Hz",
+      "120 Hz",
+      "60 Hz"
+    ],
+    "explanation": "Full-wave rectification repeats the output pulse every half cycle.",
+    "key": "C",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-81",
+    "topic": "Diodes",
+    "en": "A shunt regulator holds 6 V across a 600 Ω load. A 12 V source feeds it through 200 Ω. Assuming regulation, find shunt current.",
+    "options": [
+      "10 mA",
+      "20 mA",
+      "60 mA",
+      "30 mA"
+    ],
+    "explanation": "The resistor delivers 6/200=30 mA and load takes 6/600=10 mA. The remainder flows through the shunt.",
+    "key": "B",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-82",
+    "topic": "Filters",
+    "en": "An unloaded RC low-pass uses 10 kΩ and 0.01 μF. What is its approximate cutoff frequency?",
+    "options": [
+      "15.9 kHz",
+      "10 kHz",
+      "159 Hz",
+      "1.59 kHz"
+    ],
+    "explanation": "The time constant is 10⁻⁴ s. Divide one by 2π times this constant.",
+    "key": "D",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-83",
+    "topic": "Oscillators",
+    "en": "At the oscillation frequency, what is the ideal loop gain condition for a sustained constant-amplitude sinusoid in a positive feedback model?",
+    "options": [
+      "Infinite magnitude and 45°",
+      "Zero magnitude and 90°",
+      "Unity magnitude and 180°",
+      "Unity magnitude and phase 0° modulo 360°"
+    ],
+    "explanation": "The returning signal must reproduce its starting amplitude and phase in the ideal steady state.",
+    "key": "D",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-84",
+    "topic": "Power electronics",
+    "en": "An ideal buck converter in continuous conduction runs from 48 V with duty ratio 0.375. Determine average output.",
+    "options": [
+      "76.8 V",
+      "30 V",
+      "18 V",
+      "128 V"
+    ],
+    "explanation": "Inductor volt-second balance gives average output as duty times input, 0.375×48.",
+    "key": "C",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-85",
+    "topic": "Converters",
+    "en": "An ideal continuous-conduction boost converter raises 24 V to 60 V. What duty fraction is required?",
+    "options": [
+      "0.4",
+      "0.6",
+      "0.75",
+      "0.25"
+    ],
+    "explanation": "Solve 60=24/(1−D). The off fraction is 0.4 and duty is 0.6.",
+    "key": "B",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-86",
+    "topic": "Inverters",
+    "en": "An ideal single-phase full bridge produces a bipolar square wave alternating between +100 and −100 V. Find total rms voltage.",
+    "options": [
+      "200 V",
+      "100 V",
+      "70.7 V",
+      "90 V"
+    ],
+    "explanation": "The square of voltage is always 10000 V². Taking the square root of its mean gives 100 V.",
+    "key": "B",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-87",
+    "topic": "Controlled rectifiers",
+    "en": "A single-phase fully controlled bridge with continuous current has ideal mean voltage 2Vm cos α/π. What fraction of maximum remains at α=60°?",
+    "options": [
+      "1/2",
+      "Zero",
+      "√3/2",
+      "1/4"
+    ],
+    "explanation": "Relative to zero firing angle only the cosine factor changes. Cosine of 60 degrees is one half.",
+    "key": "A",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-88",
+    "topic": "Devices",
+    "en": "For an ordinary SCR already conducting steadily, which event permits turn-off once recovery time is satisfied?",
+    "options": [
+      "Anode current falls below holding current",
+      "Forward load current increases",
+      "Gate pulse is simply removed at rated current",
+      "Gate current is doubled"
+    ],
+    "explanation": "A conventional SCR latches after triggering. Its current must fall below the holding level for commutation.",
+    "key": "A",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-89",
+    "topic": "Power conversion",
+    "en": "A six-pulse three-phase rectifier on 50 Hz mains produces what ideal principal ripple frequency?",
+    "options": [
+      "100 Hz",
+      "150 Hz",
+      "300 Hz",
+      "600 Hz"
+    ],
+    "explanation": "Six pulses occur per supply cycle, so the ripple repeats six times per 50 Hz period.",
+    "key": "C",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-90",
+    "topic": "Drives",
+    "en": "Below base speed, why is voltage often reduced in proportion to frequency in an induction motor drive, ignoring stator drop?",
+    "options": [
+      "To eliminate all copper loss",
+      "To maintain approximately constant air-gap flux",
+      "To double synchronous speed",
+      "To enforce zero slip"
+    ],
+    "explanation": "Induced voltage scales with frequency times flux. A constant V/f ratio therefore holds flux approximately fixed.",
+    "key": "B",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-91",
+    "topic": "Illumination",
+    "en": "A point source of intensity 400 cd is 4 m directly above a horizontal desk. Find illuminance directly beneath it.",
+    "options": [
+      "1600 lx",
+      "50 lx",
+      "100 lx",
+      "25 lx"
+    ],
+    "explanation": "At normal incidence the inverse-square law gives 400/4² lux.",
+    "key": "D",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-92",
+    "topic": "Lighting",
+    "en": "A lamp produces 1800 lumens for electrical input 20 W. Find its luminous efficacy.",
+    "options": [
+      "180 lm/W",
+      "90 lm/W",
+      "36 lm/W",
+      "0.011 lm/W"
+    ],
+    "explanation": "Luminous efficacy is light output divided by electrical power, 1800/20.",
+    "key": "B",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-93",
+    "topic": "Heating",
+    "en": "An ideal resistance heater draws 2 kW at its rated voltage. What power does it draw at 90% voltage if resistance is unchanged?",
+    "options": [
+      "1.5 kW",
+      "2.22 kW",
+      "1.8 kW",
+      "1.62 kW"
+    ],
+    "explanation": "Since P=V²/R, apply the squared factor 0.9² to 2 kW.",
+    "key": "D",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-94",
+    "topic": "Energy storage",
+    "en": "A battery supplies a constant 4 A for 7.5 hours at an average terminal voltage of 12 V. Estimate the energy delivered.",
+    "options": [
+      "90 Wh",
+      "480 Wh",
+      "30 Wh",
+      "360 Wh"
+    ],
+    "explanation": "Delivered charge is 30 Ah. Multiplying by the average voltage gives 360 Wh.",
+    "key": "D",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-95",
+    "topic": "Renewable energy",
+    "en": "A photovoltaic module has a maximum power point of 32 V and 8 A. If incident power on it is 1600 W, find conversion efficiency.",
+    "options": [
+      "20%",
+      "25%",
+      "16%",
+      "12.5%"
+    ],
+    "explanation": "Electrical power is 32×8=256 W. The ratio 256/1600 equals 0.16.",
+    "key": "C",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-96",
+    "topic": "Wind power",
+    "en": "With air density and swept area fixed, how does available wind power change when speed rises from 6 to 9 m/s?",
+    "options": [
+      "Factor 4.5",
+      "Factor 2.25",
+      "Factor 3.375",
+      "Factor 1.5"
+    ],
+    "explanation": "Available kinetic power scales as speed cubed. The ratio is (9/6)³=3.375.",
+    "key": "C",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-97",
+    "topic": "Economics",
+    "en": "A retrofit saves 2500 kWh yearly at ₹8 per kWh and costs ₹70000. Ignore financing and other costs. What is simple payback?",
+    "options": [
+      "2.8 years",
+      "4 years",
+      "3.5 years",
+      "5.6 years"
+    ],
+    "explanation": "Annual savings equal ₹20000. Dividing the initial cost by annual savings gives 3.5 years.",
+    "key": "C",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-98",
+    "topic": "Materials",
+    "en": "Which property combination is desirable for a transformer core at power frequency?",
+    "options": [
+      "High permeability and low hysteresis loss",
+      "Low permeability and high hysteresis loss",
+      "High coercivity and high conductivity",
+      "Low resistivity and high eddy losses"
+    ],
+    "explanation": "High permeability reduces magnetising demand while a narrow hysteresis loop reduces loss per cycle.",
+    "key": "A",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-99",
+    "topic": "Dielectrics",
+    "en": "A lossy capacitor has an equivalent parallel resistance of 1 MΩ and capacitance 1 μF. At angular frequency 100 rad/s find dissipation factor G/(ωC).",
+    "options": [
+      "1",
+      "0.01",
+      "0.1",
+      "100"
+    ],
+    "explanation": "Conductance is 10⁻⁶ S and capacitive susceptance 10⁻⁴ S. Their ratio is 0.01.",
+    "key": "B",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  },
+  {
+    "id": "KERALA_AE-01-100",
+    "topic": "Machine efficiency",
+    "en": "A motor takes 8 kW electrical input and delivers 42 N m at 1500 rpm. Estimate its shaft efficiency.",
+    "options": [
+      "75.0%",
+      "65.0%",
+      "92.0%",
+      "82.5%"
+    ],
+    "explanation": "Shaft power is 42×2π×1500/60≈6597 W. Dividing by 8000 gives about 82.5 percent.",
+    "key": "D",
+    "marks": 1,
+    "section": "Electrical",
+    "type": "MCQ"
+  }
+]

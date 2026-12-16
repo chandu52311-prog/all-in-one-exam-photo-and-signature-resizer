@@ -1,0 +1,132 @@
+[
+  {
+    "slug": "subject-rme-mock-01",
+    "title": "Mechanical fundamentals",
+    "group": "RRB JE · ME",
+    "difficulty": "Foundation",
+    "duration_mins": 6,
+    "questions_json": [
+      {
+        "id": "rrb_je_me_m01_q006",
+        "number": 1,
+        "section": "Mechanical fundamentals",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "A body of mass 16 kg accelerates uniformly at 3.00 m/s^2 on a frictionless horizontal guideway. Find the net force.",
+        "options": [
+          "96.00 N",
+          "24.00 N",
+          "48.00 N",
+          "5.33 N"
+        ],
+        "correct": 2,
+        "explanation": "Net force is mass times acceleration. The product 16 × 3 = 48 kg·m/s² equals 48 N."
+      },
+      {
+        "id": "rrb_je_me_m01_q016",
+        "number": 2,
+        "section": "Mechanical fundamentals",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "The SI unit of thermodynamic temperature is:",
+        "options": [
+          "kelvin",
+          "degree Celsius",
+          "joule",
+          "watt"
+        ],
+        "correct": 0,
+        "explanation": "Kelvin is the SI base unit of thermodynamic temperature. Celsius uses an offset, with 0°C corresponding to 273.15 K."
+      },
+      {
+        "id": "rrb_je_me_m01_q026",
+        "number": 3,
+        "section": "Mechanical fundamentals",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "A device that converts heat into work is a:",
+        "options": [
+          "heat exchanger only",
+          "heat engine",
+          "refrigerator",
+          "throttle valve"
+        ],
+        "correct": 1,
+        "explanation": "A heat engine receives heat, produces net work and rejects the remaining heat. A heat exchanger transfers thermal energy between streams."
+      },
+      {
+        "id": "rrb_je_me_m01_q036",
+        "number": 4,
+        "section": "Mechanical fundamentals",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "The SI unit of dynamic viscosity is:",
+        "options": [
+          "Pa·s",
+          "m²/s",
+          "kg/m³",
+          "N·m"
+        ],
+        "correct": 0,
+        "explanation": "For a Newtonian fluid divide shear stress in Pa by velocity gradient in inverse seconds. The resulting dynamic viscosity unit is Pa·s."
+      },
+      {
+        "id": "rrb_je_me_m01_q046",
+        "number": 5,
+        "section": "Mechanical fundamentals",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "The first law of thermodynamics expresses conservation of:",
+        "options": [
+          "momentum",
+          "entropy",
+          "energy",
+          "mass only"
+        ],
+        "correct": 2,
+        "explanation": "The first law balances energy entering and leaving a system with changes in its stored energy. Entropy belongs to the second-law analysis."
+      },
+      {
+        "id": "rrb_je_me_m01_q056",
+        "number": 6,
+        "section": "Mechanical fundamentals",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "The SI unit of torque is:",
+        "options": [
+          "watt",
+          "pascal",
+          "joule per second",
+          "N·m"
+        ],
+        "correct": 3,
+        "explanation": "Torque is a force multiplied by a perpendicular lever arm. Express the moment in N·m to distinguish it from energy."
+      },
+      {
+        "id": "rrb_je_me_m01_q066",
+        "number": 7,
+        "section": "Mechanical fundamentals",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "For an ideal gas, the equation of state is:",
+        "options": [
+          "pT=mRV",
+          "pV=mRT",
+          "p=mVRT",
+          "pV=RT/m²"
+        ],
+        "correct": 1,
+        "explanation": "Using mass m and the specific gas constant R, the ideal gas relation is pV = mRT. Both sides have units of energy."
+      }
+    ],
+    "total_marks": 7,
+    "question_count": 7
+  }
+]
