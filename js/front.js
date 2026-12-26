@@ -1,4 +1,24 @@
 (() => {
+  const pass = document.getElementById('studentPass');
+  const campaignEnd = Date.parse('2027-04-01T00:00:00+05:30');
+  if (!pass?.showModal || Date.now() >= campaignEnd) return;
+
+  const key = 'examresizer.newYear2027.seen';
+  try {
+    if (sessionStorage.getItem(key)) return;
+    sessionStorage.setItem(key, '1');
+  } catch {
+    // Skip the promotion if the tab cannot remember seeing it.
+    return;
+  }
+  if (location.hash || document.referrer.startsWith(location.origin + '/')) return;
+  pass.addEventListener('click', event => {
+    if (event.target === pass) pass.close();
+  });
+  pass.showModal();
+})();
+
+(() => {
   const answers = document.querySelector('.answers');
   const feedback = document.getElementById('feedback');
   const tips = [

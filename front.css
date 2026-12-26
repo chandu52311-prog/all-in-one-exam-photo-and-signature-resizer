@@ -288,3 +288,143 @@ body:not(.still) .night-sky i,body:not(.still) .planet-brand:after{animation:twi
   height: auto;
   border-radius: 50%;
 }
+
+html:has(#studentPass[open]) { overflow: hidden; }
+#studentPass {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: min(710px, 93vw);
+  max-width: none;
+  max-height: none;
+  padding: 0;
+  color: #fff8e8;
+  background: #081427;
+  border: 1px solid #eabe6b;
+  border-radius: 26px;
+  box-shadow: 0 24px 92px #000a, 0 0 45px #f4b74f17;
+}
+#studentPass:not([open]) { display: none; }
+#studentPass::backdrop { background: #02071399; }
+#studentPass form {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  max-height: 92vh;
+  max-height: 92dvh;
+  text-align: center;
+}
+.pass-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 1;
+  width: 44px;
+  height: 44px;
+  border: 1px solid #ffe4ac70;
+  border-radius: 50%;
+  background: #061022dc;
+  font: 28px/1 system-ui, sans-serif;
+}
+.pass-close:hover { background: #1c3251; }
+.pass-content {
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-color: #c59a52 #0a192e;
+  padding: 30px 6% 0;
+  background:
+    linear-gradient(transparent 90px, #081427 290px),
+    url('/new-year-sky.webp') center top / 100% auto no-repeat;
+}
+.pass-brand {
+  display: flex;
+  gap: 9px;
+  justify-content: center;
+  align-items: center;
+  font-size: 15px;
+  font-weight: 900;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+.pass-brand b { color: #ffc143; font-weight: inherit; }
+.pass-brand img { border-radius: 50%; }
+#passTitle {
+  margin: 14px 0 9px;
+  color: #ffd078;
+  font: italic 400 clamp(36px, 7vw, 64px)/1.1 Georgia, serif;
+  letter-spacing: -.045em;
+  text-shadow: 0 3px 12px #040d22, 0 0 28px #ffce6338;
+}
+#passOffer { font-size: clamp(18px, 3vw, 24px); font-weight: 650; }
+#passDates { color: #c8d6eb; margin-top: 4px; font-size: 15px; }
+.pass-benefits {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px 28px;
+  text-align: left;
+  margin: 24px 0 0;
+  padding: 22px 0;
+  border-block: 1px solid #eac27440;
+}
+.pass-benefits li {
+  display: flex;
+  gap: 12px;
+  font-size: 14px;
+  line-height: 1.45;
+  color: #c7d4eb;
+}
+.pass-benefits svg { color: #ffcc6c; margin-top: 2px; }
+.pass-benefits strong {
+  display: block;
+  font-size: 16px;
+  color: #fff8e8;
+  margin-bottom: 3px;
+}
+.pass-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 20px 6% 24px;
+  font-size: 16px;
+  font-weight: 650;
+}
+.pass-actions p span { color: #ffca65; margin: 0 4px; }
+.pass-start {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  min-height: 52px;
+  width: 42%;
+  border-radius: 12px;
+  background: linear-gradient(110deg,#ffdf93,#ffba35);
+  color: #071329;
+  font-size: 18px;
+  font-weight: 750;
+}
+.pass-start span { font-size: 23px; }
+.pass-start:hover { background: #ffda87; }
+@media (prefers-reduced-motion: no-preference) {
+  #studentPass[open] { animation: pass-arrive .38s ease-out; }
+  @keyframes pass-arrive { from { opacity: 0; transform: translateY(12px) scale(.97); } }
+}
+@media (max-width: 640px) {
+  #studentPass { border-radius: 20px; }
+  .pass-content {
+    padding: 18px 5% 0;
+    background:
+      linear-gradient(transparent 60px, #081427 210px),
+      url('/new-year-sky.webp') center top / 116% auto no-repeat;
+  }
+  .pass-brand { font-size: 12px; gap: 6px; }
+  .pass-brand img { width: 27px; height: 27px; }
+  .pass-close { top: 6px; right: 6px; }
+  #passTitle { margin: 13px 0 6px; font-size: clamp(32px, 9.8vw, 47px); }
+  #passDates { font-size: 13px; }
+  .pass-benefits { grid-template-columns: 1fr; gap: 10px; margin-top: 16px; padding: 16px 0; }
+  .pass-benefits li { font-size: 13px; line-height: 1.35; }
+  .pass-benefits strong { font-size: 15px; margin-bottom: 1px; }
+  .pass-actions { flex-direction: column; padding: 12px 5% 16px; gap: 10px; font-size: 14px; }
+  .pass-start { width: 100%; min-height: 48px; }
+}

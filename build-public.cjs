@@ -182,6 +182,7 @@ const assets = [
   "mocks/subjects/SUBJECT_SSC.json",
   "mocks/subjects/SUBJECT_TRAFO.json",
   "mocks/subjects/SUBJECT_WORDS.json",
+  "new-year-sky.webp",
   "night-clouds.webp",
   "og-image.png",
   "pdf.html",

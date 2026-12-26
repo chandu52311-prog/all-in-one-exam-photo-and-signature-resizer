@@ -1,5 +1,5 @@
-const CACHE = 'examresizer-core-v12';
-const core = ['/manifest.json','/favicon.png','/favicon-192.png','/apple-touch-icon.png','/favicon-512.png','/', '/site.css','/front.css','/study-desk.webp','/night-clouds.webp','/challenge-islands.webp','/js/front.js','/js/globe.js','/vendor/lucide.min.js','/brand.css','/utilities.css','/js/app.js','/js/study.js','/library.html'];
+const CACHE = 'examresizer-core-v13';
+const core = ['/manifest.json','/favicon.png','/favicon-192.png','/apple-touch-icon.png','/favicon-512.png','/', '/site.css','/front.css','/study-desk.webp','/night-clouds.webp','/challenge-islands.webp','/new-year-sky.webp','/js/front.js','/js/globe.js','/vendor/lucide.min.js','/brand.css','/utilities.css','/js/app.js','/js/study.js','/library.html'];
 self.addEventListener('install', event => event.waitUntil(
   caches.open(CACHE).then(cache=>cache.addAll(core)).then(()=>self.skipWaiting())
 ));
