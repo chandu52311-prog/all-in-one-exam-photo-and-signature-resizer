@@ -26,14 +26,8 @@
 <header class="mast"><a href="/" class="wordmark"><img src="/favicon-192.png" width="46" height="46" alt="" style="margin-right:10px"> EXAM<span>RESIZER</span></a>
 <nav aria-label="Main"><a href="/library.html">Study Library</a><a href="/iq.html">Aptitude games</a><a href="/mock.html">Mock tests</a><a href="/pyq.html">Previous papers</a><a href="/resizer.html">Photo & signature</a><a href="/pdf.html">PDF tools</a></nav><button id="pwa-install-btn" class="hidden">Install</button>
 <details class="navmenu"><summary>Menu <span aria-hidden="true">☰</span></summary><nav aria-label="Mobile"><a href="/library.html">Study Library</a><a href="/iq.html">Aptitude games</a><a href="/mock.html">Mock tests</a><a href="/pyq.html">Previous papers</a><a href="/resizer.html">Photo & signature</a><a href="/pdf.html">PDF tools</a></nav></details></header>
-<main id="main"><h1>Photo and signature resizer</h1><p class="lead">Make a centre-cropped JPEG for your application. Your original stays on your device.</p>
+<main id="main"><nav class="wayback" aria-label="Page navigation"><a href="/">← Home</a><a href="#how-to">How to use ↓</a></nav><h1>Photo and signature resizer</h1><p class="lead">Make a centre-cropped JPEG for your application. Your original stays on your device.</p>
 <section id="resizer-zone" class="space-y-4">
-      <div class="flex items-center justify-between gap-3 pb-2 border-b border-white/10">
-        <button type="button" onclick="navBack()" class="exam-btn px-4 py-2 text-xs text-amber-400 border-amber-500/40 flex items-center gap-1.5">
-          <span>← Home</span>
-        </button>
-        <span class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Photo &amp; signature</span>
-      </div>
 
 <div class="panel"><button class="exam-btn active" data-exam="GATE">GATE 2027</button> <button class="exam-btn" data-exam="ALP">RRB ALP 01/2026 · signature only</button> <button class="exam-btn" data-exam="JE">RRB JE 05/2025 · signature only</button>
 <button class="exam-btn" data-exam="NTPCUG">RRB NTPC Undergraduate 07/2025 · signature only</button>
@@ -107,7 +101,20 @@
 <a href="https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=32">Level 1 09/2025 §16.5.1</a> specify live photo capture. Use the portal camera at eye level, never a resized print. For your signature, scan joined handwriting in black ink on white at 100 DPI or higher. Centre it in the 35 × 20 mm box. JPEG minimum 140 × 60 px, 30–49 KB. Our 560 × 320 crop matches the box proportions. Check scan quality manually.</p>
 <p>Sources checked 14 December 2026. The preview cannot assess handwriting, background or identity. For SSC, UPSC, other IBPS and SBI cycles, JEE, NEET, other state commissions and PSU applications use custom limits only where file upload is allowed.</p>
 <p>For another exam or year, enter the dimensions from your active notice in Custom limits. A live camera requirement cannot be met with a saved file. The tool uses 1,000 bytes per KB.</p>
-<h2>Prevent a clipped signature</h2><p>When a square scan is cropped to 480 × 150, only the central 31.25% of its height survives. Centre the writing in a wide strip before selecting it. Inspect the edges after generating. If a file falls below the minimum even at maximum JPEG quality, use a sharper original.</p><h2>Measured example</h2><p>In Chromium, our <a href="/og-image.png">1,200 × 630 test graphic</a> (23,910 bytes) produced a 37,669-byte 350 × 450 JPEG and a 34,537-byte 480 × 150 JPEG. These are size tests only. The graphic is unsuitable for an application. A JPEG can be larger than a simple PNG even after resizing, so check bytes as well as pixels.</p></article></section></main>
+<h2>Prevent a clipped signature</h2><p>When a square scan is cropped to 480 × 150, only the central 31.25% of its height survives. Centre the writing in a wide strip before selecting it. Inspect the edges after generating. If a file falls below the minimum even at maximum JPEG quality, use a sharper original.</p><h2>Measured example</h2><p>In Chromium, our <a href="/og-image.png">1,200 × 630 test graphic</a> (23,910 bytes) produced a 37,669-byte 350 × 450 JPEG and a 34,537-byte 480 × 150 JPEG. These are size tests only. The graphic is unsuitable for an application. A JPEG can be larger than a simple PNG even after resizing, so check bytes as well as pixels.</p></article></section>
+<section class="field-guide" id="how-to" aria-labelledby="guide-title">
+<span class="guide-label">How to use this page</span>
+<h2 id="guide-title">Make a portal-ready photo or signature</h2>
+<p>Use the resizer to match the dimensions and file size in your application notice while keeping the important details visible.</p>
+<ol>
+<li><h3>Check the notice</h3><p>Find the required file format, width, height and size range. Use a matching exam preset when available or enter the requirements manually.</p></li>
+<li><h3>Frame the image</h3><p>Choose the original and check the preview. Leave space around your face or signature. If the edges are cut off, adjust the framing before exporting.</p></li>
+<li><h3>Verify the result</h3><p>Save the output and compare its dimensions and file size with the current portal. Inspect the saved image at full size to check clarity.</p></li>
+</ol>
+<p class="guide-note">A file can meet the size limit and still have the wrong proportions. Always check both.</p>
+</section>
+<nav class="wayback end-links" aria-label="Return links"><a href="/">← Home</a><a href="#main">Back to top ↑</a></nav>
+</main>
   <footer class="w-full text-center py-8 px-4 text-xs text-slate-500 border-t border-white/10 mt-10 space-y-3 bg-[#020408]"><img src="/favicon.png" alt="" width="42" height="42" style="display:block;margin:0 auto 12px">
     <div class="max-w-4xl mx-auto flex flex-wrap justify-center items-center gap-x-6 gap-y-2 text-[12px] text-slate-400 font-semibold">
       <a href="/about.html" class="hover:text-amber-400 transition">About Us</a>

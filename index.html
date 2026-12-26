@@ -29,6 +29,7 @@
 <nav aria-label="Main"><a href="/library.html">Study Library</a><a href="/iq.html">Aptitude games</a><a href="/mock.html">Mock tests</a><a href="/pyq.html">Previous papers</a><a href="/resizer.html">Photo & signature</a><a href="/pdf.html">PDF tools</a></nav><button id="pwa-install-btn" class="hidden">Install</button>
 <details class="navmenu"><summary>Menu <span aria-hidden="true">☰</span></summary><nav aria-label="Mobile"><a href="/library.html">Study Library</a><a href="/iq.html">Aptitude games</a><a href="/mock.html">Mock tests</a><a href="/pyq.html">Previous papers</a><a href="/resizer.html">Photo & signature</a><a href="/pdf.html">PDF tools</a></nav></details></header>
 <main id="main">
+<div class="study-home">
 <section class="opening" aria-label="Exam preparation">
   <div class="intro">
     <div class="kicker">Free exam preparation</div>
@@ -72,6 +73,33 @@
     <a href="/library.html#rates">Practise work rates →</a>
   </section>
 </div>
+</div>
+<div class="cosmos" id="challengeWorld" tabindex="-1">
+<section class="world" aria-labelledby="worldTitle">
+  <div class="world-copy">
+    <div class="kicker">The challenge world</div>
+    <h2 id="worldTitle">Six skills.<br><em>One journey.</em></h2>
+    <p id="worldProgress">Scroll from island to island. Tap a question to pause the scene, then choose your answer.</p>
+    <a class="world-link" href="/iq.html">Play the full games →</a>
+  </div>
+  <div class="planet">
+    <canvas id="earth" width="1040" height="840" aria-hidden="true"></canvas>
+    <div class="planet-brand"><img src="/favicon-192.png" width="44" height="44" alt="" loading="lazy"><span>ExamResizer</span></div>
+  </div>
+</section>
+<div class="flight-controls" hidden>
+  <span id="flightProgress" role="status">0 of 6 skills solved</span>
+  <button type="button" id="spin">Pause motion</button>
+</div>
+<div id="flight" aria-label="Six aptitude challenges" role="region"></div>
+<div class="landing">
+  <h2>Ready for another round?</h2>
+  <p id="lastLesson">Play a timed round or visit the study library to practise a method.</p>
+  <a id="studyAgain" href="/library.html">Open study library →</a>
+  <a href="/iq.html">All six games →</a>
+  <a href="#main">Back to top ↑</a>
+</div>
+</div>
 </main>
   <footer class="w-full text-center py-8 px-4 text-xs text-slate-500 border-t border-white/10 mt-10 space-y-3 bg-[#020408]"><img src="/favicon.png" alt="" width="42" height="42" style="display:block;margin:0 auto 12px">
     <div class="max-w-4xl mx-auto flex flex-wrap justify-center items-center gap-x-6 gap-y-2 text-[12px] text-slate-400 font-semibold">
@@ -89,6 +117,7 @@
   </footer>
 
 <script src="/vendor/lucide.min.js"></script>
+<script defer src="/js/globe.js"></script>
 <script src="/js/front.js"></script>
 <script src="/js/app.js"></script>
 <script src="/js/study.js"></script></body></html>

@@ -153,3 +153,23 @@ select[id^=cglTime]{min-width:0;width:100%;max-width:100%;white-space:normal;tex
 #pdf-studio-root h4{font-size:.87rem}
 #pdf-studio-root>.glass-card,#pdf-workspace{padding:12px}
 #iq-hub-screen>.panel{padding:18px}}
+
+.wayback{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
+.wayback a,.field-guide .guide-label{font-size:14px;color:#ffcb6a;font-weight:650}
+.wayback a{padding:12px 0;min-height:44px}
+.wayback a:hover{text-decoration:underline}
+.end-links{margin:24px 0 0;border-top:1px solid #ffffff26}
+.field-guide{margin-top:52px;padding:clamp(22px,4vw,50px);background:linear-gradient(135deg,#132440,#081120);border:1px solid #bfa06769;border-radius:20px;scroll-margin-top:20px}
+.field-guide .guide-label{letter-spacing:.16em;text-transform:uppercase;font-size:11px}
+.field-guide h2{font:400 clamp(28px,3.1vw,42px)/1.18 Georgia,serif;color:#fff8e9;letter-spacing:-.03em;margin:12px 0}
+.field-guide p{color:#c5d1e5;font-size:15px;line-height:1.7;max-width:78ch}
+.field-guide ol{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;counter-reset:step;margin:30px 0;padding:0;list-style:none}
+.field-guide li{counter-increment:step;border-top:1px solid #ffdb863d;padding-top:14px}
+.field-guide li:before{content:counter(step,decimal-leading-zero);color:#ffca64;font:italic 25px Georgia,serif}
+.field-guide h3{color:#faf5ec;font-weight:650;font-size:18px;margin:10px 0 6px}
+.field-guide .guide-note{max-width:none;border-left:2px solid #ffc143;padding-left:16px;color:#ead7ac}
+#lessons article{scroll-margin-top:16px}
+#lessons details:not([open]) ~ .filters .close-lesson{display:none}
+#paperRoom>button:first-child{display:block;margin:0 0 12px;color:#ffd37c;min-height:44px}
+#iq-hub-screen .suggested-game{outline:2px solid #ffcb6a;outline-offset:3px}
+@media(max-width:740px){.field-guide ol{grid-template-columns:1fr;gap:16px}.field-guide{margin-top:34px}.field-guide li:before{float:left;margin-right:12px}.field-guide h3{margin:2px 0 12px}}

@@ -36,8 +36,21 @@ else (() => {
       });
     }
   }
+  function leavePaper(){
+    if (ended) return;
+    if (!confirm(state.waiting ? 'Return to tests? Reopen this paper in the same tab to start Paper II.' :
+        'Save and return to tests? The timer keeps running. Reopen this paper in this tab to resume.')) return;
+    if (!state.waiting) {
+      if (Date.now() >= state.end) return finish();
+      account();
+    }
+    if (!persist()) return;
+    clearInterval(timer);
+    ended=true;
+    room.close();
+  }
   function persist(){
-    try { sessionStorage.setItem(key,JSON.stringify(state)); }
+    try { sessionStorage.setItem(key,JSON.stringify(state)); return true; }
     catch { room.querySelector('[role=status]').textContent='Storage unavailable. Keep this page open.'; }
   }
   function account(){
@@ -155,6 +168,7 @@ else (() => {
     persist();
     const q=rows[i];
     room.replaceChildren();
+    el(room,'button','← Save & return to tests',leavePaper);
     el(room,'time');
     el(room,'strong',(title)+(session?' · '+session.name:pattern.sectionMinutes?' · section clock':'')+' · '+q.section+' · '+(i+1)+' / '+rows.length);
     el(room,'p','').setAttribute('role','status');
@@ -225,6 +239,7 @@ else (() => {
     clearInterval(timer);
     state.waiting=true;
     room.replaceChildren();
+    el(room,'button','← Save & return to tests',leavePaper);
     el(room,'h2','Paper I locked');
     el(room,'p','Paper II is mandatory. Its '+pattern.minutes/2+' minutes begin when you start. Keep this tab open.');
     el(room,'p','').setAttribute('role','status');
@@ -316,7 +331,7 @@ else (() => {
     });
     room.scrollTop=0;
   }
-  room.oncancel=e=>{if(!ended)e.preventDefault();};
+  room.oncancel=e=>{if(!ended){e.preventDefault();leavePaper();}};
   addEventListener('pagehide',()=>{if(!ended){account();persist();}});
   for(const start of document.querySelectorAll('#fullPaper button[id^=begin]')){
   const subject=start.dataset.exam || start.dataset.stream || start.id.slice(5);

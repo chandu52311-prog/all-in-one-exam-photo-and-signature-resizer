@@ -13,6 +13,15 @@
     if (last) {
       $('resume').href = '/library.html#' + encodeURIComponent(last);
       $('resume').textContent = 'Continue learning →';
+      const link = $('studyAgain');
+      if (link) {
+        const completed=Object.values(state).filter(entry=>entry?.done).length;
+        const revisit=Object.values(state).filter(entry=>entry?.revision).length;
+        $('lastLesson').textContent = 'On this browser you have opened '+recent().length+
+          ' lessons, completed '+completed+' and marked '+revisit+' for revision.';
+        link.href=$('resume').href;
+        link.textContent='Continue your lesson →';
+      }
     }
     return;
   }
@@ -80,6 +89,14 @@
     link.textContent = 'Topic link';
     link.addEventListener('click', () => { if (location.hash === link.hash) jump(); });
     controls.append(link);
+    const closeLesson = button(controls,'← Back to lessons',() => {
+      detail.open = false;
+      if (location.hash === link.hash) history.replaceState(null,'',location.pathname+location.search);
+      const summary = detail.querySelector('summary');
+      summary.focus({preventScroll:true});
+      el.scrollIntoView({block:'start'});
+    });
+    closeLesson.className = 'close-lesson';
     entries.push({el,id,path,detail,toggles,searchText:el.textContent.toLowerCase()});
   }
   const pager = document.createElement('div');

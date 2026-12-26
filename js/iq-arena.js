@@ -736,3 +736,15 @@ dailyStart.textContent='Practise '+suggested.querySelector('h3').textContent;
 dailyStart.onclick=()=>suggested.click();
 document.getElementById('dailyClear').onclick=()=>recordDaily(0,0,true);
 recordDaily();
+
+// A challenge link highlights the corresponding game without starting its clock.
+const requestedGame = new URLSearchParams(location.search).get('game');
+if (requestedGame) {
+  const game = [...dailyOptions].find(el =>
+    el.getAttribute('onclick')?.includes("startIQGame('"+requestedGame+"',"));
+  if (game) {
+    game.classList.add('suggested-game');
+    game.focus({preventScroll:true});
+    game.scrollIntoView({block:'center'});
+  }
+}
