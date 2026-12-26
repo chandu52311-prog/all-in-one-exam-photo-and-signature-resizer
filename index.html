@@ -24,7 +24,7 @@
 <link rel="stylesheet" href="/front.css">
 </head>
 <body class="front min-h-screen flex flex-col selection:bg-amber-500 selection:text-black">
-<dialog id="studentPass" aria-labelledby="passTitle" aria-describedby="passOffer passDates">
+<dialog id="studentPass" aria-labelledby="passTitle" aria-describedby="passDates passOffer passValue">
   <form method="dialog">
     <button class="pass-close" type="submit" aria-label="Close student pass" value="close">×</button>
     <div class="pass-content">
@@ -33,19 +33,11 @@
         <span>Exam<b>Resizer</b></span>
       </div>
       <h2 id="passTitle">Happy New Year!</h2>
-      <p id="passOffer">3 months of free exam prep</p>
-      <p id="passDates">Student Pass · January – March 2027</p>
-      <ul class="pass-benefits">
-        <li><i data-lucide="scan-face"></i><div><strong>Unlimited resizing</strong>Exam photos and signatures</div></li>
-        <li><i data-lucide="files"></i><div><strong>5 PDF tools</strong>Compress, merge, extract pages and convert images to and from PDF</div></li>
-        <li><i data-lucide="book-open"></i><div><strong>500 study lessons</strong>Worked examples and revision notes</div></li>
-        <li><i data-lucide="timer"></i><div><strong>114 full-length mocks</strong>Timed practice, answer reviews and 8 subject tests</div></li>
-        <li><i data-lucide="archive"></i><div><strong>Previous papers</strong>Official links and a PDF reader</div></li>
-        <li><i data-lucide="brain"></i><div><strong>6 aptitude games</strong>Multiplication, squares, square &amp; cube roots, cubes, mental maths and English vocabulary</div></li>
-      </ul>
+      <p id="passDates">New Year Pass <span>·</span> Jan – Mar 2027</p>
+      <p id="passOffer">3 months free</p>
+      <p id="passValue">Full access to ExamResizer at no cost.</p>
     </div>
     <div class="pass-actions">
-      <p>₹0 <span>·</span> Ad-free <span>·</span> No sign-up</p>
       <button class="pass-start" type="submit" value="start" autofocus>Start <span aria-hidden="true">→</span></button>
     </div>
   </form>

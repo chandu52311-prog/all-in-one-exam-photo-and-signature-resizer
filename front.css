@@ -294,7 +294,7 @@ html:has(#studentPass[open]) { overflow: hidden; }
   position: fixed;
   inset: 0;
   margin: auto;
-  width: min(710px, 93vw);
+  width: min(660px, 93vw);
   max-width: none;
   max-height: none;
   padding: 0;
@@ -331,7 +331,7 @@ html:has(#studentPass[open]) { overflow: hidden; }
   overflow: auto;
   overscroll-behavior: contain;
   scrollbar-color: #c59a52 #0a192e;
-  padding: 30px 6% 0;
+  padding: 34px 6% 0;
   background:
     linear-gradient(transparent 90px, #081427 290px),
     url('/new-year-sky.webp') center top / 100% auto no-repeat;
@@ -349,54 +349,39 @@ html:has(#studentPass[open]) { overflow: hidden; }
 .pass-brand b { color: #ffc143; font-weight: inherit; }
 .pass-brand img { border-radius: 50%; }
 #passTitle {
-  margin: 14px 0 9px;
+  margin: 15px 0 20px;
   color: #ffd078;
-  font: italic 400 clamp(36px, 7vw, 64px)/1.1 Georgia, serif;
+  font: italic 400 clamp(36px, 7vw, 60px)/1.1 Georgia, serif;
   letter-spacing: -.045em;
   text-shadow: 0 3px 12px #040d22, 0 0 28px #ffce6338;
 }
-#passOffer { font-size: clamp(18px, 3vw, 24px); font-weight: 650; }
-#passDates { color: #c8d6eb; margin-top: 4px; font-size: 15px; }
-.pass-benefits {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 18px 28px;
-  text-align: left;
-  margin: 24px 0 0;
-  padding: 22px 0;
-  border-block: 1px solid #eac27440;
+#passDates {
+  font-size: clamp(11px, 1.7vw, 13px);
+  font-weight: 700;
+  color: #ffdc97;
+  text-transform: uppercase;
+  letter-spacing: .13em;
 }
-.pass-benefits li {
-  display: flex;
-  gap: 12px;
-  font-size: 14px;
-  line-height: 1.45;
-  color: #c7d4eb;
+#passDates span { margin-inline: .3em; }
+#passOffer {
+  margin: 9px 0;
+  font: 400 clamp(38px, 6.8vw, 54px)/1.1 Georgia, serif;
+  letter-spacing: -.04em;
 }
-.pass-benefits svg { color: #ffcc6c; margin-top: 2px; }
-.pass-benefits strong {
-  display: block;
-  font-size: 16px;
-  color: #fff8e8;
-  margin-bottom: 3px;
+#passValue {
+  color: #dce6f8;
+  font-size: clamp(15px, 2vw, 18px);
+  line-height: 1.5;
+  text-wrap: balance;
 }
-.pass-actions {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  padding: 20px 6% 24px;
-  font-size: 16px;
-  font-weight: 650;
-}
-.pass-actions p span { color: #ffca65; margin: 0 4px; }
+.pass-actions { padding: 26px 6% 34px; }
 .pass-start {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 14px;
   min-height: 52px;
-  width: 42%;
+  width: min(100%, 300px);
   border-radius: 12px;
   background: linear-gradient(110deg,#ffdf93,#ffba35);
   color: #071329;
@@ -420,11 +405,13 @@ html:has(#studentPass[open]) { overflow: hidden; }
   .pass-brand { font-size: 12px; gap: 6px; }
   .pass-brand img { width: 27px; height: 27px; }
   .pass-close { top: 6px; right: 6px; }
-  #passTitle { margin: 13px 0 6px; font-size: clamp(32px, 9.8vw, 47px); }
-  #passDates { font-size: 13px; }
-  .pass-benefits { grid-template-columns: 1fr; gap: 10px; margin-top: 16px; padding: 16px 0; }
-  .pass-benefits li { font-size: 13px; line-height: 1.35; }
-  .pass-benefits strong { font-size: 15px; margin-bottom: 1px; }
-  .pass-actions { flex-direction: column; padding: 12px 5% 16px; gap: 10px; font-size: 14px; }
-  .pass-start { width: 100%; min-height: 48px; }
+  #passTitle { margin: 18px 0; font-size: clamp(31px, 9.7vw, 47px); }
+  #passDates { letter-spacing: .08em; }
+  .pass-actions { padding: 22px 7% 24px; }
+}
+@media (max-height: 480px) {
+  .pass-content { padding-top: 12px; }
+  #passTitle { margin: 5px 0; font-size: 32px; }
+  #passOffer { font-size: 32px; margin: 4px 0; }
+  .pass-actions { padding-block: 10px 14px; }
 }
