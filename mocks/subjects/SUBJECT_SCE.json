@@ -1,0 +1,98 @@
+[
+  {
+    "slug": "subject-sce-mock-01",
+    "title": "Civil calculations",
+    "group": "SSC JE · CE",
+    "difficulty": "Applied",
+    "duration_mins": 7,
+    "questions_json": [
+      {
+        "id": "ssc_je_ce_m01_q007",
+        "number": 1,
+        "section": "Civil calculations",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "A simply supported beam of span 4 m carries a full-span UDL of 8 kN/m. Find maximum bending moment.",
+        "options": [
+          "32 kN·m",
+          "16 kN·m",
+          "8 kN·m",
+          "24 kN·m"
+        ],
+        "correct": 1,
+        "explanation": "The full-span load totals 32 kN. Each support takes 16 kN. At midspan the moment is 16 × 2 − (8 × 2) × 1 = 16 kN·m."
+      },
+      {
+        "id": "ssc_je_ce_m01_q016",
+        "number": 2,
+        "section": "Civil calculations",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "Soil with k=1.0e-05 m/s has gradient 0.4 and flow area 2 m². Find Darcy discharge.",
+        "options": [
+          "1.2e-05 m³/s",
+          "1.6e-05 m³/s",
+          "8e-06 m³/s",
+          "4e-06 m³/s"
+        ],
+        "correct": 2,
+        "explanation": "Darcy discharge equals conductivity times hydraulic gradient times cross-sectional area. Multiply 0.00001 × 0.4 × 2 to obtain 0.000008 m³/s."
+      },
+      {
+        "id": "ssc_je_ce_m01_q019",
+        "number": 3,
+        "section": "Civil calculations",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "Traffic density is 20 vehicles/km and mean speed is 40 km/h. Find flow.",
+        "options": [
+          "1,600 vehicles/h",
+          "800 vehicles/h",
+          "400 vehicles/h",
+          "1,200 vehicles/h"
+        ],
+        "correct": 1,
+        "explanation": "With space mean speed, traffic flow is density times speed. The kilometres cancel in 20 vehicles/km × 40 km/h, giving 800 vehicles/h."
+      },
+      {
+        "id": "ssc_je_ce_m01_q027",
+        "number": 4,
+        "section": "Civil calculations",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "Chlorine dose is 5 mg/L and demand is 2 mg/L. Find residual.",
+        "options": [
+          "3 mg/L",
+          "1.5 mg/L",
+          "4.5 mg/L",
+          "6 mg/L"
+        ],
+        "correct": 0,
+        "explanation": "Subtract the amount consumed by demand from the dose. The concentration remaining is 5−2 = 3 mg/L."
+      },
+      {
+        "id": "ssc_je_ce_m01_q028",
+        "number": 5,
+        "section": "Civil calculations",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "A gauge length 2 m elongates by 1 mm. Find axial strain.",
+        "options": [
+          "0.0005",
+          "0.00025",
+          "0.00075",
+          "0.001"
+        ],
+        "correct": 0,
+        "explanation": "Express both lengths in millimetres. Extension divided by initial length is 1/2000 = 0.0005. Strain has no unit."
+      }
+    ],
+    "total_marks": 5,
+    "question_count": 5
+  }
+]

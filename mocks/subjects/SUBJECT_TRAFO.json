@@ -1,0 +1,121 @@
+[
+  {
+    "slug": "subject-trafo-mock-01",
+    "title": "Transformer performance",
+    "group": "GATE EE",
+    "difficulty": "Applied",
+    "duration_mins": 10,
+    "questions_json": [
+      {
+        "id": "gate_ee_m01_q040",
+        "number": 1,
+        "section": "Transformers",
+        "topic": "Per-Unit System",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "Keep the base voltage fixed. A transformer has reactance X_pu = 0.08 pu on a 10 MVA base. What is its per-unit reactance on a 25 MVA base?",
+        "options": [
+          "0.08 pu",
+          "0.032 pu",
+          "0.20 pu",
+          "0.16 pu"
+        ],
+        "correct": 2,
+        "explanation": "At unchanged base voltage, base impedance varies inversely with base MVA. Divide the same physical reactance by the smaller base impedance to obtain 0.08 × 25/10 = 0.20 pu."
+      },
+      {
+        "id": "gate_ee_m01_q052",
+        "number": 2,
+        "section": "Transformers",
+        "topic": "Transformer Open & Short Circuit Tests",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "In a conventional single-phase transformer open-circuit test, which loss is estimated and which winding is usually energised?",
+        "options": [
+          "copper loss; HV",
+          "core loss; LV",
+          "core loss; HV",
+          "copper loss; LV"
+        ],
+        "correct": 1,
+        "explanation": "At rated voltage and frequency the no-load current is small, so winding loss is small. A wattmeter then approximates core loss. Energising the LV side usually makes the required test voltage easier to supply."
+      },
+      {
+        "id": "gate_ee_m02_q042",
+        "number": 3,
+        "section": "Transformers",
+        "topic": "Sequence Impedance — Zero Sequence",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "With a grounded star primary, what provides balancing ampere-turns for zero-sequence excitation in a star–delta transformer?",
+        "options": [
+          "Neutral is isolated",
+          "Zero-sequence impedance is infinite",
+          "Line-to-line voltage contains zero sequence",
+          "Circulating zero-sequence current flows in the closed delta path"
+        ],
+        "correct": 3,
+        "explanation": "Grounding provides the neutral return for three equal in-phase currents. The closed delta allows internal current to balance their ampere-turns although no zero-sequence line current emerges at the delta terminals."
+      },
+      {
+        "id": "gate_ee_m02_q047",
+        "number": 4,
+        "section": "Transformers",
+        "topic": "Transformer Voltage Regulation",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "Use the first-order series voltage-drop approximation. A single-phase transformer has per-unit resistance r_pu = 0.02 and per-unit reactance x_pu = 0.04. What is its approximate voltage regulation at full load, 0.8 lagging power factor (sin φ = 0.6)?",
+        "options": [
+          "+4.0%",
+          "+2.0%",
+          "+3.6%",
+          "-4.0%"
+        ],
+        "correct": 0,
+        "explanation": "The lagging load adds the reactive drop to the resistive drop. Compute 0.02 × 0.8 + 0.04 × 0.6 = 0.040 pu, or 4%. A leading load would reverse the reactive term."
+      },
+      {
+        "id": "gate_ee_m02_q052",
+        "number": 5,
+        "section": "Transformers",
+        "topic": "Transformer All-Day Efficiency",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "All-day efficiency of a distribution transformer is defined as the ratio of:",
+        "options": [
+          "Core loss to copper loss",
+          "Output power (in kW) to input power (in kW) at full load",
+          "Output energy (in kWh) over 24 hours to input energy (in kWh) over 24 hours",
+          "kVA rating to kW rating"
+        ],
+        "correct": 2,
+        "explanation": "Sum delivered energy over the day, then divide by that energy plus integrated losses. An energised transformer incurs core loss even at zero load, so a single full-load efficiency misses idle hours."
+      },
+      {
+        "id": "gate_ee_m03_q049",
+        "number": 6,
+        "section": "Transformers",
+        "topic": "Transformer Turns Ratio",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "An ideal single-phase 600 V / 200 V transformer supplies a 10 Ω resistive load on its secondary. What is the load resistance referred to the primary side?",
+        "options": [
+          "1.11 Ω",
+          "90 Ω",
+          "10 Ω",
+          "30 Ω"
+        ],
+        "correct": 1,
+        "explanation": "The primary to secondary ratio is 600/200 = 3. Multiply the resistance by its square to obtain 90 Ω. Check that 600²/90 and 200²/10 both give 4000 W."
+      }
+    ],
+    "total_marks": 6,
+    "question_count": 6
+  }
+]

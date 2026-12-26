@@ -1,0 +1,2282 @@
+[
+  {
+    "id": "RRB_RPF_SI-01-1",
+    "section": "Arithmetic",
+    "type": "MCQ",
+    "topic": "Weighted averages",
+    "marks": 1,
+    "en": "A depot's average daily dispatch for the first 18 days was 126 units. The average from day 18 through day 30 inclusive was 144 units. The 30-day average was 132 units. Find day 18's dispatch.",
+    "options": [
+      "168",
+      "156",
+      "192",
+      "180"
+    ],
+    "key": "D",
+    "explanation": "The two partial totals count day 18 twice. Subtract 30×132 from 18×126+13×144 to isolate 180.",
+    "difficulty": "Advanced",
+    "syllabus": "RPF Sub-Inspector CBT · Arithmetic",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-2",
+    "section": "Arithmetic",
+    "type": "MCQ",
+    "topic": "Profit allocation",
+    "marks": 1,
+    "en": "A and B invest ₹40,000 and ₹60,000 for the same period. A first receives a management allowance of 10% of total profit. The balance is split in the capital ratio. If B receives ₹10,800, what does A receive in total?",
+    "options": [
+      "₹12,000",
+      "₹9,200",
+      "₹7,200",
+      "₹8,000"
+    ],
+    "key": "B",
+    "explanation": "B receives 3/5 of 90% or 54% of total profit, so profit is ₹20,000. Subtract B's payment to obtain A's total.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · Arithmetic",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-3",
+    "section": "Arithmetic",
+    "type": "MCQ",
+    "topic": "Interest",
+    "marks": 1,
+    "en": "An account earns 10% compounded annually. The interest credited in the third year exceeds that in the first year by ₹252. Find the principal.",
+    "options": [
+      "₹12,000",
+      "₹10,000",
+      "₹14,000",
+      "₹12,600"
+    ],
+    "key": "A",
+    "explanation": "Third-year interest is 1.21 times the first. Thus 21% of the initial annual interest is ₹252. First interest is ₹1200 and principal ten times that.",
+    "difficulty": "Advanced",
+    "syllabus": "RPF Sub-Inspector CBT · Arithmetic",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-4",
+    "section": "Arithmetic",
+    "type": "MCQ",
+    "topic": "Time and distance",
+    "marks": 1,
+    "en": "On a 660 m circular track two runners starting together meet every 30 seconds in opposite directions and every 110 seconds in the same direction. Find the faster runner's speed.",
+    "options": [
+      "16 m/s",
+      "12 m/s",
+      "14 m/s",
+      "18 m/s"
+    ],
+    "key": "C",
+    "explanation": "The sum of speeds is 660/30=22 and their difference is 660/110=6. Half their sum gives 14.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · Arithmetic",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-5",
+    "section": "Arithmetic",
+    "type": "MCQ",
+    "topic": "Number system",
+    "marks": 1,
+    "en": "How many zeros terminate the product of all even positive integers up to and including 100?",
+    "options": [
+      "24",
+      "14",
+      "12",
+      "10"
+    ],
+    "key": "C",
+    "explanation": "The product is 2⁵⁰×50!. Fives are limiting. Count ten multiples of 5 and the two additional factors from multiples of 25.",
+    "difficulty": "Advanced",
+    "syllabus": "RPF Sub-Inspector CBT · Arithmetic",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-6",
+    "section": "Arithmetic",
+    "type": "MCQ",
+    "topic": "Mensuration",
+    "marks": 1,
+    "en": "A right circular cone is cut by a plane parallel to its base halfway between the base and apex. The smaller cone is removed. What fraction of the original curved area belongs to the remaining frustum, excluding both flat faces?",
+    "options": [
+      "1/2",
+      "7/8",
+      "3/4",
+      "5/8"
+    ],
+    "key": "C",
+    "explanation": "The smaller cone has half the radius and half the slant height. Its curved area is one quarter of the original, leaving three quarters.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · Arithmetic",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-7",
+    "section": "Arithmetic",
+    "type": "MCQ",
+    "topic": "Percentages",
+    "marks": 1,
+    "en": "An election has two candidates. Of registered voters, 75% vote and 4% of the ballots are invalid. The winner takes 55% of valid ballots, a lead of 1,440. How many registered voters were there?",
+    "options": [
+      "19,200",
+      "20,000",
+      "18,000",
+      "24,000"
+    ],
+    "key": "B",
+    "explanation": "The margin is 10% of valid votes, which are 0.75×0.96 of the roll. Divide 1440 by 0.072.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · Arithmetic",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-8",
+    "section": "Arithmetic",
+    "type": "MCQ",
+    "topic": "Ratios",
+    "marks": 1,
+    "en": "A fund is divided among P,Q,R so that P gets 60% of Q and Q gets 75% of R. R receives ₹2,200 more than P. What is Q's share?",
+    "options": [
+      "₹2,400",
+      "₹3,000",
+      "₹4,000",
+      "₹3,300"
+    ],
+    "key": "B",
+    "explanation": "Scale R to 20 parts. Then Q is 15 and P is 9. Eleven parts represent ₹2200, so fifteen represent ₹3000.",
+    "difficulty": "Standard",
+    "syllabus": "RPF Sub-Inspector CBT · Arithmetic",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-9",
+    "section": "Arithmetic",
+    "type": "MCQ",
+    "topic": "Tables",
+    "marks": 1,
+    "en": "A contract pays ₹600 per day worked and deducts ₹150 per scheduled day missed. For a 26-day schedule the net payment is ₹12,600. How many days were missed?",
+    "options": [
+      "5",
+      "3",
+      "4",
+      "6"
+    ],
+    "key": "C",
+    "explanation": "Perfect attendance earns ₹15,600. Each missed day costs ₹750 including foregone wages. Divide the ₹3000 gap by 750.",
+    "difficulty": "Standard",
+    "syllabus": "RPF Sub-Inspector CBT · Arithmetic",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-10",
+    "section": "Arithmetic",
+    "type": "MCQ",
+    "topic": "Arithmetic",
+    "marks": 1,
+    "en": "A positive fraction in lowest terms becomes 3/4 if 1 is added to each term and 2/3 if 1 is subtracted from each term. Find its denominator.",
+    "options": [
+      "7",
+      "11",
+      "9",
+      "5"
+    ],
+    "key": "A",
+    "explanation": "Writing numerator x and denominator y gives 4x−3y=−1 and 3x−2y=1. Eliminating x gives y=7 with x=5.",
+    "difficulty": "Advanced",
+    "syllabus": "RPF Sub-Inspector CBT · Arithmetic",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-11",
+    "section": "Arithmetic",
+    "type": "MCQ",
+    "topic": "Discount",
+    "marks": 1,
+    "en": "A store offers five units for the list price of four, followed by a 5% cash rebate. At what percentage above cost must the unit list price be set for a 14% gain on this sale?",
+    "options": [
+      "40%",
+      "52%",
+      "50%",
+      "45%"
+    ],
+    "key": "C",
+    "explanation": "The store collects 4×0.95=3.8 list prices. The target equals 5×1.14=5.7 cost prices, so list price is 1.5 times cost.",
+    "difficulty": "Advanced",
+    "syllabus": "RPF Sub-Inspector CBT · Arithmetic",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-12",
+    "section": "Arithmetic",
+    "type": "MCQ",
+    "topic": "Simple interest",
+    "marks": 1,
+    "en": "A bill due in 9 months can be settled today for ₹24,000. If this amount accumulates to the bill value at 12% simple annual interest, what would be due 3 months from today on the same simple interest timeline?",
+    "options": [
+      "₹26,160",
+      "₹24,720",
+      "₹25,440",
+      "₹24,960"
+    ],
+    "key": "B",
+    "explanation": "The timeline starts today with ₹24,000. Three months earn one quarter of ₹2880 or ₹720. The nine-month value is not the required balance.",
+    "difficulty": "Standard",
+    "syllabus": "RPF Sub-Inspector CBT · Arithmetic",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-13",
+    "section": "Arithmetic",
+    "type": "MCQ",
+    "topic": "Numbers",
+    "marks": 1,
+    "en": "How many integers from 1 through 200 inclusive are divisible by exactly two of 2, 3 and 5?",
+    "options": [
+      "48",
+      "52",
+      "56",
+      "60"
+    ],
+    "key": "A",
+    "explanation": "Multiples of 6,10,15 number 33,20,13. Their sum 66 counts six multiples of 30 three times each. Remove all eighteen contributions to get 48.",
+    "difficulty": "Advanced",
+    "syllabus": "RPF Sub-Inspector CBT · Arithmetic",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-14",
+    "section": "Arithmetic",
+    "type": "MCQ",
+    "topic": "Time and distance",
+    "marks": 1,
+    "en": "A train's front enters a tunnel. Its rear enters 8 seconds later and its front emerges 32 seconds after that. At 72 km/h, how long is the tunnel?",
+    "options": [
+      "480 m",
+      "960 m",
+      "640 m",
+      "800 m"
+    ],
+    "key": "D",
+    "explanation": "The front spends 8+32=40 seconds inside. At 20 m/s it travels 800 m.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · Arithmetic",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-15",
+    "section": "Arithmetic",
+    "type": "MCQ",
+    "topic": "Average",
+    "marks": 1,
+    "en": "A player's mean after n matches was 48. Scores of 72 and 66 in the next two matches raised the mean to 51. How many matches had been played originally?",
+    "options": [
+      "14",
+      "12",
+      "16",
+      "10"
+    ],
+    "key": "B",
+    "explanation": "The newcomers contribute 72+66−102=36 above the new mean. Each old score must be raised on average by three, giving n=12.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · Arithmetic",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-16",
+    "section": "Arithmetic",
+    "type": "MCQ",
+    "topic": "Mensuration",
+    "marks": 1,
+    "en": "A tank with a rectangular base 80 cm by 60 cm contains water to 24 cm. A solid cube of edge 30 cm is placed flat on the bottom. It remains partly exposed. What is the new depth, to the nearest millimetre?",
+    "options": [
+      "29.6 cm",
+      "29.5 cm",
+      "30.0 cm",
+      "28.5 cm"
+    ],
+    "key": "B",
+    "explanation": "The available cross-section is 4800−900=3900 cm². The original volume 115200 cm³ gives depth 29.538 cm. This is less than the cube height as required.",
+    "difficulty": "Advanced",
+    "syllabus": "RPF Sub-Inspector CBT · Arithmetic",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-17",
+    "section": "Arithmetic",
+    "type": "MCQ",
+    "topic": "Profit and loss",
+    "marks": 1,
+    "en": "A merchant claims to sell at cost but gives 950 g for a kilogram. An extra packing expense equals 1% of the genuine kilogram cost per sale. What is the actual gain on total outlay?",
+    "options": [
+      "5%",
+      "4%",
+      "5¼%",
+      "4⅙%"
+    ],
+    "key": "D",
+    "explanation": "For a genuine kilogram costing 100 the sale costs 95+1=96. Revenue is 100, so the profit percentage is 400/96.",
+    "difficulty": "Advanced",
+    "syllabus": "RPF Sub-Inspector CBT · Arithmetic",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-18",
+    "section": "Arithmetic",
+    "type": "MCQ",
+    "topic": "Fractions",
+    "marks": 1,
+    "en": "A group spends 2/7 of a grant on equipment and 1/3 of the balance on rent. A further ₹4,000 leaves exactly 2/5 of the original grant. Find the grant.",
+    "options": [
+      "₹42,000",
+      "₹56,000",
+      "₹48,000",
+      "₹52,500"
+    ],
+    "key": "D",
+    "explanation": "The balance after rent is 10/21 of the grant. The difference 10/21−2/5=8/105 equals ₹4000, giving ₹52,500.",
+    "difficulty": "Advanced",
+    "syllabus": "RPF Sub-Inspector CBT · Arithmetic",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-19",
+    "section": "Arithmetic",
+    "type": "MCQ",
+    "topic": "Proportion",
+    "marks": 1,
+    "en": "In a drawing the sides of a rectangular field are overestimated by 12% and underestimated by 10% respectively. The reported area is 6,300 m². Find the true area.",
+    "options": [
+      "6,300 m²",
+      "6,250 m²",
+      "6,174 m²",
+      "6,350 m²"
+    ],
+    "key": "B",
+    "explanation": "The reported area is 1.12×0.90=1.008 times the true area. Divide 6300 by 1.008.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · Arithmetic",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-20",
+    "section": "Arithmetic",
+    "type": "MCQ",
+    "topic": "Data interpretation",
+    "marks": 1,
+    "en": "A table lists monthly output in thousands as April 36, May 45, June 54 and July 63. In which interval was the percentage increase closest to the overall three-month percentage increase divided by three?",
+    "options": [
+      "April to May",
+      "All three tie",
+      "June to July",
+      "May to June"
+    ],
+    "key": "A",
+    "explanation": "Overall growth is 27/36=75%. One third is 25%. The consecutive increases are 25%, 20% and about 16.67%.",
+    "difficulty": "Standard",
+    "syllabus": "RPF Sub-Inspector CBT · Arithmetic",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-21",
+    "section": "Arithmetic",
+    "type": "MCQ",
+    "topic": "Compound interest",
+    "marks": 1,
+    "en": "A deposit grows 44% in two years at a constant annual compound rate. At the same rate, after how many complete years will it first exceed twice its initial value?",
+    "options": [
+      "5",
+      "3",
+      "6",
+      "4"
+    ],
+    "key": "D",
+    "explanation": "The yearly factor is √1.44=1.2. Its third power is 1.728 and fourth power 2.0736.",
+    "difficulty": "Advanced",
+    "syllabus": "RPF Sub-Inspector CBT · Arithmetic",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-22",
+    "section": "Arithmetic",
+    "type": "MCQ",
+    "topic": "Arithmetic",
+    "marks": 1,
+    "en": "A divisor is 12 times its remainder and a quotient is three times that remainder. If the dividend is 580, find the quotient.",
+    "options": [
+      "12",
+      "18",
+      "15",
+      "9"
+    ],
+    "key": "A",
+    "explanation": "For remainder r the dividend is 36r²+r. The positive solution r=4 gives quotient 12.",
+    "difficulty": "Advanced",
+    "syllabus": "RPF Sub-Inspector CBT · Arithmetic",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-23",
+    "section": "Arithmetic",
+    "type": "MCQ",
+    "topic": "Mensuration",
+    "marks": 1,
+    "en": "A wheel makes 500 revolutions over 1.1 km. After a new tyre is fitted its outer radius increases by 1.4 cm. Using π=22/7, how much farther will 500 revolutions carry it without slip?",
+    "options": [
+      "44 m",
+      "70 m",
+      "22 m",
+      "88 m"
+    ],
+    "key": "A",
+    "explanation": "The added circumference per turn is 2×22/7×1.4=8.8 cm. Over 500 turns that is 4400 cm.",
+    "difficulty": "Standard",
+    "syllabus": "RPF Sub-Inspector CBT · Arithmetic",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-24",
+    "section": "Arithmetic",
+    "type": "MCQ",
+    "topic": "Ratio",
+    "marks": 1,
+    "en": "Two alloys contain copper and zinc in ratios 7:3 and 2:3. In what mass ratio should the first and second be blended for copper to be twice the zinc content?",
+    "options": [
+      "4:1",
+      "7:2",
+      "5:2",
+      "8:1"
+    ],
+    "key": "D",
+    "explanation": "Copper fractions are 7/10, 2/5 and target 2/3. The ratio of opposite differences is (2/3−2/5):(7/10−2/3)=8:1.",
+    "difficulty": "Advanced",
+    "syllabus": "RPF Sub-Inspector CBT · Arithmetic",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-25",
+    "section": "Arithmetic",
+    "type": "MCQ",
+    "topic": "Percentages",
+    "marks": 1,
+    "en": "The number of employees in a factory falls by 15%. Output per remaining worker rises by 20%. If current total output is 25,500 items, what was the earlier output?",
+    "options": [
+      "24,000",
+      "27,500",
+      "25,000",
+      "26,000"
+    ],
+    "key": "C",
+    "explanation": "The output multiplier is 0.85×1.20=1.02. Divide 25,500 by 1.02.",
+    "difficulty": "Standard",
+    "syllabus": "RPF Sub-Inspector CBT · Arithmetic",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-26",
+    "section": "Arithmetic",
+    "type": "MCQ",
+    "topic": "Distance",
+    "marks": 1,
+    "en": "Two towns are 240 km apart. A bus covers the first quarter of the distance at 40 km/h and the final half at 60 km/h. What speed on the remaining quarter gives an overall average of 50 km/h without stops?",
+    "options": [
+      "48 km/h",
+      "450/11 km/h",
+      "600/13 km/h",
+      "50 km/h"
+    ],
+    "key": "C",
+    "explanation": "The trip may last 4.8 hours. The stated legs consume 1.5 and 2 hours. This leaves 1.3 hours for 60 km.",
+    "difficulty": "Advanced",
+    "syllabus": "RPF Sub-Inspector CBT · Arithmetic",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-27",
+    "section": "Arithmetic",
+    "type": "MCQ",
+    "topic": "Number system",
+    "marks": 1,
+    "en": "A positive integer is exactly 84 greater than the sum of its decimal digits. How many such integers exist?",
+    "options": [
+      "0",
+      "1",
+      "10",
+      "9"
+    ],
+    "key": "A",
+    "explanation": "Every integer and its digit sum have the same remainder modulo 9. Their difference must be divisible by 9, which 84 is not.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · Arithmetic",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-28",
+    "section": "Arithmetic",
+    "type": "MCQ",
+    "topic": "Geometry",
+    "marks": 1,
+    "en": "A rectangle of sides 14 cm and 48 cm rotates about the line containing its longer side. What is the ratio of the resulting cylinder's curved surface area to its total surface area?",
+    "options": [
+      "7:24",
+      "12:19",
+      "7:31",
+      "24:31"
+    ],
+    "key": "D",
+    "explanation": "The cylinder has radius 14 and height 48. Cancel 2πr to obtain 48/(48+14)=24/31.",
+    "difficulty": "Standard",
+    "syllabus": "RPF Sub-Inspector CBT · Arithmetic",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-29",
+    "section": "Arithmetic",
+    "type": "MCQ",
+    "topic": "Interest",
+    "marks": 1,
+    "en": "A principal is split so that the simple interest on the first part at 9% for 16 months equals that on the second part at 8% for 15 months. What percentage of the total is the second part, to one decimal place?",
+    "options": [
+      "60.0%",
+      "52.9%",
+      "54.5%",
+      "45.5%"
+    ],
+    "key": "C",
+    "explanation": "The returns are 12% and 10%. Equal returns require a first-to-second principal ratio of 5:6. Thus the second part is 6/11.",
+    "difficulty": "Advanced",
+    "syllabus": "RPF Sub-Inspector CBT · Arithmetic",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-30",
+    "section": "Arithmetic",
+    "type": "MCQ",
+    "topic": "Data interpretation",
+    "marks": 1,
+    "en": "A bus route reports passengers by segment as 45, 72 and 36 on consecutive segments of lengths 8, 5 and 12 km. At ₹1.50 per passenger-kilometre, what is total revenue?",
+    "options": [
+      "₹1,620",
+      "₹1,836",
+      "₹1,728",
+      "₹2,025"
+    ],
+    "key": "C",
+    "explanation": "Passenger-kilometres total 360+360+432=1152. Multiplication by 1.5 gives ₹1728.",
+    "difficulty": "Standard",
+    "syllabus": "RPF Sub-Inspector CBT · Arithmetic",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-31",
+    "section": "Arithmetic",
+    "type": "MCQ",
+    "topic": "Discount",
+    "marks": 1,
+    "en": "A wholesaler buys 11 boxes at the invoiced price of 10. Two boxes spoil. What markup over the invoiced single-box price must be charged per remaining box to make 8% on the money spent?",
+    "options": [
+      "18%",
+      "20%",
+      "22%",
+      "12%"
+    ],
+    "key": "B",
+    "explanation": "Let each invoice unit be 100. The outlay is 1000 and required revenue is 1080. Nine saleable boxes must fetch 120 each.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · Arithmetic",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-32",
+    "section": "Arithmetic",
+    "type": "MCQ",
+    "topic": "Fractions",
+    "marks": 1,
+    "en": "Three fractions share a positive numerator. Their denominators are in ratio 2:3:4 and the sum of the fractions is 13/8. Find the largest fraction.",
+    "options": [
+      "3/8",
+      "3/4",
+      "1/2",
+      "7/8"
+    ],
+    "key": "B",
+    "explanation": "The fractions are proportional to 6:4:3, so thirteen parts give 13/8 and six parts give 6/8.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · Arithmetic",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-33",
+    "section": "Arithmetic",
+    "type": "MCQ",
+    "topic": "Arithmetic",
+    "marks": 1,
+    "en": "A machine prints all serial numbers from 001 through 250, retaining leading zeros. How many zero digits are printed?",
+    "options": [
+      "153",
+      "150",
+      "145",
+      "142"
+    ],
+    "key": "A",
+    "explanation": "Hundreds contribute 99 zeros. Tens contribute 9+10+10=29. Units contribute 25. The sum is 153.",
+    "difficulty": "Advanced",
+    "syllabus": "RPF Sub-Inspector CBT · Arithmetic",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-34",
+    "section": "Arithmetic",
+    "type": "MCQ",
+    "topic": "Time",
+    "marks": 1,
+    "en": "A contractor plans to dispatch 1,350 parcels over a fixed number of days. Increasing the planned daily count by 15 completes the order one day earlier. Find the original number of days.",
+    "options": [
+      "8",
+      "10",
+      "12",
+      "9"
+    ],
+    "key": "B",
+    "explanation": "If the original plan lasts d days, 1350/(d−1)−1350/d=15, hence d(d−1)=90. The positive solution is 10 days.",
+    "difficulty": "Advanced",
+    "syllabus": "RPF Sub-Inspector CBT · Arithmetic",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-35",
+    "section": "Arithmetic",
+    "type": "MCQ",
+    "topic": "Profit and loss",
+    "marks": 1,
+    "en": "A shopkeeper recovers the entire cost of a consignment by selling 80% of it at a uniform price. The remaining items sell at 60% of that price. What is the overall profit percentage?",
+    "options": [
+      "15%",
+      "25%",
+      "12%",
+      "20%"
+    ],
+    "key": "A",
+    "explanation": "If eighty units recover cost, the remaining twenty earn twelve equivalent full-price units. Twelve as a share of eighty is 15%.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · Arithmetic",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-36",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Coding",
+    "marks": 1,
+    "en": "For a numeric code, replace each digit by the units digit of its square and reverse the result. How many different original single digits could have produced the central digit of code 14961?",
+    "options": [
+      "3",
+      "4",
+      "2",
+      "1"
+    ],
+    "key": "C",
+    "explanation": "Reversal preserves the central 9. Of digits 0 through 9, only 3 and 7 have squares ending in 9.",
+    "difficulty": "Standard",
+    "syllabus": "RPF Sub-Inspector CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-37",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Verbal reasoning",
+    "marks": 1,
+    "en": "Each adjacent pair of letters of BRIDGE is checked for a gap of exactly one intervening letter in the alphabet, in either direction. How many pairs qualify?",
+    "options": [
+      "2",
+      "3",
+      "0",
+      "1"
+    ],
+    "key": "D",
+    "explanation": "The absolute differences are 16,9,5,3,2. Only G and E have one intervening letter, F.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-38",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Relations",
+    "marks": 1,
+    "en": "J and K are brothers. L is K's daughter. M is J's son. N is M's daughter. What is the relationship of K to N through J?",
+    "options": [
+      "Her maternal grandfather",
+      "Her mother's uncle",
+      "Brother of her paternal grandfather",
+      "Her father's younger brother"
+    ],
+    "key": "C",
+    "explanation": "N's father is M, whose father is J. J's brother K is a brother of her paternal grandfather. No birth order is specified.",
+    "difficulty": "Standard",
+    "syllabus": "RPF Sub-Inspector CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-39",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Logical reasoning",
+    "marks": 1,
+    "en": "For each shift a roster picks two people from A,B,C,D,E. Neither A nor C can work with D. B must work with D if picked. How many permitted pairs include E?",
+    "options": [
+      "4",
+      "3",
+      "1",
+      "2"
+    ],
+    "key": "B",
+    "explanation": "E can work with A, C or D. B cannot work with E because B requires D as the other member.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-40",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Arrangement",
+    "marks": 1,
+    "en": "Six files are sorted alphabetically A through F. The first file is moved to the end, then the first two files together to the end, then the first three together to the end. Which file is fourth now?",
+    "options": [
+      "A",
+      "B",
+      "D",
+      "F"
+    ],
+    "key": "C",
+    "explanation": "Each move is a cyclic left rotation. The moves total six positions, restoring the original order.",
+    "difficulty": "Standard",
+    "syllabus": "RPF Sub-Inspector CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-41",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Series",
+    "marks": 1,
+    "en": "A sequence starts 2, 5, 13, 34, 89. Each new term is three times the previous term less the term before it. Find the sum of the next two terms.",
+    "options": [
+      "865",
+      "844",
+      "843",
+      "842"
+    ],
+    "key": "C",
+    "explanation": "The next terms are 267−34=233 and 699−89=610. Their sum is 843.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-42",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Spatial visualisation",
+    "marks": 1,
+    "en": "A 3 by 3 by 3 arrangement of unit cubes has its central unit cube removed without disturbing the rest. Counting internal cavity faces too, what is the new exposed surface area in square units?",
+    "options": [
+      "58",
+      "66",
+      "60",
+      "54"
+    ],
+    "key": "C",
+    "explanation": "The outer area remains 6×9=54. Six neighbours each reveal one face into the central cavity.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-43",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Coding",
+    "marks": 1,
+    "en": "For a five-letter word, the code lists letters in positions 4,1,5,2,3. A message is encoded twice by this rule. Which original position supplies the final first letter?",
+    "options": [
+      "5",
+      "1",
+      "4",
+      "2"
+    ],
+    "key": "D",
+    "explanation": "The second encoding reads the first encoding's fourth position first. That position held the second original letter.",
+    "difficulty": "Advanced",
+    "syllabus": "RPF Sub-Inspector CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-44",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Data sufficiency",
+    "marks": 1,
+    "en": "Did A arrive before C? I. B arrived before C and after D. II. A arrived after D but before B. Assume distinct arrival times. Which evidence suffices?",
+    "options": [
+      "II alone only",
+      "Even together insufficient",
+      "I alone only",
+      "Both together only"
+    ],
+    "key": "D",
+    "explanation": "The combined order D,A,B,C settles the question. I does not locate A and II does not locate C.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-45",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Classification",
+    "marks": 1,
+    "en": "Which word pair does not have the same pattern of repeated letters in corresponding positions?",
+    "options": [
+      "PAPER and TITAN",
+      "LEVEL and REFER",
+      "MAMMA and DADDY",
+      "NOON and DEED"
+    ],
+    "key": "C",
+    "explanation": "MAMMA repeats its first letter in positions 3 and 4 and its second in position 5. DADDY ends with a new letter.",
+    "difficulty": "Advanced",
+    "syllabus": "RPF Sub-Inspector CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-46",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Logical inference",
+    "marks": 1,
+    "en": "No invoice without a seal is processed. Some processed invoices have no date. Every undated invoice is flagged. Which fact is forced?",
+    "options": [
+      "Some flagged invoices have seals.",
+      "All sealed invoices are processed.",
+      "Some processed invoices have no seal.",
+      "All flagged invoices are undated."
+    ],
+    "key": "A",
+    "explanation": "Take a processed undated invoice. It must be sealed to be processed and flagged because it lacks a date.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-47",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Visual memory",
+    "marks": 1,
+    "en": "Read the sequence X 5 A 2 K 7 B 3 T 8 F 4. Remove each letter immediately followed by an even number, keeping all numbers. What is fifth from the left?",
+    "options": [
+      "7",
+      "B",
+      "K",
+      "2"
+    ],
+    "key": "A",
+    "explanation": "A,T,F are removed. The remaining sequence begins X,5,2,K,7.",
+    "difficulty": "Standard",
+    "syllabus": "RPF Sub-Inspector CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-48",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Decision making",
+    "marks": 1,
+    "en": "Two jobs P,Q both need a single scanner for 15 minutes each. P can start no earlier than 9:10 and must finish by 9:30. Q is ready at 9:00 and must finish by 9:35. Which schedule works?",
+    "options": [
+      "Q at 9:05 then P at 9:20",
+      "P at 9:10 then Q at 9:25",
+      "Q at 9:00 then P at 9:15",
+      "P at 9:00 then Q at 9:15"
+    ],
+    "key": "C",
+    "explanation": "Q finishes at 9:15 and P at 9:30. The alternatives respectively miss Q's deadline, miss P's deadline or begin P too early.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-49",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Analogy",
+    "marks": 1,
+    "en": "Take a word's alphabet positions. Add the outer pair and subtract the middle position. Thus CAT gives 22. Which word gives 21?",
+    "options": [
+      "DOG",
+      "SUN",
+      "BAT",
+      "PEN"
+    ],
+    "key": "C",
+    "explanation": "BAT gives 2+20−1=21. SUN gives 12, DOG gives −4 and PEN gives 25.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-50",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Directions",
+    "marks": 1,
+    "en": "A is 8 km north of B. C is 6 km east of A. D is the midpoint of BC. Which statement describes D relative to A?",
+    "options": [
+      "5 km north-east",
+      "5 km south-east",
+      "7 km south-west",
+      "10 km south-east"
+    ],
+    "key": "B",
+    "explanation": "With B at (0,0), D is (3,4) while A is (0,8). The offset is three east and four south with length five.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-51",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Series",
+    "marks": 1,
+    "en": "In the string 2A3BB4CCC5DDDD6EEEEE, remove all letters whose alphabet positions are even. Which symbol is now seventh from the left?",
+    "options": [
+      "4",
+      "C",
+      "E",
+      "5"
+    ],
+    "key": "B",
+    "explanation": "Removing B and D leaves 2,A,3,4,C,C,C,5,6,E,E,E,E,E. Position seven is C.",
+    "difficulty": "Standard",
+    "syllabus": "RPF Sub-Inspector CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-52",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Problem solving",
+    "marks": 1,
+    "en": "Five rooms in a corridor must be inspected once each, with no two consecutively inspected rooms adjacent in the corridor. Starting at room 3, then visiting 1, which room must be visited third for a feasible completion?",
+    "options": [
+      "2",
+      "Only 4",
+      "Either 4 or 5",
+      "Only 5"
+    ],
+    "key": "C",
+    "explanation": "Both 3,1,4,2,5 and 3,1,5,2,4 are valid. Room 2 cannot follow 1.",
+    "difficulty": "Advanced",
+    "syllabus": "RPF Sub-Inspector CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-53",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Ranking",
+    "marks": 1,
+    "en": "Nine candidates have distinct scores. Twice as many scored below K as above J. J is third from the top. What is the difference between their ranks?",
+    "options": [
+      "2",
+      "1",
+      "4",
+      "3"
+    ],
+    "key": "A",
+    "explanation": "Two are above J, hence four are below K. K is fifth and J third.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-54",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Arithmetic reasoning",
+    "marks": 1,
+    "en": "A two-pan balance has a 1 kg, a 3 kg and a 9 kg weight. Which arrangement weighs 7 kg exactly using each weight at most once?",
+    "options": [
+      "9 opposite the load, 3 and 1 with the load",
+      "9 and 3 opposite the load, 1 with the load",
+      "9 opposite the load, 1 with the load",
+      "9 and 1 opposite the load, 3 with the load"
+    ],
+    "key": "D",
+    "explanation": "Subtract weights on the load side from weights opposite. Only 9+1−3 gives seven.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-55",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Classification",
+    "marks": 1,
+    "en": "Which ordered triple violates the rule that the centre number equals the sum of the outer numbers divided by their positive difference?",
+    "options": [
+      "6,4,10",
+      "15,9,18",
+      "8,5,12",
+      "12,7,16"
+    ],
+    "key": "B",
+    "explanation": "The last three yield 5,7,4. The first yields 33/3=11 rather than 9.",
+    "difficulty": "Advanced",
+    "syllabus": "RPF Sub-Inspector CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-56",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Logic",
+    "marks": 1,
+    "en": "A notice permits entry exactly when a pass is valid and either a host is present or written consent is on file. A guest enters under the rule without a host. What is necessary?",
+    "options": [
+      "Both valid pass and written consent",
+      "Only written consent",
+      "A host must be registered as present",
+      "Only a valid pass"
+    ],
+    "key": "A",
+    "explanation": "The pass condition is mandatory. With the host absent the other part can be satisfied only by written consent.",
+    "difficulty": "Standard",
+    "syllabus": "RPF Sub-Inspector CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-57",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Coding",
+    "marks": 1,
+    "en": "In a fixed substitution, NORTH is coded 57231 and THORN is coded 31725. Which code represents THRONE if E is 4?",
+    "options": [
+      "312574",
+      "312754",
+      "317254",
+      "321754"
+    ],
+    "key": "B",
+    "explanation": "The mapping is T=3, H=1, R=2, O=7, N=5, E=4. Read it in the requested order.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-58",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Spatial orientation",
+    "marks": 1,
+    "en": "Three arrows initially point east, south and west. Rotate the first 90° clockwise, the second 180° and the third 90° anticlockwise. Which arrows now coincide in direction?",
+    "options": [
+      "All three",
+      "First and second only",
+      "First and third only",
+      "Second and third only"
+    ],
+    "key": "C",
+    "explanation": "East turns south, south turns north and west turns south. The outer two agree.",
+    "difficulty": "Standard",
+    "syllabus": "RPF Sub-Inspector CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-59",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Arithmetical reasoning",
+    "marks": 1,
+    "en": "A meeting has nine attendees. Each greets every other person once except that three members of one family do not greet one another. How many greetings occur if a greeting counts once for the pair?",
+    "options": [
+      "36",
+      "34",
+      "33",
+      "30"
+    ],
+    "key": "C",
+    "explanation": "Nine people give 9×8/2=36 unordered pairs. Remove the three pairs within the family to get 33.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-60",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Statement analysis",
+    "marks": 1,
+    "en": "An office tracks the proportion of forms returned for correction. It falls from 12% to 8%. A manager concludes the number returned fell. Which additional fact disproves this?",
+    "options": [
+      "The total submitted rose by a tenth.",
+      "The total submitted doubled.",
+      "The total submitted fell by a quarter.",
+      "The total submitted was unchanged."
+    ],
+    "key": "B",
+    "explanation": "Per 100 former submissions there were 12 returns. With 200 submissions the new rate produces 16 returns, exceeding 12. The other changes keep the count lower.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-61",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Series",
+    "marks": 1,
+    "en": "A code sequence changes each term by moving its first character to the end, then reversing the first two characters of the result. What is obtained after two changes to ABCDE?",
+    "options": [
+      "DCBEA",
+      "CBDEA",
+      "BDCEA",
+      "DBEAC"
+    ],
+    "key": "D",
+    "explanation": "The first operation produces CBDEA. Rotating this gives BDEAC and swapping the first pair gives DBEAC.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-62",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Logic",
+    "marks": 1,
+    "en": "Exactly one statement on three cards is false. Card I says the integer is above 20. Card II says it is below 30. Card III says it is a multiple of 7. Which listed value fits?",
+    "options": [
+      "21",
+      "24",
+      "31",
+      "28"
+    ],
+    "key": "B",
+    "explanation": "At 24 the bounds hold but divisibility fails. At 21 and 28 all hold. At 31 both the upper bound and divisibility fail.",
+    "difficulty": "Advanced",
+    "syllabus": "RPF Sub-Inspector CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-63",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Observation",
+    "marks": 1,
+    "en": "Rearrange 491, 362, 875, 640 by swapping the first and last digits of each. What is the difference between the largest and smallest resulting numbers, interpreting leading zeros normally?",
+    "options": [
+      "384",
+      "515",
+      "578",
+      "532"
+    ],
+    "key": "D",
+    "explanation": "The results are 194,263,578,046. Subtract 46 from 578.",
+    "difficulty": "Standard",
+    "syllabus": "RPF Sub-Inspector CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-64",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Relationships",
+    "marks": 1,
+    "en": "Four generations appear in a family portrait. Harish is the father of Isha. Isha is the mother of Jai. Jai is the father of Kavi. Which link describes Harish relative to Kavi?",
+    "options": [
+      "Father of Kavi’s paternal grandmother",
+      "Brother of Kavi’s father",
+      "Father of Kavi’s paternal grandfather",
+      "Father of Kavi’s maternal grandfather"
+    ],
+    "key": "A",
+    "explanation": "Kavi's father is Jai and Jai's mother is Isha. Her father Harish is the father of Kavi's paternal grandmother.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-65",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Reasoning",
+    "marks": 1,
+    "en": "A box has a correct label exactly when its label matches its contents. Three boxes labelled Tea, Coffee and Mixed all have wrong labels. Each content occurs once. The Tea-labelled box contains Coffee. What does the Coffee-labelled box contain?",
+    "options": [
+      "Mixed",
+      "Coffee",
+      "Tea",
+      "Cannot be determined"
+    ],
+    "key": "A",
+    "explanation": "Only Tea and Mixed remain. Mixed cannot be in the Mixed-labelled box, so it goes in the Coffee-labelled box.",
+    "difficulty": "Advanced",
+    "syllabus": "RPF Sub-Inspector CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-66",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Arithmetic reasoning",
+    "marks": 1,
+    "en": "A book opens flat at two consecutively numbered pages whose product is 3,660. What is their sum?",
+    "options": [
+      "125",
+      "119",
+      "123",
+      "121"
+    ],
+    "key": "D",
+    "explanation": "The square root of 3660 lies between 60 and 61. Their product is exact, so the sum is 121.",
+    "difficulty": "Standard",
+    "syllabus": "RPF Sub-Inspector CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-67",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Directions",
+    "marks": 1,
+    "en": "A map's scale is 1 cm to 2 km. Two perpendicular streets run 3 cm north and 4 cm west from a junction. How much shorter is the direct route between their outer ends than the route via the junction?",
+    "options": [
+      "4 km",
+      "5 km",
+      "2 km",
+      "10 km"
+    ],
+    "key": "A",
+    "explanation": "The direct hypotenuse is 5 cm instead of 7 cm. Two centimetres correspond to four kilometres.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-68",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Coding",
+    "marks": 1,
+    "en": "A six-digit number has its first and fourth digits exchanged, then second and sixth exchanged. After these operations it is 742519. What was the original number?",
+    "options": [
+      "594712",
+      "592714",
+      "592741",
+      "542719"
+    ],
+    "key": "B",
+    "explanation": "Undo the second swap to obtain 792514. Undo the first swap to obtain 592714.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-69",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Reasoning",
+    "marks": 1,
+    "en": "A machine takes a positive integer. If even it halves it, otherwise it adds five. How many different inputs can produce 8 after exactly two operations?",
+    "options": [
+      "1",
+      "4",
+      "3",
+      "2"
+    ],
+    "key": "C",
+    "explanation": "One step before 8 the possible values are 16 and 3. The predecessors of 16 are 32 and 11, and 3 has only 6. Thus three inputs qualify.",
+    "difficulty": "Advanced",
+    "syllabus": "RPF Sub-Inspector CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-70",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Visualisation",
+    "marks": 1,
+    "en": "Tiles A,B,C,D form the top row and E,F,G,H the bottom row. The board is rotated 180°, then its two middle columns are swapped. Which tile is directly below G now?",
+    "options": [
+      "F",
+      "C",
+      "B",
+      "D"
+    ],
+    "key": "B",
+    "explanation": "Rotation yields H,G,F,E over D,C,B,A. Swapping entire columns preserves the vertical pairs. G remains above C.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-71",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Technology",
+    "marks": 1,
+    "en": "In ISRO's PSLV-C60 mission, what was the role of POEM-4 after the main satellites were separated?",
+    "options": [
+      "Use the fourth stage as an orbital platform for experiments",
+      "Recover the first stage at sea",
+      "Act as a lunar transfer vehicle",
+      "Serve as the ground tracking network"
+    ],
+    "key": "A",
+    "explanation": "The PSLV Orbital Experimental Module repurposes the upper stage to support payloads. This extends its usefulness after satellite deployment.",
+    "difficulty": "Standard",
+    "syllabus": "RPF Sub-Inspector CBT · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-72",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Environment",
+    "marks": 1,
+    "en": "Which pair correctly links the host city of COP30 in 2025 with its country?",
+    "options": [
+      "Sharm el-Sheikh, Egypt",
+      "Belém, Brazil",
+      "Dubai, United Arab Emirates",
+      "Baku, Azerbaijan"
+    ],
+    "key": "B",
+    "explanation": "Belém hosted COP30. The other cities hosted COP29, COP28 and COP27 respectively.",
+    "difficulty": "Standard",
+    "syllabus": "RPF Sub-Inspector CBT · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-73",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Economics news",
+    "marks": 1,
+    "en": "The 2025 economics prize recognised research on sustained growth through innovation. What does creative destruction mean in that context?",
+    "options": [
+      "Innovation prevents new firms from entering markets.",
+      "All industries expand at precisely the same rate.",
+      "New technologies displace older activities as productivity advances.",
+      "Capital equipment is replaced solely because of physical wear."
+    ],
+    "key": "C",
+    "explanation": "Innovation can create products and markets while rendering older methods obsolete. The simultaneous creation and displacement is the central idea.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-74",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Athletics",
+    "marks": 1,
+    "en": "Keshorn Walcott won the men's javelin title at the 2025 World Athletics Championships in Tokyo. Which country did he represent?",
+    "options": [
+      "Grenada",
+      "Jamaica",
+      "Bahamas",
+      "Trinidad and Tobago"
+    ],
+    "key": "D",
+    "explanation": "Walcott represented Trinidad and Tobago. Grenada is associated with another leading thrower, Anderson Peters.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-75",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Culture news",
+    "marks": 1,
+    "en": "Deepavali was inscribed by UNESCO in 2025. Which category received recognition?",
+    "options": [
+      "Global geoparks",
+      "Natural heritage sites",
+      "Documentary collections",
+      "Intangible cultural heritage"
+    ],
+    "key": "D",
+    "explanation": "The inscription concerns living cultural practices and their transmission between generations, rather than a physical monument.",
+    "difficulty": "Standard",
+    "syllabus": "RPF Sub-Inspector CBT · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-76",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Parliament",
+    "marks": 1,
+    "en": "Which motion, if passed in the Lok Sabha, formally reduces a demand for a grant by a token amount of ₹100 to express a specific grievance?",
+    "options": [
+      "Policy cut",
+      "Economy cut by definition",
+      "Token cut",
+      "Adjournment motion"
+    ],
+    "key": "C",
+    "explanation": "A token cut uses the fixed reduction of ₹100. A policy cut instead reduces the demand to ₹1 and an economy cut proposes a specified saving.",
+    "difficulty": "Advanced",
+    "syllabus": "RPF Sub-Inspector CBT · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-77",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Constitution",
+    "marks": 1,
+    "en": "Which schedule contains the forms of oaths or affirmations for Union ministers, Members of Parliament and Supreme Court judges?",
+    "options": [
+      "Third",
+      "Second",
+      "Ninth",
+      "Fourth"
+    ],
+    "key": "A",
+    "explanation": "The Third Schedule contains these forms. The Fourth allocates seats in the Council of States and the Second covers emoluments and related provisions.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-78",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Federalism",
+    "marks": 1,
+    "en": "A Rajya Sabha resolution under Article 249 authorises Parliament to legislate on a State List matter in the national interest. What majority of members present and voting is required?",
+    "options": [
+      "Unanimity",
+      "A simple majority",
+      "At least three quarters",
+      "At least two thirds"
+    ],
+    "key": "D",
+    "explanation": "The special power rests on a Council of States resolution supported by at least two thirds of those present and voting. The denominator is not the entire membership.",
+    "difficulty": "Advanced",
+    "syllabus": "RPF Sub-Inspector CBT · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-79",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Polity",
+    "marks": 1,
+    "en": "When both offices of President and Vice-President are vacant, who is first designated by statute to discharge the President's functions?",
+    "options": [
+      "Chief Justice of India",
+      "Prime Minister",
+      "Chief Election Commissioner",
+      "Speaker of Lok Sabha"
+    ],
+    "key": "A",
+    "explanation": "The President (Discharge of Functions) Act, 1969 provides for the Chief Justice, or the senior-most available Supreme Court judge if necessary.",
+    "difficulty": "Advanced",
+    "syllabus": "RPF Sub-Inspector CBT · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-80",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Federalism",
+    "marks": 1,
+    "en": "Under Article 263, who may establish an Inter-State Council if the public interest would be served by doing so?",
+    "options": [
+      "Chief Justice by administrative direction",
+      "Speaker by ruling",
+      "Comptroller and Auditor General by notification",
+      "President by order"
+    ],
+    "key": "D",
+    "explanation": "Article 263 empowers the President to establish such a council and specify its duties, organisation and procedure.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-81",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Governance",
+    "marks": 1,
+    "en": "Which parliamentary committee primarily examines appropriation accounts alongside audit reports to assess whether public spending conformed to legislative grants?",
+    "options": [
+      "Estimates Committee",
+      "Rules Committee",
+      "Committee on Petitions",
+      "Public Accounts Committee"
+    ],
+    "key": "D",
+    "explanation": "The Public Accounts Committee examines expenditure already incurred with the aid of audit findings. The Estimates Committee focuses on estimates and economy.",
+    "difficulty": "Advanced",
+    "syllabus": "RPF Sub-Inspector CBT · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-82",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Citizenship",
+    "marks": 1,
+    "en": "Which right among the following is expressly guaranteed by Article 19 to citizens, while the others are framed as protections for persons generally?",
+    "options": [
+      "Protection against double jeopardy",
+      "Freedom to form associations",
+      "Equality before law",
+      "Protection of life and personal liberty"
+    ],
+    "key": "B",
+    "explanation": "Article 19 addresses citizens. The other protections arise under Articles 14, 21 and 20 respectively and use broader language.",
+    "difficulty": "Standard",
+    "syllabus": "RPF Sub-Inspector CBT · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-83",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Economics",
+    "marks": 1,
+    "en": "Which transaction enters the current account of India's balance of payments as a service export?",
+    "options": [
+      "A foreign bank purchasing a government bond",
+      "A foreign customer paying an Indian firm for software support",
+      "A nonresident buying Indian company shares",
+      "An Indian enterprise repaying an overseas loan principal"
+    ],
+    "key": "B",
+    "explanation": "Payment for support is consideration for a service supplied abroad. The other transactions change financial asset or liability positions.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-84",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Monetary economics",
+    "marks": 1,
+    "en": "If banks keep 20% of each new deposit in reserves and lend the rest, what total deposits could an initial ₹5,000 reserve injection support in the simple model with all loans redeposited and no excess reserves?",
+    "options": [
+      "₹25,000",
+      "₹6,250",
+      "₹4,000",
+      "₹20,000"
+    ],
+    "key": "A",
+    "explanation": "The deposit series has first term 5000 and ratio 0.8. Its sum is 5000/(1−0.8)=25,000 including the initial deposit.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-85",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Economics",
+    "marks": 1,
+    "en": "At unchanged market prices a household buys less of a certain product when its income rises. What term describes this product for that household over this range?",
+    "options": [
+      "Inferior good",
+      "Complementary good by definition",
+      "Public good",
+      "Normal good"
+    ],
+    "key": "A",
+    "explanation": "The observed income elasticity is negative. Complementarity concerns cross-price effects and cannot be inferred from income alone.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-86",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Public finance",
+    "marks": 1,
+    "en": "A state borrows to construct a long-lived irrigation canal. How are the borrowing and the construction outlay respectively classified in government accounts?",
+    "options": [
+      "Revenue receipt and capital expenditure",
+      "Capital receipt and revenue expenditure",
+      "Capital receipt and capital expenditure",
+      "Revenue receipt and revenue expenditure"
+    ],
+    "key": "C",
+    "explanation": "Borrowing creates a liability, so it is a capital receipt. Construction of the canal creates an asset and constitutes capital expenditure.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-87",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "History",
+    "marks": 1,
+    "en": "An inscription lists the victories of Samudragupta and is associated with his court poet Harishena. Which inscription is it?",
+    "options": [
+      "Prayaga Prashasti",
+      "Aihole inscription of Ravikirti",
+      "Hathigumpha inscription",
+      "Junagadh inscription of Rudradaman"
+    ],
+    "key": "A",
+    "explanation": "Harishena composed the eulogy on the Allahabad pillar at Prayaga. Ravikirti instead celebrated Pulakeshin II.",
+    "difficulty": "Advanced",
+    "syllabus": "RPF Sub-Inspector CBT · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-88",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Ancient India",
+    "marks": 1,
+    "en": "The ancient port of Arikamedu, associated with finds of Roman amphorae, lies near which present-day city?",
+    "options": [
+      "Puducherry",
+      "Surat",
+      "Dwarka",
+      "Kochi"
+    ],
+    "key": "A",
+    "explanation": "Arikamedu lies on the southeastern coast near Puducherry. Imported pottery testifies to maritime trade connections.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-89",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Medieval India",
+    "marks": 1,
+    "en": "Which Delhi Sultan introduced a token currency of base metals intended to circulate at a value comparable to silver coins?",
+    "options": [
+      "Muhammad bin Tughlaq",
+      "Balban",
+      "Iltutmish",
+      "Sikandar Lodi"
+    ],
+    "key": "A",
+    "explanation": "Muhammad bin Tughlaq experimented with token coinage. Counterfeiting and lack of confidence contributed to its withdrawal.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-90",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "History",
+    "marks": 1,
+    "en": "The Uttaramerur inscriptions are important evidence for which aspect of Chola administration?",
+    "options": [
+      "Maritime trade tariffs in Bengal",
+      "Selection and functioning of village committees",
+      "Mughal land revenue assessment",
+      "Organisation of a standing cavalry in Delhi"
+    ],
+    "key": "B",
+    "explanation": "The inscriptions describe qualifications and procedures for village committee membership, including selection by lot.",
+    "difficulty": "Advanced",
+    "syllabus": "RPF Sub-Inspector CBT · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-91",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Colonial history",
+    "marks": 1,
+    "en": "Under which land revenue arrangement did the colonial administration primarily settle directly with individual cultivators in much of the Madras Presidency?",
+    "options": [
+      "Iqtadari",
+      "Permanent Settlement",
+      "Ryotwari",
+      "Mahalwari"
+    ],
+    "key": "C",
+    "explanation": "The ryot was treated as the revenue-paying cultivator. Mahalwari assessment centred on the estate or village and the Permanent Settlement used zamindars.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-92",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "National movement",
+    "marks": 1,
+    "en": "Which development immediately preceded the withdrawal of the Non-Cooperation Movement in 1922?",
+    "options": [
+      "The Poona Pact",
+      "The Chauri Chaura incident",
+      "The Dandi March",
+      "The Simon Commission's arrival"
+    ],
+    "key": "B",
+    "explanation": "Gandhi suspended the movement following the violence at Chauri Chaura in February 1922. The other events occurred later.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-93",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "History",
+    "marks": 1,
+    "en": "Under the Poona Pact of 1932, what replaced the proposed separate electorates for the Depressed Classes in provincial legislatures?",
+    "options": [
+      "Abolition of all reserved seats",
+      "A separate provincial upper chamber",
+      "Universal nomination by governors",
+      "Reserved seats within joint electorates"
+    ],
+    "key": "D",
+    "explanation": "The agreement retained common electorates with reserved representation and a preliminary selection mechanism. It superseded the separate-electorate arrangement.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-94",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Literature",
+    "marks": 1,
+    "en": "Which author wrote the novel Anandamath, in which the song Vande Mataram appears?",
+    "options": [
+      "Sarat Chandra Chattopadhyay",
+      "Michael Madhusudan Dutt",
+      "Bankim Chandra Chattopadhyay",
+      "Rabindranath Tagore"
+    ],
+    "key": "C",
+    "explanation": "Bankim Chandra's novel contains Vande Mataram. Tagore is associated with the composition of Jana Gana Mana.",
+    "difficulty": "Standard",
+    "syllabus": "RPF Sub-Inspector CBT · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-95",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Art and culture",
+    "marks": 1,
+    "en": "In the Gandhara school of sculpture, which stone is especially associated with many surviving images of the Buddha?",
+    "options": [
+      "White Makrana marble",
+      "Grey schist",
+      "Black Deccan basalt",
+      "Red sandstone from Sikri"
+    ],
+    "key": "B",
+    "explanation": "Gandharan workshops frequently used grey schist. Red mottled sandstone is instead characteristic of many Mathura works.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-96",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Geography",
+    "marks": 1,
+    "en": "Two locations on the same latitude are at 68°E and 88°E. When local solar noon occurs at the eastern location, what is the approximate local solar time at the western one?",
+    "options": [
+      "1:20 pm",
+      "10:40 am",
+      "12:40 pm",
+      "11:20 am"
+    ],
+    "key": "B",
+    "explanation": "Earth turns 15° each hour. Twenty degrees represent 80 minutes and the western location reaches noon later.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-97",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Climatology",
+    "marks": 1,
+    "en": "Which atmospheric system supplies a significant share of winter rain to the northwestern plains of India and snow to the western Himalayas?",
+    "options": [
+      "Local sea breezes",
+      "Southeast trade winds crossing the equator in summer",
+      "Western disturbances",
+      "Southwest monsoon onset vortex"
+    ],
+    "key": "C",
+    "explanation": "Midlatitude disturbances travel east with the westerlies and bring winter precipitation. This moisture is important for rabi crops.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-98",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Geography",
+    "marks": 1,
+    "en": "A river rises in the Western Ghats near Mahabaleshwar and receives the Bhima and Tungabhadra. Identify it.",
+    "options": [
+      "Mahanadi",
+      "Kaveri",
+      "Godavari",
+      "Krishna"
+    ],
+    "key": "D",
+    "explanation": "The Bhima and Tungabhadra join the Krishna. The Godavari rises near Trimbakeshwar and the Kaveri at Talakaveri.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-99",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Physical geography",
+    "marks": 1,
+    "en": "In a mature meander, which combination is most likely at the outer and inner banks respectively?",
+    "options": [
+      "Deposition at both banks",
+      "Erosion and deposition",
+      "Equal erosion along both banks",
+      "Deposition and erosion"
+    ],
+    "key": "B",
+    "explanation": "The faster flow near the outside tends to erode the bank. Slower flow on the inside encourages formation of a point bar.",
+    "difficulty": "Standard",
+    "syllabus": "RPF Sub-Inspector CBT · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-100",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Soil science",
+    "marks": 1,
+    "en": "Intense leaching in warm regions with heavy rainfall can leave a soil enriched in iron and aluminium oxides. Which soil is characteristic of this process?",
+    "options": [
+      "Regur",
+      "Arid saline soil",
+      "Laterite",
+      "New alluvium"
+    ],
+    "key": "C",
+    "explanation": "Heavy rainfall removes many soluble constituents. Relatively insoluble iron and aluminium compounds remain during laterisation.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-101",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Oceanography",
+    "marks": 1,
+    "en": "Which situation ordinarily favours the largest astronomical tidal range along a given coast?",
+    "options": [
+      "Sun, Earth and Moon nearly aligned",
+      "Moon in its last quarter only",
+      "Moon in its first quarter only",
+      "Sun and Moon at right angles as seen from Earth"
+    ],
+    "key": "A",
+    "explanation": "At full and new moon the solar and lunar tidal effects reinforce one another, producing spring tides. Quarter phases produce neap tides.",
+    "difficulty": "Standard",
+    "syllabus": "RPF Sub-Inspector CBT · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-102",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Biodiversity",
+    "marks": 1,
+    "en": "Which Indian biosphere reserve encompasses portions of Tamil Nadu, Kerala and Karnataka and includes parts of the Western Ghats?",
+    "options": [
+      "Similipal",
+      "Pachmarhi",
+      "Nanda Devi",
+      "Nilgiri"
+    ],
+    "key": "D",
+    "explanation": "The Nilgiri reserve crosses all three southern states. The other reserves are in Uttarakhand, Odisha and Madhya Pradesh respectively.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-103",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Environment",
+    "marks": 1,
+    "en": "Which of these pairs correctly matches an air pollutant with its principal mechanism of harm?",
+    "options": [
+      "Ground-level ozone and calcium deficiency in bones",
+      "Carbon monoxide and impaired oxygen transport by haemoglobin",
+      "Fine particulate matter and direct depletion of stratospheric ozone",
+      "Sulfur dioxide and replacement of dietary iodine"
+    ],
+    "key": "B",
+    "explanation": "Carbon monoxide binds strongly to haemoglobin and reduces oxygen transport. Sulfur dioxide and ground-level ozone principally irritate the respiratory system.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-104",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Biology",
+    "marks": 1,
+    "en": "A cell actively exports large amounts of protein. Which pair of structures would be especially involved in synthesising and packaging that protein?",
+    "options": [
+      "Lysosome and spindle fibre",
+      "Smooth endoplasmic reticulum and centriole",
+      "Rough endoplasmic reticulum and Golgi apparatus",
+      "Cell wall and nucleolus alone"
+    ],
+    "key": "C",
+    "explanation": "Bound ribosomes synthesise secretory proteins on rough ER. Golgi compartments then modify and package them for transport.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-105",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Botany",
+    "marks": 1,
+    "en": "What are the two products of double fertilisation in a typical flowering plant immediately after the fusion events?",
+    "options": [
+      "Triploid zygote and diploid endosperm nucleus",
+      "Diploid zygote and triploid primary endosperm nucleus",
+      "Two diploid zygotes",
+      "Haploid embryo and diploid pollen grain"
+    ],
+    "key": "B",
+    "explanation": "One male gamete fuses with the egg. The other combines with two polar nuclei, normally giving three chromosome sets.",
+    "difficulty": "Advanced",
+    "syllabus": "RPF Sub-Inspector CBT · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-106",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Physiology",
+    "marks": 1,
+    "en": "A sample of blood travels from the small intestine to the liver before it returns to the heart. Which vessel carries it directly to the liver?",
+    "options": [
+      "Hepatic artery",
+      "Hepatic portal vein",
+      "Pulmonary vein",
+      "Renal vein"
+    ],
+    "key": "B",
+    "explanation": "The hepatic portal system collects nutrient-rich blood from digestive organs. The hepatic artery supplies oxygenated systemic blood.",
+    "difficulty": "Standard",
+    "syllabus": "RPF Sub-Inspector CBT · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-107",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Genetics",
+    "marks": 1,
+    "en": "Two unaffected parents have a child affected by a rare autosomal recessive condition. Under simple Mendelian inheritance with both parents carriers, what fraction of their unaffected children is expected to be carriers?",
+    "options": [
+      "1/4",
+      "1/2",
+      "3/4",
+      "2/3"
+    ],
+    "key": "D",
+    "explanation": "The cross produces AA,Aa,Aa,aa in equal proportions. Among the three unaffected outcomes two are heterozygous.",
+    "difficulty": "Advanced",
+    "syllabus": "RPF Sub-Inspector CBT · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-108",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Microbiology",
+    "marks": 1,
+    "en": "Which feature explains why a drug that blocks bacterial cell-wall synthesis does not directly inhibit viral replication by the same mechanism?",
+    "options": [
+      "Viruses lack a peptidoglycan cell wall.",
+      "Viruses produce their own bacterial spores.",
+      "Viral ribosomes replace damaged walls.",
+      "Viruses have thicker peptidoglycan walls."
+    ],
+    "key": "A",
+    "explanation": "The target is a structural component of bacterial cells. Viruses lack that structure and depend on host cells to replicate.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-109",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Physics",
+    "marks": 1,
+    "en": "A passenger in a lift of mass 60 kg stands on a scale. The passenger has mass 50 kg. While moving upwards the lift slows at 2 m/s². Taking g=10 m/s², what does the scale read in newtons?",
+    "options": [
+      "400 N",
+      "480 N",
+      "500 N",
+      "600 N"
+    ],
+    "key": "A",
+    "explanation": "The acceleration is downward despite upward motion. The normal force on the passenger is 50×(10−2)=400 N. The lift mass is irrelevant.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-110",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Physics",
+    "marks": 1,
+    "en": "A steel ball and a wooden ball of equal volume are held completely submerged at the same depth in fresh water. How do their buoyant forces compare?",
+    "options": [
+      "Wood experiences the larger force.",
+      "Steel experiences the larger force.",
+      "They are equal.",
+      "Only wood experiences a buoyant force."
+    ],
+    "key": "C",
+    "explanation": "Buoyancy equals the weight of displaced water. Identical submerged volumes displace identical water masses, irrespective of the balls' weights.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-111",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Optics",
+    "marks": 1,
+    "en": "A concave mirror produces a real image equal in size to an object. If the object is moved slightly closer to the mirror while remaining beyond the focus, what happens?",
+    "options": [
+      "The image becomes larger and moves farther away.",
+      "The image becomes smaller and moves closer.",
+      "The image remains fixed at the centre of curvature.",
+      "The image becomes virtual immediately."
+    ],
+    "key": "A",
+    "explanation": "Equal size means the object was at the centre of curvature. Moving inside that point but outside the focus places a magnified real image beyond the centre.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-112",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Electricity",
+    "marks": 1,
+    "en": "A circuit uses three 1.5 V cells in series with negligible internal resistance. One is accidentally reversed. What fraction of the original current flows through a fixed resistor?",
+    "options": [
+      "1/9",
+      "1/3",
+      "2/3",
+      "1/2"
+    ],
+    "key": "B",
+    "explanation": "Two cells aid and one opposes, leaving 1.5 V instead of 4.5 V. With fixed resistance the current ratio equals the voltage ratio.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-113",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Chemistry",
+    "marks": 1,
+    "en": "Which substance has the same number of molecules in 9 g as 22 g of carbon dioxide? Use H=1, C=12, O=16, N=14.",
+    "options": [
+      "Methane",
+      "Nitrogen gas",
+      "Oxygen gas",
+      "Water"
+    ],
+    "key": "D",
+    "explanation": "The carbon dioxide represents 22/44 or half a mole. Nine grams of water also represent half a mole because water has molar mass 18.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-114",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Chemistry",
+    "marks": 1,
+    "en": "A solution turns red litmus blue and liberates a gas with an ammonium salt on warming. Which gas is expected?",
+    "options": [
+      "Ammonia",
+      "Oxygen",
+      "Carbon dioxide",
+      "Hydrogen"
+    ],
+    "key": "A",
+    "explanation": "The litmus test indicates a base. Hydroxide reacts with ammonium ions to give water and ammonia.",
+    "difficulty": "Standard",
+    "syllabus": "RPF Sub-Inspector CBT · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-115",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Chemistry",
+    "marks": 1,
+    "en": "Why is cryolite mixed with alumina during industrial extraction of aluminium?",
+    "options": [
+      "To reduce the operating temperature and improve conductivity",
+      "To prevent all movement of ions",
+      "To provide the carbon anode",
+      "To oxidise aluminium back to its oxide"
+    ],
+    "key": "A",
+    "explanation": "Alumina has a very high melting point. Dissolving it in molten cryolite permits electrolysis at a lower temperature in a conducting bath.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-116",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Sport",
+    "marks": 1,
+    "en": "A hockey side earns a penalty corner. Under standard outdoor field hockey terminology, which role starts the routine by putting the ball into play from the backline?",
+    "options": [
+      "Stopper",
+      "Goalkeeper of the defending side",
+      "Injector",
+      "Centre umpire"
+    ],
+    "key": "C",
+    "explanation": "The injector sends the ball from the backline towards teammates. A stopper commonly controls it for a subsequent attempt.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-117",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Sport",
+    "marks": 1,
+    "en": "In a tennis tiebreak played to at least seven points with a two-point margin, the score is 6–6. Which score could be the first winning score from there?",
+    "options": [
+      "8–7",
+      "9–6",
+      "8–6",
+      "7–6"
+    ],
+    "key": "C",
+    "explanation": "Neither 7–6 nor 8–7 provides a two-point advantage. A team reaching 8–6 has already won, making 9–6 impossible.",
+    "difficulty": "Standard",
+    "syllabus": "RPF Sub-Inspector CBT · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-118",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Computing",
+    "marks": 1,
+    "en": "A workbook's rows show departments and columns show quarters. Which operation turns departments into columns while preserving each corresponding value without aggregating it?",
+    "options": [
+      "Transpose",
+      "Sort by department",
+      "Apply a filter",
+      "Compute subtotals"
+    ],
+    "key": "A",
+    "explanation": "A transpose exchanges row and column indices. Sorting or filtering changes order or visibility without interchanging the dimensions.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-119",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "General science",
+    "marks": 1,
+    "en": "Which unit is equivalent to a pascal when written in SI base units?",
+    "options": [
+      "kg m² s⁻²",
+      "kg m⁻² s⁻¹",
+      "kg m s⁻²",
+      "kg m⁻¹ s⁻²"
+    ],
+    "key": "D",
+    "explanation": "A pascal is one newton per square metre. Replace the newton by kg m s⁻² and cancel two powers of length.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_RPF_SI-01-120",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Everyday science",
+    "marks": 1,
+    "en": "An induction cooktop heats a suitable metal pan while the glass surface is not itself the main source of heat. What produces most of the heating within the pan?",
+    "options": [
+      "Induced currents dissipating energy in the metal",
+      "Resistive heating of a red-hot element beneath the glass",
+      "Thermal conduction from a gas flame beneath the glass",
+      "Absorption of microwaves by the food"
+    ],
+    "key": "A",
+    "explanation": "A time-varying magnetic field induces currents in the conducting base. Electrical resistance converts their energy into heat.",
+    "difficulty": "Hard",
+    "syllabus": "RPF Sub-Inspector CBT · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  }
+]

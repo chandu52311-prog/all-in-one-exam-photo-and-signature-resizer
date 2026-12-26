@@ -1,0 +1,3802 @@
+[
+  {
+    "id": "SSC_JE_CE-01-1",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Number series",
+    "marks": 1,
+    "en": "Fill both gaps in 4, 11, 9, 22, 16, 44, ?, ?, 36, 176.",
+    "options": [
+      "25 and 88",
+      "24 and 99",
+      "25 and 77",
+      "23 and 88"
+    ],
+    "key": "A",
+    "explanation": "Read alternate positions. Squares from 2² to 6² include 5², while repeated doubling carries 44 to 88 and then 176.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-2",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Letter series",
+    "marks": 1,
+    "en": "Which pair continues BY, EV, IR, NM, ... if both jumps grow by one place each step?",
+    "options": [
+      "SH",
+      "TG",
+      "UH",
+      "TF"
+    ],
+    "key": "B",
+    "explanation": "B advances by 3, 4 and 5 to N. Y retreats equally far to M. Moving six more places gives T and G.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-3",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Word coding",
+    "marks": 1,
+    "en": "A clerk encodes BRICK as ICKRB and PLANT as ANTLP by a fixed permutation. Encode CRANE.",
+    "options": [
+      "ANERC",
+      "AENRC",
+      "NAERC",
+      "ANECR"
+    ],
+    "key": "A",
+    "explanation": "PLANT reads positions 3, 4, 5, 2, 1. BRICK confirms ICKRB. CRANE therefore gives ANE followed by RC.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-4",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Code inference",
+    "marks": 1,
+    "en": "In an unordered code, ‘new rail link’ is ‘te sa ru’, ‘rail link opens’ is ‘ru bi te’ and ‘new road opens’ is ‘bi sa ko’. Which pair denotes road and link respectively if rail is te?",
+    "options": [
+      "sa ru",
+      "ko ru",
+      "ko te",
+      "bi sa"
+    ],
+    "key": "B",
+    "explanation": "Only sa disappears on replacing new by opens, so bi means opens. The third message leaves ko for road and the first leaves ru for link.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-5",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Figure rotation",
+    "marks": 1,
+    "en": "Rows of a tile are ↑ · → / · ↓ · / ← · ↑. Turn the entire tile 90° clockwise. Read the new top row from left to right.",
+    "options": [
+      "↑ · →",
+      "→ · ↓",
+      "↓ · →",
+      "→ · ↑"
+    ],
+    "key": "A",
+    "explanation": "The old left column runs bottom to top across the new row. Rotate its arrows as well, so left becomes up and up becomes right.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-6",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Ordering",
+    "marks": 1,
+    "en": "Six panels A to F hang in a line. B is third from the left. A is immediately before E. F is two places to the right of B. C is left of D. Which pair can occupy the ends?",
+    "options": [
+      "C and A",
+      "E and D",
+      "A and D",
+      "C and E"
+    ],
+    "key": "C",
+    "explanation": "With B and F at 3 and 5, only 1 and 2 are consecutive free places. A and E take them, leaving C at 4 and D at 6.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-7",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Analogy",
+    "marks": 1,
+    "en": "Choose the pair that preserves the navigational relationship of contour to elevation on a map.",
+    "options": [
+      "Legend to area",
+      "Meridian to latitude",
+      "Isobath to depth",
+      "Scale to direction"
+    ],
+    "key": "C",
+    "explanation": "A contour joins points of equal elevation. An isobath does the same for water depth. A meridian identifies longitude.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-8",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Family relations",
+    "marks": 1,
+    "en": "Rekha tells a man, ‘Your mother's only brother is the father of my mother's only sister.’ Assume full siblings and no additional kinship links. How is the man's mother related to Rekha's mother?",
+    "options": [
+      "Paternal aunt",
+      "Sister",
+      "Grandmother",
+      "Maternal aunt"
+    ],
+    "key": "A",
+    "explanation": "The two sisters have the same father. His sister is the man's mother, making her the paternal aunt of Rekha's mother.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-9",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Arithmetic reasoning",
+    "marks": 1,
+    "en": "A rack holds 18 sealed packets, each of 4 or 7 blades. Removing one packet leaves 89 blades. How many seven-blade packets remain?",
+    "options": [
+      "6",
+      "7",
+      "9",
+      "8"
+    ],
+    "key": "B",
+    "explanation": "Seventeen packets at four each account for 68 blades. Each larger packet adds three, so the 21 extra blades require seven.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-10",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Classification",
+    "marks": 1,
+    "en": "Which group differs in the pattern of successive alphabet gaps? BDFH, HJLO, NPRU, SUWZ.",
+    "options": [
+      "SUWZ",
+      "BDFH",
+      "NPRU",
+      "HJLO"
+    ],
+    "key": "B",
+    "explanation": "The last three groups step forward by 2, 2 and 3. BDFH uses three equal jumps of 2.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-11",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Deduction",
+    "marks": 1,
+    "en": "Every red file is indexed. No damaged file is indexed. Some files sent back are red. Which conclusion follows?",
+    "options": [
+      "Some returned files are undamaged",
+      "All indexed files are red",
+      "Some damaged files are red",
+      "No returned files are damaged"
+    ],
+    "key": "A",
+    "explanation": "The returned red files must be indexed, excluding damage for those particular files. Nothing restricts the rest of the returns.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-12",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Cube folding",
+    "marks": 1,
+    "en": "Four faces A B C D form a horizontal strip. Attach E above B and F below C. On the folded cube an ant leaves B by crossing its upper edge, then crosses the opposite edge of the face it reaches. Where does it arrive?",
+    "options": [
+      "A",
+      "D",
+      "F",
+      "C"
+    ],
+    "key": "B",
+    "explanation": "The first crossing is onto E. Continuing over its far edge reaches the face opposite B. The strip folds into a belt with D opposite B.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-13",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Operator placement",
+    "marks": 1,
+    "en": "Use +, × and − exactly once each to make 9 □ 4 □ 3 □ 2 = 19 under ordinary precedence. Which operator lies between 4 and 3?",
+    "options": [
+      "−",
+      "No arrangement works",
+      "×",
+      "+"
+    ],
+    "key": "C",
+    "explanation": "Multiplication at either end gives 36 ± 1 or 9 ± 2, neither 19. In the middle, 9 + 12 − 2 gives 19.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-14",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Direction sense",
+    "marks": 1,
+    "en": "A surveyor walks 8 m north, turns right for 6 m, then turns 135° clockwise and walks 6√2 m. What final displacement remains?",
+    "options": [
+      "14 m north",
+      "12 m east",
+      "2 m south",
+      "2 m north"
+    ],
+    "key": "D",
+    "explanation": "The last leg points southwest, contributing 6 m west and 6 m south. The eastward movement cancels and 8 − 6 m north remains.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-15",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Visual discrimination",
+    "marks": 1,
+    "en": "Ignore spaces only. Which string reproduces the tag 7QS 5Z2 S8B 6G exactly?",
+    "options": [
+      "7Q S5 2ZS 8B6 G",
+      "7Q S5 Z2S B86 G",
+      "7Q 55 Z2S 8B6 G",
+      "7Q S5 Z2S 8B6 G"
+    ],
+    "key": "D",
+    "explanation": "Regroup as 7QS5, Z2S8, B6G. Check S against 5, the order of Z and 2, and the boundary between 8 and B.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-16",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Matrix reasoning",
+    "marks": 1,
+    "en": "Complete the third row using the same operation on the outer numbers throughout. Rows are (7,45,2), (9,56,5), (12,?,8).",
+    "options": [
+      "80",
+      "96",
+      "88",
+      "64"
+    ],
+    "key": "A",
+    "explanation": "Subtract the square of the right entry from the square of the left. The checks are 49 − 4 and 81 − 25. The last difference is 144 − 64.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-17",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Decision rules",
+    "marks": 1,
+    "en": "A permit requires either two local references or one local reference plus a bond. Any overdue fee blocks issue unless waived. Which applicant qualifies?",
+    "options": [
+      "Bond alone and no arrears",
+      "Two local references and unpaid unwaived arrears",
+      "One local reference alone and waived arrears",
+      "One local reference, bond and waived arrears"
+    ],
+    "key": "D",
+    "explanation": "Apply the reference test first. The two qualifying reference arrangements are a local reference with a bond, or two local references. The waiver then removes the arrears barrier only for the bonded applicant.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-18",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Calendar reasoning",
+    "marks": 1,
+    "en": "A 31-day month contains five Mondays and five Wednesdays. A payroll closes on the last Friday of the preceding month. How many days elapse from that closing date to the first Wednesday of the 31-day month?",
+    "options": [
+      "12",
+      "4",
+      "6",
+      "5"
+    ],
+    "key": "D",
+    "explanation": "Only the first three weekdays occur five times. They must run Monday through Wednesday. The preceding Friday is three days before Monday, then Wednesday is two days later.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-19",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Figure counting",
+    "marks": 1,
+    "en": "A rectangle has two full interior vertical cuts and one full interior horizontal cut drawn on it. How many outlined rectangles cross the horizontal cut and contain at least one vertical cut strictly inside?",
+    "options": [
+      "3",
+      "5",
+      "2",
+      "6"
+    ],
+    "key": "A",
+    "explanation": "Crossing the horizontal line fixes the top and bottom. Of six ways to choose two of four vertical boundaries, discard the three adjacent pairs.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-20",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Alphabet operations",
+    "marks": 1,
+    "en": "In the word LANDMARK, reverse just the letters strictly between the first and last A. Which letter now immediately follows N?",
+    "options": [
+      "D",
+      "R",
+      "A",
+      "M"
+    ],
+    "key": "C",
+    "explanation": "The interior block NDM becomes MDN. The new spelling is LAMDNARK, placing the second A immediately after N.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-21",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Seating",
+    "marks": 1,
+    "en": "P, Q, R, S and T sit facing the centre of a round table. Q is second to P's left. R is immediately right of Q. T is immediately left of Q. Who sits immediately right of P?",
+    "options": [
+      "Q",
+      "R",
+      "T",
+      "S"
+    ],
+    "key": "D",
+    "explanation": "For inward facing people left runs clockwise. Starting at P the clockwise order is P, R, Q, T, S. The counterclockwise neighbour is S.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-22",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Data sufficiency",
+    "marks": 1,
+    "en": "Is integer n divisible by 6? I. n leaves 3 on division by 9. II. n² is even. Which information decides the answer?",
+    "options": [
+      "Both together only",
+      "Neither even together",
+      "II alone",
+      "I alone"
+    ],
+    "key": "A",
+    "explanation": "I gives a multiple of three but allows 3 and 12. II forces evenness but allows 2 and 12. Together they guarantee factors 2 and 3.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-23",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Queue reasoning",
+    "marks": 1,
+    "en": "A queue of 24 splits into two lanes by alternating entrants, beginning with lane A. Lane B then reverses. The lanes merge alternately starting with A. Who now directly precedes the original 14th entrant?",
+    "options": [
+      "Original 13th",
+      "Original 15th",
+      "Original 9th",
+      "Original 11th"
+    ],
+    "key": "D",
+    "explanation": "The even positions run 24, 22, 20, 18, 16, 14 after reversal. The sixth even is preceded by the sixth odd, originally 11th.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-24",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Logical consistency",
+    "marks": 1,
+    "en": "Exactly two predictions were correct. P predicted a delay. Q predicted both delay and rain. R predicted a dry day. S predicted an on-time start. Assume rain or dry and delayed or on time. Which outcome is impossible?",
+    "options": [
+      "On time with rain",
+      "Delayed and dry",
+      "On time and dry",
+      "Delayed with rain"
+    ],
+    "key": "A",
+    "explanation": "P and S supply one truth. Rain with punctuality makes Q and R both false. Either dry outcome makes R true alone among Q and R, while delay with rain makes Q true alone.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-25",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Reflection",
+    "marks": 1,
+    "en": "An upright card displays ↗ ↑ ← ↘ in one row. What appears in a vertical mirror placed to its right, read from left to right?",
+    "options": [
+      "↙ → ↑ ↖",
+      "↖ → ↓ ↙",
+      "↖ ↑ → ↙",
+      "↘ ← ↑ ↗"
+    ],
+    "key": "A",
+    "explanation": "Reverse the reading order, then swap east and west in each arrow. Vertical components stay fixed.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-26",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Analogy",
+    "marks": 1,
+    "en": "A stencil relates to the painted motif as a mould used in a foundry relates to what?",
+    "options": [
+      "Ladle",
+      "Furnace",
+      "Casting",
+      "Core sand"
+    ],
+    "key": "C",
+    "explanation": "Match the shape-defining aid with its product. The mould cavity gives the casting its exterior shape, as the stencil openings define the motif.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-27",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Number operations",
+    "marks": 1,
+    "en": "A machine sends 23 to 13, 41 to 17 and 52 to 29 by adding like powers of the individual digits. Where does 36 go?",
+    "options": [
+      "27",
+      "63",
+      "45",
+      "81"
+    ],
+    "key": "C",
+    "explanation": "The rule is square and add, as 4² + 1² = 17 and 5² + 2² = 29. Thus 9 + 36 = 45.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-28",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Symbol sequence",
+    "marks": 1,
+    "en": "Repeat the block ▲ ○ □ ◆ but omit every fifth symbol of the original stream. Which symbol is 18th in the shortened stream?",
+    "options": [
+      "○",
+      "◆",
+      "□",
+      "▲"
+    ],
+    "key": "A",
+    "explanation": "Four complete groups of five yield 16 survivors. The next two come from original positions 21 and 22. Position 22 is second in its block.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-29",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Comparison",
+    "marks": 1,
+    "en": "R is heavier than T but lighter than U. V is lighter than T. W is heavier than R. How many other weights have an unambiguous comparison with U?",
+    "options": [
+      "1",
+      "2",
+      "4",
+      "3"
+    ],
+    "key": "D",
+    "explanation": "U exceeds R, T and V by transitivity. W also exceeds R but could be on either side of U.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-30",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Paper folding",
+    "marks": 1,
+    "en": "Fold a 6 by 6 square grid left over right, then bottom over top. Rows and columns are numbered 1–6 from the original top left. Punch through cell (2,5) in the folded stack. Which pair of holes lies on the original main diagonal?",
+    "options": [
+      "(2,2) and (4,4)",
+      "(2,5) and (5,2)",
+      "(3,3) and (5,5)",
+      "(2,2) and (5,5)"
+    ],
+    "key": "D",
+    "explanation": "Reflection across either fold replaces index i with 7 − i. Rows 2 and 5 combine with columns 5 and 2. Equal indices give the required pair.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-31",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Word formation",
+    "marks": 1,
+    "en": "Using each available letter at most once, which word can be made from REINFORCEMENT but cannot be made after deleting any one E?",
+    "options": [
+      "ENTREE",
+      "MENTOR",
+      "REFINE",
+      "NOTICE"
+    ],
+    "key": "A",
+    "explanation": "The source has three Es. ENTREE uses three while REFINE uses two, and MENTOR and NOTICE each use one.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-32",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Alphabet coding",
+    "marks": 1,
+    "en": "With A = 1 through Z = 26, a word score adds odd-position letters and subtracts even-position letters, reading from the left. Which word ties RAIL?",
+    "options": [
+      "ROAD",
+      "RAMP",
+      "RUST",
+      "RING"
+    ],
+    "key": "B",
+    "explanation": "RAIL scores 18 − 1 + 9 − 12 = 14. RAMP also gives 18 − 1 + 13 − 16 = 14. ROAD, RING and RUST score 0, 16 and −4.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-33",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Route planning",
+    "marks": 1,
+    "en": "From X to Z one must pass through either M or N. Two roads join X to M, three join M to Z, four join X to N and one joins N to Z. Closing one road can eliminate at most how many direct two-road routes?",
+    "options": [
+      "3",
+      "5",
+      "4",
+      "6"
+    ],
+    "key": "C",
+    "explanation": "The sole N to Z road serves all four approaches. On the M side each incoming road serves three routes and each outgoing road serves two.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-34",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Venn reasoning",
+    "marks": 1,
+    "en": "In a survey everyone uses at least one of bus, rail and ferry. Exactly 18 use one mode, 11 use two and 4 use all three. What is the excess of the sum of the three mode totals over the number surveyed?",
+    "options": [
+      "15",
+      "19",
+      "23",
+      "30"
+    ],
+    "key": "B",
+    "explanation": "Single users create no excess. Each double user is counted once extra and each triple user twice extra. That gives 11 + 8.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-35",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Spatial orientation",
+    "marks": 1,
+    "en": "An arrow initially points west. Reflect it across a north–south line, rotate it 45° anticlockwise, then reflect it across an east–west line. Where does it point?",
+    "options": [
+      "Northwest",
+      "Northeast",
+      "Southeast",
+      "Southwest"
+    ],
+    "key": "C",
+    "explanation": "West reflects to east. Turning towards north gives northeast. The horizontal reflection reverses only the northward component.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-36",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Missing term",
+    "marks": 1,
+    "en": "Insert the missing term in 3, 4, 11, 14, 27, 32, ?, 58. The increases on alternate steps each form an arithmetic progression.",
+    "options": [
+      "49",
+      "51",
+      "47",
+      "53"
+    ],
+    "key": "B",
+    "explanation": "The smaller increases are 1, 3, 5, 7 and the larger ones 7, 13, 19. Hence 32 + 19 = 51, checked by adding 7.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-37",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Classification",
+    "marks": 1,
+    "en": "For three pairs, reversing the first number and subtracting a fixed constant gives the second. Which pair is the exception?",
+    "options": [
+      "35 and 42",
+      "46 and 83",
+      "54 and 34",
+      "27 and 61"
+    ],
+    "key": "B",
+    "explanation": "Reverse the first number and subtract 11. That gives 61, 42 and 34 for 27, 35 and 54. Reversing 46 and subtracting 11 gives 53, not 83.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-38",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Visual patterns",
+    "marks": 1,
+    "en": "Rows of a panel are ● ○ ● ○ / ○ ● ● ○ / ● ● ○ ○. A switch inverts only columns with an odd number of black circles. How many black circles remain?",
+    "options": [
+      "3",
+      "6",
+      "4",
+      "9"
+    ],
+    "key": "B",
+    "explanation": "Each of the first three columns has two black circles and the last has zero. All counts are even, so the switch leaves six unchanged.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-39",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Arrangement",
+    "marks": 1,
+    "en": "Stacks A, B and C contain 9, 4 and 2 files. One move transfers the top file of one stack onto another. What is the least number of moves to achieve three equal stacks if direct transfers between A and C are forbidden?",
+    "options": [
+      "4",
+      "8",
+      "6",
+      "7"
+    ],
+    "key": "D",
+    "explanation": "Each stack needs five. Four files must leave A via B and three must enter C via B. These seven moves suffice by filling B first.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-40",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Letter pairs",
+    "marks": 1,
+    "en": "How many pairs in DANGER have the same number of intervening letters in the word as in the alphabet, in either direction?",
+    "options": [
+      "3",
+      "1",
+      "0",
+      "2"
+    ],
+    "key": "B",
+    "explanation": "Compare alphabet-position differences with index differences. D and G are three apart in both. A and E are three positions apart in the word but four in the alphabet. No adjacent pair is consecutive and no other index gap equals its letter gap.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-41",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Critical reasoning",
+    "marks": 1,
+    "en": "A depot reports ‘Every parcel scanned before noon left that day.’ Which observation alone disproves the report?",
+    "options": [
+      "An unscanned parcel held overnight",
+      "An 11 am scan with dispatch next morning",
+      "A 1 pm scan with same-day dispatch",
+      "A noon scan with next-day dispatch"
+    ],
+    "key": "B",
+    "explanation": "A counterexample must satisfy the strict before-noon condition while failing same-day departure. Exactly noon is outside the stated condition.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-42",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Ranking",
+    "marks": 1,
+    "en": "In a race K finished before L but after M. Only N finished between M and K. Exactly two runners finished before N. With seven runners and no ties, what is the latest possible rank of M?",
+    "options": [
+      "3rd",
+      "1st",
+      "2nd",
+      "4th"
+    ],
+    "key": "C",
+    "explanation": "N is third. As the sole finisher separating M and K, N must be immediately after M and immediately before K. Thus M is second.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-43",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Arithmetic reasoning",
+    "marks": 1,
+    "en": "A display uses two separate digit tiles for each integer from 01 to 30 inclusive. A tile marked 6 can also stand for 9 when inverted. What minimum stock of these interchangeable tiles is needed to show all numbers simultaneously?",
+    "options": [
+      "6",
+      "3",
+      "8",
+      "5"
+    ],
+    "key": "A",
+    "explanation": "Only units positions can use these tiles. The numbers ending in 6 are 06, 16 and 26. Those ending in 9 are 09, 19 and 29. Simultaneous display prevents reuse.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-44",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Symbol relations",
+    "marks": 1,
+    "en": "X is a brother of Z. Y is a daughter of Z. Which additional fact alone proves that X is a maternal uncle of Y, assuming full siblings?",
+    "options": [
+      "W is the father of X",
+      "Z has a sister",
+      "Y has a brother",
+      "Z is the wife of W"
+    ],
+    "key": "D",
+    "explanation": "X is already a brother of a parent of Y. Only the wife relationship identifies that parent Z as female, establishing the maternal link.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-45",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Observation",
+    "marks": 1,
+    "en": "A strip repeats the letters of SURVEY in order without gaps. The first visible character in a window is V. What is the 17th visible character?",
+    "options": [
+      "R",
+      "E",
+      "U",
+      "S"
+    ],
+    "key": "C",
+    "explanation": "Starting at V gives V E Y S U R. Skip two full cycles of six and read position five of the next cycle.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-46",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Scheduling",
+    "marks": 1,
+    "en": "Four tasks require a single crew. J takes 3 hours, K takes 2, L takes 4 and M takes 1. L must follow J and K, and M must precede K. Starting at 08:30 with no breaks, when can L first start?",
+    "options": [
+      "15:30",
+      "14:30",
+      "13:30",
+      "12:30"
+    ],
+    "key": "B",
+    "explanation": "All three other jobs are prerequisites, directly or through K. Their durations total six hours. J, M, K is one feasible order.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-47",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Visual reasoning",
+    "marks": 1,
+    "en": "A path follows the edges of a regular hexagon labelled A to F clockwise. A token moves from A to C clockwise, then goes three edges anticlockwise. Which vertex is directly opposite its final position?",
+    "options": [
+      "C",
+      "E",
+      "D",
+      "B"
+    ],
+    "key": "A",
+    "explanation": "Backtrack from C through B and A to F. Opposite vertices are separated by three edges, taking F to C.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-48",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Coding errors",
+    "marks": 1,
+    "en": "Every valid four-digit pass has distinct digits summing to 18 and ends in twice its first digit. Which pass survives all checks?",
+    "options": [
+      "3168",
+      "4278",
+      "2574",
+      "2454"
+    ],
+    "key": "C",
+    "explanation": "For 2574 the sum is 18 and the end is twice the start. The other passes repeat 4, end in 8 instead of 6, or sum to 21.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-49",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Inference",
+    "marks": 1,
+    "en": "Three lamps initially off are numbered 1, 2, 3. Each press toggles exactly two different lamps. Which state can occur after exactly three presses, allowing repeat presses?",
+    "options": [
+      "Only lamp 3 on",
+      "All on",
+      "All off",
+      "Only lamp 2 on"
+    ],
+    "key": "C",
+    "explanation": "Every press preserves even parity of the number lit. Press the three different pairs once each to toggle each lamp twice and restore darkness.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-50",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Decision making",
+    "marks": 1,
+    "en": "A road inspector prioritises active hazards over inactive ones, then higher traffic within each class, then older reports for ties. Which report is second in the queue?",
+    "options": [
+      "Active, 600 vehicles, 5 hours old",
+      "Active, 450 vehicles, 8 hours old",
+      "Inactive, 950 vehicles, 9 hours old",
+      "Active, 600 vehicles, 2 hours old"
+    ],
+    "key": "D",
+    "explanation": "The inactive report goes last. The two active reports at 600 outrank the one at 450. The older of those two leads, leaving the two-hour report second.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-51",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Indian history",
+    "marks": 1,
+    "en": "Which pair of Harappan sites lies in present-day Gujarat and is associated respectively with a large reservoir system and a basin often interpreted as a dockyard?",
+    "options": [
+      "Kalibangan and Lothal",
+      "Dholavira and Banawali",
+      "Dholavira and Lothal",
+      "Lothal and Rakhigarhi"
+    ],
+    "key": "C",
+    "explanation": "Dholavira on Khadir island conserved runoff in reservoirs. Lothal near the Gulf of Khambhat has the debated dock basin. Kalibangan is in Rajasthan.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-52",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Epigraphy",
+    "marks": 1,
+    "en": "The Prayaga pillar inscription composed by Harishena describes the campaigns of which ruler, although the pillar also bears much earlier Mauryan inscriptions?",
+    "options": [
+      "Chandragupta Maurya",
+      "Harshavardhana",
+      "Samudragupta",
+      "Ashoka"
+    ],
+    "key": "C",
+    "explanation": "Harishena was a court poet of Samudragupta. The Gupta praise inscription and the earlier Ashokan edicts belong to different periods on the same pillar.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-53",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Medieval India",
+    "marks": 1,
+    "en": "A Delhi Sultanate officer received the right to collect revenue from an assigned territory for administrative and military expenses without obtaining hereditary ownership of its soil. Which institution fits this description?",
+    "options": [
+      "Iqta",
+      "Agrahara",
+      "Permanent Settlement",
+      "Ryotwari"
+    ],
+    "key": "A",
+    "explanation": "An iqta assigned revenue to a holder who discharged service obligations. Ryotwari instead involved direct colonial revenue settlement with cultivators.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-54",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Temple history",
+    "marks": 1,
+    "en": "A visitor finds the Brihadisvara temple at Thanjavur and seeks the later Chola capital associated with Rajendra I’s northern expedition. Where should the visitor go?",
+    "options": [
+      "Badami",
+      "Hampi",
+      "Madurai",
+      "Gangaikondacholapuram"
+    ],
+    "key": "D",
+    "explanation": "Rajendra I established Gangaikondacholapuram to commemorate his Ganga expedition. Thanjavur’s great temple is associated with his predecessor Rajaraja I.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-55",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Colonial economy",
+    "marks": 1,
+    "en": "Under which arrangement did the colonial state permanently fix its land revenue demand on zamindars in Bengal while cultivators could still face changing rents?",
+    "options": [
+      "Ijaradari revenue farming",
+      "Mahalwari settlement",
+      "Permanent Settlement",
+      "Ryotwari settlement"
+    ],
+    "key": "C",
+    "explanation": "The 1793 settlement fixed what zamindars owed the state. It did not freeze every tenant’s rent, a crucial distinction between revenue and rent.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-56",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "National movement",
+    "marks": 1,
+    "en": "Arrange the following from earliest to latest. P: Lucknow Pact, Q: Champaran satyagraha, R: Rowlatt Act, S: Ahmedabad mill strike.",
+    "options": [
+      "Q P R S",
+      "P Q S R",
+      "Q S P R",
+      "P S Q R"
+    ],
+    "key": "B",
+    "explanation": "The pact dates to 1916, Champaran to 1917 and the mill strike to 1918. The Rowlatt Act followed in 1919.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-57",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Constitutional history",
+    "marks": 1,
+    "en": "Which measure introduced provincial autonomy while proposing an all-India federation that never came into operation?",
+    "options": [
+      "Indian Independence Act 1947",
+      "Government of India Act 1919",
+      "Indian Councils Act 1909",
+      "Government of India Act 1935"
+    ],
+    "key": "D",
+    "explanation": "Provincial autonomy under the 1935 Act operated from 1937. Its federation required princely participation that did not materialise. The 1919 law had introduced provincial dyarchy.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-58",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Indian literature",
+    "marks": 1,
+    "en": "A historian consulting the Rajatarangini for a connected narrative of Kashmir’s rulers is reading a work originally written by whom and in which language?",
+    "options": [
+      "Bilhana in Persian",
+      "Kalidasa in Pali",
+      "Kalhana in Sanskrit",
+      "Banabhatta in Prakrit"
+    ],
+    "key": "C",
+    "explanation": "Kalhana composed the Sanskrit chronicle in the twelfth century. Banabhatta’s royal biography concerns Harsha instead.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-59",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Performing arts",
+    "marks": 1,
+    "en": "A classical dance tradition developed in the Vaishnava monasteries established through the movement of Srimanta Sankardeva. Which tradition and state are correctly paired?",
+    "options": [
+      "Kuchipudi and Kerala",
+      "Mohiniyattam and Odisha",
+      "Odissi and Manipur",
+      "Sattriya and Assam"
+    ],
+    "key": "D",
+    "explanation": "The Assamese monasteries are called sattras and gave Sattriya its name. Kuchipudi is associated with Andhra Pradesh and Mohiniyattam with Kerala.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-60",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Heritage",
+    "marks": 1,
+    "en": "Which feature of the Maratha forts inscribed by UNESCO in 2025 best explains why island sites such as Sindhudurg and inland sites such as Raigad belong to one serial property?",
+    "options": [
+      "A common location on one riverbank",
+      "A single continuous masonry enclosure",
+      "A defence network adapted to contrasting terrain",
+      "Identical rock-cut Buddhist sanctuaries"
+    ],
+    "key": "C",
+    "explanation": "Their connection is strategic and architectural. Sea and hill forts used very different natural obstacles as parts of Maratha military planning.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-61",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Physical geography",
+    "marks": 1,
+    "en": "A river disappears into coarse deposits at the Himalayan foothills and reappears farther south in a marshy belt. Name the two belts in downstream order.",
+    "options": [
+      "Terai then Bhabar",
+      "Bhabar then Terai",
+      "Khadar then Bhangar",
+      "Bhangar then Bhabar"
+    ],
+    "key": "B",
+    "explanation": "Porous pebbles of the Bhabar allow streams to sink. Water resurfaces in the wetter Terai. Khadar and Bhangar instead classify alluvium by age.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-62",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Indian drainage",
+    "marks": 1,
+    "en": "Which tributary joins the Ganga from the right after flowing generally northward from the Amarkantak region?",
+    "options": [
+      "Kosi",
+      "Ghaghara",
+      "Gandak",
+      "Son"
+    ],
+    "key": "D",
+    "explanation": "The Son rises near Amarkantak and enters the Ganga from the south. The other three drain Himalayan catchments and join from the left.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-63",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Monsoon",
+    "marks": 1,
+    "en": "Why can Chennai receive substantial rain in October and November while much of inland northern India becomes drier?",
+    "options": [
+      "Northeasterlies acquire moisture over the Bay of Bengal",
+      "Western disturbances remain stationary over Chennai",
+      "The southwest monsoon begins its first Kerala landfall",
+      "The Arabian Sea branch crosses the Himalaya"
+    ],
+    "key": "A",
+    "explanation": "Retreat-season winds cross the bay before reaching the southeast coast. Bay depressions can enhance this rain even as much of the interior dries.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-64",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Regional geography",
+    "marks": 1,
+    "en": "A traveller goes west from the Kashmir Valley to Pakistan-administered areas following the river that passes through Srinagar and Wular Lake. Which river is it?",
+    "options": [
+      "Sutlej",
+      "Ravi",
+      "Jhelum",
+      "Chenab"
+    ],
+    "key": "C",
+    "explanation": "The Jhelum runs through Srinagar and Wular before passing Baramulla. The Chenab instead forms from the Chandra and Bhaga.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-65",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Soil geography",
+    "marks": 1,
+    "en": "Why do many black cotton soils develop wide cracks in summer and become sticky when wet?",
+    "options": [
+      "A permanently frozen layer melts",
+      "Coarse quartz grains dissolve each monsoon",
+      "Expanding clay minerals swell and shrink",
+      "Wind deposits new gravel annually"
+    ],
+    "key": "C",
+    "explanation": "Smectitic clays take up water and expand. Drying removes water and produces shrinkage cracks, sometimes described as self-ploughing.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-66",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Neighbouring countries",
+    "marks": 1,
+    "en": "A ship leaving Bangladesh through the main estuary downstream of the Padma–Jamuna confluence and its subsequent meeting with the Meghna enters which body of water?",
+    "options": [
+      "Gulf of Kachchh",
+      "Andaman Sea east of the islands",
+      "Bay of Bengal",
+      "Gulf of Mannar"
+    ],
+    "key": "C",
+    "explanation": "The lower Meghna carries combined Ganga and Brahmaputra drainage across the delta to the northern Bay of Bengal.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-67",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Time geography",
+    "marks": 1,
+    "en": "Two towns use IST but lie at 73° E and 88° E. Ignoring small astronomical corrections, when does local solar noon occur in the eastern town relative to the western one?",
+    "options": [
+      "30 minutes earlier",
+      "At the same instant",
+      "60 minutes earlier",
+      "60 minutes later"
+    ],
+    "key": "C",
+    "explanation": "Earth rotates 15° in an hour. The eastern meridian faces the Sun first. Common clock time does not eliminate the solar difference.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-68",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Coastal ecology",
+    "marks": 1,
+    "en": "Which adaptation directly helps mangrove roots exchange gases in oxygen-poor tidal mud?",
+    "options": [
+      "Salt crystals secreted on leaves",
+      "Pneumatophores projecting above the sediment",
+      "Waxy leaf surfaces alone",
+      "Deep taproots reaching bedrock alone"
+    ],
+    "key": "B",
+    "explanation": "Breathing roots expose pores to air during low tide and convey oxygen to buried tissues. Salt glands address a separate salinity problem.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-69",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Parliament",
+    "marks": 1,
+    "en": "The Lok Sabha is dissolved while its Speaker is in office. Under Article 94 when does the outgoing Speaker vacate office on account of dissolution?",
+    "options": [
+      "At the instant of dissolution",
+      "After the first budget of the new House",
+      "On notification of the election schedule",
+      "Immediately before the first meeting of the new House"
+    ],
+    "key": "D",
+    "explanation": "The proviso maintains continuity through dissolution. The outgoing Speaker serves until immediately before the new Lok Sabha first meets.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-70",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Parliamentary oversight",
+    "marks": 1,
+    "en": "A Union ministry spends beyond the amount Parliament authorised for a service. Which grant under Article 115 regularises the amount already spent?",
+    "options": [
+      "Exceptional grant",
+      "Vote on account",
+      "Vote of credit",
+      "Excess grant"
+    ],
+    "key": "D",
+    "explanation": "The defining fact is that spending has already exceeded the grant. A vote on account instead provides advance support pending completion of the budget process.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-71",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Fundamental rights",
+    "marks": 1,
+    "en": "A High Court is asked to enforce a statutory legal right that is not itself a fundamental right. Which statement about constitutional writ jurisdiction is accurate?",
+    "options": [
+      "Only Parliament can issue mandamus",
+      "Article 226 can extend to such a right",
+      "Article 32 is exclusively for statutory rights",
+      "All writs require a national emergency"
+    ],
+    "key": "B",
+    "explanation": "Article 226 extends to fundamental rights and other legal purposes, subject to judicial discretion. Article 32 concerns enforcement of fundamental rights.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-72",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Local government",
+    "marks": 1,
+    "en": "Which pairing correctly distinguishes responsibility for conducting panchayat elections from reviewing panchayat finances periodically?",
+    "options": [
+      "State Election Commission and State Finance Commission",
+      "Governor alone and Union Cabinet",
+      "District Collector and Rajya Sabha",
+      "Election Commission of India and GST Council"
+    ],
+    "key": "A",
+    "explanation": "Article 243K concerns state election supervision. Article 243I provides for a commission constituted by the Governor to review panchayat finances.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-73",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Parliament",
+    "marks": 1,
+    "en": "A ministry retains majority support in the Rajya Sabha but loses a no-confidence vote in the Lok Sabha. Which principle explains why upper House support cannot sustain it?",
+    "options": [
+      "Equal confidence of both Houses",
+      "Collective responsibility to the House of the People",
+      "Individual responsibility to the Chief Justice",
+      "Fixed tenure of every minister"
+    ],
+    "key": "B",
+    "explanation": "Article 75(3) makes the Council collectively responsible to the Lok Sabha. The Rajya Sabha cannot substitute its confidence for that of the elected lower House.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-74",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Constitutional bodies",
+    "marks": 1,
+    "en": "Who can be removed from office in the same manner and on the same grounds as a Supreme Court judge under Article 148?",
+    "options": [
+      "Attorney General",
+      "Cabinet Secretary",
+      "Comptroller and Auditor General",
+      "State Advocate General"
+    ],
+    "key": "C",
+    "explanation": "Article 148 protects the auditor’s independence through a judicial-style removal procedure. The Attorney General instead holds office during presidential pleasure.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-75",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Directive principles",
+    "marks": 1,
+    "en": "Which change moved education for children aged six to fourteen into an express fundamental right and refocused Article 45 on early childhood care?",
+    "options": [
+      "73rd Amendment",
+      "42nd Amendment",
+      "61st Amendment",
+      "86th Amendment"
+    ],
+    "key": "D",
+    "explanation": "The 86th Amendment inserted Article 21A and revised Article 45 for children below six. The 61st Amendment concerned voting age.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-76",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "National accounts",
+    "marks": 1,
+    "en": "An economy reports nominal GDP growth of 10% and a GDP deflator rise of 4%. Approximately how fast did real GDP grow?",
+    "options": [
+      "14.40%",
+      "4.00%",
+      "6.00% exactly",
+      "5.77%"
+    ],
+    "key": "D",
+    "explanation": "Divide the nominal growth factor 1.10 by the price factor 1.04. The output factor is 1.05769. Subtraction gives only a rough approximation.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-77",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Public finance",
+    "marks": 1,
+    "en": "Total expenditure is ₹900 crore, revenue receipts ₹600 crore and non-debt capital receipts ₹50 crore. Interest payments are ₹80 crore. Find primary deficit.",
+    "options": [
+      "₹250 crore",
+      "₹220 crore",
+      "₹330 crore",
+      "₹170 crore"
+    ],
+    "key": "D",
+    "explanation": "Fiscal deficit excludes borrowing from receipts, so it is 900 − 600 − 50 = 250. Remove interest payments of 80 to obtain primary deficit.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-78",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Banking",
+    "marks": 1,
+    "en": "A bank holds ₹54 crore as eligible cash reserves against ₹1200 crore in relevant liabilities. With a hypothetical cash reserve requirement of 4%, how much more liability can the same reserves support?",
+    "options": [
+      "₹1350 crore",
+      "₹48 crore",
+      "₹6 crore",
+      "₹150 crore"
+    ],
+    "key": "D",
+    "explanation": "At 4%, ₹54 crore covers ₹1350 crore in liabilities. Subtract the existing ₹1200 crore to obtain the additional capacity.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-79",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Exchange rates",
+    "marks": 1,
+    "en": "The rupee price of a dollar rises from ₹80 to ₹84. For a fixed dollar invoice and no hedging, which statement is accurate?",
+    "options": [
+      "The dollar invoice rises 5%",
+      "The rupee cost rises 5%",
+      "The rupee appreciates 5%",
+      "The rupee cost falls 4.76%"
+    ],
+    "key": "B",
+    "explanation": "Each dollar costs four more rupees relative to eighty. The 5% cost increase arises from depreciation while the foreign currency invoice is unchanged.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-80",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Labour economics",
+    "marks": 1,
+    "en": "A village farm employs eight relatives. Two leave for other work and farm output remains unchanged with the same inputs otherwise. Which concept best describes their earlier employment?",
+    "options": [
+      "Seasonal unemployment confined to winter",
+      "Cyclical unemployment from recession",
+      "Disguised unemployment",
+      "Frictional unemployment during job search"
+    ],
+    "key": "C",
+    "explanation": "The two workers had negligible additional contribution to output despite appearing employed. This hidden surplus of labour is the defining clue.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-81",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Inflation",
+    "marks": 1,
+    "en": "An index increases from 100 to 110 in year one and to 115.5 in year two. Which term best describes year two compared with year one?",
+    "options": [
+      "Accelerating inflation",
+      "Deflation",
+      "Disinflation",
+      "An unchanged price level"
+    ],
+    "key": "C",
+    "explanation": "Annual price growth slows from 10% to 5%. Prices still rise, so the lower positive rate represents disinflation.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-82",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Space research",
+    "marks": 1,
+    "en": "Following a second docking in April 2025, which capability did ISRO demonstrate between its SpaDeX satellites?",
+    "options": [
+      "Sampling lunar soil",
+      "Atmospheric landing on Venus",
+      "Deploying an ocean buoy",
+      "Electrical power transfer"
+    ],
+    "key": "D",
+    "explanation": "SpaDeX involved two spacecraft meeting and docking in orbit. Passing electrical power across the docked interface tested a capability beyond mechanical connection.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-83",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Optics",
+    "marks": 1,
+    "en": "A coin viewed nearly normally through a clear liquid appears 9 cm below its surface. The true depth is 12 cm. What happens to apparent depth if the liquid is replaced by one of refractive index 1.5 at the same level?",
+    "options": [
+      "It decreases by 3 cm",
+      "It remains unchanged",
+      "It increases by 1 cm",
+      "It decreases by 1 cm"
+    ],
+    "key": "D",
+    "explanation": "For near-normal viewing from air divide real depth by refractive index. The new apparent depth is 12/1.5 = 8 cm, one less than before.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-84",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Electricity",
+    "marks": 1,
+    "en": "Two heaters rated 500 W and 1000 W at the same voltage are connected in series across that voltage. Assume fixed resistances. Which develops more heat per second?",
+    "options": [
+      "The 500 W heater, twice as much",
+      "The 1000 W heater, twice as much",
+      "The 500 W heater, four times as much",
+      "Both develop equal heat"
+    ],
+    "key": "A",
+    "explanation": "At rated voltage resistance varies inversely with power, so the 500 W unit has twice the resistance. In series the common current makes heating proportional to resistance.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-85",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Thermal physics",
+    "marks": 1,
+    "en": "Steam and liquid water at 100°C and atmospheric pressure cool to the same final liquid temperature. Why does equal mass of steam release more energy?",
+    "options": [
+      "Condensation releases latent heat",
+      "The boiling point rises during every condensation",
+      "Steam has zero internal energy",
+      "Liquid water cannot transfer heat"
+    ],
+    "key": "A",
+    "explanation": "Steam first releases energy as it condenses without a temperature drop. Both samples then release the same sensible heat while the liquid cools.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-86",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Sound",
+    "marks": 1,
+    "en": "A stationary listener hears the pitch of a steady train whistle drop as the train passes and recedes. Which quantity remains unchanged in still uniform air?",
+    "options": [
+      "Wavelength reaching the listener",
+      "Speed of sound in the air",
+      "Frequency received",
+      "Interval between successive received crests"
+    ],
+    "key": "B",
+    "explanation": "Motion changes the spacing of wavefronts and the received frequency. The propagation speed relative to the medium is set by its properties.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-87",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Magnetism",
+    "marks": 1,
+    "en": "A magnet falls through a vertical copper tube more slowly than through a similar plastic tube. What chiefly opposes the motion?",
+    "options": [
+      "Static charge on the magnet alone",
+      "Magnetic fields of induced eddy currents",
+      "Permanent ferromagnetism of copper",
+      "Increased gravity in plastic"
+    ],
+    "key": "B",
+    "explanation": "Changing flux induces circulating currents in conducting copper. By Lenz’s law their magnetic action opposes the change and slows the fall.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-88",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Chemistry",
+    "marks": 1,
+    "en": "During electrolysis of concentrated aqueous sodium chloride using inert electrodes in a membrane cell, which products form at the anode and cathode respectively?",
+    "options": [
+      "Oxygen and sodium",
+      "Chlorine and hydrogen",
+      "Chlorine and sodium",
+      "Hydrogen and chlorine"
+    ],
+    "key": "B",
+    "explanation": "Chloride is oxidised at the anode in concentrated brine. Water is reduced at the cathode to release hydrogen, leaving hydroxide in solution.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-89",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Periodic trends",
+    "marks": 1,
+    "en": "Na⁺, Mg²⁺, F⁻ and O²⁻ each have ten electrons. Which ion has the smallest radius?",
+    "options": [
+      "O²⁻",
+      "Na⁺",
+      "Mg²⁺",
+      "F⁻"
+    ],
+    "key": "C",
+    "explanation": "Within this isoelectronic series the twelve protons of magnesium exert the strongest attraction on the same number of electrons, giving the smallest cloud.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-90",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Electrochemistry",
+    "marks": 1,
+    "en": "A zinc-coated iron sheet is scratched to expose a small patch of iron in moist air. Why can the zinc still protect that patch?",
+    "options": [
+      "Zinc prevents all oxygen entering the scratch",
+      "Iron becomes a sacrificial anode",
+      "Zinc oxidises preferentially",
+      "Zinc converts iron into stainless steel"
+    ],
+    "key": "C",
+    "explanation": "Electrically connected zinc is the more active metal and supplies electrons as it corrodes. The iron patch remains cathodic while sacrificial zinc is available.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-91",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Separation methods",
+    "marks": 1,
+    "en": "A mixture contains ammonium chloride, common salt and sand. Which sequence recovers all three separately?",
+    "options": [
+      "Use a separating funnel on the dry mixture",
+      "Filter dry solids, then decant",
+      "Sublime and collect, dissolve residue in water, filter, evaporate filtrate",
+      "Dissolve all in water and collect only the residue"
+    ],
+    "key": "C",
+    "explanation": "Ammonium chloride can be collected on a cool surface during heating. Water then dissolves salt while sand stays on the filter. Evaporation recovers salt.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-92",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Cell biology",
+    "marks": 1,
+    "en": "A cell actively secreting protein enzymes is likely to have extensive development of which coordinated pair?",
+    "options": [
+      "Smooth endoplasmic reticulum and starch grains",
+      "Cell wall and nucleolus alone",
+      "Centrioles and contractile vacuoles",
+      "Rough endoplasmic reticulum and Golgi apparatus"
+    ],
+    "key": "D",
+    "explanation": "Bound ribosomes synthesise secretory proteins into rough ER. The Golgi modifies and packages them for release in vesicles.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-93",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Plant physiology",
+    "marks": 1,
+    "en": "Guard cells accumulate potassium ions and other solutes during stomatal opening. What is the immediate osmotic consequence?",
+    "options": [
+      "Water enters and turgor increases",
+      "Water ceases to cross the membrane",
+      "Water leaves and turgor increases",
+      "Water enters and turgor falls"
+    ],
+    "key": "A",
+    "explanation": "Solute accumulation lowers guard-cell water potential. Osmotic uptake raises pressure and the unevenly thickened walls allow the pore to open.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-94",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Genetics",
+    "marks": 1,
+    "en": "In a test cross a tall pea plant gives approximately equal numbers of tall and dwarf offspring with a dwarf parent. Assume complete dominance. What is the tall parent’s genotype?",
+    "options": [
+      "Homozygous TT",
+      "Either TT or tt",
+      "Homozygous tt",
+      "Heterozygous Tt"
+    ],
+    "key": "D",
+    "explanation": "The dwarf parent supplies only t. Dwarf offspring require t from the tall parent too, while tall offspring require T. The tall plant therefore supplies both gamete types.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-95",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Human physiology",
+    "marks": 1,
+    "en": "Which vessel carries oxygen-rich blood into the left atrium in normal circulation after birth?",
+    "options": [
+      "Aorta",
+      "Pulmonary artery",
+      "Pulmonary vein",
+      "Superior vena cava"
+    ],
+    "key": "C",
+    "explanation": "Blood returning from lung capillaries enters the left atrium through pulmonary veins. The pulmonary artery takes oxygen-poor blood from the right ventricle to the lungs.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-96",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Microbiology",
+    "marks": 1,
+    "en": "A legume forms root nodules containing Rhizobium. Which conversion directly supplies newly fixed nitrogen to this association?",
+    "options": [
+      "Nitrite to nitrate",
+      "Nitrate to nitrogen gas",
+      "Ammonia to nitrite",
+      "Atmospheric nitrogen to ammonia"
+    ],
+    "key": "D",
+    "explanation": "Nitrogenase reduces molecular nitrogen to ammonia in the nodules. The two oxidation steps are nitrification, while release of nitrogen gas is denitrification.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-97",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Ecosystems",
+    "marks": 1,
+    "en": "Why may a marine ecosystem briefly show a smaller standing biomass of phytoplankton than zooplankton while sustaining the consumers?",
+    "options": [
+      "Rapid phytoplankton turnover replenishes consumed biomass",
+      "The producers never respire",
+      "Zooplankton perform all primary production",
+      "Energy increases at each feeding level"
+    ],
+    "key": "A",
+    "explanation": "Standing mass measures a stock at one moment. Rapid growth can sustain a high production rate despite a small stock. Energy flow still decreases up the food chain.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-98",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Atmospheric science",
+    "marks": 1,
+    "en": "A winter valley develops a layer of warmer air above cold air near the ground. Why can smoke concentrations rise sharply without any increase in emissions?",
+    "options": [
+      "The cold layer accelerates buoyant rise",
+      "The inversion suppresses vertical mixing",
+      "Warm air converts nitrogen into smoke",
+      "The inversion eliminates all gravity"
+    ],
+    "key": "B",
+    "explanation": "A cold parcel displaced upward into warmer surroundings tends to sink back. This stable layering traps pollutants in a shallow volume.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-99",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Environmental agreements",
+    "marks": 1,
+    "en": "Which pair correctly links a treaty with the pollutant group whose production and consumption it originally targeted for control?",
+    "options": [
+      "Ramsar Convention and nitrogen oxides",
+      "Basel Convention and urban noise",
+      "Montreal Protocol and ozone-depleting substances",
+      "Convention on Biological Diversity and sulphur dioxide"
+    ],
+    "key": "C",
+    "explanation": "The Montreal Protocol controls substances such as CFCs that damage stratospheric ozone. Ramsar addresses wetlands and Basel covers hazardous waste movements.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-100",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Biodiversity",
+    "marks": 1,
+    "en": "Which action is an example of conserving crop genetic diversity outside its natural or cultivated habitat?",
+    "options": [
+      "Preserving a natural grassland in a reserve",
+      "Storing viable traditional seed varieties in a gene bank",
+      "Maintaining landraces on farmers’ fields",
+      "Protecting wild relatives in their native forest"
+    ],
+    "key": "B",
+    "explanation": "A gene bank preserves material away from the site where it evolved or was cultivated. The other strategies maintain populations in their habitats or farming systems.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-101",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Layered seepage",
+    "marks": 1,
+    "en": "Two equal-thickness soil layers have permeabilities 1 and 9 mm/s. For the same hydraulic gradient and gross area, what is the ratio of discharge parallel to the bedding to discharge normal to it?",
+    "options": [
+      "9/5",
+      "25/9",
+      "9",
+      "5/9"
+    ],
+    "key": "B",
+    "explanation": "Parallel flow adds discharges, giving the arithmetic mean 5 mm/s. Normal flow adds head losses, giving the harmonic mean 2/(1 + 1/9) = 1.8 mm/s. The ratio is 5/1.8.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2.3 Part A · Soil Mechanics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-102",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Permeability testing",
+    "marks": 1,
+    "en": "During a falling-head test the head falls from 80 to 40 cm in 6 minutes. With unchanged soil and apparatus, how much longer will it take to reach 10 cm?",
+    "options": [
+      "18 min",
+      "12 min",
+      "4.5 min",
+      "9 min"
+    ],
+    "key": "B",
+    "explanation": "Time is proportional to the logarithm of the head ratio. Going from 40 to 10 cm requires two more halvings, each taking six minutes. Eighteen minutes is the total elapsed time.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2.3 Part A · Soil Mechanics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-103",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Seepage stability",
+    "marks": 1,
+    "en": "A saturated sand bed has specific gravity of solids 2.65 and void ratio 0.65. The total head at its base exceeds that at its surface by 1.2 m over a vertical thickness of 2 m. What is the factor of safety against boiling without surcharge?",
+    "options": [
+      "1.67",
+      "0.60",
+      "2.75",
+      "1.00"
+    ],
+    "key": "A",
+    "explanation": "The critical upward gradient is (2.65 − 1)/(1 + 0.65) = 1. The working gradient is 1.2/2 = 0.6. Divide the critical value by the working value to get 1.67.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2.3 Part A · Soil Mechanics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-104",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Particle size distribution",
+    "marks": 1,
+    "en": "A clean sand has D10 = 0.12 mm, D30 = 0.24 mm and D60 = 0.96 mm. Well-graded sand requires Cu ≥ 6 and Cc between 1 and 3 inclusive. Which check fails?",
+    "options": [
+      "Curvature only",
+      "Neither check",
+      "Uniformity only",
+      "Both checks"
+    ],
+    "key": "A",
+    "explanation": "Cu = 0.96/0.12 = 8 passes. Cc = 0.24²/(0.12 × 0.96) = 0.5 fails. A wide size range alone does not establish good grading.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2.3 Part A · Soil Mechanics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-105",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Field compaction",
+    "marks": 1,
+    "en": "A lab reports dry density 1.90 Mg/m³ at water content 20% for soil with solids specific gravity 2.50. Take water density as 1 Mg/m³. Which audit finding is correct?",
+    "options": [
+      "Possible, porosity is 20%",
+      "Impossible, the zero-air-void limit is 1.67 Mg/m³",
+      "Impossible, dry density must equal water density",
+      "Possible, saturation is 80%"
+    ],
+    "key": "B",
+    "explanation": "For 1 Mg of solids the solids occupy 0.40 m³ and the water occupies 0.20 m³. Even without air the volume must be at least 0.60 m³. The maximum dry density is therefore 1/0.60, below the reported value.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2.3 Part A · Soil Mechanics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-106",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Consistency limits",
+    "marks": 1,
+    "en": "A clay has plastic limit 22% and liquid limit 46%. Its liquidity index falls from 0.75 to 0.25 during drying. How much water is lost per 100 kg of dry solids?",
+    "options": [
+      "18 kg",
+      "24 kg",
+      "6 kg",
+      "12 kg"
+    ],
+    "key": "D",
+    "explanation": "Water content equals plastic limit plus liquidity index times plasticity index. The index change of 0.50 acts on a 24-point plastic range, so the water content drops from 40% to 28%.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2.3 Part A · Soil Mechanics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-107",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Consolidation settlement",
+    "marks": 1,
+    "en": "A 3 m clay bed settles 45 mm under an instantaneous load. This reading represents 60% of ultimate primary settlement. Ignoring immediate and secondary settlement, what further settlement is expected before 90% consolidation?",
+    "options": [
+      "13.5 mm",
+      "67.5 mm",
+      "30 mm",
+      "22.5 mm"
+    ],
+    "key": "D",
+    "explanation": "Ultimate settlement is 45/0.60 = 75 mm. Moving from 60% to 90% adds 30% of that ultimate value, or 22.5 mm. The 67.5 mm figure includes settlement already recorded.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2.3 Part A · Soil Mechanics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-108",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Shear strength",
+    "marks": 1,
+    "en": "At a potential slip plane total normal stress is 150 kPa and shear demand is 45 kPa. Effective cohesion is 5 kPa and tan φ is 0.4. Starting at pore pressure 20 kPa, what additional pore pressure brings the plane to failure at fixed total stress?",
+    "options": [
+      "12 kPa",
+      "50 kPa",
+      "30 kPa",
+      "80 kPa"
+    ],
+    "key": "C",
+    "explanation": "At failure friction must supply 45 − 5 = 40 kPa. This requires effective normal stress 40/0.4 = 100 kPa. Critical pore pressure is 150 − 100 = 50 kPa. Subtract the initial 20 kPa to obtain the rise.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2.3 Part A · Soil Mechanics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-109",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Earth pressure",
+    "marks": 1,
+    "en": "A smooth vertical wall retains 4 m of dry level cohesionless fill of unit weight 18 kN/m³ under uniform surcharge 12 kPa. Take active pressure coefficient 1/3. How far above the base does the combined horizontal thrust act?",
+    "options": [
+      "2.00 m",
+      "1.33 m",
+      "1.67 m",
+      "1.50 m"
+    ],
+    "key": "D",
+    "explanation": "The triangular soil load is 48 kN/m at 4/3 m above the base. The uniform surcharge adds 16 kN/m at 2 m. Divide their total moment of 96 by the total force of 64.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2.3 Part A · Soil Mechanics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-110",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Soil exploration",
+    "marks": 1,
+    "en": "A split spoon requires 7, 12 and 16 blows for three successive 150 mm penetrations. The hammer energy ratio is 45%. With all other correction factors unity, what is the energy-normalised N60?",
+    "options": [
+      "28",
+      "37.33",
+      "26.25",
+      "21"
+    ],
+    "key": "D",
+    "explanation": "Exclude the first seating increment. The measured N is 12 + 16 = 28. Multiplying by the delivered energy ratio relative to 60% gives 28 × 45/60 = 21.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2.3 Part A · Soil Mechanics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-111",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Effective stress",
+    "marks": 1,
+    "en": "Water 3 m deep stands above a saturated lake bed. The lake level rises by 2 m. After hydrostatic equilibrium, with no change in soil geometry or unit weight, how does vertical effective stress 1 m below the bed change? Take water unit weight as 10 kN/m³.",
+    "options": [
+      "Increases by 20 kPa",
+      "Decreases by 20 kPa",
+      "Unchanged",
+      "Increases by 10 kPa"
+    ],
+    "key": "C",
+    "explanation": "The additional water raises total stress by 20 kPa. Pore pressure at the same point also rises by 20 kPa. Their difference, the effective stress, stays fixed.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2.3 Part A · Soil Mechanics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-112",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Soil sensitivity",
+    "marks": 1,
+    "en": "Two clays have equal intact unconfined compressive strength of 120 kPa. After remoulding at unchanged water content, strengths are 30 kPa for P and 20 kPa for Q. Which comparison is correct?",
+    "options": [
+      "Q is 1.5 times as sensitive as P",
+      "Q has sensitivity 3",
+      "Both have sensitivity 2",
+      "P is 1.5 times as sensitive as Q"
+    ],
+    "key": "A",
+    "explanation": "Sensitivity is intact strength divided by remoulded strength. The values are 4 for P and 6 for Q. Converting both strengths to undrained shear strength would cancel the factor of two.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2.3 Part A · Soil Mechanics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-113",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Statics",
+    "marks": 1,
+    "en": "A couple of 36 N m is balanced by two opposite vertical forces 450 mm apart horizontally. Magnitude of each force in N?",
+    "options": [
+      "16.2",
+      "80",
+      "40",
+      "160"
+    ],
+    "key": "B",
+    "explanation": "The couple uses the full perpendicular separation. Divide 36 by 0.45, without doubling the force.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-114",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Friction",
+    "marks": 1,
+    "en": "A block just slides down a plane at 30°. What horizontal acceleration of a level truck would bring the same contact to impending slip, as a multiple of g?",
+    "options": [
+      "0.577",
+      "0.866",
+      "1.732",
+      "0.500"
+    ],
+    "key": "A",
+    "explanation": "The incline gives μ = tan 30°. On the truck limiting friction μmg must supply ma, hence a/g = μ.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-115",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Centroids",
+    "marks": 1,
+    "en": "Remove a 100 mm square centred at x = 250 mm from a 300 by 200 mm rectangle spanning x = 0 to 300 mm. Where is the remaining centroid in mm?",
+    "options": [
+      "130",
+      "140",
+      "170",
+      "125"
+    ],
+    "key": "A",
+    "explanation": "Treat the hole as negative area. In units of 10000 mm² the moment balance gives (6 × 150 − 250)/5.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-116",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Kinematics",
+    "marks": 1,
+    "en": "A trolley slows uniformly from 12 to 4 m/s over 32 m. How much further will it coast before stopping at the same deceleration?",
+    "options": [
+      "4 m",
+      "16 m",
+      "8 m",
+      "2 m"
+    ],
+    "key": "A",
+    "explanation": "Squared speed falls by 128 over 32 m, or 4 per metre. The remaining squared speed of 16 needs four metres.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-117",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Trusses",
+    "marks": 1,
+    "en": "A symmetric two-bar roof truss has rafters inclined at 30° to horizontal. A vertical load of 18 kN acts at their common apex. The supports restrain spreading. What is the axial force in each rafter?",
+    "options": [
+      "36 kN tension",
+      "18 kN compression",
+      "10.39 kN compression",
+      "9 kN tension"
+    ],
+    "key": "B",
+    "explanation": "Both struts push upward at the apex. Their combined vertical component is 2F sin 30° = 18 kN, so F is 18 kN in compression.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-118",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Elasticity",
+    "marks": 1,
+    "en": "A bar extends 0.6 mm over 2 m. Its 40 mm diameter contracts by 0.0036 mm. Find Poisson’s ratio.",
+    "options": [
+      "0.15",
+      "0.12",
+      "0.30",
+      "0.45"
+    ],
+    "key": "C",
+    "explanation": "Lateral strain magnitude is 0.0036/40 and axial strain is 0.6/2000. Dividing the first by the second gives 0.30.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-119",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Composite bars",
+    "marks": 1,
+    "en": "A steel bar and an aluminium bar of equal length connect rigid end plates symmetrically loaded without rotation. Steel has twice the area and three times the modulus of aluminium. How much of a 70 kN load goes to steel?",
+    "options": [
+      "60 kN",
+      "46.7 kN",
+      "52.5 kN",
+      "35 kN"
+    ],
+    "key": "A",
+    "explanation": "The extensions are equal. Axial stiffness EA/L is six times greater for steel, giving a 6 to 1 force split and 60 kN in steel.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-120",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Torsion",
+    "marks": 1,
+    "en": "A stepped shaft transmits the same torque along two solid segments of equal length and material. Their diameters are d and 2d. What fraction of total twist occurs in the smaller segment?",
+    "options": [
+      "1/2",
+      "8/9",
+      "4/5",
+      "16/17"
+    ],
+    "key": "D",
+    "explanation": "Twist varies inversely with polar moment, proportional to diameter to the fourth power. The twists are in ratio 16 to 1, so the narrow portion contributes 16/17.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-121",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Beam stress",
+    "marks": 1,
+    "en": "A rectangular beam is 120 mm wide and 240 mm deep. It carries a shear force of 48 kN. What is the peak transverse shear stress in MPa?",
+    "options": [
+      "3.33",
+      "1.67",
+      "5",
+      "2.5"
+    ],
+    "key": "D",
+    "explanation": "Mean shear is 48000/28800 MPa. The parabolic distribution peaks at the neutral axis at 1.5 times this value.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-122",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Columns",
+    "marks": 1,
+    "en": "A pinned column is replaced by a fixed-free column of half its length with identical EI. What happens to Euler load?",
+    "options": [
+      "Halves",
+      "Doubles",
+      "Quadruples",
+      "Unchanged"
+    ],
+    "key": "D",
+    "explanation": "The cantilever effective length equals twice its physical length, restoring the original effective length in π²EI/L².",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-123",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Combined loading",
+    "marks": 1,
+    "en": "A 300 mm square pier carries 180 kN at eccentricity 50 mm about one centroidal axis. Find maximum base stress assuming linear distribution.",
+    "options": [
+      "2 MPa",
+      "6 MPa",
+      "4 MPa",
+      "8 MPa"
+    ],
+    "key": "C",
+    "explanation": "The load lies at the middle-third boundary. Minimum pressure is zero, so the triangular distribution peaks at twice the average 180000/90000.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-124",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Principal stress",
+    "marks": 1,
+    "en": "An element has normal stresses +70 and −10 MPa on orthogonal faces and shear stress 30 MPa. Find the smaller in-plane principal stress.",
+    "options": [
+      "−10 MPa",
+      "−20 MPa",
+      "0 MPa",
+      "−50 MPa"
+    ],
+    "key": "B",
+    "explanation": "Mohr circle centre is 30 MPa. Radius is √(40² + 30²) = 50 MPa, giving a lower intercept of −20.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-125",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Support stability",
+    "marks": 1,
+    "en": "A rigid horizontal platform has compression-only supports at x = 0 and 4 m. A 12 kN permanent load acts at x = 1 m. What maximum downward load may be placed at x = 6 m before the left support lifts?",
+    "options": [
+      "36 kN",
+      "18 kN",
+      "24 kN",
+      "6 kN"
+    ],
+    "key": "B",
+    "explanation": "At impending lift only the right support remains active. Its restoring moment from the permanent load is 12 × 3, balancing the added load times 2.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-126",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Load diagrams",
+    "marks": 1,
+    "en": "Shear falls linearly from +18 to −6 kN over a 4 m beam segment. How far from its left end does bending moment attain its local maximum under dM/dx = V?",
+    "options": [
+      "3 m",
+      "1 m",
+      "2 m",
+      "4 m"
+    ],
+    "key": "A",
+    "explanation": "The shear slope is −6 kN/m. It takes 3 m to reach zero, where the moment switches from increasing to decreasing.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-127",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Influence lines",
+    "marks": 1,
+    "en": "A unit load crosses a simply supported 8 m span. At a section 3 m from the left, what is the peak ordinate of the bending moment influence line in metres?",
+    "options": [
+      "2.000",
+      "3.000",
+      "0.625",
+      "1.875"
+    ],
+    "key": "D",
+    "explanation": "Peak occurs with the load at the section. The left reaction is 5/8 and its lever arm is 3 m.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-128",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Moment distribution",
+    "marks": 1,
+    "en": "At joint J two prismatic members of equal EI and length meet. Far ends are fixed and hinged respectively. What fraction of an unbalanced moment goes to the fixed-ended member?",
+    "options": [
+      "1/2",
+      "4/7",
+      "3/7",
+      "2/3"
+    ],
+    "key": "B",
+    "explanation": "Near-end stiffnesses are 4EI/L and 3EI/L. Divide the first by their sum to obtain the distribution factor.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-129",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Deflection",
+    "marks": 1,
+    "en": "A cantilever tip load produces 9 mm tip displacement. If that same total force is spread uniformly over the whole span, find tip displacement.",
+    "options": [
+      "6.75 mm",
+      "1.125 mm",
+      "4.5 mm",
+      "3.375 mm"
+    ],
+    "key": "D",
+    "explanation": "For total force W the two deflections are WL³/(3EI) and WL³/(8EI). Multiply 9 by 3/8.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-130",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Arches",
+    "marks": 1,
+    "en": "A three-hinged arch has level springings 16 m apart and a central crown 4 m high. A 24 kN load stands 2 m from the left springing. Find horizontal thrust.",
+    "options": [
+      "12 kN",
+      "6 kN",
+      "21 kN",
+      "3 kN"
+    ],
+    "key": "B",
+    "explanation": "The right vertical reaction is 24 × 2/16 = 3 kN. On the unloaded right half take moments about the crown, giving 4H = 3 × 8.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-131",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Indeterminacy",
+    "marks": 1,
+    "en": "A stable plane rigid frame has two fixed bases, two columns and a continuous top beam with rigid corners. With no internal releases, what is its static indeterminacy?",
+    "options": [
+      "0",
+      "2",
+      "6",
+      "3"
+    ],
+    "key": "D",
+    "explanation": "There are three members, four joints and six reactions. For a plane frame 3m + r − 3j gives 9 + 6 − 12.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-132",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Strain energy",
+    "marks": 1,
+    "en": "A linear spring stores 18 J at 6 mm compression. How much extra work is needed to increase compression to 8 mm?",
+    "options": [
+      "6 J",
+      "14 J",
+      "24 J",
+      "32 J"
+    ],
+    "key": "B",
+    "explanation": "Energy varies with compression squared. Final energy is 18 × 64/36 = 32 J. Subtract the energy already stored.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-133",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Cement",
+    "marks": 1,
+    "en": "A fresh cement paste stiffens prematurely without appreciable heat and regains plasticity on remixing without water. Identify the phenomenon.",
+    "options": [
+      "Flash set",
+      "Laitance",
+      "False set",
+      "Bleeding"
+    ],
+    "key": "C",
+    "explanation": "Recovery by remixing distinguishes false set. Flash set involves rapid hydration with heat and is not reversed this way.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-134",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Aggregate grading",
+    "marks": 1,
+    "en": "Two aggregates have fineness moduli 2.4 and 3.6. What mass of the coarser aggregate is needed in a 600 kg blend of fineness modulus 3.1?",
+    "options": [
+      "400 kg",
+      "250 kg",
+      "300 kg",
+      "350 kg"
+    ],
+    "key": "D",
+    "explanation": "The coarser mass fraction is (3.1 − 2.4)/(3.6 − 2.4) = 7/12. Multiply by the full 600 kg.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-135",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Timber",
+    "marks": 1,
+    "en": "A sawn board remains straight along its length but develops a concave face across its width during drying. Which defect is present?",
+    "options": [
+      "Twist",
+      "Bow",
+      "Spring",
+      "Cup"
+    ],
+    "key": "D",
+    "explanation": "Cupping is curvature across the width from differential shrinkage. Bowing develops along the length and twisting lifts opposite corners.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-136",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Brickwork",
+    "marks": 1,
+    "en": "A drawing shows alternate courses entirely of headers and entirely of stretchers. Where should a queen closer normally lie in the header course at a right-angle corner?",
+    "options": [
+      "In place of the quoin header",
+      "At the centre of the wall only",
+      "Under each stretcher",
+      "Next to the quoin header"
+    ],
+    "key": "D",
+    "explanation": "This is English bond. A closer beside the corner header offsets vertical joints while keeping the corner brick full.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-137",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Concrete mixing",
+    "marks": 1,
+    "en": "A mix requires 180 kg free water and 600 kg oven-dry sand. Total sand moisture is 5% and absorption 2%, both on dry mass. How much water should be added if other aggregates are surface dry and saturated?",
+    "options": [
+      "168 kg",
+      "162 kg",
+      "150 kg",
+      "192 kg"
+    ],
+    "key": "B",
+    "explanation": "Only moisture above absorption is free. Sand contributes 600 × 0.03 = 18 kg, leaving 162 kg to add.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-138",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Scheduling",
+    "marks": 1,
+    "en": "Two activities without a precedence link each require the only available crane continuously for 3 and 4 days. Both become ready on day zero and must finish before a two-day inspection. What minimum delay does crane sharing add to an unlimited-resource schedule?",
+    "options": [
+      "3 days",
+      "4 days",
+      "7 days",
+      "2 days"
+    ],
+    "key": "A",
+    "explanation": "Parallel execution would take four days before inspection. One crane forces seven days of serial use. Inspection time is common and cancels.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-139",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Project cost",
+    "marks": 1,
+    "en": "Two critical paths share activity X. Shortening X by a day costs ₹900. Shortening separate activities on the two paths costs ₹400 and ₹600 per day respectively. No other path can become critical. Cheapest one-day project saving?",
+    "options": [
+      "₹900",
+      "₹1000",
+      "₹400",
+      "₹600"
+    ],
+    "key": "A",
+    "explanation": "Both critical paths must shorten. Crashing both separate activities costs ₹1000, whereas the common activity cuts both for ₹900.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-140",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Estimating",
+    "marks": 1,
+    "en": "A trench has bottom width 1 m, depth 2 m and side slopes 1 horizontal to 2 vertical on both sides. Find excavation volume over 30 m of uniform trench.",
+    "options": [
+      "90 m³",
+      "180 m³",
+      "120 m³",
+      "60 m³"
+    ],
+    "key": "C",
+    "explanation": "Each side widens by 1 m, giving a 3 m top width. Average width 2 m times depth 2 m gives 4 m² per metre.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-141",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Valuation",
+    "marks": 1,
+    "en": "Annual gross rent is ₹240000 and outgoings are 20% of gross rent. At an 8% perpetual net yield, find capital value.",
+    "options": [
+      "₹15 lakh",
+      "₹19.2 lakh",
+      "₹24 lakh",
+      "₹30 lakh"
+    ],
+    "key": "C",
+    "explanation": "Annual net income is ₹192000. Capitalising at 0.08 gives ₹2400000, or 24 lakh.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-142",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Earthwork",
+    "marks": 1,
+    "en": "Excavation provides 900 m³ in situ. Soil swells 20% on excavation but its final compacted volume is 90% of its original in-situ volume. What loose volume must be hauled to complete a 675 m³ compacted fill?",
+    "options": [
+      "1080 m³",
+      "900 m³",
+      "750 m³",
+      "810 m³"
+    ],
+    "key": "B",
+    "explanation": "The compacted target requires 675/0.90 = 750 m³ in situ. That portion bulks to 750 × 1.20 = 900 m³ for transport.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-143",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Concrete design",
+    "marks": 1,
+    "en": "For a singly reinforced rectangular beam use compression 0.36 fck b xu. If tension is 216 kN, b = 250 mm and fck = 20 MPa, where is the neutral axis below the top?",
+    "options": [
+      "180 mm",
+      "100 mm",
+      "150 mm",
+      "120 mm"
+    ],
+    "key": "D",
+    "explanation": "Equate compression to tension. Each millimetre of depth contributes 0.36 × 20 × 250 = 1800 N, so 216000 N requires 120 mm.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-144",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Reinforcement",
+    "marks": 1,
+    "en": "A slab drawing specifies 12 mm bars at 150 mm centres. Replacing them with 10 mm bars, which is the largest listed spacing preserving at least the same steel area per metre?",
+    "options": [
+      "125 mm",
+      "105 mm",
+      "100 mm",
+      "90 mm"
+    ],
+    "key": "C",
+    "explanation": "Steel per metre varies as diameter squared divided by spacing. Maximum spacing is 150 × 100/144 = 104.17 mm. The largest compliant option is 100 mm.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-145",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Slabs",
+    "marks": 1,
+    "en": "A slab spans only between two opposite parallel walls 3 m apart. Each wall is 5 m long. Where does the main positive bending steel run?",
+    "options": [
+      "Along the walls at the bottom",
+      "Along the walls at the top only",
+      "Across the 3 m span at the bottom",
+      "Across the span at the top only"
+    ],
+    "key": "C",
+    "explanation": "Only the two walls support the slab. Load travels perpendicular to them, and sagging at midspan puts the lower face in tension.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-146",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Prestress",
+    "marks": 1,
+    "en": "A concentric force of 600 kN is applied to a 200 by 300 mm section. After 20% loss, what external tensile stress at the bottom just causes decompression there?",
+    "options": [
+      "10 MPa",
+      "12 MPa",
+      "2 MPa",
+      "8 MPa"
+    ],
+    "key": "D",
+    "explanation": "The remaining 480 kN produces uniform compression of 480000/60000 = 8 MPa. Equal tension reduces the bottom stress to zero.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-147",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Footings",
+    "marks": 1,
+    "en": "A square footing 2.4 m wide supports a central square column 0.4 m wide. Take the punching perimeter at d/2 from each face, with d = 0.4 m. For net upward pressure 150 kPa, find punching shear force.",
+    "options": [
+      "864 kN",
+      "768 kN",
+      "648 kN",
+      "840 kN"
+    ],
+    "key": "B",
+    "explanation": "The enclosed square has side 0.8 m. Only pressure outside it contributes to shear across the perimeter, so use 150(2.4² − 0.8²).",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-148",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Concrete behaviour",
+    "marks": 1,
+    "en": "A loaded concrete prism shortens by 0.45 mm immediately and 1.35 mm in total after a year. An unloaded companion shortens by 0.18 mm. Estimate the creep coefficient.",
+    "options": [
+      "1.6",
+      "2.0",
+      "2.6",
+      "3.0"
+    ],
+    "key": "A",
+    "explanation": "Remove shrinkage and immediate deformation. Creep shortening is 1.35 − 0.18 − 0.45 = 0.72 mm. Divide by 0.45.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-149",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Steel tension",
+    "marks": 1,
+    "en": "A 150 mm wide, 10 mm thick plate has a straight rupture path through one 22 mm hole and a zigzag path through two such holes with stagger 40 mm and gauge 50 mm. Using stagger credit s²/(4g), find the smaller net area.",
+    "options": [
+      "1060 mm²",
+      "1280 mm²",
+      "1220 mm²",
+      "1140 mm²"
+    ],
+    "key": "D",
+    "explanation": "Straight net width is 128 mm. Zigzag width is 150 − 44 + 8 = 114 mm. Multiply the smaller width by 10.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-150",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Bolting",
+    "marks": 1,
+    "en": "A double-cover butt splice carries 240 kN. Each bolt can resist 30 kN per shear plane, with bearing noncritical. Minimum total bolts on both sides of the butt?",
+    "options": [
+      "8",
+      "6",
+      "16",
+      "4"
+    ],
+    "key": "A",
+    "explanation": "Double shear gives 60 kN per bolt. Each side must transfer the full force into or out of the covers, requiring four bolts on each side.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-151",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Weld groups",
+    "marks": 1,
+    "en": "Two parallel longitudinal welds lie 90 mm apart. A direct axial load acts 30 mm from the longer weld between the two. For identical throats and uniform stress, what effective length ratio keeps the weld centroid on the load line?",
+    "options": [
+      "3 to 1",
+      "3 to 2",
+      "2 to 1",
+      "1 to 1"
+    ],
+    "key": "C",
+    "explanation": "Equate moments about the load. The nearer weld has a 30 mm arm and the farther one 60 mm. Force and hence length of the nearer weld must be double.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-152",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Steel stability",
+    "marks": 1,
+    "en": "A simply supported steel I-beam is under downward gravity loading. Which modification most directly restrains lateral torsional buckling in the sagging region?",
+    "options": [
+      "Increase the unbraced length",
+      "Brace the top flange laterally",
+      "Add a web opening at midspan",
+      "Thicken only the bearing plate"
+    ],
+    "key": "B",
+    "explanation": "Sagging compresses the upper flange. Lateral bracing there restricts sideways displacement and twist of the compression zone.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-153",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Survey corrections",
+    "marks": 1,
+    "en": "A nominal 20 m tape measures 20.04 m at the time of use. A rectangular plot has recorded area 5000 m². What corrected area follows if both dimensions used the same tape?",
+    "options": [
+      "5020.02 m²",
+      "4990 m²",
+      "4980.02 m²",
+      "5010 m²"
+    ],
+    "key": "A",
+    "explanation": "An overlong tape underreports each dimension. Scale area by (20.04/20)², giving 5020.02 m².",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-154",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Levelling",
+    "marks": 1,
+    "en": "With instrument near A, readings at A and B are 1.20 and 2.10 m. Near B they are 0.85 and 1.65 m respectively. By reciprocal levelling, how does B compare with A?",
+    "options": [
+      "0.85 m higher",
+      "0.90 m higher",
+      "0.05 m lower",
+      "0.85 m lower"
+    ],
+    "key": "D",
+    "explanation": "The two estimates of B minus A are −0.90 and −0.80 m. Their mean cancels opposite long-sight errors.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-155",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Traverse adjustment",
+    "marks": 1,
+    "en": "A four-sided closed traverse has measured interior angles totalling 359°58′40″. If observations are equally reliable, what correction goes to each angle?",
+    "options": [
+      "+35″",
+      "−20″",
+      "+80″",
+      "+20″"
+    ],
+    "key": "D",
+    "explanation": "A quadrilateral requires 360°. The deficiency is 1′20″ or 80 seconds, shared equally as a positive correction across four angles.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-156",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Bearings",
+    "marks": 1,
+    "en": "Fore and back bearings of AB are 72° and 254°. Station A is free of attraction. If the observed fore bearing of BC is 138°, find its corrected value.",
+    "options": [
+      "140°",
+      "134°",
+      "136°",
+      "138°"
+    ],
+    "key": "C",
+    "explanation": "The correct back bearing is 252°. Readings at B are 2° too high, so subtract 2° from the observed BC bearing.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-157",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Tacheometry",
+    "marks": 1,
+    "en": "For a vertical staff and an inclined sight at 30°, the staff intercept is 1.6 m. Take multiplying constant 100 and additive constant zero. Find horizontal distance.",
+    "options": [
+      "80 m",
+      "120 m",
+      "160 m",
+      "138.6 m"
+    ],
+    "key": "B",
+    "explanation": "The projected intercept and conversion to horizontal each contribute cos 30°. Thus D = 160 cos²30° = 120 m.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-158",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Route surveying",
+    "marks": 1,
+    "en": "A transition curve must raise the outer edge by 120 mm. Maximum permitted rise along the alignment is 1 in 1500. If comfort also requires 155 m, what minimum length meets both conditions?",
+    "options": [
+      "155 m",
+      "180 m",
+      "335 m",
+      "167.5 m"
+    ],
+    "key": "B",
+    "explanation": "The ramp constraint requires 0.120 × 1500 = 180 m. Both constraints operate over the same transition so the larger minimum governs.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-159",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Contours",
+    "marks": 1,
+    "en": "Contour lines cross a stream forming sharp V shapes pointing east. In ordinary valley topography, which way does the stream flow?",
+    "options": [
+      "East",
+      "North",
+      "South",
+      "West"
+    ],
+    "key": "D",
+    "explanation": "The valley floor cuts into higher ground so contour bends point upstream. An eastward apex therefore means westward flow.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-160",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Plane surveying",
+    "marks": 1,
+    "en": "An object lies across a river. Its position is fixed graphically by rays drawn from two plotted stations on a measured baseline. Which plane-table method is used?",
+    "options": [
+      "Resection",
+      "Intersection",
+      "Traversing",
+      "Radiation from one station"
+    ],
+    "key": "B",
+    "explanation": "The instrument stations are already known and their rays locate a new object. Resection would instead determine the instrument position.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-161",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Hydrostatics",
+    "marks": 1,
+    "en": "A horizontal plate separates oil of specific gravity 0.8 above it from water below. Gauge pressure on its lower face is 15 kPa. With 2.5 m of oil open to air above and g = 10 m/s², what net force acts on 3 m²?",
+    "options": [
+      "105 kN downward",
+      "15 kN downward",
+      "60 kN downward",
+      "15 kN upward"
+    ],
+    "key": "B",
+    "explanation": "Oil applies 8 × 2.5 = 20 kPa downward. Subtract the upward 15 kPa before multiplying by area to get a 15 kN downward resultant.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-162",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Buoyancy",
+    "marks": 1,
+    "en": "A floating pontoon displaces 20 m³. Its waterplane second moment about the roll axis is 30 m⁴ and G lies 1.1 m above B. Find initial metacentric height.",
+    "options": [
+      "0.4 m",
+      "1.5 m",
+      "−0.4 m",
+      "2.6 m"
+    ],
+    "key": "A",
+    "explanation": "BM equals waterplane inertia divided by displaced volume, or 1.5 m. Subtract BG = 1.1 m to obtain positive GM.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-163",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Pipe flow",
+    "marks": 1,
+    "en": "Two parallel pipes connect the same pair of reservoirs. Their head losses are 4Q₁² and 9Q₂² in consistent units. If their combined flow is 50 L/s, how much passes through the first?",
+    "options": [
+      "20 L/s",
+      "30 L/s",
+      "34.6 L/s",
+      "25 L/s"
+    ],
+    "key": "B",
+    "explanation": "Parallel paths have the same loss. Thus 2Q₁ = 3Q₂ and the flow split is 3 to 2, giving 30 L/s in the first pipe.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-164",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Energy losses",
+    "marks": 1,
+    "en": "Water passes through a sudden enlargement from 100 mm to 200 mm diameter at inlet speed 4 m/s. Take g = 10 m/s². Find head lost.",
+    "options": [
+      "0.05 m",
+      "0.80 m",
+      "0.75 m",
+      "0.45 m"
+    ],
+    "key": "D",
+    "explanation": "Area quadruples and velocity falls to 1 m/s. Sudden expansion loses (4 − 1)²/(2g), rather than the full velocity head difference.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-165",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Pumps",
+    "marks": 1,
+    "en": "A centrifugal pump operates at 1000 rpm. Under dynamically similar conditions with the same impeller, what percentage increase in shaft power accompanies a 10% speed increase at unchanged efficiency?",
+    "options": [
+      "30%",
+      "21%",
+      "10%",
+      "33.1%"
+    ],
+    "key": "D",
+    "explanation": "Discharge scales with speed and head with its square. Their product scales with speed cubed, so power rises by (1.1³ − 1) × 100%.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-166",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Momentum",
+    "marks": 1,
+    "en": "A stationary smooth vane turns a 10 kg/s horizontal jet through 90° without speed loss. At 12 m/s, what is the magnitude of force exerted on the vane?",
+    "options": [
+      "120 N",
+      "170 N approximately",
+      "85 N approximately",
+      "240 N"
+    ],
+    "key": "B",
+    "explanation": "The perpendicular momentum components each change by 120 N in magnitude. Their vector sum has magnitude 120√2 N.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-167",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Open channels",
+    "marks": 1,
+    "en": "A rectangular channel carries √80 m³/s per metre width. Using g = 10 m/s², find minimum specific energy.",
+    "options": [
+      "3 m",
+      "4 m",
+      "2 m",
+      "1 m"
+    ],
+    "key": "A",
+    "explanation": "Critical depth is the cube root of q²/g = 8, hence 2 m. Minimum energy is 1.5 times critical depth.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-168",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Hydraulic jump",
+    "marks": 1,
+    "en": "A rectangular channel jump has upstream depth 0.5 m and downstream depth 2 m. Find the loss of specific energy.",
+    "options": [
+      "1.500 m",
+      "0.844 m",
+      "2.500 m",
+      "0.375 m"
+    ],
+    "key": "B",
+    "explanation": "Use (y₂ − y₁)³/(4y₁y₂). The numerator is 3.375 and denominator 4, giving 0.84375 m.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-169",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Uniform flow",
+    "marks": 1,
+    "en": "A channel is relined so Manning n drops by 20%. At the same depth and cross section, what slope fraction preserves the original discharge?",
+    "options": [
+      "1.25",
+      "1.5625",
+      "0.80",
+      "0.64"
+    ],
+    "key": "D",
+    "explanation": "At fixed geometry Q varies as √S/n. The square root of slope must fall to 0.8 of its old value, so slope falls to 0.64.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-170",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Flow measurement",
+    "marks": 1,
+    "en": "A sharp triangular notch is calibrated with Q proportional to H raised to 5/2. If a faulty gauge consistently shows 4% too much head, by roughly what percentage is discharge overestimated?",
+    "options": [
+      "6.1%",
+      "16.0%",
+      "4.0%",
+      "10.3%"
+    ],
+    "key": "D",
+    "explanation": "The indicated discharge factor is 1.04 raised to 2.5, approximately 1.103. Subtract unity before converting to percentage.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-171",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Dimensional analysis",
+    "marks": 1,
+    "en": "A spillway model has a length scale of 1 to 25 and obeys Froude similarity. A model discharge of 8 L/s represents what prototype discharge?",
+    "options": [
+      "5 m³/s",
+      "25 m³/s",
+      "125 m³/s",
+      "1 m³/s"
+    ],
+    "key": "B",
+    "explanation": "Prototype velocity is five times model velocity and area is 625 times larger. Multiply 0.008 m³/s by 3125.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-172",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Boundary layers",
+    "marks": 1,
+    "en": "Flow along a stationary smooth wall meets a rising pressure in the flow direction. What local observation marks incipient separation in steady two-dimensional flow?",
+    "options": [
+      "Wall velocity gradient normal to the wall vanishes",
+      "Static pressure vanishes",
+      "Fluid at the wall first satisfies no slip",
+      "External velocity must vanish"
+    ],
+    "key": "A",
+    "explanation": "At onset the tangential wall shear falls to zero. For a Newtonian fluid with finite viscosity this means zero normal gradient of tangential velocity.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-173",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Rainfall",
+    "marks": 1,
+    "en": "Three gauges recorded 60, 80 and 100 mm over Thiessen areas of 20, 30 and 50 km² respectively. How much does the arithmetic mean underestimate areal rainfall?",
+    "options": [
+      "4 mm",
+      "0 mm",
+      "6 mm",
+      "10 mm"
+    ],
+    "key": "C",
+    "explanation": "Area weights give 12 + 24 + 50 = 86 mm. The simple mean is 80 mm, six lower.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-174",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Infiltration",
+    "marks": 1,
+    "en": "Three consecutive hourly rainfall depths are 6, 18 and 24 mm. Direct runoff is 22 mm. Find the constant φ-index ignoring other losses.",
+    "options": [
+      "8.67 mm/h",
+      "6 mm/h",
+      "10 mm/h",
+      "12 mm/h"
+    ],
+    "key": "C",
+    "explanation": "The first hour cannot lose more than its 6 mm rain. The other two yield 18 + 24 − 2φ = 22, giving φ = 10, consistent with no first-hour runoff.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-175",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Runoff",
+    "marks": 1,
+    "en": "Hourly ordinates of a one-hour unit hydrograph are 0, 8, 14, 6, 0 m³/s per cm. Effective rainfall depths in successive hours are 2 and 1 cm. Find peak direct discharge.",
+    "options": [
+      "42 m³/s",
+      "36 m³/s",
+      "26 m³/s",
+      "28 m³/s"
+    ],
+    "key": "B",
+    "explanation": "Lag the second response by one hour. Combined nonzero ordinates are 16, 28 + 8, 12 + 14 and 6. The largest is 36.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-176",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Flood risk",
+    "marks": 1,
+    "en": "Assume independent years and stationary floods. What is the probability that a 10-year flood level is equalled or exceeded exactly once in three years?",
+    "options": [
+      "0.271",
+      "0.729",
+      "0.243",
+      "0.300"
+    ],
+    "key": "C",
+    "explanation": "A specified sequence with one exceedance has probability 0.1 × 0.9². Three positions are possible for that exceedance.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-177",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Irrigation duty",
+    "marks": 1,
+    "en": "A canal supplies 1800 hectares per cumec over a 120-day base period. If 75% reaches the fields, find the average delivered depth.",
+    "options": [
+      "0.768 m",
+      "0.432 m",
+      "0.576 m",
+      "0.324 m"
+    ],
+    "key": "B",
+    "explanation": "One cumec supplies 120 × 86400 m³. Divide by 18 million m² for 0.576 m at the head and multiply by 0.75.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-178",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Crop water",
+    "marks": 1,
+    "en": "A crop depletes 5 mm daily from a 0.8 m root zone. Volumetric field capacity is 30% and wilting point 15%. Allow half the available water to be depleted. With no rain, when is irrigation due from field capacity?",
+    "options": [
+      "15 days",
+      "12 days",
+      "24 days",
+      "6 days"
+    ],
+    "key": "B",
+    "explanation": "The root zone holds 800 × 0.15 = 120 mm available water. Use half of it, or 60 mm, at 5 mm per day.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-179",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Canal works",
+    "marks": 1,
+    "en": "An unlined canal on a ridge is replaced by a canal following a contour across a hillside. Which change should the planner expect in typical rolling terrain?",
+    "options": [
+      "No need for any cross drainage",
+      "More crossings of natural drainage lines",
+      "All runoff will follow the canal alignment",
+      "Gravity irrigation on both higher and lower sides automatically"
+    ],
+    "key": "B",
+    "explanation": "A ridge generally separates drainage basins. Streams flowing down a hillside tend to cross contours, so a contour alignment intercepts more drainage paths.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-180",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Groundwater",
+    "marks": 1,
+    "en": "In a confined aquifer, steady radial flow produces 3 m head difference between radii 10 and 100 m. What head difference is expected between 20 and 200 m under the same pumping rate and uniform transmissivity?",
+    "options": [
+      "1.5 m",
+      "9 m",
+      "3 m",
+      "6 m"
+    ],
+    "key": "C",
+    "explanation": "The confined radial flow equation makes head difference proportional to ln(r₂/r₁). Both ratios are ten despite different radial separations.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-181",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Water treatment",
+    "marks": 1,
+    "en": "A plant treats 12 ML/day. Jar tests specify 24 mg/L of pure coagulant. How much commercial product of 80% purity is needed daily?",
+    "options": [
+      "300 kg",
+      "360 kg",
+      "230.4 kg",
+      "288 kg"
+    ],
+    "key": "B",
+    "explanation": "Each mg/L applied to one ML represents one kilogram. The active requirement is 12 × 24 = 288 kg. Divide by 0.8 for commercial mass.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-182",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Water treatment",
+    "marks": 1,
+    "en": "Four identical rapid filters normally run at 6 m/h. With one isolated for washing and total plant flow unchanged, what loading must the remaining filters carry, and is a 7.5 m/h ceiling met?",
+    "options": [
+      "8 m/h, exceeds ceiling",
+      "9 m/h, exceeds ceiling",
+      "4.5 m/h, meets ceiling",
+      "7.5 m/h, meets ceiling"
+    ],
+    "key": "A",
+    "explanation": "Available area falls to three quarters. Divide 6 by 0.75 to get 8 m/h, requiring a reduction in plant flow to comply.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-183",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Disinfection",
+    "marks": 1,
+    "en": "At constant flow a contact tank has theoretical detention 40 minutes but tracer T10 of 24 minutes. If outlet residual is 0.6 mg/L, what is CT based on effective contact?",
+    "options": [
+      "9.6 mg min/L",
+      "14.4 mg min/L",
+      "40 mg min/L",
+      "24 mg min/L"
+    ],
+    "key": "B",
+    "explanation": "Use tracer contact time to account for short circuiting. Residual times T10 gives 0.6 × 24, below the value based on nominal detention.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-184",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Water chemistry",
+    "marks": 1,
+    "en": "Water has total hardness 270 mg/L and total alkalinity 180 mg/L, both as CaCO₃. With ordinary carbonate chemistry, find non-carbonate hardness.",
+    "options": [
+      "270 mg/L",
+      "90 mg/L",
+      "450 mg/L",
+      "180 mg/L"
+    ],
+    "key": "B",
+    "explanation": "Carbonate hardness is the lesser of hardness and alkalinity, here 180. The balance 270 − 180 is non-carbonate hardness.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-185",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Wastewater",
+    "marks": 1,
+    "en": "A 300 ml BOD bottle contains 15 ml wastewater. Dissolved oxygen drops from 8.6 to 3.2 mg/L in five days. Dilution water blank depletion is negligible and no seed is added. Find BOD₅.",
+    "options": [
+      "108 mg/L",
+      "162 mg/L",
+      "102.6 mg/L",
+      "5.4 mg/L"
+    ],
+    "key": "A",
+    "explanation": "The sample fraction is 15/300 = 0.05. Divide the measured depletion 5.4 by that fraction to recover sample demand.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-186",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Activated sludge",
+    "marks": 1,
+    "en": "A mixed liquor sample with MLSS 3000 mg/L settles to 360 ml per litre in 30 minutes. Calculate sludge volume index.",
+    "options": [
+      "12 ml/g",
+      "8.33 ml/g",
+      "108 ml/g",
+      "120 ml/g"
+    ],
+    "key": "D",
+    "explanation": "Convert MLSS to 3 g/L. The settled volume per gram of suspended solids is 360/3 = 120 ml/g.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-187",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Sewer flow",
+    "marks": 1,
+    "en": "A circular sewer runs half full under uniform flow. Compared with full gravity flow at identical slope and roughness, how does mean velocity change by Manning’s equation?",
+    "options": [
+      "It halves",
+      "It doubles",
+      "It stays the same",
+      "It falls to 63%"
+    ],
+    "key": "C",
+    "explanation": "Both flow area and wetted perimeter halve, keeping hydraulic radius constant. Velocity stays fixed although discharge halves.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-188",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Air pollution",
+    "marks": 1,
+    "en": "Two independent machines each contribute 70 dB at a receiver. At the same location what level results when both operate, ignoring background?",
+    "options": [
+      "140 dB",
+      "About 73 dB",
+      "70 dB",
+      "About 76 dB"
+    ],
+    "key": "B",
+    "explanation": "Independent intensities add. Doubling intensity adds 10 log₁₀ 2, approximately 3 dB, to one machine’s level.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-189",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Waste management",
+    "marks": 1,
+    "en": "For a landfill cell taking 240 tonnes daily at compacted density 0.8 t/m³, daily cover occupies an extra 10% of compacted refuse volume. How many days will 99000 m³ last?",
+    "options": [
+      "330",
+      "375",
+      "270",
+      "300"
+    ],
+    "key": "D",
+    "explanation": "Refuse takes 300 m³ each day and cover adds 30 m³. Divide usable capacity by 330 m³/day.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-190",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Traffic flow",
+    "marks": 1,
+    "en": "Two vehicles cover the same road length at constant speeds 30 and 60 km/h. What is the difference between the arithmetic mean of their speeds and the equal-distance space mean?",
+    "options": [
+      "0 km/h",
+      "5 km/h",
+      "10 km/h",
+      "15 km/h"
+    ],
+    "key": "B",
+    "explanation": "Arithmetic mean is 45. Equal distances require the harmonic mean 2/(1/30 + 1/60) = 40, leaving a difference of five.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-191",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Traffic signals",
+    "marks": 1,
+    "en": "Two successive signals have a common 80 s cycle. The downstream stop line is 750 m away. A platoon starts at the upstream green and cruises at 45 km/h without delay. What downstream green-start offset in the range 0 to 79 s aligns with its arrival?",
+    "options": [
+      "60 s",
+      "20 s",
+      "45 s",
+      "75 s"
+    ],
+    "key": "A",
+    "explanation": "The cruise speed is 12.5 m/s. Travel time is 750/12.5 = 60 s, already within one cycle. Twenty seconds is the remainder of the cycle after arrival.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-192",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Highway geometry",
+    "marks": 1,
+    "en": "At speed 72 km/h a driver reacts for 2 s then brakes at net deceleration 4 m/s². An obstruction is 85 m away. Find the stopping sight distance shortfall.",
+    "options": [
+      "No shortfall",
+      "15 m",
+      "10 m",
+      "5 m"
+    ],
+    "key": "D",
+    "explanation": "Speed is 20 m/s. Reaction takes 40 m and braking takes 20²/(2 × 4) = 50 m. The sum exceeds the available 85 m by five.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-193",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Road geometry",
+    "marks": 1,
+    "en": "Along increasing chainage a road changes from a rising gradient of 3% to a falling gradient of 2%. A 250 m parabolic vertical curve joins them. Where is the highest point measured from the start of the curve?",
+    "options": [
+      "125 m",
+      "100 m",
+      "150 m",
+      "200 m"
+    ],
+    "key": "C",
+    "explanation": "The grade drops uniformly through five percentage points. The summit occurs when three of the five have been lost, at 250 × 3/5 m.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-194",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Pavement loading",
+    "marks": 1,
+    "en": "Under the fourth-power approximation, how many standard axle passes are equivalent to 256 passes at 1.25 times standard axle load?",
+    "options": [
+      "625",
+      "320",
+      "400",
+      "500"
+    ],
+    "key": "A",
+    "explanation": "Damage per pass is multiplied by (5/4)⁴. Multiplying by 256 cancels the fourth power of four, leaving 625.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-195",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Bituminous mixes",
+    "marks": 1,
+    "en": "A compacted asphalt specimen has bulk specific gravity 2.35 and theoretical maximum specific gravity 2.50. Find air voids as a percentage of total volume.",
+    "options": [
+      "15%",
+      "94%",
+      "6.38%",
+      "6%"
+    ],
+    "key": "D",
+    "explanation": "At constant mass the void-free volume fraction is 2.35/2.50 = 0.94. Its complement is the air void fraction.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-196",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Rigid pavements",
+    "marks": 1,
+    "en": "At a transverse contraction joint in a concrete road, which device transfers wheel load while permitting longitudinal joint movement?",
+    "options": [
+      "Fully bonded deformed tie bar",
+      "Longitudinal edge drain",
+      "Compressible filler alone",
+      "Smooth dowel with provision for sliding"
+    ],
+    "key": "D",
+    "explanation": "A dowel carries transverse shear between slabs. Allowing slip on one side accommodates opening and closing, whereas a tie bar restrains separation.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-197",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Railway geometry",
+    "marks": 1,
+    "en": "A curve has 100 mm actual cant. Fast and slow trains require equilibrium cants of 155 and 40 mm respectively. Which pair gives fast-train cant deficiency and slow-train cant excess in that order?",
+    "options": [
+      "115 mm and 15 mm",
+      "55 mm and 40 mm",
+      "55 mm and 60 mm",
+      "60 mm and 55 mm"
+    ],
+    "key": "C",
+    "explanation": "Fast trains need 155 − 100 = 55 mm more cant. For slow trains the actual cant exceeds equilibrium by 100 − 40 = 60 mm.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-198",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Traffic surveys",
+    "marks": 1,
+    "en": "An observer counts 450, 510, 480 and 360 vehicles in four consecutive quarter-hours. Find the peak hour factor for this hour.",
+    "options": [
+      "0.750",
+      "0.882",
+      "1.133",
+      "0.941"
+    ],
+    "key": "B",
+    "explanation": "Total hourly volume is 1800. Divide by four times the maximum quarter-hour count, 4 × 510 = 2040.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-199",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Road drainage",
+    "marks": 1,
+    "en": "A straight 7 m carriageway has a central crown and uniform 2.5% crossfall on either side. How far below the crown is either edge?",
+    "options": [
+      "35 mm",
+      "140 mm",
+      "175 mm",
+      "87.5 mm"
+    ],
+    "key": "D",
+    "explanation": "Each slope extends across half the width. The fall is 3500 × 0.025 mm, giving 87.5 mm.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_CE-01-200",
+    "section": "General Engineering · Civil and Structural",
+    "type": "MCQ",
+    "topic": "Intersection control",
+    "marks": 1,
+    "en": "A queue of 18 vehicles exists when effective green starts. Arrivals continue at 600 vehicles/h and discharge is 1800 vehicles/h while queued. How long must effective green last to clear the initial backlog and intervening arrivals?",
+    "options": [
+      "54 s",
+      "108 s",
+      "27 s",
+      "36 s"
+    ],
+    "key": "A",
+    "explanation": "Net clearance is 1200 vehicles/h or one vehicle per three seconds. Eliminating 18 vehicles at that net rate requires 54 seconds.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Civil and Structural",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  }
+]

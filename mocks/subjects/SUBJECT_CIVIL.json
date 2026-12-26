@@ -1,0 +1,132 @@
+[
+  {
+    "slug": "subject-civil-mock-01",
+    "title": "Civil engineering",
+    "group": "GATE CE",
+    "difficulty": "Applied",
+    "duration_mins": 10,
+    "questions_json": [
+      {
+        "id": "gate_ce_m01_q027",
+        "number": 1,
+        "section": "Civil engineering",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "A soil sample has void ratio e = 0.60. Calculate its porosity n.",
+        "options": [
+          "0.3750",
+          "0.6000",
+          "1.5000",
+          "0.6250"
+        ],
+        "correct": 0,
+        "explanation": "Void ratio compares voids to solids. Set solid volume to 1 and void volume to 0.60. The void fraction of the total is 0.60/1.60 = 0.375."
+      },
+      {
+        "id": "gate_ce_m01_q028",
+        "number": 2,
+        "section": "Civil engineering",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "Water flows through a rectangular channel of wetted cross-sectional area 5 m^2 at mean velocity 2.10 m/s. Find discharge Q.",
+        "options": [
+          "0.42 m^3/s",
+          "21.00 m^3/s",
+          "7.10 m^3/s",
+          "10.50 m^3/s"
+        ],
+        "correct": 3,
+        "explanation": "In one second the water advances 2.10 m. Multiply that distance by 5 m² to obtain a flow of 10.50 m³/s."
+      },
+      {
+        "id": "gate_ce_m01_q029",
+        "number": 3,
+        "section": "Civil engineering",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "A municipal wastewater sample exhibits 5-day BOD_5 = 164 mg/L at 20°C (representing 68% of ultimate BOD_u). Find approximate ultimate BOD_u.",
+        "options": [
+          "164.0 mg/L",
+          "328.0 mg/L",
+          "241.2 mg/L",
+          "111.5 mg/L"
+        ],
+        "correct": 2,
+        "explanation": "The five-day reading is only 0.68 of the total. Divide 164 by 0.68 to estimate 241.2 mg/L. Multiplication would make the ultimate value smaller than the measured part."
+      },
+      {
+        "id": "gate_ce_m01_q031",
+        "number": 4,
+        "section": "Civil engineering",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "A simply supported beam carries a 24 kN point load at midspan over a 6 m span. What is the maximum bending moment?",
+        "options": [
+          "144 kN m",
+          "36 kN m",
+          "18 kN m",
+          "72 kN m"
+        ],
+        "correct": 1,
+        "explanation": "Symmetry gives 12 kN at each support. At midspan the left reaction has a 3 m lever arm, giving 36 kN·m. Shear changes sign there."
+      },
+      {
+        "id": "gate_ce_m01_q032",
+        "number": 5,
+        "section": "Civil engineering",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "A soil has water content 18%, specific gravity 2.70 and void ratio 0.81. What is its degree of saturation?",
+        "options": [
+          "75%",
+          "90%",
+          "60%",
+          "45%"
+        ],
+        "correct": 2,
+        "explanation": "With water content w as a fraction, Se = wG. Thus S = 0.18 × 2.70 / 0.81 = 0.60, or 60% of the void volume."
+      },
+      {
+        "id": "gate_ce_m01_q033",
+        "number": 6,
+        "section": "Civil engineering",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "Water enters a pipe of diameter 0.20 m at 2 m/s and exits a 0.10 m diameter nozzle. What is the exit speed?",
+        "options": [
+          "4 m/s",
+          "16 m/s",
+          "8 m/s",
+          "2 m/s"
+        ],
+        "correct": 2,
+        "explanation": "At steady flow with no leakage, area times speed stays constant. Halving the diameter quarters the area, so speed rises from 2 to 8 m/s."
+      },
+      {
+        "id": "gate_ce_m01_q034",
+        "number": 7,
+        "section": "Civil engineering",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "Use natural exponential decay. A wastewater sample has ultimate BOD 200 mg/L. If the first-order BOD rate constant is 0.23 day^-1, what BOD is exerted in 5 days?",
+        "options": [
+          "136.7 mg/L",
+          "63.3 mg/L",
+          "100 mg/L",
+          "200 mg/L"
+        ],
+        "correct": 0,
+        "explanation": "With a natural exponential rate constant, remaining demand is 200 exp(−0.23 × 5) ≈ 63.3 mg/L. Subtract from 200 to find 136.7 mg/L exerted."
+      }
+    ],
+    "total_marks": 7,
+    "question_count": 7
+  }
+]

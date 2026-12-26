@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "BANKING_IBPS_CLERK-02-1",
+    "section": "English language",
+    "topic": "Reading",
+    "en": "A cooperative replaced a single monthly loan meeting with three shorter sessions. Attendance rose, although the total number of distinct borrowers was unchanged. Which observation reconciles these results?",
+    "options": [
+      "Every visitor attended exactly once both months",
+      "Some borrowers attended more than once",
+      "No borrower returned",
+      "Borrowers were excluded from the sessions",
+      "The sessions had no visitors"
+    ],
+    "key": "B",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "Attendance counts visits. Repeat visits can raise that total without increasing the number of people."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-2",
+    "section": "English language",
+    "topic": "Reading",
+    "en": "A town placed book-return boxes near railway stations. Late returns declined mainly among commuters, while people working from home showed little change. What is the best supported explanation?",
+    "options": [
+      "Train fares fell",
+      "The town stopped lending books",
+      "All residents travelled by train",
+      "Home workers lost their books",
+      "The boxes made returns more convenient for commuters"
+    ],
+    "key": "E",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "The change was concentrated among those most likely to pass the new boxes. Convenience is plausible, though the data alone do not prove causation."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-3",
+    "section": "English language",
+    "topic": "Reading",
+    "en": "A bank offers free monthly statements online. Paper statements are still sent without charge to customers who opt out of electronic delivery. What does opting out change under this policy?",
+    "options": [
+      "The interest rate",
+      "The balance",
+      "The delivery medium",
+      "The frequency of statements",
+      "The account number"
+    ],
+    "key": "C",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "Both routes provide statements at no charge. The choice concerns how the customer receives them."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-4",
+    "section": "English language",
+    "topic": "Reading",
+    "en": "A shop counted visitors each morning but recorded sales throughout the day. It divided daily sales transactions by morning visitors and called this the conversion rate. Which change is most necessary?",
+    "options": [
+      "Measure purchases and visits for the same time interval",
+      "Exclude purchases made in cash",
+      "Count only the highest sale",
+      "Average the prices",
+      "Round the quotient down"
+    ],
+    "key": "A",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "A conversion measure should compare corresponding populations. Afternoon sales cannot be attributed to a morning-only visitor count."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-5",
+    "section": "English language",
+    "topic": "Reading",
+    "en": "A notice reads, “The office will not accept cash after 3 pm. Card payments remain available until closing at 5 pm.” At 4 pm, which action complies?",
+    "options": [
+      "Paying with currency notes",
+      "Depositing cash at that office",
+      "Paying by card",
+      "Paying with coins",
+      "Demanding a cash exception"
+    ],
+    "key": "C",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "Four is after the cash deadline but before the stated end of card service."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-6",
+    "section": "English language",
+    "topic": "Reading",
+    "en": "A team found errors in 3% of a random sample of forms. It decided to inspect all forms submitted through one particular kiosk. Which additional finding most strongly supports this choice?",
+    "options": [
+      "The sample was sorted by date",
+      "The kiosk was painted blue",
+      "Forms at every kiosk had identical error rates",
+      "Most detected errors came from that kiosk despite its small share of forms",
+      "The kiosk was recently cleaned"
+    ],
+    "key": "D",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "A disproportionate concentration of errors is evidence that the kiosk deserves closer scrutiny. Its appearance gives no such evidence."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-7",
+    "section": "English language",
+    "topic": "Cloze",
+    "en": "The branch extended its hours to ___ customers who leave work late.",
+    "options": [
+      "accommodate",
+      "accompanying",
+      "accomplish",
+      "accounted",
+      "accumulate"
+    ],
+    "key": "A",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "The infinitive requires a base verb. Accommodate means make suitable provision for these customers."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-8",
+    "section": "English language",
+    "topic": "Cloze",
+    "en": "A deposit slip serves as a record ___ the transaction.",
+    "options": [
+      "of",
+      "along",
+      "between",
+      "onto",
+      "against from"
+    ],
+    "key": "A",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "The established expression is a record of something, identifying what was documented."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-9",
+    "section": "English language",
+    "topic": "Cloze",
+    "en": "The revised layout was simpler. ___, new users still needed help finding the exit button.",
+    "options": [
+      "Therefore",
+      "Accordingly",
+      "Consequently",
+      "Similarly",
+      "Nevertheless"
+    ],
+    "key": "E",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "The second sentence qualifies the expected benefit of simplicity, so a contrast marker fits."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-10",
+    "section": "English language",
+    "topic": "Cloze",
+    "en": "Applicants should check the spelling of their names before ___ the form.",
+    "options": [
+      "submitting",
+      "submission to",
+      "submitted",
+      "submits",
+      "submit"
+    ],
+    "key": "A",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "Before acts as a preposition here and takes the gerund submitting as its complement."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-11",
+    "section": "English language",
+    "topic": "Cloze",
+    "en": "The manager refused to sign until both totals had been ___ against the ledger.",
+    "options": [
+      "checked",
+      "checker",
+      "check",
+      "checking",
+      "checks"
+    ],
+    "key": "A",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "The past perfect passive requires had been plus the past participle checked."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-12",
+    "section": "English language",
+    "topic": "Vocabulary",
+    "en": "The cashier detected a discrepancy between the receipt and the account entry. What did she notice?",
+    "options": [
+      "An extension",
+      "A bonus",
+      "A discount",
+      "A signature",
+      "A mismatch"
+    ],
+    "key": "E",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "A discrepancy is a difference between records that should agree."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-13",
+    "section": "English language",
+    "topic": "Vocabulary",
+    "en": "Choose the closest meaning of “meticulous” in “The clerk was meticulous about dates.”",
+    "options": [
+      "Frequently absent",
+      "Very careful",
+      "Unnecessarily loud",
+      "Entirely indifferent",
+      "Consistently late"
+    ],
+    "key": "B",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "Meticulous describes close attention to details such as exact dates."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-14",
+    "section": "English language",
+    "topic": "Vocabulary",
+    "en": "Which word is the opposite of “mandatory” in the phrase “mandatory training”?",
+    "options": [
+      "Optional",
+      "Required",
+      "Obligatory",
+      "Essential",
+      "Compulsory"
+    ],
+    "key": "A",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "Optional indicates that participation is a choice. Each other word expresses a requirement."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-15",
+    "section": "English language",
+    "topic": "Vocabulary",
+    "en": "If a customer is “reluctant” to share a detail, how is the customer best described?",
+    "options": [
+      "Hesitant",
+      "Certain of success",
+      "Unable to read",
+      "Fully informed",
+      "Eager"
+    ],
+    "key": "A",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "Reluctance means unwillingness or hesitation. It gives no information about literacy."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-16",
+    "section": "English language",
+    "topic": "Grammar",
+    "en": "Choose the correct completion. Each of the counters ___ a separate queue.",
+    "options": [
+      "have",
+      "has",
+      "having",
+      "are having",
+      "were having"
+    ],
+    "key": "B",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "Each is the singular subject. The plural noun inside the prepositional phrase does not control agreement."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-17",
+    "section": "English language",
+    "topic": "Grammar",
+    "en": "Which sentence uses the uncountable noun information correctly?",
+    "options": [
+      "The information are available online.",
+      "The informations are available online.",
+      "The information is available online.",
+      "An information are available online.",
+      "These information is available online."
+    ],
+    "key": "C",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "Information is normally uncountable and takes a singular verb in this context."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-18",
+    "section": "English language",
+    "topic": "Grammar",
+    "en": "Choose the correct word. The boxes are heavier ___ they look.",
+    "options": [
+      "as to",
+      "when with",
+      "than",
+      "then",
+      "from"
+    ],
+    "key": "C",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "A comparative adjective such as heavier introduces its second term with than."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-19",
+    "section": "English language",
+    "topic": "Grammar",
+    "en": "Choose the correct completion. The train had already left when we ___ the station.",
+    "options": [
+      "reached",
+      "have reach",
+      "will reach",
+      "reaches",
+      "reaching"
+    ],
+    "key": "A",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "The earlier departure is past perfect. The later arrival needs the simple past."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-20",
+    "section": "English language",
+    "topic": "Grammar",
+    "en": "Complete the conditional. If the figures were accurate, the two statements ___ agree.",
+    "options": [
+      "are",
+      "were to have",
+      "had been",
+      "have",
+      "would"
+    ],
+    "key": "E",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "The hypothetical present condition uses a past-form verb with would plus a base verb in the result."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-21",
+    "section": "English language",
+    "topic": "Usage",
+    "en": "Select the correctly spelled term for keeping equipment in good condition.",
+    "options": [
+      "Maintinance",
+      "Maintainance",
+      "Maintenence",
+      "Maintenance",
+      "Maintanance"
+    ],
+    "key": "D",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "The noun is formed with the spelling mainten followed by ance."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-22",
+    "section": "English language",
+    "topic": "Usage",
+    "en": "Choose the most concise replacement for “at this point in time” in a routine status message.",
+    "options": [
+      "Now",
+      "In the past",
+      "Eventually",
+      "For several days",
+      "On another occasion"
+    ],
+    "key": "A",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "Now preserves the present-time meaning without the longer phrase."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-23",
+    "section": "English language",
+    "topic": "Usage",
+    "en": "The audit team will “look into” the complaint. What does this mean?",
+    "options": [
+      "Publish it",
+      "Postpone it indefinitely",
+      "Dismiss it",
+      "Investigate it",
+      "Increase its cost"
+    ],
+    "key": "D",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "Look into is a phrasal verb meaning to examine the facts of a matter."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-24",
+    "section": "English language",
+    "topic": "Usage",
+    "en": "Choose the phrase that correctly completes the sentence. “The new procedure came ___ on Monday.”",
+    "options": [
+      "to effective",
+      "into effect",
+      "in affecting",
+      "into affect",
+      "for effecting"
+    ],
+    "key": "B",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "Come into effect is the conventional expression for a rule becoming operative."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-25",
+    "section": "English language",
+    "topic": "Usage",
+    "en": "Which sentence uses the apostrophe for a room belonging to several employees?",
+    "options": [
+      "The employee’s room is upstairs.",
+      "The employe’es room is upstairs.",
+      "The employees rooms’ upstairs.",
+      "The employees’ room is upstairs.",
+      "The employees room’s upstairs."
+    ],
+    "key": "D",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "The regular plural employees ends in s. Add the apostrophe after that s for plural possession."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-26",
+    "section": "English language",
+    "topic": "Ordering",
+    "en": "Arrange the steps logically. P: The clerk compared the two entries. Q: A customer reported a duplicate debit. R: The clerk confirmed the duplication. S: The excess amount was reversed after confirmation.",
+    "options": [
+      "SRQP",
+      "RQPS",
+      "QPRS",
+      "PQSR",
+      "QRSP"
+    ],
+    "key": "C",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "The report prompts comparison, comparison establishes duplication and confirmation precedes reversal."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-27",
+    "section": "English language",
+    "topic": "Ordering",
+    "en": "Put the fragments in order. P: because of flooding. Q: The bus R: its usual route S: could not follow",
+    "options": [
+      "SPQR",
+      "RQPS",
+      "QPRS",
+      "QSRP",
+      "PQRS"
+    ],
+    "key": "D",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "The subject comes first, then the modal and verb, its object and finally the reason."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-28",
+    "section": "English language",
+    "topic": "Voice",
+    "en": "Choose the passive version of “The team will verify the entries.”",
+    "options": [
+      "The team is verifying the entries.",
+      "The entries will be verified by the team.",
+      "The entries have verified the team.",
+      "The entries were verified by the team.",
+      "The entries are verifying by the team."
+    ],
+    "key": "B",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "Move the object to subject position and keep future time with will be plus the past participle."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-29",
+    "section": "English language",
+    "topic": "Reported speech",
+    "en": "On Monday Rani said, “I am busy today.” Report it on Friday using conventional tense backshift.",
+    "options": [
+      "Rani says she is busy today.",
+      "Rani said that I am busy tomorrow.",
+      "Rani had said I will be busy.",
+      "Rani said that she was busy that day.",
+      "Rani said she was busy next week."
+    ],
+    "key": "D",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "The first-person reference becomes she. Am becomes was, and today becomes that day."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-30",
+    "section": "English language",
+    "topic": "Cohesion",
+    "en": "Choose the sentence that best follows “The branch installed ramps at both entrances.”",
+    "options": [
+      "Customers using wheelchairs could then enter without climbing steps.",
+      "The manager prefers tea.",
+      "The branch was founded in 1980.",
+      "Some forms have three copies.",
+      "The price of paper changed nationally."
+    ],
+    "key": "A",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "The first option states a direct practical consequence of installing ramps. The others change the subject."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-31",
+    "section": "Numerical ability",
+    "topic": "Simplification",
+    "en": "A clerk groups 936 receipts into bundles of 18, adds 14 packets of 6 bundles each and sends out 37 bundles. How many bundles remain?",
+    "options": [
+      "93",
+      "99",
+      "101",
+      "109",
+      "135"
+    ],
+    "key": "B",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "The receipts form 52 bundles. The new packets add 84. Dispatching 37 leaves 99."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-32",
+    "section": "Numerical ability",
+    "topic": "Simplification",
+    "en": "Find 35% of 480 minus 18% of 350.",
+    "options": [
+      "95",
+      "105",
+      "115",
+      "231",
+      "125"
+    ],
+    "key": "B",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "The two amounts are 168 and 63. Subtract the second from the first."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-33",
+    "section": "Numerical ability",
+    "topic": "Fractions",
+    "en": "What fraction of 360 is the sum of one fourth of 240 and two fifths of 120?",
+    "options": [
+      "2/5",
+      "1/3",
+      "1/4",
+      "7/20",
+      "3/10"
+    ],
+    "key": "E",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "The sum is 60+48=108. Reducing 108/360 gives 3/10."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-34",
+    "section": "Numerical ability",
+    "topic": "Simplification",
+    "en": "Find the positive square root of 2025 plus the positive cube root of 1728.",
+    "options": [
+      "67",
+      "53",
+      "57",
+      "55",
+      "59"
+    ],
+    "key": "C",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "The roots are 45 and 12 respectively. Their sum is 57."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-35",
+    "section": "Numerical ability",
+    "topic": "Approximation",
+    "en": "Which option is nearest to 79.8 × 15.1 ÷ 6.02?",
+    "options": [
+      "180",
+      "225",
+      "200",
+      "150",
+      "250"
+    ],
+    "key": "C",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "Rounding to 80×15÷6 gives 200. The original quotient is about 200.16."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-36",
+    "section": "Numerical ability",
+    "topic": "Missing term",
+    "en": "In 6, 13, 27, 55, 111, each term is twice the preceding term plus a fixed number. Find the next term.",
+    "options": [
+      "223",
+      "222",
+      "225",
+      "221",
+      "224"
+    ],
+    "key": "A",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "The fixed addition is one because 13−2×6=1. Twice 111 plus one gives 223."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-37",
+    "section": "Numerical ability",
+    "topic": "Missing term",
+    "en": "The successive differences of 9, 14, 24, 39, 59 increase by a fixed amount. What comes next?",
+    "options": [
+      "84",
+      "79",
+      "94",
+      "99",
+      "89"
+    ],
+    "key": "A",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "Differences are 5,10,15,20. The next increase is 25, giving 84."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-38",
+    "section": "Numerical ability",
+    "topic": "Series",
+    "en": "A series starts at 320. The operations divide by two and subtract twelve alternate, in that order. Find the sixth term.",
+    "options": [
+      "62",
+      "37",
+      "31",
+      "68",
+      "74"
+    ],
+    "key": "C",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "After 320 the terms are 160,148,74,62 and 31."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-39",
+    "section": "Numerical ability",
+    "topic": "Series",
+    "en": "A sequence begins 2, 6. From the third term onward each term is the sum of the previous two plus 3. Find the fifth term.",
+    "options": [
+      "40",
+      "36",
+      "31",
+      "34",
+      "29"
+    ],
+    "key": "D",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "The next terms are 2+6+3=11, then 6+11+3=20 and 11+20+3=34."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-40",
+    "section": "Numerical ability",
+    "topic": "Algebra",
+    "en": "If 5(x−3)=2(x+9), what is x²?",
+    "options": [
+      "81",
+      "121",
+      "169",
+      "100",
+      "144"
+    ],
+    "key": "B",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "Collecting terms gives 3x=33. Square x=11 to get 121."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-41",
+    "section": "Numerical ability",
+    "topic": "Quadratics",
+    "en": "Let x be the smaller root of x²−13x+36=0 and y the larger root of y²−9y+18=0. What is y−x?",
+    "options": [
+      "0",
+      "−2",
+      "2",
+      "3",
+      "5"
+    ],
+    "key": "C",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "The roots are 4 and 9 for x and 3 and 6 for y. Thus 6−4=2."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-42",
+    "section": "Numerical ability",
+    "topic": "Ratio",
+    "en": "A sum is divided in the ratio 4:7:9. The largest share exceeds the smallest by ₹875. Find the middle share.",
+    "options": [
+      "₹1750",
+      "₹1225",
+      "₹1575",
+      "₹1050",
+      "₹1400"
+    ],
+    "key": "B",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "Five units are ₹875, making one unit ₹175. Seven units give ₹1225."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-43",
+    "section": "Numerical ability",
+    "topic": "Average",
+    "en": "The average of 18 entries is 42. An entry 81 was mistakenly entered as 18. Find the corrected average.",
+    "options": [
+      "46",
+      "38.5",
+      "43.5",
+      "44",
+      "45.5"
+    ],
+    "key": "E",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "Increase the total by 81−18=63. Spread across 18 entries this adds 3.5 to the mean."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-44",
+    "section": "Numerical ability",
+    "topic": "Ages",
+    "en": "The ages of a parent and child sum to 54. Six years ago the parent was six times as old as the child. Find the parent’s current age.",
+    "options": [
+      "44",
+      "36",
+      "48",
+      "42",
+      "40"
+    ],
+    "key": "D",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "Six years ago their sum was 42, split 6:1. The parent was 36 then and is 42 now."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-45",
+    "section": "Numerical ability",
+    "topic": "Profit",
+    "en": "A retailer marks goods 50% above cost and gives two successive discounts of 10% and 20% on the running price. Find the profit percentage on cost.",
+    "options": [
+      "5%",
+      "10%",
+      "8%",
+      "12%",
+      "20%"
+    ],
+    "key": "C",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "For cost 100 the marked price is 150. The discounts reduce it to 135 and then 108."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-46",
+    "section": "Numerical ability",
+    "topic": "Interest",
+    "en": "A principal earns ₹1260 in simple interest over 30 months at 8% per year. Find the principal.",
+    "options": [
+      "₹7000",
+      "₹6750",
+      "₹5250",
+      "₹6000",
+      "₹6300"
+    ],
+    "key": "E",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "Thirty months is 2.5 years. The interest equals 20% of principal, so divide 1260 by 0.2."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-47",
+    "section": "Numerical ability",
+    "topic": "Growth",
+    "en": "A deposit grows from ₹8000 to ₹9680 in two years with equal annual compounding. Find the annual rate.",
+    "options": [
+      "10%",
+      "9%",
+      "8%",
+      "11%",
+      "12%"
+    ],
+    "key": "A",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "The growth factor is 9680/8000=1.21. Its positive square root is 1.1."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-48",
+    "section": "Numerical ability",
+    "topic": "Mixtures",
+    "en": "A container has 40 litres of milk and water in the ratio 7:3. How much water must be added to obtain a 4:3 ratio?",
+    "options": [
+      "10 litres",
+      "12 litres",
+      "7 litres",
+      "9 litres",
+      "6 litres"
+    ],
+    "key": "D",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "The milk content stays 28 litres. A 4:3 ratio requires 21 litres of water instead of the existing 12."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-49",
+    "section": "Numerical ability",
+    "topic": "Partnership",
+    "en": "P invested ₹9000 for eight months and Q invested ₹6000 for twelve months. R invested ₹4000 for six months. Divide ₹14700 profit by capital-months. Find R’s share.",
+    "options": [
+      "₹1800",
+      "₹2100",
+      "₹3150",
+      "₹2450",
+      "₹4200"
+    ],
+    "key": "B",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "Capital-months in thousands are 72,72,24. R owns 24/168 or one seventh of the profit."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-50",
+    "section": "Numerical ability",
+    "topic": "Work",
+    "en": "A team of 15 people plans to finish a job in 16 days. After four full days, five people leave. With equal constant rates, how many additional days are needed?",
+    "options": [
+      "20",
+      "18",
+      "16",
+      "12",
+      "15"
+    ],
+    "key": "B",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "Work remaining is 15×12=180 person-days. Ten workers require eighteen days."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-51",
+    "section": "Numerical ability",
+    "topic": "Pipes",
+    "en": "An inlet fills a tank in 12 hours and an outlet empties it in 20 hours. The tank is one third full when both open. How many hours until it is full?",
+    "options": [
+      "20",
+      "18",
+      "24",
+      "30",
+      "15"
+    ],
+    "key": "A",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "The net rate is 1/12−1/20=1/30 tank per hour. Two thirds of a tank require twenty hours."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-52",
+    "section": "Numerical ability",
+    "topic": "Speed",
+    "en": "A delivery van covers 210 km. Increasing its speed by 10 km/h reduces its travel time from 3.5 hours to how many hours?",
+    "options": [
+      "4",
+      "2.75",
+      "2.5",
+      "3.25",
+      "3"
+    ],
+    "key": "E",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "The original speed was 210/3.5=60 km/h. At 70 km/h the distance takes three hours."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-53",
+    "section": "Numerical ability",
+    "topic": "Trains",
+    "en": "A 180 m train crosses a bridge at 72 km/h in 32 seconds. Its speed falls to 54 km/h on the return trip. How long does it take to clear the same bridge on return?",
+    "options": [
+      "42⅔ seconds",
+      "36 seconds",
+      "40 seconds",
+      "48 seconds",
+      "52 seconds"
+    ],
+    "key": "A",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "The total travel distance to clear the bridge is 20×32=640 m. At 15 m/s this takes 640/15 seconds."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-54",
+    "section": "Numerical ability",
+    "topic": "Geometry",
+    "en": "The circumference of a circle equals the perimeter of a square of side 22 cm. Use π=22/7. Find the circle’s area.",
+    "options": [
+      "154 cm²",
+      "484 cm²",
+      "308 cm²",
+      "616 cm²",
+      "784 cm²"
+    ],
+    "key": "D",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "The perimeter is 88 cm. Solving 2πr=88 gives r=14, so πr²=616."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-55",
+    "section": "Numerical ability",
+    "topic": "Volume",
+    "en": "A cuboid tank measures 1.2 m by 80 cm by 50 cm internally. How many litres does it contain at 75% capacity?",
+    "options": [
+      "360",
+      "320",
+      "300",
+      "480",
+      "400"
+    ],
+    "key": "A",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "The volume is 120×80×50=480000 cubic centimetres or 480 litres. Three quarters is 360."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-56",
+    "section": "Numerical ability",
+    "topic": "Data interpretation",
+    "en": "A branch opened 180 accounts on Monday, 240 on Tuesday and 210 on Wednesday. What percentage of the three-day total was Wednesday’s share?",
+    "options": [
+      "30%",
+      "35%",
+      "33⅓%",
+      "40%",
+      "37½%"
+    ],
+    "key": "C",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "The total is 630 and Wednesday accounts for 210, exactly one third."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-57",
+    "section": "Numerical ability",
+    "topic": "Data interpretation",
+    "en": "For online and offline requests, desk A recorded 72 and 48 while desk B recorded 90 and 60. By what percentage did B’s combined requests exceed A’s?",
+    "options": [
+      "25%",
+      "40%",
+      "20%",
+      "30%",
+      "15%"
+    ],
+    "key": "A",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "Totals are 120 and 150. The difference 30 is one quarter of A’s 120."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-58",
+    "section": "Numerical ability",
+    "topic": "Data interpretation",
+    "en": "In a group of 480 loan applications, 45% were for housing and 30% for vehicles. The remainder were education loans. If three fifths of education applications were approved, how many were approved?",
+    "options": [
+      "84",
+      "96",
+      "60",
+      "72",
+      "120"
+    ],
+    "key": "D",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "Education has 25% of 480 or 120 applications. Three fifths of 120 is 72."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-59",
+    "section": "Numerical ability",
+    "topic": "Data interpretation",
+    "en": "A collection report shows ₹24 lakh in April and ₹30 lakh in May. June collections equal 90% of May. What is the average monthly collection over these three months in lakh rupees?",
+    "options": [
+      "27",
+      "28",
+      "30",
+      "26",
+      "29"
+    ],
+    "key": "A",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "June contributed 27. The three values total 81, averaging 27."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-60",
+    "section": "Numerical ability",
+    "topic": "Data interpretation",
+    "en": "Of 360 debit cards issued, 252 were activated. A second batch of 140 cards raised the overall activation rate to 74%, with no further activations in the first batch. How many cards in the second batch remained inactive?",
+    "options": [
+      "18",
+      "24",
+      "28",
+      "22",
+      "32"
+    ],
+    "key": "D",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "There are 370 active cards out of 500. The second batch contributes 118 activations, leaving 140−118=22."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-61",
+    "section": "Numerical ability",
+    "topic": "Probability",
+    "en": "A box contains five ₹1 coins and three ₹2 coins. Two are drawn without replacement. What is the probability that their total value is ₹3?",
+    "options": [
+      "3/8",
+      "5/14",
+      "13/28",
+      "9/28",
+      "15/28"
+    ],
+    "key": "E",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "Choose one coin of each value in 5×3 ways. The eight coins give 28 unordered pairs."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-62",
+    "section": "Numerical ability",
+    "topic": "Number systems",
+    "en": "What smallest positive integer must be added to 1789 to obtain a multiple of 23?",
+    "options": [
+      "3",
+      "7",
+      "11",
+      "18",
+      "5"
+    ],
+    "key": "E",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "The next multiple is 23×78=1794, five more than 1789."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-63",
+    "section": "Numerical ability",
+    "topic": "Budget",
+    "en": "A household spends 30% of income on rent and 40% of the remainder on food. If ₹12600 remains after both, what was the income?",
+    "options": [
+      "₹28000",
+      "₹42000",
+      "₹30000",
+      "₹25200",
+      "₹31500"
+    ],
+    "key": "C",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "The retained fraction is 0.7×0.6=0.42. Divide 12600 by 0.42."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-64",
+    "section": "Numerical ability",
+    "topic": "Comparison",
+    "en": "P earns 25% more than Q. Q earns 20% less than R. If P earns ₹32500, how much does R earn?",
+    "options": [
+      "₹31200",
+      "₹40625",
+      "₹26000",
+      "₹32500",
+      "₹33800"
+    ],
+    "key": "D",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "P equals 1.25 times 0.8 times R. The factors multiply to one."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-65",
+    "section": "Numerical ability",
+    "topic": "Time",
+    "en": "A clerk processes 18 files in 45 minutes at a constant rate. Starting at 10:20 am, when will 66 files be finished if a single 15-minute break occurs before completion?",
+    "options": [
+      "1:05 pm",
+      "1:20 pm",
+      "12:50 pm",
+      "1:35 pm",
+      "1:50 pm"
+    ],
+    "key": "B",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "Each file takes 2.5 minutes. Add 165 minutes of work and 15 minutes of break to the start time."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-66",
+    "section": "Reasoning ability",
+    "topic": "Ordering",
+    "en": "Five clients A,B,C,D,E arrive at different times. D is first, E last, B immediately before A and C before B. Who is third?",
+    "options": [
+      "E",
+      "C",
+      "B",
+      "A",
+      "D"
+    ],
+    "key": "C",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "The only order is D,C,B,A,E. The adjacent pair occupies positions three and four."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-67",
+    "section": "Reasoning ability",
+    "topic": "Arrangement",
+    "en": "Five desks in a row face north. T is at the centre. S sits immediately left of T. P is at the far right. R is not at either end. Who sits at the far left among P,Q,R,S,T?",
+    "options": [
+      "T",
+      "S",
+      "R",
+      "P",
+      "Q"
+    ],
+    "key": "E",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "Slots 2,3,5 hold S,T,P. R can take only slot 4, leaving slot 1 for Q."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-68",
+    "section": "Reasoning ability",
+    "topic": "Floor puzzle",
+    "en": "Six people live on floors 1 through 6, one per floor. A lives immediately above B. B is above floor 3 and below floor 5. C lives two floors below A. Which floor does C occupy?",
+    "options": [
+      "2",
+      "1",
+      "4",
+      "3",
+      "5"
+    ],
+    "key": "D",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "B is on 4 and A on 5. Moving down two floors from A gives 3."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-69",
+    "section": "Reasoning ability",
+    "topic": "Arrangement",
+    "en": "Six people sit around a table in clockwise order L,M,N,O,P,Q. M and P exchange seats. Who is opposite Q now?",
+    "options": [
+      "L",
+      "O",
+      "N",
+      "P",
+      "M"
+    ],
+    "key": "C",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "The opposite seat is three clockwise steps away. From Q those seats are L,P,N."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-70",
+    "section": "Reasoning ability",
+    "topic": "Ranking",
+    "en": "Of 48 candidates, Dev is ranked 17th from the top and Ria 12th from the bottom. No ranks tie. How many candidates are strictly between them?",
+    "options": [
+      "20",
+      "21",
+      "22",
+      "19",
+      "18"
+    ],
+    "key": "D",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "Ria is 37th from the top. Subtract Dev’s rank and exclude one endpoint to get 37−17−1."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-71",
+    "section": "Reasoning ability",
+    "topic": "Scheduling",
+    "en": "Workshops J,K,L,M,N occur once each from Monday through Friday. J is on Wednesday and K is two days after J. M is immediately before L. N cannot be on Monday. When is N?",
+    "options": [
+      "Wednesday",
+      "Tuesday",
+      "Thursday",
+      "Friday",
+      "Monday"
+    ],
+    "key": "C",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "Wednesday and Friday are taken. M and L require Monday and Tuesday. Only Thursday remains."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-72",
+    "section": "Reasoning ability",
+    "topic": "Scheduling",
+    "en": "An interview starts every half hour from 9:00 to 11:00 inclusive. Bea is scheduled just before Chen at 10:30. Dina is after Chen. Arun is earlier than Ella. What time is Ella scheduled?",
+    "options": [
+      "10:30",
+      "9:00",
+      "10:00",
+      "11:00",
+      "9:30"
+    ],
+    "key": "E",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "Bea takes 10:00 and Dina takes 11:00. Arun and Ella occupy the first two slots in that order."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-73",
+    "section": "Reasoning ability",
+    "topic": "Pairing",
+    "en": "Three people J,K,L own one device each, a phone, a tablet and a laptop in some order. J owns neither phone nor laptop. K does not own the laptop. Who owns the laptop?",
+    "options": [
+      "L",
+      "K",
+      "Cannot be determined",
+      "Either J or K",
+      "J"
+    ],
+    "key": "A",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "J has the tablet. K must take the phone, leaving the laptop for L."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-74",
+    "section": "Reasoning ability",
+    "topic": "Inequalities",
+    "en": "Given P ≥ Q > R = S ≤ T, which comparison is necessarily true?",
+    "options": [
+      "P > S",
+      "S > P",
+      "Q ≤ S",
+      "T > Q",
+      "T = R"
+    ],
+    "key": "A",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "P is at least Q and Q is strictly greater than S. T only has a lower bound."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-75",
+    "section": "Reasoning ability",
+    "topic": "Inequalities",
+    "en": "Given A < B ≤ C and D > C ≥ E, which pair of conclusions both follow?",
+    "options": [
+      "C > B and A > E",
+      "A = E and B = C",
+      "E < B and C < A",
+      "D ≤ B and E > A",
+      "A < D and E < D"
+    ],
+    "key": "E",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "A is below B and hence below D. E cannot exceed C, which is strictly below D. The other pairs add unwarranted comparisons."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-76",
+    "section": "Reasoning ability",
+    "topic": "Inequalities",
+    "en": "J is faster than K and L. M is slower than L but faster than K. N finishes ahead of J. With no ties, how many competitors finish ahead of M?",
+    "options": [
+      "1",
+      "2",
+      "4",
+      "3",
+      "Cannot be determined"
+    ],
+    "key": "D",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "The order is N,J,L,M,K. Three competitors finish ahead of M."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-77",
+    "section": "Reasoning ability",
+    "topic": "Syllogism",
+    "en": "All folders are labelled. No labelled object is discarded. Some envelopes are folders. Which conclusion is necessary?",
+    "options": [
+      "Some envelopes are not discarded",
+      "No envelope is a folder",
+      "All labelled objects are folders",
+      "Some folders are discarded",
+      "Every envelope is labelled"
+    ],
+    "key": "A",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "At least one envelope is a folder. It must be labelled and therefore cannot be discarded."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-78",
+    "section": "Reasoning ability",
+    "topic": "Syllogism",
+    "en": "Some clerks are cyclists. All cyclists are swimmers. No swimmer is a pilot. Which conclusion must hold?",
+    "options": [
+      "No clerk is a pilot",
+      "All swimmers cycle",
+      "Some pilots are cyclists",
+      "All clerks swim",
+      "Some clerks are not pilots"
+    ],
+    "key": "E",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "Clerks who cycle form a nonempty subset of swimmers and are excluded from pilots. Other clerks remain unrestricted."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-79",
+    "section": "Reasoning ability",
+    "topic": "Syllogism",
+    "en": "Every tulip is a flower. Some flowers are yellow. Which claim about tulips follows from these premises alone?",
+    "options": [
+      "No definite colour conclusion follows",
+      "All tulips are yellow",
+      "No tulip is yellow",
+      "Some tulips are yellow",
+      "Some tulips are not yellow"
+    ],
+    "key": "A",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "The yellow flowers need not include tulips. The premises also allow all tulips to be yellow, so neither colour claim is forced."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-80",
+    "section": "Reasoning ability",
+    "topic": "Coding",
+    "en": "In a code, “red round bag” is “ka mo ti”, “red small box” is “su ka pe”, and “round box” is “mo pe”. Each word has a distinct code and order may change. What represents bag?",
+    "options": [
+      "pe",
+      "ti",
+      "ka",
+      "mo",
+      "su"
+    ],
+    "key": "B",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "The common word red gives ka. Round corresponds to mo from the first and third phrases. The remaining code for bag is ti."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-81",
+    "section": "Reasoning ability",
+    "topic": "Coding",
+    "en": "A code advances letters in odd positions by one and moves those in even positions back one, wrapping cyclically. Positions start at 1. What is the code for BANK?",
+    "options": [
+      "CZOL",
+      "CZOJ",
+      "AZMJ",
+      "CANK",
+      "CBOL"
+    ],
+    "key": "B",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "B advances to C, A retreats to Z, N advances to O and K retreats to J."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-82",
+    "section": "Reasoning ability",
+    "topic": "Coding",
+    "en": "Assign A=1 through Z=26. A word’s score is twice the first letter value plus the last letter value. Which word scores 38?",
+    "options": [
+      "KITE",
+      "MINT",
+      "LAMP",
+      "NOTE",
+      "JAR"
+    ],
+    "key": "E",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "J contributes 20 and R contributes 18, totalling 38. The other totals are 27,40,46 and 33."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-83",
+    "section": "Reasoning ability",
+    "topic": "Series",
+    "en": "Starting with AZ, each first letter advances by three and each second letter retreats by two. What is the fifth pair?",
+    "options": [
+      "NS",
+      "MT",
+      "MR",
+      "LP",
+      "KR"
+    ],
+    "key": "C",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "The pairs are AZ,DX,GV,JT,MR. Four shifts give M and R."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-84",
+    "section": "Reasoning ability",
+    "topic": "Alphabet",
+    "en": "In the word CREDIT, replace every vowel by the next letter and every consonant by the previous letter. How many distinct letters does the result contain?",
+    "options": [
+      "2",
+      "3",
+      "6",
+      "4",
+      "5"
+    ],
+    "key": "C",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "The transformed letters are B,Q,F,C,J,S. None occurs twice."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-85",
+    "section": "Reasoning ability",
+    "topic": "Direction",
+    "en": "An agent walks 8 km north, turns right for 6 km, turns right again for 3 km and finally walks 6 km west. Where is the agent relative to the start?",
+    "options": [
+      "3 km west",
+      "11 km north",
+      "5 km north",
+      "6 km east",
+      "5 km south"
+    ],
+    "key": "C",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "The horizontal legs cancel. The vertical displacement is eight north less three south."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-86",
+    "section": "Reasoning ability",
+    "topic": "Direction",
+    "en": "A person facing south turns 90 degrees left, then 180 degrees and finally 45 degrees clockwise. Which direction is faced?",
+    "options": [
+      "North",
+      "Northwest",
+      "Southeast",
+      "Northeast",
+      "Southwest"
+    ],
+    "key": "B",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "The first turn gives east. A half turn gives west, then 45 degrees clockwise gives northwest."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-87",
+    "section": "Reasoning ability",
+    "topic": "Kinship",
+    "en": "Meera’s only brother is the father of Isha. How is Meera related to Isha?",
+    "options": [
+      "Sister",
+      "Mother",
+      "Paternal aunt",
+      "Maternal aunt",
+      "Grandmother"
+    ],
+    "key": "C",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "Meera is the sister of Isha’s father, which makes her the paternal aunt."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-88",
+    "section": "Reasoning ability",
+    "topic": "Kinship",
+    "en": "R is the mother of S. S and T are spouses. U is the father of T. How is S related to U if S is male?",
+    "options": [
+      "Maternal uncle",
+      "Father",
+      "Son-in-law",
+      "Grandson",
+      "Brother"
+    ],
+    "key": "C",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "T is U’s child. The male spouse of that child is U’s son-in-law."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-89",
+    "section": "Reasoning ability",
+    "topic": "Input output",
+    "en": "A machine moves the smallest remaining number to the next position on the left, preserving the order of all other numbers. Starting with 42,17,35,9,28, what is the order after two steps?",
+    "options": [
+      "9,17,28,35,42",
+      "17,9,42,35,28",
+      "9,17,35,42,28",
+      "9,17,42,35,28",
+      "9,42,17,35,28"
+    ],
+    "key": "D",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "First move 9 to the front. Next extract 17 from the unsorted suffix, leaving 42,35,28 in their original order."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-90",
+    "section": "Reasoning ability",
+    "topic": "Classification",
+    "en": "Which pair violates the rule that the second number is the square of the first minus one?",
+    "options": [
+      "8 and 65",
+      "4 and 15",
+      "6 and 35",
+      "5 and 24",
+      "7 and 48"
+    ],
+    "key": "A",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "Eight squared minus one is 63. The four other pairs all satisfy the stated rule."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-91",
+    "section": "Reasoning ability",
+    "topic": "Counting",
+    "en": "How many adjacent digit pairs in 5632418 have the second digit exactly one greater than the first?",
+    "options": [
+      "4",
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "key": "C",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "Only 56 qualifies. The remaining pairs are 63,32,24,41 and 18."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-92",
+    "section": "Reasoning ability",
+    "topic": "Data sufficiency",
+    "en": "Can the length of a rectangle be determined? I: The perimeter is 44 cm. II: Its length exceeds its width by 4 cm.",
+    "options": [
+      "Only I suffices",
+      "Both together suffice, neither alone",
+      "Only II suffices",
+      "Either alone suffices",
+      "Even both are insufficient"
+    ],
+    "key": "B",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "The sides sum to 22 and differ by 4. Together these give length 13 cm. Either equation alone permits multiple lengths."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-93",
+    "section": "Reasoning ability",
+    "topic": "Decision rules",
+    "en": "A form is accepted only when both ID and address checks pass. If just the address check fails it goes for review. Any ID failure leads to rejection. What happens if both fail?",
+    "options": [
+      "Address review",
+      "Decision cannot be made",
+      "Automatically corrected",
+      "Rejected",
+      "Accepted"
+    ],
+    "key": "D",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "An ID failure always leads to rejection. Review requires a passing ID check."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-94",
+    "section": "Reasoning ability",
+    "topic": "Order",
+    "en": "Five boxes have different weights. W is lighter than V but heavier than X. Y is lighter than X. Z is between V and W in weight. Which is the middle box?",
+    "options": [
+      "W",
+      "Y",
+      "X",
+      "Z",
+      "V"
+    ],
+    "key": "A",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "The descending order is V,Z,W,X,Y. The third of five is W."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-95",
+    "section": "Reasoning ability",
+    "topic": "Calendar",
+    "en": "A non-leap year begins on Friday. What weekday is 1 March of that year?",
+    "options": [
+      "Friday",
+      "Sunday",
+      "Saturday",
+      "Monday",
+      "Tuesday"
+    ],
+    "key": "D",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "January and February have 59 days. Advancing three weekdays from Friday gives Monday."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-96",
+    "section": "Reasoning ability",
+    "topic": "Sets",
+    "en": "A training group of 75 includes 42 people who know spreadsheets and 39 who know databases. Twelve know neither. How many know both?",
+    "options": [
+      "21",
+      "6",
+      "18",
+      "12",
+      "24"
+    ],
+    "key": "C",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "The union contains 63 people. Subtract 63 from the sum 81 to get the overlap."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-97",
+    "section": "Reasoning ability",
+    "topic": "Arrangement",
+    "en": "Six files are stacked from top to bottom as P,Q,R,S,T,U. The top two are moved together to the bottom without reversing them. Which file is now fourth from the top?",
+    "options": [
+      "T",
+      "P",
+      "U",
+      "Q",
+      "S"
+    ],
+    "key": "C",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "The stack becomes R,S,T,U,P,Q. Count four positions down to U."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-98",
+    "section": "Reasoning ability",
+    "topic": "Logic",
+    "en": "Exactly one of A and B is selected. If B is selected, C must be selected. C is not selected. Which conclusion follows?",
+    "options": [
+      "A is selected",
+      "B is selected",
+      "C is selected",
+      "A and B are both selected",
+      "Neither A nor B is selected"
+    ],
+    "key": "A",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "The failure of C rules out B by contraposition. Exactly one member of the pair must be chosen."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-99",
+    "section": "Reasoning ability",
+    "topic": "Ranking",
+    "en": "A runner overtakes the person currently in third place without any other position changes. What is the runner’s new position?",
+    "options": [
+      "Third",
+      "First",
+      "Fourth",
+      "Second",
+      "Fifth"
+    ],
+    "key": "A",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "The runner takes the occupied rank of the person overtaken. Two runners remain ahead."
+  },
+  {
+    "id": "BANKING_IBPS_CLERK-02-100",
+    "section": "Reasoning ability",
+    "topic": "Word reasoning",
+    "en": "From the word TRANSACTION, delete each letter that appears more than once, removing every occurrence of such letters. Which sequence remains in the original order?",
+    "options": [
+      "RNSCIO",
+      "TARSCIO",
+      "RSCTIO",
+      "RSCIO",
+      "RSCION"
+    ],
+    "key": "D",
+    "marks": 1,
+    "type": "MCQ",
+    "explanation": "A, N and T each occur twice. Removing every copy of these leaves R,S,C,I,O in order."
+  }
+]

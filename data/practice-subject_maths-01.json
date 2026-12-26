@@ -1,0 +1,902 @@
+[
+  {
+    "id": "SUBJECT_MATHS-01-1",
+    "type": "MCQ",
+    "section": "Mathematics",
+    "topic": "Algebra",
+    "en": "What is the coefficient of x in (2x−5)(3x+4)?",
+    "options": [
+      "23",
+      "7",
+      "−7",
+      "−23"
+    ],
+    "key": "C",
+    "marks": 2,
+    "difficulty": "Standard",
+    "review": "Author checked · independent review pending",
+    "explanation": "The cross terms contribute 8x−15x=−7x."
+  },
+  {
+    "id": "SUBJECT_MATHS-01-2",
+    "type": "MCQ",
+    "section": "Mathematics",
+    "topic": "Roots",
+    "en": "For positive a, simplify √(a⁶)/a.",
+    "options": [
+      "a⁵",
+      "a³",
+      "a²",
+      "a"
+    ],
+    "key": "C",
+    "marks": 2,
+    "difficulty": "Standard",
+    "review": "Author checked · independent review pending",
+    "explanation": "The principal square root is a³ for positive a. Divide by a."
+  },
+  {
+    "id": "SUBJECT_MATHS-01-3",
+    "type": "MCQ",
+    "section": "Mathematics",
+    "topic": "Geometry",
+    "en": "A diagonal of a square is 18 cm. Find the area in cm².",
+    "options": [
+      "324",
+      "144",
+      "81",
+      "162"
+    ],
+    "key": "D",
+    "marks": 2,
+    "difficulty": "Standard",
+    "review": "Author checked · independent review pending",
+    "explanation": "The diagonal squared is twice the square of the side, giving 324/2."
+  },
+  {
+    "id": "SUBJECT_MATHS-01-4",
+    "type": "MCQ",
+    "section": "Mathematics",
+    "topic": "Polynomials",
+    "en": "Which factor divides x³−4x²+x+6?",
+    "options": [
+      "x+1",
+      "x−4",
+      "x+2",
+      "x−1"
+    ],
+    "key": "A",
+    "marks": 2,
+    "difficulty": "Standard",
+    "review": "Author checked · independent review pending",
+    "explanation": "At x=−1 the value is −1−4−1+6=0, so the factor theorem gives x+1."
+  },
+  {
+    "id": "SUBJECT_MATHS-01-5",
+    "type": "MCQ",
+    "section": "Mathematics",
+    "topic": "Arithmetic progression",
+    "en": "The fifth term is 17 and ninth term 33 in an arithmetic progression. Find the first term.",
+    "options": [
+      "−3",
+      "4",
+      "5",
+      "1"
+    ],
+    "key": "D",
+    "marks": 2,
+    "difficulty": "Standard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Four equal increases total 16. Subtract four steps of 4 from 17."
+  },
+  {
+    "id": "SUBJECT_MATHS-01-6",
+    "type": "MCQ",
+    "section": "Mathematics",
+    "topic": "Coordinate geometry",
+    "en": "Find the midpoint of the segment joining (−7,5) and (3,−9).",
+    "options": [
+      "(2,−2)",
+      "(−5,7)",
+      "(−2,−2)",
+      "(−4,−4)"
+    ],
+    "key": "C",
+    "marks": 2,
+    "difficulty": "Standard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Average each coordinate separately to get −4/2 and −4/2."
+  },
+  {
+    "id": "SUBJECT_MATHS-01-7",
+    "type": "MCQ",
+    "section": "Mathematics",
+    "topic": "Trigonometry",
+    "en": "Which is equal to sin²35°+sin²55°?",
+    "options": [
+      "√3/2",
+      "1/2",
+      "1",
+      "2"
+    ],
+    "key": "C",
+    "marks": 2,
+    "difficulty": "Standard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Use sin 55°=cos 35°, then apply the sum of squares identity."
+  },
+  {
+    "id": "SUBJECT_MATHS-01-8",
+    "type": "MCQ",
+    "section": "Mathematics",
+    "topic": "Sets",
+    "en": "A set with six elements has how many proper subsets including the empty set?",
+    "options": [
+      "36",
+      "64",
+      "62",
+      "63"
+    ],
+    "key": "D",
+    "marks": 2,
+    "difficulty": "Standard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Each element has two membership choices. Remove only the entire set from 2⁶."
+  },
+  {
+    "id": "SUBJECT_MATHS-01-9",
+    "type": "MCQ",
+    "section": "Mathematics",
+    "topic": "Probability",
+    "en": "A fair coin is tossed four times. Find the probability of exactly one tail.",
+    "options": [
+      "1/2",
+      "3/8",
+      "1/16",
+      "1/4"
+    ],
+    "key": "D",
+    "marks": 2,
+    "difficulty": "Standard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Four positions can contain the sole tail among sixteen equally likely sequences."
+  },
+  {
+    "id": "SUBJECT_MATHS-01-10",
+    "type": "MCQ",
+    "section": "Mathematics",
+    "topic": "Integers",
+    "en": "Find the least positive residue of −71 modulo 12.",
+    "options": [
+      "5",
+      "11",
+      "1",
+      "7"
+    ],
+    "key": "C",
+    "marks": 2,
+    "difficulty": "Standard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Adding six multiples of 12 to −71 gives 1 in the required range."
+  },
+  {
+    "id": "SUBJECT_MATHS-01-11",
+    "type": "MCQ",
+    "section": "Mathematics",
+    "topic": "Factorisation",
+    "en": "How many positive divisors of 720 are multiples of 12?",
+    "options": [
+      "15",
+      "12",
+      "24",
+      "18"
+    ],
+    "key": "B",
+    "marks": 2,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Write each as 12k. Then k divides 60=2²×3×5, with 3×2×2 choices."
+  },
+  {
+    "id": "SUBJECT_MATHS-01-12",
+    "type": "MCQ",
+    "section": "Mathematics",
+    "topic": "Algebra",
+    "en": "Given positive x+y=10 and x²+y²=58, compute the magnitude of x−y.",
+    "options": [
+      "2",
+      "4",
+      "8",
+      "6"
+    ],
+    "key": "B",
+    "marks": 2,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "The squared difference is 2×58−100=16. Its positive square root is 4."
+  },
+  {
+    "id": "SUBJECT_MATHS-01-13",
+    "type": "MCQ",
+    "section": "Mathematics",
+    "topic": "Geometry",
+    "en": "The internal angles of a convex polygon total three times the sum of one set of exterior angles. How many sides?",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "key": "C",
+    "marks": 2,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Interior total is 1080°. Divide by 180 and add two to recover eight sides."
+  },
+  {
+    "id": "SUBJECT_MATHS-01-14",
+    "type": "MCQ",
+    "section": "Mathematics",
+    "topic": "Exponents",
+    "en": "Solve 9^x−4×3^x+3=0 over the reals. Find the sum of the solutions.",
+    "options": [
+      "4",
+      "3",
+      "1",
+      "0"
+    ],
+    "key": "C",
+    "marks": 2,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Put t=3^x. Factor (t−1)(t−3)=0. The two x values are zero and one."
+  },
+  {
+    "id": "SUBJECT_MATHS-01-15",
+    "type": "MCQ",
+    "section": "Mathematics",
+    "topic": "Number theory",
+    "en": "Find the last two decimal digits of 25^17 + 76^12.",
+    "options": [
+      "76",
+      "51",
+      "25",
+      "01"
+    ],
+    "key": "D",
+    "marks": 2,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Both 25 and 76 square to themselves modulo 100. Add the residues to get 101."
+  },
+  {
+    "id": "SUBJECT_MATHS-01-16",
+    "type": "MCQ",
+    "section": "Mathematics",
+    "topic": "Linear equations",
+    "en": "For which k are 2x+3y=7 and 6x+ky=20 inconsistent?",
+    "options": [
+      "9",
+      "10",
+      "6",
+      "7"
+    ],
+    "key": "A",
+    "marks": 2,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "The second left side becomes triple the first at k=9 but the right side would need 21."
+  },
+  {
+    "id": "SUBJECT_MATHS-01-17",
+    "type": "MCQ",
+    "section": "Mathematics",
+    "topic": "Statistics",
+    "en": "Four numbers have mean 12 and population variance 9. What is the sum of their squares?",
+    "options": [
+      "576",
+      "180",
+      "585",
+      "612"
+    ],
+    "key": "D",
+    "marks": 2,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Mean square equals variance plus squared mean, 153. Multiply by four observations."
+  },
+  {
+    "id": "SUBJECT_MATHS-01-18",
+    "type": "MCQ",
+    "section": "Mathematics",
+    "topic": "Similarity",
+    "en": "A line parallel to a triangle’s base divides its area equally. What fraction of a side, measured from the apex, lies above the line?",
+    "options": [
+      "1/4",
+      "√3/2",
+      "1/√2",
+      "1/2"
+    ],
+    "key": "C",
+    "marks": 2,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "The upper triangle is similar. Linear scale is the square root of the area fraction."
+  },
+  {
+    "id": "SUBJECT_MATHS-01-19",
+    "type": "MCQ",
+    "section": "Mathematics",
+    "topic": "Quadratics",
+    "en": "For x²−(m+2)x+2m=0, the roots differ by 5 in magnitude of their difference. Find the sum of possible m values.",
+    "options": [
+      "−3",
+      "4",
+      "10",
+      "7"
+    ],
+    "key": "B",
+    "marks": 2,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Factor into (x−2)(x−m). The two m values 7 and −3 sum to 4."
+  },
+  {
+    "id": "SUBJECT_MATHS-01-20",
+    "type": "MCQ",
+    "section": "Mathematics",
+    "topic": "Circle geometry",
+    "en": "A right triangle inscribed in a circle has perpendicular sides in ratio 5:12. The circle radius is 26 cm. Find its area in cm², referring to the triangle.",
+    "options": [
+      "240",
+      "960",
+      "480",
+      "600"
+    ],
+    "key": "C",
+    "marks": 2,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "The diameter 52 is the hypotenuse, so scale the 5,12,13 triple by four. Half of 20×48 is 480."
+  },
+  {
+    "id": "SUBJECT_MATHS-01-21",
+    "type": "MCQ",
+    "section": "Mathematics",
+    "topic": "Logs",
+    "en": "For positive x with log₂x+log₄x=9, determine x.",
+    "options": [
+      "64",
+      "32",
+      "128",
+      "512"
+    ],
+    "key": "A",
+    "marks": 2,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "The second logarithm is half the first. Thus log₂x=6 and x=64."
+  },
+  {
+    "id": "SUBJECT_MATHS-01-22",
+    "type": "MCQ",
+    "section": "Mathematics",
+    "topic": "Sequence",
+    "en": "A sequence satisfies a₁=3 and aₙ₊₁=2aₙ+5. Find a₆.",
+    "options": [
+      "256",
+      "251",
+      "261",
+      "123"
+    ],
+    "key": "B",
+    "marks": 2,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Adding five turns it into a doubling sequence. Compute 8×2⁵−5."
+  },
+  {
+    "id": "SUBJECT_MATHS-01-23",
+    "type": "MCQ",
+    "section": "Mathematics",
+    "topic": "Combinations",
+    "en": "From six men and five women form a committee of four containing exactly two women. How many choices?",
+    "options": [
+      "180",
+      "240",
+      "150",
+      "300"
+    ],
+    "key": "C",
+    "marks": 2,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Choose two of each group independently. Multiply 10 by 15."
+  },
+  {
+    "id": "SUBJECT_MATHS-01-24",
+    "type": "MCQ",
+    "section": "Mathematics",
+    "topic": "Coordinate geometry",
+    "en": "Find the slope of a line perpendicular to the segment from (1,4) to (7,1).",
+    "options": [
+      "1/2",
+      "−1/2",
+      "−2",
+      "2"
+    ],
+    "key": "D",
+    "marks": 2,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Original slope is −3/6. Its negative reciprocal is positive two."
+  },
+  {
+    "id": "SUBJECT_MATHS-01-25",
+    "type": "MCQ",
+    "section": "Mathematics",
+    "topic": "Mensuration",
+    "en": "A cuboid of dimensions 3,4,5 cm is enlarged proportionally until its surface area is 376 cm². Find the new volume in cm³.",
+    "options": [
+      "480",
+      "360",
+      "720",
+      "240"
+    ],
+    "key": "A",
+    "marks": 2,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Original area is 2(12+20+15)=94. The area quadruples so lengths double and volume grows eightfold."
+  },
+  {
+    "id": "SUBJECT_MATHS-01-26",
+    "type": "MCQ",
+    "section": "Mathematics",
+    "topic": "Trigonometry",
+    "en": "If tan θ=2, evaluate (sin θ+cos θ)².",
+    "options": [
+      "9/5",
+      "2",
+      "4/5",
+      "3/5"
+    ],
+    "key": "A",
+    "marks": 2,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Divide by sin²θ+cos²θ and cancel cos²θ to obtain (2+1)²/(4+1)."
+  },
+  {
+    "id": "SUBJECT_MATHS-01-27",
+    "type": "MCQ",
+    "section": "Mathematics",
+    "topic": "Counting",
+    "en": "How many different arrangements of LEVEL have their two Es adjacent?",
+    "options": [
+      "18",
+      "24",
+      "6",
+      "12"
+    ],
+    "key": "D",
+    "marks": 2,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Combine EE into one unit. Four units remain, two of which are identical Ls. Divide 4! by 2."
+  },
+  {
+    "id": "SUBJECT_MATHS-01-28",
+    "type": "MCQ",
+    "section": "Mathematics",
+    "topic": "Inequalities",
+    "en": "How many integers x satisfy (x−5)(x+3)<0 and x²≥4?",
+    "options": [
+      "7",
+      "5",
+      "6",
+      "4"
+    ],
+    "key": "D",
+    "marks": 2,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Between −3 and 5 exclude −1,0,1. The remaining integers are −2,2,3,4."
+  },
+  {
+    "id": "SUBJECT_MATHS-01-29",
+    "type": "MCQ",
+    "section": "Mathematics",
+    "topic": "Algebra",
+    "en": "For unequal real a,b with a²+ab+b²=19 and a−b=2, evaluate a³−b³.",
+    "options": [
+      "40",
+      "38",
+      "21",
+      "36"
+    ],
+    "key": "B",
+    "marks": 2,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Factor the difference of cubes as (a−b)(a²+ab+b²). Both factors are supplied."
+  },
+  {
+    "id": "SUBJECT_MATHS-01-30",
+    "type": "MCQ",
+    "section": "Mathematics",
+    "topic": "Remainders",
+    "en": "A polynomial leaves remainder 4 on division by x−1 and 10 on division by x−3. Find its remainder on division by (x−1)(x−3).",
+    "options": [
+      "3x+1",
+      "6x−2",
+      "4x",
+      "2x+2"
+    ],
+    "key": "A",
+    "marks": 2,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "The remainder has degree below two. Its graph passes through (1,4) and (3,10), giving slope 3 and intercept 1."
+  },
+  {
+    "id": "SUBJECT_MATHS-01-31",
+    "type": "MCQ",
+    "section": "Mathematics",
+    "topic": "Geometric progression",
+    "en": "Three positive terms in geometric progression have product 216. Their sum is 21. Find the largest.",
+    "options": [
+      "9",
+      "15",
+      "18",
+      "12"
+    ],
+    "key": "D",
+    "marks": 2,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "The middle is ∛216=6. The outer terms sum to 15 and multiply to 36, so they are 3 and 12."
+  },
+  {
+    "id": "SUBJECT_MATHS-01-32",
+    "type": "MCQ",
+    "section": "Mathematics",
+    "topic": "Coordinate geometry",
+    "en": "What is the shortest distance from (2,−1) to the line 3x+4y=17?",
+    "options": [
+      "3",
+      "5",
+      "2",
+      "15"
+    ],
+    "key": "A",
+    "marks": 2,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "The residual magnitude is 15 and the normal length is 5. Their quotient gives the perpendicular distance."
+  },
+  {
+    "id": "SUBJECT_MATHS-01-33",
+    "type": "MCQ",
+    "section": "Mathematics",
+    "topic": "Sets",
+    "en": "Two finite sets have union size 16 and intersection size 4. If their sizes differ by 6, how many elements are exclusive to the larger?",
+    "options": [
+      "13",
+      "7",
+      "10",
+      "9"
+    ],
+    "key": "D",
+    "marks": 2,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "The sizes sum to 20 and differ by 6, so the larger has 13. Remove the four common elements."
+  },
+  {
+    "id": "SUBJECT_MATHS-01-34",
+    "type": "MCQ",
+    "section": "Mathematics",
+    "topic": "Series",
+    "en": "Find the sum 1×2+2×3+…+10×11.",
+    "options": [
+      "550",
+      "495",
+      "440",
+      "385"
+    ],
+    "key": "C",
+    "marks": 2,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Split k(k+1) into k²+k. Their sums through ten are 385 and 55."
+  },
+  {
+    "id": "SUBJECT_MATHS-01-35",
+    "type": "MCQ",
+    "section": "Mathematics",
+    "topic": "Algebra",
+    "en": "The product of two positive integers is 540 and their HCF is 6. What is the greatest possible sum?",
+    "options": [
+      "48",
+      "60",
+      "90",
+      "96"
+    ],
+    "key": "D",
+    "marks": 2,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Divide both by six. The reduced coprime factors multiply to 15 and their largest sum occurs at 1 and 15. Restore the factor six."
+  },
+  {
+    "id": "SUBJECT_MATHS-01-36",
+    "type": "MCQ",
+    "section": "Mathematics",
+    "topic": "Combinatorics",
+    "en": "How many five-digit numbers formed using 1,2,3,4,5 exactly once have the even digits separated by exactly one digit?",
+    "options": [
+      "24",
+      "60",
+      "36",
+      "48"
+    ],
+    "key": "C",
+    "marks": 2,
+    "difficulty": "Advanced",
+    "review": "Author checked · independent review pending",
+    "explanation": "There are three position pairs two places apart. Assign even digits in two ways and remaining digits in six ways."
+  },
+  {
+    "id": "SUBJECT_MATHS-01-37",
+    "type": "MCQ",
+    "section": "Mathematics",
+    "topic": "Probability",
+    "en": "Three independent fair dice are rolled. What is the probability the maximum is exactly five?",
+    "options": [
+      "61/216",
+      "1/6",
+      "25/36",
+      "125/216"
+    ],
+    "key": "A",
+    "marks": 2,
+    "difficulty": "Advanced",
+    "review": "Author checked · independent review pending",
+    "explanation": "Subtract the 4³ outcomes bounded by four from the 5³ bounded by five. Divide by 6³."
+  },
+  {
+    "id": "SUBJECT_MATHS-01-38",
+    "type": "MCQ",
+    "section": "Mathematics",
+    "topic": "Divisibility",
+    "en": "How many ordered positive integer pairs have gcd 12 and lcm 720?",
+    "options": [
+      "12",
+      "6",
+      "16",
+      "8"
+    ],
+    "key": "D",
+    "marks": 2,
+    "difficulty": "Advanced",
+    "review": "Author checked · independent review pending",
+    "explanation": "After division by 12, coprime factors must multiply to 60. The prime-power blocks 4,3,5 each choose one of two sides."
+  },
+  {
+    "id": "SUBJECT_MATHS-01-39",
+    "type": "MCQ",
+    "section": "Mathematics",
+    "topic": "Optimisation",
+    "en": "For positive x,y with 2x+3y=24, what is the greatest possible xy?",
+    "options": [
+      "36",
+      "12",
+      "24",
+      "48"
+    ],
+    "key": "C",
+    "marks": 2,
+    "difficulty": "Advanced",
+    "review": "Author checked · independent review pending",
+    "explanation": "The product of 2x and 3y is maximal when both equal 12. Divide 144 by six, giving 24."
+  },
+  {
+    "id": "SUBJECT_MATHS-01-40",
+    "type": "MCQ",
+    "section": "Mathematics",
+    "topic": "Geometry",
+    "en": "A triangle has sides 10,17,21. Find the radius of the inscribed circle.",
+    "options": [
+      "3",
+      "4",
+      "7/2",
+      "9/2"
+    ],
+    "key": "C",
+    "marks": 2,
+    "difficulty": "Advanced",
+    "review": "Author checked · independent review pending",
+    "explanation": "Semiperimeter is 24. Heron’s formula gives √(24×14×7×3)=84. Divide by 24."
+  },
+  {
+    "id": "SUBJECT_MATHS-01-41",
+    "type": "MCQ",
+    "section": "Mathematics",
+    "topic": "Quadratic bounds",
+    "en": "Find the least integer k such that x²−6x+k is positive for every real x.",
+    "options": [
+      "8",
+      "9",
+      "12",
+      "10"
+    ],
+    "key": "D",
+    "marks": 2,
+    "difficulty": "Advanced",
+    "review": "Author checked · independent review pending",
+    "explanation": "The completed square is (x−3)²+k−9. Its minimum must exceed zero, so k must exceed nine."
+  },
+  {
+    "id": "SUBJECT_MATHS-01-42",
+    "type": "MCQ",
+    "section": "Mathematics",
+    "topic": "Nested algebra",
+    "en": "If x+1/x=3, find x⁴+1/x⁴ without solving for x.",
+    "options": [
+      "47",
+      "49",
+      "43",
+      "79"
+    ],
+    "key": "A",
+    "marks": 2,
+    "difficulty": "Advanced",
+    "review": "Author checked · independent review pending",
+    "explanation": "Squaring and subtracting two yields 7 for the second powers. Repeat to obtain 49−2=47."
+  },
+  {
+    "id": "SUBJECT_MATHS-01-43",
+    "type": "MCQ",
+    "section": "Mathematics",
+    "topic": "Modular arithmetic",
+    "en": "Find the smallest positive n such that 7n leaves remainder 5 modulo 11 and n is even.",
+    "options": [
+      "8",
+      "16",
+      "20",
+      "18"
+    ],
+    "key": "D",
+    "marks": 2,
+    "difficulty": "Advanced",
+    "review": "Author checked · independent review pending",
+    "explanation": "Inverse of 7 modulo 11 is 8. Thus n≡40≡7. The first even representative is 18."
+  },
+  {
+    "id": "SUBJECT_MATHS-01-44",
+    "type": "MCQ",
+    "section": "Mathematics",
+    "topic": "Counting",
+    "en": "How many nonnegative integer triples x,y,z satisfy x+y+z=8 with each at most four?",
+    "options": [
+      "15",
+      "21",
+      "12",
+      "18"
+    ],
+    "key": "A",
+    "marks": 2,
+    "difficulty": "Advanced",
+    "review": "Author checked · independent review pending",
+    "explanation": "There are 45 unrestricted triples. For one specified variable at least five there are ten. Such violations cannot overlap, leaving 45−30."
+  },
+  {
+    "id": "SUBJECT_MATHS-01-45",
+    "type": "MCQ",
+    "section": "Mathematics",
+    "topic": "Functions",
+    "en": "An affine function f has positive slope and satisfies f(f(x))=9x+8 for all x. Find f(5).",
+    "options": [
+      "13",
+      "23",
+      "19",
+      "17"
+    ],
+    "key": "D",
+    "marks": 2,
+    "difficulty": "Advanced",
+    "review": "Author checked · independent review pending",
+    "explanation": "The slope squares to nine so it is three. The intercept b satisfies 4b=8, giving f(5)=15+2."
+  },
+  {
+    "id": "SUBJECT_MATHS-01-46",
+    "type": "MCQ",
+    "section": "Mathematics",
+    "topic": "Geometry",
+    "en": "A circle is inscribed in a square of side 12. A second square is inscribed in that circle. Find the area inside the first square but outside the second.",
+    "options": [
+      "144−36π",
+      "36",
+      "72",
+      "48"
+    ],
+    "key": "C",
+    "marks": 2,
+    "difficulty": "Advanced",
+    "review": "Author checked · independent review pending",
+    "explanation": "The smaller square has diagonal 12 and area 72. Subtract from the outer area 144."
+  },
+  {
+    "id": "SUBJECT_MATHS-01-47",
+    "type": "MCQ",
+    "section": "Mathematics",
+    "topic": "Number theory",
+    "en": "Find the highest exponent k such that 12^k divides 30 factorial.",
+    "options": [
+      "13",
+      "26",
+      "14",
+      "12"
+    ],
+    "key": "A",
+    "marks": 2,
+    "difficulty": "Advanced",
+    "review": "Author checked · independent review pending",
+    "explanation": "There are 15+7+3+1=26 factors of two and 10+3+1=14 factors of three. Each 12 consumes two twos, limiting k to 13."
+  },
+  {
+    "id": "SUBJECT_MATHS-01-48",
+    "type": "MCQ",
+    "section": "Mathematics",
+    "topic": "Probability",
+    "en": "A bag is chosen equally between A with two red and one green and B with one red and three green. Two balls drawn without replacement are both green. What is the posterior probability of B?",
+    "options": [
+      "1",
+      "3/4",
+      "2/3",
+      "1/2"
+    ],
+    "key": "A",
+    "marks": 2,
+    "difficulty": "Advanced",
+    "review": "Author checked · independent review pending",
+    "explanation": "Bag A has only one green ball, so the observed event is impossible for A. It has positive probability under B."
+  },
+  {
+    "id": "SUBJECT_MATHS-01-49",
+    "type": "MCQ",
+    "section": "Mathematics",
+    "topic": "Sequences",
+    "en": "A sequence of positive numbers has first term 1 and obeys 1/aₙ₊₁=1/aₙ+2. What is the sum of aₙaₙ₊₁ from n=1 to 9?",
+    "options": [
+      "9/19",
+      "1/19",
+      "9/17",
+      "18/19"
+    ],
+    "key": "A",
+    "marks": 2,
+    "difficulty": "Advanced",
+    "review": "Author checked · independent review pending",
+    "explanation": "Rearranging yields 2aₙaₙ₊₁=aₙ−aₙ₊₁. The sum telescopes to (1−1/19)/2."
+  },
+  {
+    "id": "SUBJECT_MATHS-01-50",
+    "type": "MCQ",
+    "section": "Mathematics",
+    "topic": "Absolute values",
+    "en": "For real x, what is the length of the solution interval to abs(x−2)+abs(x−8)≤10?",
+    "options": [
+      "6",
+      "10",
+      "8",
+      "12"
+    ],
+    "key": "B",
+    "marks": 2,
+    "difficulty": "Advanced",
+    "review": "Author checked · independent review pending",
+    "explanation": "Between 2 and 8 the sum is 6. Outside this interval each extra unit adds two, extending each end by two units to [0,10]."
+  }
+]

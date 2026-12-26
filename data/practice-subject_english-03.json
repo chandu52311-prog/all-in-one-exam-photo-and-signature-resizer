@@ -1,0 +1,967 @@
+[
+  {
+    "id": "SUBJECT_ENGLISH-03-1",
+    "type": "MCQ",
+    "section": "English",
+    "en": "A clerk writes that the figures are provisional. What should readers understand?",
+    "topic": "Vocabulary in context",
+    "options": [
+      "They were independently certified",
+      "They may be revised",
+      "They exclude estimates",
+      "They are overdue"
+    ],
+    "key": "B",
+    "marks": 1,
+    "explanation": "A provisional figure is used for now, pending confirmation. It need not be late or independently checked.",
+    "difficulty": "Standard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Vocabulary in context"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-03-2",
+    "type": "MCQ",
+    "section": "English",
+    "en": "The auditor found a discrepancy between two ledgers. What did the auditor detect?",
+    "topic": "Vocabulary in context",
+    "options": [
+      "A missing ledger",
+      "A rounding rule",
+      "An inconsistency",
+      "A deliberate fraud"
+    ],
+    "key": "C",
+    "marks": 1,
+    "explanation": "A discrepancy is a mismatch. The word identifies the difference without establishing its cause or intent.",
+    "difficulty": "Standard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Vocabulary in context"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-03-3",
+    "type": "MCQ",
+    "section": "English",
+    "en": "A permit is valid for three consecutive days. Which dates satisfy the condition?",
+    "topic": "Vocabulary in context",
+    "options": [
+      "1 May and the next two Fridays",
+      "The first three Sundays in May",
+      "Every Monday for three weeks",
+      "30 April through 2 May inclusive"
+    ],
+    "key": "D",
+    "marks": 1,
+    "explanation": "Consecutive days follow without a gap. A month boundary does not interrupt the sequence.",
+    "difficulty": "Standard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Vocabulary in context"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-03-4",
+    "type": "MCQ",
+    "section": "English",
+    "en": "Which phrase means to withdraw a formally issued order?",
+    "topic": "Vocabulary in context",
+    "options": [
+      "Circulate the order",
+      "Ratify the order",
+      "Rescind the order",
+      "Invoke the order"
+    ],
+    "key": "C",
+    "marks": 1,
+    "explanation": "Rescind cancels an existing decision. Ratification confirms it and invocation relies on its authority.",
+    "difficulty": "Standard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Vocabulary in context"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-03-5",
+    "type": "MCQ",
+    "section": "English",
+    "en": "Which verb fits the sentence “The chair asked members to ___ from voting on their own applications”?",
+    "topic": "Vocabulary in context",
+    "options": [
+      "decline",
+      "dissent",
+      "resist",
+      "abstain"
+    ],
+    "key": "D",
+    "marks": 1,
+    "explanation": "Abstain from means deliberately refrain from an action. Dissent from expresses disagreement rather than nonparticipation.",
+    "difficulty": "Standard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Vocabulary in context"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-03-6",
+    "type": "MCQ",
+    "section": "English",
+    "en": "A map marks a path as impassable. What does the label describe?",
+    "topic": "Word choice",
+    "options": [
+      "Whether the path is signposted",
+      "Whether travellers can get through",
+      "Whether a toll is payable",
+      "Whether access is lawful"
+    ],
+    "key": "B",
+    "marks": 1,
+    "explanation": "Impassable describes an inability to travel through. A prohibition would instead concern permission.",
+    "difficulty": "Standard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Word choice"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-03-7",
+    "type": "MCQ",
+    "section": "English",
+    "en": "Which spelling completes “The architect ordered writing ___ embossed with the firm's crest”?",
+    "topic": "Word choice",
+    "options": [
+      "stationery",
+      "stationary",
+      "stationing",
+      "stationarity"
+    ],
+    "key": "A",
+    "marks": 1,
+    "explanation": "Stationery includes writing paper and envelopes. Stationary describes something that is still.",
+    "difficulty": "Standard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Word choice"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-03-8",
+    "type": "MCQ",
+    "section": "English",
+    "en": "Which sentence correctly uses a possessive for a room shared by several nurses?",
+    "topic": "Word choice",
+    "options": [
+      "The nurses’ room is upstairs.",
+      "The nurse’s room serves only her.",
+      "The nurse room belongs upstairs.",
+      "The nurses room’s upstairs."
+    ],
+    "key": "A",
+    "marks": 1,
+    "explanation": "The regular plural nurses ends in s, so its plural possessive takes a final apostrophe. The singular possessive indicates one nurse.",
+    "difficulty": "Standard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Word choice"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-03-9",
+    "type": "MCQ",
+    "section": "English",
+    "en": "The report says the town is prone to flooding. Which word best replaces prone in this context?",
+    "topic": "Word choice",
+    "options": [
+      "Adjacent",
+      "Opposed",
+      "Susceptible",
+      "Immune"
+    ],
+    "key": "C",
+    "marks": 1,
+    "explanation": "Susceptible to indicates a tendency to be affected. Immune to would reverse the meaning.",
+    "difficulty": "Standard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Word choice"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-03-10",
+    "type": "MCQ",
+    "section": "English",
+    "en": "A compromise broke the deadlock. What changed?",
+    "topic": "Word choice",
+    "options": [
+      "The parties could make progress again",
+      "The vote became unanimous",
+      "One party withdrew completely",
+      "The dispute went to court"
+    ],
+    "key": "A",
+    "marks": 1,
+    "explanation": "A deadlock prevents progress. Breaking it does not establish unanimity or identify any legal procedure.",
+    "difficulty": "Standard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Word choice"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-03-11",
+    "type": "MCQ",
+    "section": "English",
+    "en": "Choose the verb in “Neither the inventory of tools nor the delivery notes ___ been signed.”",
+    "topic": "Sentence construction",
+    "options": [
+      "has",
+      "have",
+      "was",
+      "is"
+    ],
+    "key": "B",
+    "marks": 1,
+    "explanation": "With neither…nor and subjects of different numbers, standard proximity agreement follows the nearer plural notes. The perfect passive needs have been signed.",
+    "difficulty": "Hard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Sentence construction"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-03-12",
+    "type": "MCQ",
+    "section": "English",
+    "en": "Which revision makes the caretaker the person walking through the shed?",
+    "topic": "Sentence construction",
+    "options": [
+      "While walking through the shed, water dripped on the caretaker.",
+      "Walking through the shed, the roof seemed unsafe to the caretaker.",
+      "Walking through the shed, a leak caught the caretaker’s eye.",
+      "Walking through the shed, the caretaker spotted a leak."
+    ],
+    "key": "D",
+    "marks": 1,
+    "explanation": "The understood subject of the opening modifier must be the walker. The main clause must name the caretaker as its subject, since a leak, water or a roof cannot be the walker.",
+    "difficulty": "Hard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Sentence construction"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-03-13",
+    "type": "MCQ",
+    "section": "English",
+    "en": "Complete “By the time the panel met last Friday, the secretary ___ every objection the previous week.”",
+    "topic": "Sentence construction",
+    "options": [
+      "would log tomorrow",
+      "had logged",
+      "has logged",
+      "will have logged"
+    ],
+    "key": "B",
+    "marks": 1,
+    "explanation": "Logging was complete before the past meeting. The past perfect marks that earlier past event.",
+    "difficulty": "Hard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Sentence construction"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-03-14",
+    "type": "MCQ",
+    "section": "English",
+    "en": "Which wording means that the editor checked the dates and nothing else?",
+    "topic": "Sentence construction",
+    "options": [
+      "Only the editor checked the dates.",
+      "The editor checked the dates only yesterday.",
+      "The editor alone checked the dates.",
+      "The editor checked only the dates."
+    ],
+    "key": "D",
+    "marks": 1,
+    "explanation": "Only immediately before the object restricts what was checked. Alone and initial only restrict who did it.",
+    "difficulty": "Hard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Sentence construction"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-03-15",
+    "type": "MCQ",
+    "section": "English",
+    "en": "Which sentence preserves parallel structure after “The course teaches recruits to”?",
+    "topic": "Sentence construction",
+    "options": [
+      "read maps, estimate distances and signalling for help.",
+      "read maps, estimating distances and signals for help.",
+      "read maps, estimate distances and signal for help.",
+      "read maps, distance estimation and to signal for help."
+    ],
+    "key": "C",
+    "marks": 1,
+    "explanation": "One infinitive marker can govern the three base verbs read, estimate and signal. Mixing noun phrases or participles breaks that pattern.",
+    "difficulty": "Hard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Sentence construction"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-03-16",
+    "type": "MCQ",
+    "section": "English",
+    "en": "Complete “I would rather you ___ the draft until I have checked the names.”",
+    "topic": "Grammar and scope",
+    "options": [
+      "do not circulated",
+      "did not circulate",
+      "will not circulate",
+      "not circulating"
+    ],
+    "key": "B",
+    "marks": 1,
+    "explanation": "With a separate subject after would rather, a past form can express a present or future preference. The prohibition concerns circulation before checking.",
+    "difficulty": "Hard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Grammar and scope"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-03-17",
+    "type": "MCQ",
+    "section": "English",
+    "en": "Which ending fits “Little ___ how far the rumour had spread until the calls began”?",
+    "topic": "Grammar and scope",
+    "options": [
+      "we did realise",
+      "did we realise",
+      "had we realise",
+      "we had realising"
+    ],
+    "key": "B",
+    "marks": 1,
+    "explanation": "Initial little with negative force triggers inversion. Did precedes the subject and is followed by the base form realise.",
+    "difficulty": "Advanced",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Grammar and scope"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-03-18",
+    "type": "MCQ",
+    "section": "English",
+    "en": "An officer says “I will inspect this site tomorrow” on Monday. Reporting it from another city on Friday with ordinary backshift, which version preserves the promised date?",
+    "topic": "Grammar and scope",
+    "options": [
+      "The officer said she inspected that site the previous day.",
+      "The officer said she would have inspected that site on Monday.",
+      "The officer said she would inspect this site next Saturday.",
+      "The officer said she would inspect that site the following day."
+    ],
+    "key": "D",
+    "marks": 1,
+    "explanation": "Tomorrow referred to Tuesday relative to Monday. Would reports will and that site shifts the location away from the reporter.",
+    "difficulty": "Advanced",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Grammar and scope"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-03-19",
+    "type": "MCQ",
+    "section": "English",
+    "en": "Which wording compares like with like when discussing the cost of two routes?",
+    "topic": "Grammar and scope",
+    "options": [
+      "The river route costs more than the length of the hill route.",
+      "The cost of the river route exceeds that of the hill route.",
+      "The cost of the river route is dearer than travelling the hill route’s length.",
+      "The cost of the river route exceeds the hill route."
+    ],
+    "key": "B",
+    "marks": 1,
+    "explanation": "That stands for the cost. It lets the second term denote a cost rather than a route or distance.",
+    "difficulty": "Hard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Grammar and scope"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-03-20",
+    "type": "MCQ",
+    "section": "English",
+    "en": "Choose the formal mandative construction “The board insists that each applicant ___ the original at interview.”",
+    "topic": "Grammar and scope",
+    "options": [
+      "producing",
+      "has produced yesterday",
+      "to produce",
+      "produce"
+    ],
+    "key": "D",
+    "marks": 1,
+    "explanation": "A mandative subjunctive after insists that uses the base form even with singular each applicant. An infinitive cannot serve as the finite clause here.",
+    "difficulty": "Advanced",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Grammar and scope"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-03-21",
+    "type": "MCQ",
+    "section": "English",
+    "en": "A witness says the noise was intermittent but persistent. Which paraphrase retains both ideas?",
+    "topic": "Lexical distinctions",
+    "options": [
+      "It happened once and ceased.",
+      "It became louder each time.",
+      "It continued without a break.",
+      "It kept recurring with quiet intervals."
+    ],
+    "key": "D",
+    "marks": 1,
+    "explanation": "Intermittent gives the gaps while persistent describes recurrence over time. Neither adjective describes volume.",
+    "difficulty": "Hard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Lexical distinctions"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-03-22",
+    "type": "MCQ",
+    "section": "English",
+    "en": "The clerk had to elicit a response without suggesting one. Which action fulfils both conditions?",
+    "topic": "Lexical distinctions",
+    "options": [
+      "Entering an answer in advance",
+      "Confirming the visitor saw a red van",
+      "Asking what the visitor observed",
+      "Reading out the preferred answer"
+    ],
+    "key": "C",
+    "marks": 1,
+    "explanation": "An open question draws out a response without supplying its substance. Naming the red van would introduce the information being tested.",
+    "difficulty": "Hard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Lexical distinctions"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-03-23",
+    "type": "MCQ",
+    "section": "English",
+    "en": "Which use of qualify means limit the force of a statement?",
+    "topic": "Lexical distinctions",
+    "options": [
+      "He qualified for the final round.",
+      "They qualified as surveyors in June.",
+      "The diploma qualifies her to teach.",
+      "She qualified her praise by noting the delay."
+    ],
+    "key": "D",
+    "marks": 1,
+    "explanation": "The delay restricts an otherwise favourable judgment. The remaining examples concern eligibility or credentials.",
+    "difficulty": "Advanced",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Lexical distinctions"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-03-24",
+    "type": "MCQ",
+    "section": "English",
+    "en": "The memo calls for an economical design rather than an economic forecast. What distinction is intended?",
+    "topic": "Lexical distinctions",
+    "options": [
+      "Efficient use of resources versus a prediction about the economy",
+      "Design costs versus design revenues",
+      "Low wages versus high wages",
+      "An annual plan versus a monthly plan"
+    ],
+    "key": "A",
+    "marks": 1,
+    "explanation": "Economical describes avoiding waste. Economic in economic forecast identifies the subject matter and says nothing about thrift.",
+    "difficulty": "Hard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Lexical distinctions"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-03-25",
+    "type": "MCQ",
+    "section": "English",
+    "en": "Which statement describes a tacit agreement without implying written approval?",
+    "topic": "Lexical distinctions",
+    "options": [
+      "The chair read out a binding resolution.",
+      "Both sides followed the arrangement without expressly accepting it.",
+      "The parties recorded their consent on video.",
+      "Both signed identical copies."
+    ],
+    "key": "B",
+    "marks": 1,
+    "explanation": "Tacit acceptance is inferred from conduct or silence rather than directly expressed. Following the arrangement supplies that conduct.",
+    "difficulty": "Hard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Lexical distinctions"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-03-26",
+    "type": "MCQ",
+    "section": "English",
+    "en": "Choose the connector in “The readings were accurate. ___, they were too infrequent to reveal brief surges.”",
+    "topic": "Sentence editing",
+    "options": [
+      "For instance",
+      "Accordingly",
+      "In other words",
+      "Nevertheless"
+    ],
+    "key": "D",
+    "marks": 1,
+    "explanation": "Accurate readings might seem adequate, yet sparse sampling limits usefulness. The second sentence contrasts with that expectation rather than restating accuracy.",
+    "difficulty": "Advanced",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Sentence editing"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-03-27",
+    "type": "MCQ",
+    "section": "English",
+    "en": "Which wording reports a forecast of rain while making clear that the event is still scheduled?",
+    "topic": "Sentence editing",
+    "options": [
+      "Rain is forecast because the match remains scheduled.",
+      "Rain is forecast, but the match remains scheduled.",
+      "Rain is forecast, so the match has been called off.",
+      "The match will resume when the rain stops."
+    ],
+    "key": "B",
+    "marks": 1,
+    "explanation": "But signals that the plan remains in force despite the forecast. A cancellation contradicts the intended meaning and a resumption presupposes an interruption.",
+    "difficulty": "Hard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Sentence editing"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-03-28",
+    "type": "MCQ",
+    "section": "English",
+    "en": "Which parenthetical insertion preserves the statement that the firm has just one director?",
+    "topic": "Sentence editing",
+    "options": [
+      "One of the firm’s directors, living abroad, attended online.",
+      "Of the directors, only the one abroad attended online.",
+      "The firm’s directors who live abroad attended online.",
+      "The firm’s sole director, who lives abroad, attended online."
+    ],
+    "key": "D",
+    "marks": 1,
+    "explanation": "Sole fixes the number at one. The relative clause adds residence as supplementary information without selecting from several directors.",
+    "difficulty": "Advanced",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Sentence editing"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-03-29",
+    "type": "MCQ",
+    "section": "English",
+    "en": "A notice should require a separate form for each vehicle but allow one person to submit many forms. Which version is unambiguous?",
+    "topic": "Sentence editing",
+    "options": [
+      "Only one vehicle owner may submit forms.",
+      "List all your vehicles on the same form.",
+      "Owners may submit only one form.",
+      "Submit one form per vehicle, even if you own several vehicles."
+    ],
+    "key": "D",
+    "marks": 1,
+    "explanation": "Per vehicle attaches the limit to the vehicle. The added phrase explicitly covers multiple vehicles belonging to one person.",
+    "difficulty": "Hard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Sentence editing"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-03-30",
+    "type": "MCQ",
+    "section": "English",
+    "en": "Which sentence describes an unreal past condition with a present consequence?",
+    "topic": "Sentence editing",
+    "options": [
+      "Had we kept the receipt, we could have claimed a refund yesterday.",
+      "We kept the receipt because a refund was available.",
+      "Had we kept the receipt, we could claim a refund now.",
+      "If we keep the receipt, we can claim a refund later."
+    ],
+    "key": "C",
+    "marks": 1,
+    "explanation": "Had we kept reverses if we had kept. Could claim now locates the consequence in the present rather than in the missed past.",
+    "difficulty": "Advanced",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Sentence editing"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-03-31",
+    "type": "MCQ",
+    "section": "English",
+    "en": "Arrange these steps. P: The duplicate was then numbered. Q: A clerk first copied the deed. R: That number was entered in the index. S: Only after indexing was the duplicate released.",
+    "topic": "Coherence",
+    "options": [
+      "QRPS",
+      "PQRS",
+      "QPRS",
+      "QPSR"
+    ],
+    "key": "C",
+    "marks": 1,
+    "explanation": "Copying creates the duplicate, numbering supplies the reference for the index and release explicitly follows indexing.",
+    "difficulty": "Advanced",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Coherence"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-03-32",
+    "type": "MCQ",
+    "section": "English",
+    "en": "A paragraph argues that shade improves the usability of a square at noon. Which sentence most directly supports its claim?",
+    "topic": "Coherence",
+    "options": [
+      "The square was named after a poet.",
+      "At noon, shaded benches filled while adjacent unshaded seats remained empty.",
+      "The benches were installed in April.",
+      "The town has three other squares."
+    ],
+    "key": "B",
+    "marks": 1,
+    "explanation": "A simultaneous comparison of similar seats supplies relevant evidence about use. It supports the argument without isolating every possible cause.",
+    "difficulty": "Hard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Coherence"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-03-33",
+    "type": "MCQ",
+    "section": "English",
+    "en": "Which sentence removes ambiguity about who submitted the form in “When Asha met Lina, she submitted the form” if Lina was the applicant who submitted it?",
+    "topic": "Coherence",
+    "options": [
+      "Asha told Lina that she had submitted it.",
+      "When Asha met Lina, she handed it in.",
+      "On meeting Lina, Asha submitted the form.",
+      "Lina submitted the form when Asha met her."
+    ],
+    "key": "D",
+    "marks": 1,
+    "explanation": "Making Lina the subject of submitted assigns the action explicitly. The other versions either leave the pronoun unresolved or give Asha the action.",
+    "difficulty": "Hard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Coherence"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-03-34",
+    "type": "MCQ",
+    "section": "English",
+    "en": "In “The guide advised us to carry water, and we did so”, what does so replace?",
+    "topic": "Coherence",
+    "options": [
+      "Meeting the guide",
+      "Advising the guide",
+      "Receiving advice",
+      "Carrying water"
+    ],
+    "key": "D",
+    "marks": 1,
+    "explanation": "Did so substitutes for the action recommended to us. The subject we performs the carrying, whereas the guide performed the advising.",
+    "difficulty": "Hard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Coherence"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-03-35",
+    "type": "MCQ",
+    "section": "English",
+    "en": "A writer calls a proposal ambitious, if somewhat premature. How does if function here?",
+    "topic": "Coherence",
+    "options": [
+      "It predicts a future event",
+      "It sets a condition for approval",
+      "It asks an indirect question",
+      "It introduces a concession"
+    ],
+    "key": "D",
+    "marks": 1,
+    "explanation": "The phrase can be expanded to although it is somewhat premature. It tempers the favourable description without making ambition conditional.",
+    "difficulty": "Hard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Coherence"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-03-36",
+    "type": "MCQ",
+    "section": "English",
+    "en": "What distinction explains the committee’s decision about desks?",
+    "topic": "Reading room study",
+    "options": [
+      "Entries measure visits while desks must accommodate simultaneous users",
+      "Closing time determines how many desks fit",
+      "Desk prices determine whether visits count",
+      "Every evening visitor needs two desks"
+    ],
+    "key": "A",
+    "marks": 1,
+    "explanation": "A desk can serve many visitors successively. Peak occupancy measures concurrent demand that the entry counter cannot show.",
+    "difficulty": "Advanced",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Reading room study",
+    "context": "A reading room extended its closing time from six to eight for a month. Staff counted every entry, including returns after a break. Evening entries rose steadily, while the daily total stayed close to its previous level. In interviews, several regular readers said they now came after work instead of at lunch. The committee retained the later closing time but postponed a proposal to buy more desks until staff could record the highest number of readers present at once."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-03-37",
+    "type": "MCQ",
+    "section": "English",
+    "en": "Which interpretation of the interviews stays within the evidence?",
+    "topic": "Reading room study",
+    "options": [
+      "Some regulars shifted their visiting time",
+      "No new readers joined",
+      "Every evening reader formerly came at lunch",
+      "Most readers opposed the extension"
+    ],
+    "key": "A",
+    "marks": 1,
+    "explanation": "Several regulars described a change in schedule. The interviews provide neither a census nor a count of new members.",
+    "difficulty": "Hard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Reading room study",
+    "context": "A reading room extended its closing time from six to eight for a month. Staff counted every entry, including returns after a break. Evening entries rose steadily, while the daily total stayed close to its previous level. In interviews, several regular readers said they now came after work instead of at lunch. The committee retained the later closing time but postponed a proposal to buy more desks until staff could record the highest number of readers present at once."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-03-38",
+    "type": "MCQ",
+    "section": "English",
+    "en": "How could one individual contribute twice to the daily total?",
+    "topic": "Reading room study",
+    "options": [
+      "By taking part in an interview",
+      "By remaining seated for two hours",
+      "By leaving for a break and returning",
+      "By using two books at once"
+    ],
+    "key": "C",
+    "marks": 1,
+    "explanation": "The stated counting rule treats a return as a new entry. Time spent inside and tasks performed do not generate another entry.",
+    "difficulty": "Hard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Reading room study",
+    "context": "A reading room extended its closing time from six to eight for a month. Staff counted every entry, including returns after a break. Evening entries rose steadily, while the daily total stayed close to its previous level. In interviews, several regular readers said they now came after work instead of at lunch. The committee retained the later closing time but postponed a proposal to buy more desks until staff could record the highest number of readers present at once."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-03-39",
+    "type": "MCQ",
+    "section": "English",
+    "en": "If evening entries rose by 30 and total entries were exactly unchanged on comparable days, what must follow?",
+    "topic": "Reading room study",
+    "options": [
+      "Thirty people stopped using the room",
+      "Entries outside the evening period fell by 30",
+      "Peak occupancy rose by 30",
+      "Thirty additional desks were occupied"
+    ],
+    "key": "B",
+    "marks": 1,
+    "explanation": "Evening and other entries partition the total. An increase in one part requires an equal decrease in the other when the sum is fixed.",
+    "difficulty": "Advanced",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Reading room study",
+    "context": "A reading room extended its closing time from six to eight for a month. Staff counted every entry, including returns after a break. Evening entries rose steadily, while the daily total stayed close to its previous level. In interviews, several regular readers said they now came after work instead of at lunch. The committee retained the later closing time but postponed a proposal to buy more desks until staff could record the highest number of readers present at once."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-03-40",
+    "type": "MCQ",
+    "section": "English",
+    "en": "Which headline avoids overstating the outcome of the trial?",
+    "topic": "Reading room study",
+    "options": [
+      "Later hours retained while seating needs are assessed",
+      "New readers force library expansion",
+      "Lunch visits disappear after timetable change",
+      "Committee rejects all further purchases"
+    ],
+    "key": "A",
+    "marks": 1,
+    "explanation": "Retention was decided but the purchase was postponed. Neither a permanent rejection nor an expansion follows from a delay.",
+    "difficulty": "Hard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Reading room study",
+    "context": "A reading room extended its closing time from six to eight for a month. Staff counted every entry, including returns after a break. Evening entries rose steadily, while the daily total stayed close to its previous level. In interviews, several regular readers said they now came after work instead of at lunch. The committee retained the later closing time but postponed a proposal to buy more desks until staff could record the highest number of readers present at once."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-03-41",
+    "type": "MCQ",
+    "section": "English",
+    "en": "What does the new harvest question add to the original measure?",
+    "topic": "Seed exchange report",
+    "options": [
+      "The price of each variety",
+      "Information about an outcome after distribution",
+      "A count of seeds in each packet",
+      "An independent inspection of farms"
+    ],
+    "key": "B",
+    "marks": 1,
+    "explanation": "Distribution records reach at the point of handover. Survival reports describe a later outcome, although recipients supply them voluntarily.",
+    "difficulty": "Hard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Seed exchange report",
+    "context": "A seed exchange used to publish the number of packets distributed as its measure of success. It now also asks recipients to report which varieties survived until harvest. Returning the form is voluntary. Of those who replied, most reported at least one surviving variety. A volunteer proposed replacing the packet count with the proportion of successful replies. The coordinator preferred to publish both measures alongside the response rate."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-03-42",
+    "type": "MCQ",
+    "section": "English",
+    "en": "Why might successful replies give an overly favourable picture of all recipients?",
+    "topic": "Seed exchange report",
+    "options": [
+      "Every packet contains the same variety",
+      "Every recipient is required to reply twice",
+      "Those with a harvest may be more willing to reply",
+      "The exchange counts only unsent packets"
+    ],
+    "key": "C",
+    "marks": 1,
+    "explanation": "Voluntary response can select for good experiences. If successful growers reply more often, the responding group can overstate overall success.",
+    "difficulty": "Advanced",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Seed exchange report",
+    "context": "A seed exchange used to publish the number of packets distributed as its measure of success. It now also asks recipients to report which varieties survived until harvest. Returning the form is voluntary. Of those who replied, most reported at least one surviving variety. A volunteer proposed replacing the packet count with the proportion of successful replies. The coordinator preferred to publish both measures alongside the response rate."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-03-43",
+    "type": "MCQ",
+    "section": "English",
+    "en": "What is the denominator in the volunteer’s proposed proportion if each respondent sends one form?",
+    "topic": "Seed exchange report",
+    "options": [
+      "All packets distributed",
+      "Only positive forms",
+      "All varieties harvested",
+      "All returned forms"
+    ],
+    "key": "D",
+    "marks": 1,
+    "explanation": "Successful replies are a subset of replies. Dividing by all packets would mix units and dividing by successes alone would always give one.",
+    "difficulty": "Hard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Seed exchange report",
+    "context": "A seed exchange used to publish the number of packets distributed as its measure of success. It now also asks recipients to report which varieties survived until harvest. Returning the form is voluntary. Of those who replied, most reported at least one surviving variety. A volunteer proposed replacing the packet count with the proportion of successful replies. The coordinator preferred to publish both measures alongside the response rate."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-03-44",
+    "type": "MCQ",
+    "section": "English",
+    "en": "Which finding would most directly reduce concern about nonresponse bias?",
+    "topic": "Seed exchange report",
+    "options": [
+      "The exchange prints the form in colour",
+      "Volunteers agree on the wording of the report",
+      "More packets are distributed next year",
+      "A representative follow-up of nonrespondents finds similar survival rates"
+    ],
+    "key": "D",
+    "marks": 1,
+    "explanation": "A follow-up tests whether missing outcomes differ systematically from observed ones. Printing and distribution changes do not measure those outcomes.",
+    "difficulty": "Advanced",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Seed exchange report",
+    "context": "A seed exchange used to publish the number of packets distributed as its measure of success. It now also asks recipients to report which varieties survived until harvest. Returning the form is voluntary. Of those who replied, most reported at least one surviving variety. A volunteer proposed replacing the packet count with the proportion of successful replies. The coordinator preferred to publish both measures alongside the response rate."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-03-45",
+    "type": "MCQ",
+    "section": "English",
+    "en": "Why is “Most varieties survived” a stronger statement than the report supports?",
+    "topic": "Seed exchange report",
+    "options": [
+      "The forms measured only packet weight",
+      "The coordinator refused to report any outcomes",
+      "The report counts respondents with any survival rather than varieties surviving",
+      "Recipients were forbidden to grow more than one variety"
+    ],
+    "key": "C",
+    "marks": 1,
+    "explanation": "Many respondents could each save just one variety out of many. A majority at respondent level need not be a majority at variety level.",
+    "difficulty": "Advanced",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Seed exchange report",
+    "context": "A seed exchange used to publish the number of packets distributed as its measure of success. It now also asks recipients to report which varieties survived until harvest. Returning the form is voluntary. Of those who replied, most reported at least one surviving variety. A volunteer proposed replacing the packet count with the proportion of successful replies. The coordinator preferred to publish both measures alongside the response rate."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-03-46",
+    "type": "MCQ",
+    "section": "English",
+    "en": "What prompted the original bus arrangement?",
+    "topic": "Transport petition",
+    "options": [
+      "A petition from factory owners",
+      "A reduction in bus fares",
+      "A permanent closure of the road",
+      "A temporary interruption to the ferry"
+    ],
+    "key": "D",
+    "marks": 1,
+    "explanation": "Repairs suspended the crossing and the buses supplied an alternative. The petition occurred after ferry service resumed.",
+    "difficulty": "Hard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Transport petition",
+    "context": "When a ferry was suspended for repairs, the council hired buses for the longer road journey. The bus timetable was drawn up around the first and last factory shifts. After the ferry returned, a petition asked for one bus to remain. Its signatories included residents of two inland villages that had never had a ferry landing. The council agreed to a trial, provided that the cost per passenger was calculated separately for the retained journey."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-03-47",
+    "type": "MCQ",
+    "section": "English",
+    "en": "Which detail suggests that the bus served a purpose beyond replacing the ferry?",
+    "topic": "Transport petition",
+    "options": [
+      "The ferry needed repairs",
+      "The road journey was longer",
+      "Support came from villages without landings",
+      "The council paid for buses"
+    ],
+    "key": "C",
+    "marks": 1,
+    "explanation": "The inland villages lacked direct ferry access. Their interest suggests the road service could meet a separate need even after repairs.",
+    "difficulty": "Hard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Transport petition",
+    "context": "When a ferry was suspended for repairs, the council hired buses for the longer road journey. The bus timetable was drawn up around the first and last factory shifts. After the ferry returned, a petition asked for one bus to remain. Its signatories included residents of two inland villages that had never had a ferry landing. The council agreed to a trial, provided that the cost per passenger was calculated separately for the retained journey."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-03-48",
+    "type": "MCQ",
+    "section": "English",
+    "en": "In the final sentence, what does provided that introduce?",
+    "topic": "Transport petition",
+    "options": [
+      "A reason the ferry closed",
+      "An exception to the shift timetable",
+      "An unconditional promise of funding",
+      "A condition for the trial"
+    ],
+    "key": "D",
+    "marks": 1,
+    "explanation": "The council required separate cost calculation as a condition of agreement. The phrase means on condition that.",
+    "difficulty": "Hard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Transport petition",
+    "context": "When a ferry was suspended for repairs, the council hired buses for the longer road journey. The bus timetable was drawn up around the first and last factory shifts. After the ferry returned, a petition asked for one bus to remain. Its signatories included residents of two inland villages that had never had a ferry landing. The council agreed to a trial, provided that the cost per passenger was calculated separately for the retained journey."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-03-49",
+    "type": "MCQ",
+    "section": "English",
+    "en": "Why might the average cost per passenger across all replacement buses mislead the council?",
+    "topic": "Transport petition",
+    "options": [
+      "All routes necessarily have the same passenger count",
+      "The proposed journey may have different occupancy from the others",
+      "A longer route always costs less per passenger",
+      "The petition specifies an exact fare"
+    ],
+    "key": "B",
+    "marks": 1,
+    "explanation": "Pooling busy and quiet trips hides variation. A lightly used retained trip could have a much higher unit cost than the pooled figure.",
+    "difficulty": "Advanced",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Transport petition",
+    "context": "When a ferry was suspended for repairs, the council hired buses for the longer road journey. The bus timetable was drawn up around the first and last factory shifts. After the ferry returned, a petition asked for one bus to remain. Its signatories included residents of two inland villages that had never had a ferry landing. The council agreed to a trial, provided that the cost per passenger was calculated separately for the retained journey."
+  },
+  {
+    "id": "SUBJECT_ENGLISH-03-50",
+    "type": "MCQ",
+    "section": "English",
+    "en": "Which additional evidence would most directly test continued demand once the ferry is running?",
+    "topic": "Transport petition",
+    "options": [
+      "The length of the old ferry timetable",
+      "Passenger counts on the retained trip during the trial",
+      "The number of shifts before repairs began",
+      "Repair invoices for the ferry"
+    ],
+    "key": "B",
+    "marks": 1,
+    "explanation": "Actual use with both services available measures demand under the proposed arrangement. Emergency-period demand alone could reflect the absence of a ferry.",
+    "difficulty": "Advanced",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Transport petition",
+    "context": "When a ferry was suspended for repairs, the council hired buses for the longer road journey. The bus timetable was drawn up around the first and last factory shifts. After the ferry returned, a petition asked for one bus to remain. Its signatories included residents of two inland villages that had never had a ferry landing. The council agreed to a trial, provided that the cost per passenger was calculated separately for the retained journey."
+  }
+]

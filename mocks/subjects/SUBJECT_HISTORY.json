@@ -1,0 +1,132 @@
+[
+  {
+    "slug": "subject-history-mock-01",
+    "title": "Modern Indian history",
+    "group": "General studies · PSC, SSC and RRB",
+    "difficulty": "Foundation",
+    "duration_mins": 6,
+    "questions_json": [
+      {
+        "id": "appsc_group_1_m01_q029",
+        "number": 1,
+        "section": "Modern Indian history",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "In which year did the Battle of Plassey take place?",
+        "options": [
+          "1949",
+          "1930",
+          "1920",
+          "1757"
+        ],
+        "correct": 3,
+        "explanation": "Plassey belongs to 1757. Place it before Buxar in 1764 to separate two turning points in the East India Company’s expansion."
+      },
+      {
+        "id": "appsc_group_1_m01_q030",
+        "number": 2,
+        "section": "Modern Indian history",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "In which year did the Battle of Buxar take place?",
+        "options": [
+          "1950",
+          "1764",
+          "1757",
+          "1917"
+        ],
+        "correct": 1,
+        "explanation": "Buxar came seven years after Plassey. Adding seven to 1757 gives 1764, one year before the Company received the Diwani of Bengal."
+      },
+      {
+        "id": "appsc_group_1_m01_q032",
+        "number": 3,
+        "section": "Modern Indian history",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "In which year did the Indian National Congress hold its first session?",
+        "options": [
+          "1928",
+          "1885",
+          "1946",
+          "1757"
+        ],
+        "correct": 1,
+        "explanation": "The first Congress session met in Bombay in 1885. It preceded the partition of Bengal by twenty years."
+      },
+      {
+        "id": "appsc_group_1_m01_q033",
+        "number": 4,
+        "section": "Modern Indian history",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "In which year did the partition of Bengal take effect?",
+        "options": [
+          "1905",
+          "1949",
+          "1930",
+          "1909"
+        ],
+        "correct": 0,
+        "explanation": "The partition took effect in 1905 and provoked the Swadeshi movement. Its annulment in 1911 is a separate event."
+      },
+      {
+        "id": "appsc_group_1_m01_q035",
+        "number": 5,
+        "section": "Modern Indian history",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "In which year did Gandhi launch the Champaran Satyagraha?",
+        "options": [
+          "1885",
+          "1917",
+          "1942",
+          "1526"
+        ],
+        "correct": 1,
+        "explanation": "The indigo cultivators’ campaign in Champaran took place in 1917. Keep this distinct from the Kheda campaign in 1918."
+      },
+      {
+        "id": "appsc_group_1_m01_q036",
+        "number": 6,
+        "section": "Modern Indian history",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "In which year did the Jallianwala Bagh massacre occur?",
+        "options": [
+          "1917",
+          "1916",
+          "1919",
+          "1950"
+        ],
+        "correct": 2,
+        "explanation": "The massacre at Jallianwala Bagh in Amritsar occurred on 13 April 1919, during the period of opposition to the Rowlatt legislation."
+      },
+      {
+        "id": "appsc_group_1_m01_q040",
+        "number": 7,
+        "section": "Modern Indian history",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "In which year did Gandhi begin the Dandi Salt March?",
+        "options": [
+          "1930",
+          "1857",
+          "1950",
+          "1919"
+        ],
+        "correct": 0,
+        "explanation": "The Salt March began at Sabarmati in March 1930. Gandhi reached Dandi in April as part of the Civil Disobedience Movement."
+      }
+    ],
+    "total_marks": 7,
+    "question_count": 7
+  }
+]

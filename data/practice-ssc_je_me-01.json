@@ -1,0 +1,3802 @@
+[
+  {
+    "id": "SSC_JE_ME-01-1",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Coding",
+    "marks": 1,
+    "en": "Under position-wise shifts, VICE becomes WGFA and BOLT becomes CMOP. Encode RING using the same four shifts.",
+    "options": [
+      "SGQD",
+      "SGLC",
+      "TKQC",
+      "SGQC"
+    ],
+    "key": "D",
+    "explanation": "The positions change by +1, −2, +3 and −4. Applying those to R I N G yields S G Q C.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-2",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Numeric analogy",
+    "marks": 1,
+    "en": "An ordered pair (a,b) represents the product of the sum and positive difference of its members. Which pair has the same value as (13,7)?",
+    "options": [
+      "(11,1)",
+      "(14,8)",
+      "(10,2)",
+      "(12,4)"
+    ],
+    "key": "A",
+    "explanation": "The target is 20 × 6 = 120. For 11 and 1, 12 × 10 gives the same product.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-3",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Alphabet series",
+    "marks": 1,
+    "en": "Find the missing group in AZA, BYD, CXI, DW?, EVY. The third positions follow perfect squares.",
+    "options": [
+      "Q",
+      "P",
+      "M",
+      "O"
+    ],
+    "key": "B",
+    "explanation": "The third letters occupy positions 1, 4, 9, 16 and 25. Letter 16 is P.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-4",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Ranking",
+    "marks": 1,
+    "en": "In descending order of marks, the number of candidates ahead of Jaya is twice the number behind her. Among 52 candidates without ties, what is her rank from the top?",
+    "options": [
+      "35",
+      "18",
+      "34",
+      "36"
+    ],
+    "key": "A",
+    "explanation": "There are 51 others. Split them 34 ahead and 17 behind, then add one to the count ahead.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-5",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Classification",
+    "marks": 1,
+    "en": "Which triple does not represent three consecutive powers of a single positive integer starting with its first power?",
+    "options": [
+      "7, 49, 343",
+      "6, 36, 196",
+      "4, 16, 64",
+      "5, 25, 125"
+    ],
+    "key": "B",
+    "explanation": "The cube of six is 216. Each other triple correctly lists a number, its square and its cube.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-6",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Visual reasoning",
+    "marks": 1,
+    "en": "A transparent card reads → ↑ ← ↓. It is flipped about a horizontal axis through the row, like turning a calendar leaf. What is seen from the front through the card?",
+    "options": [
+      "→ ↓ ← ↑",
+      "↓ ← ↑ →",
+      "← ↓ → ↑",
+      "↑ → ↓ ←"
+    ],
+    "key": "A",
+    "explanation": "A horizontal flip preserves left-to-right order and horizontal directions. Vertical arrows reverse.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-7",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Family relations",
+    "marks": 1,
+    "en": "Tara is the mother of V’s only son. V is a man. U is Tara’s daughter by V. What is the relationship of U to V’s only son?",
+    "options": [
+      "Cousin",
+      "Aunt",
+      "Sister",
+      "Mother"
+    ],
+    "key": "C",
+    "explanation": "Both children have Tara and V as parents. U is female and is therefore the boy’s sister.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-8",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Logic",
+    "marks": 1,
+    "en": "Three crates each carry exactly one of tea, rice or soap, all different. None bears its correct label. The crate labelled tea contains rice. What does the crate labelled soap contain?",
+    "options": [
+      "Rice",
+      "Soap",
+      "Tea",
+      "Cannot be fixed"
+    ],
+    "key": "C",
+    "explanation": "Rice is taken. The rice-labelled crate cannot take tea because that would leave soap correctly labelled. Thus soap’s label hides tea.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-9",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Directions",
+    "marks": 1,
+    "en": "A drone flies north until it is level with a tower 8 km due east of that point. It then turns toward the tower and stops halfway. Its starting point is now 3 km south and 4 km west of it. What fraction of the total flight distance was flown north?",
+    "options": [
+      "3/7",
+      "1/2",
+      "3/5",
+      "4/7"
+    ],
+    "key": "A",
+    "explanation": "The east leg is four kilometres, and the north leg accounts for the remaining three kilometres of vertical separation. Use path length seven, not displacement five.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-10",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Observation",
+    "marks": 1,
+    "en": "In a tag each digit is repeated a number of times equal to its value. Which tag violates the rule for exactly two different digits present?",
+    "options": [
+      "1223333",
+      "122333",
+      "112333",
+      "1223334444"
+    ],
+    "key": "C",
+    "explanation": "In 112333 the 1 appears twice and the 2 once. Three appears three times. The tag 1223333 has a single frequency error.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-11",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Number series",
+    "marks": 1,
+    "en": "A sequence starts with 4 and 7. Each later term is the sum of the last two plus its own position number, counting from 1. Find the fifth term.",
+    "options": [
+      "46",
+      "39",
+      "42",
+      "44"
+    ],
+    "key": "D",
+    "explanation": "The third term is 4 + 7 + 3 = 14. The fourth is 7 + 14 + 4 = 25, and the fifth is 14 + 25 + 5 = 44.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-12",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Operator logic",
+    "marks": 1,
+    "en": "In a machine operation a ◇ b = 2a − b. For which x does (x ◇ 3) ◇ 5 equal 17?",
+    "options": [
+      "7",
+      "9",
+      "8",
+      "6"
+    ],
+    "key": "A",
+    "explanation": "Expanding gives 2(2x − 3) − 5 = 17. Thus 4x = 28 and x = 7.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-13",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Analogy",
+    "marks": 1,
+    "en": "Which pair has the same tool-to-operation relationship as reamer to finishing an existing hole?",
+    "options": [
+      "Die to drilling a hole",
+      "Spanner to gauging depth",
+      "Vernier to tightening a nut",
+      "Tap to cutting internal threads"
+    ],
+    "key": "D",
+    "explanation": "A tap produces internal threads, just as a reamer performs a finishing operation. A die normally cuts external threads.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-14",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Arrangement",
+    "marks": 1,
+    "en": "Five visitors J K L M N arrive separately. K is immediately after J, M is immediately before N, L arrives before J but after M. Who arrives third?",
+    "options": [
+      "M",
+      "J",
+      "L",
+      "N"
+    ],
+    "key": "C",
+    "explanation": "The pairs JK and MN cannot split. L must lie between the two blocks in the order MN, L, JK.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-15",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Word formation",
+    "marks": 1,
+    "en": "Which word can be formed from the letters of TRANSMISSION after removing all letters occurring more than twice?",
+    "options": [
+      "TRAIN",
+      "TOSS",
+      "STAIN",
+      "STONE"
+    ],
+    "key": "A",
+    "explanation": "S occurs three times and is removed entirely. T, R, A, I and N remain available, whereas every other choice contains S.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-16",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Group counting",
+    "marks": 1,
+    "en": "Three locks use different two-digit codes. The first digits must all differ and are chosen from 1, 2, 3. The second digit is always 0. How many assignments to the three distinct locks are possible?",
+    "options": [
+      "9",
+      "3",
+      "27",
+      "6"
+    ],
+    "key": "D",
+    "explanation": "Three choices remain for the first lock, two for the second and one for the third. The fixed zeros add no choices.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-17",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Spatial reasoning",
+    "marks": 1,
+    "en": "Four small cubes form a 2 by 2 ground layer. Two more are stacked on the northwest cube and one on the southeast cube. How many unit square faces are visible in an orthographic view from the south?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "key": "B",
+    "explanation": "Western column heights are 3 and 1, so three faces appear there. Eastern heights are 1 and 2 so two appear. Depth does not add faces behind the front outline.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-18",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Decision rules",
+    "marks": 1,
+    "en": "All and only applications with a photo and either a certificate or two references are accepted. An application has two references but no certificate. What extra fact alone would settle acceptance?",
+    "options": [
+      "Whether it has a photo",
+      "Whether it has three references",
+      "Whether a certificate can be obtained later",
+      "Whether the applicant is local"
+    ],
+    "key": "A",
+    "explanation": "The references satisfy the second condition. The remaining requirement is a photo, so its presence or absence decides the result.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-19",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Number pattern",
+    "marks": 1,
+    "en": "The numbers 8, 27, 64 and 125 are written as cubes. If each base is reduced by one before cubing, how much does their total fall?",
+    "options": [
+      "125",
+      "117",
+      "64",
+      "124"
+    ],
+    "key": "D",
+    "explanation": "The old sum runs from 2³ through 5³ and the new from 1³ through 4³. Common terms cancel, leaving 125 − 1.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-20",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Coding",
+    "marks": 1,
+    "en": "A code numbers different letters in order of their first appearance, starting at 1 and reusing a number when a letter repeats. If PAPER becomes 12134, encode ROTOR.",
+    "options": [
+      "12321",
+      "12312",
+      "12131",
+      "12345"
+    ],
+    "key": "A",
+    "explanation": "R, O and T receive 1, 2 and 3. The repeated O and R then reuse 2 and 1.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-21",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Comparison",
+    "marks": 1,
+    "en": "X is cheaper than Y but dearer than Z. P costs exactly as much as X and Q costs less than Z. How many distinct price levels are represented?",
+    "options": [
+      "4",
+      "3",
+      "2",
+      "5"
+    ],
+    "key": "A",
+    "explanation": "From lowest to highest the groups are Q, Z, X together with P, then Y. Exactly one equality reduces five items to four levels.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-22",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Logical deduction",
+    "marks": 1,
+    "en": "No square token is green. All marked tokens are green. Some marked tokens are metal. Which conclusion necessarily follows?",
+    "options": [
+      "Some metal tokens are not square",
+      "Some marked tokens are square",
+      "No metal token is square",
+      "All green tokens are metal"
+    ],
+    "key": "A",
+    "explanation": "The marked metal tokens are green and therefore excluded from the square class. Other metal tokens remain unrestricted.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-23",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Visual series",
+    "marks": 1,
+    "en": "An array begins with rows 1 2 3 / 4 5 6 / 7 8 9. Read the outer border clockwise from 1 toward 2. Which digit occurs two steps after 9?",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "4"
+    ],
+    "key": "B",
+    "explanation": "The clockwise traversal is 1,2,3,6,9,8,7,4. Two positions beyond 9 reach 7.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-24",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Calendar",
+    "marks": 1,
+    "en": "A month has four Sundays and exactly five occurrences each of Thursday and Friday. What is the smallest possible length?",
+    "options": [
+      "28 days",
+      "31 days",
+      "30 days",
+      "29 days"
+    ],
+    "key": "C",
+    "explanation": "At least two extra days beyond four weeks are needed. A 30-day month beginning on Thursday meets all three counts.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-25",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Ordering",
+    "marks": 1,
+    "en": "If every adjacent pair in the word MACHINE is compared using alphabetical order, how many transitions move to an earlier letter?",
+    "options": [
+      "1",
+      "4",
+      "2",
+      "3"
+    ],
+    "key": "C",
+    "explanation": "M to A and N to E move backward. A to C, C to H, H to I and I to N advance.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-26",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Data sufficiency",
+    "marks": 1,
+    "en": "Which information determines whether an integer n is odd? I. n² + n is even. II. n³ + 2 is odd.",
+    "options": [
+      "Both required",
+      "Neither even together",
+      "II alone",
+      "I alone"
+    ],
+    "key": "C",
+    "explanation": "Consecutive integers always have an even product, so I gives nothing. Cubing preserves parity and adding two leaves it unchanged.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-27",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Clock reasoning",
+    "marks": 1,
+    "en": "A clock chimes once at one o’clock, twice at two and so on. It also strikes once at each half hour. How many strikes occur strictly after 8:00 and up to and including 11:00?",
+    "options": [
+      "41",
+      "34",
+      "30",
+      "33"
+    ],
+    "key": "D",
+    "explanation": "Add 9, 10 and 11 full-hour strikes to the three half-hour strikes at 8:30, 9:30 and 10:30.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-28",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Arrangement",
+    "marks": 1,
+    "en": "A seven-seat bench is filled. Two twins must occupy seats equally far from the centre, with exactly three people between them. Which seats numbered from the left do they take?",
+    "options": [
+      "1 and 7",
+      "3 and 5",
+      "2 and 6",
+      "1 and 5"
+    ],
+    "key": "C",
+    "explanation": "Symmetry about 4 makes the seat numbers sum to 8. Three people between them requires a difference of 4.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-29",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Symbol coding",
+    "marks": 1,
+    "en": "A label starts as A1B2C3. Move each digit one place left by exchanging it with the preceding letter. Then read the last four symbols backward. What is read?",
+    "options": [
+      "C3B2",
+      "C2B1",
+      "B2C3",
+      "3C2B"
+    ],
+    "key": "A",
+    "explanation": "The pair exchanges give 1A2B3C. Its final four characters are 2B3C, which reverse to C3B2.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-30",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Numerical reasoning",
+    "marks": 1,
+    "en": "A store sells pencils in packs of 8 and erasers in packs of 12. What is the smallest total number of packs giving twice as many pencils as erasers, with both items purchased?",
+    "options": [
+      "5",
+      "3",
+      "6",
+      "4"
+    ],
+    "key": "D",
+    "explanation": "One eraser pack contains 12, requiring 24 pencils or three pencil packs. Together these make four packs.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-31",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Pattern",
+    "marks": 1,
+    "en": "Terms in a sequence alternate between doubling and subtracting five. Starting at 9 with a doubling step, which term first exceeds 50?",
+    "options": [
+      "7th",
+      "6th",
+      "5th",
+      "8th"
+    ],
+    "key": "D",
+    "explanation": "The sequence is 9,18,13,26,21,42,37,74. The eighth value first exceeds 50.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-32",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Figure reasoning",
+    "marks": 1,
+    "en": "A circular disc has sectors labelled A to F clockwise. Opposite sectors are exchanged simultaneously. Then the disc rotates one sector clockwise. Which label now lies at A’s original position?",
+    "options": [
+      "C",
+      "D",
+      "F",
+      "E"
+    ],
+    "key": "A",
+    "explanation": "The clockwise turn brings the previous F position to A. F had exchanged labels with its opposite C.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-33",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Word analogy",
+    "marks": 1,
+    "en": "Which pair mirrors the relationship in rehearsal to performance, where the first is a trial run of the second?",
+    "options": [
+      "Curtain to stage",
+      "Dress drill to ceremonial parade",
+      "Script to ink",
+      "Audience to spectator"
+    ],
+    "key": "B",
+    "explanation": "A drill prepares participants by practising the later parade. The two are activities linked by practice and execution.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-34",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Constraints",
+    "marks": 1,
+    "en": "A safe opens when exactly two of switches P,Q,R are on. P and Q must have different states and R must match P. What setting opens it?",
+    "options": [
+      "P and R on, Q off",
+      "Q and R on, P off",
+      "Q alone on",
+      "P and Q on, R off"
+    ],
+    "key": "A",
+    "explanation": "If P is off then R is off, leaving at most one on. P and R must both be on, forcing Q off.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-35",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Letter grouping",
+    "marks": 1,
+    "en": "Which adjacent two-letter blocks result after sorting the letters of FACTOR alphabetically and pairing from the left?",
+    "options": [
+      "AF CO RT",
+      "CA OF TR",
+      "AC FR OT",
+      "AC FO RT"
+    ],
+    "key": "D",
+    "explanation": "The sorted string is ACFORT. Break it after the second and fourth letters.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-36",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Venn logic",
+    "marks": 1,
+    "en": "Of 100 households, 65 have a fan and 58 have a radio. Which is the smallest possible number with both if no other information is given?",
+    "options": [
+      "58",
+      "35",
+      "42",
+      "23"
+    ],
+    "key": "D",
+    "explanation": "Maximise the union at 100. Inclusion-exclusion then forces an overlap of at least 65 + 58 − 100 = 23 and that bound is attainable.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-37",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Digit reasoning",
+    "marks": 1,
+    "en": "A page number is a multiple of 9. Its hundreds digit is 4 and its last two digits are identical. Which page could it be?",
+    "options": [
+      "488",
+      "466",
+      "477",
+      "499"
+    ],
+    "key": "C",
+    "explanation": "The digit sum of 477 is 18. The other listed sums are 16, 20 and 22, none divisible by nine.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-38",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Direction",
+    "marks": 1,
+    "en": "A tower is due east of A and due north of B. A is twice as far from the tower as B. Which direction is A from B?",
+    "options": [
+      "Northeast",
+      "Southeast",
+      "Northwest",
+      "Southwest"
+    ],
+    "key": "C",
+    "explanation": "From B reach the tower by going north, then go west to A. The different distances affect the angle but not the quadrant.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-39",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Word operations",
+    "marks": 1,
+    "en": "Delete every letter of ENGINEERING that occurs exactly twice in that word. How many letters remain, counting repeated occurrences?",
+    "options": [
+      "7",
+      "9",
+      "3",
+      "5"
+    ],
+    "key": "A",
+    "explanation": "E and N occur three times each and R once. G and I occur twice each, so removing those four positions leaves seven.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-40",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Relations",
+    "marks": 1,
+    "en": "K is older than exactly two of seven children. L is younger than exactly two. Ages are distinct. How many children are strictly between K and L in age?",
+    "options": [
+      "0",
+      "3",
+      "2",
+      "1"
+    ],
+    "key": "D",
+    "explanation": "In increasing age K is third and L fifth. Only the fourth child falls between.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-41",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Coding",
+    "marks": 1,
+    "en": "A message uses one binary symbol per lamp, 1 for lit and 0 for dark. A fault inverts positions 2, 4 and 6. If 101001 is received, what was sent?",
+    "options": [
+      "111100",
+      "000011",
+      "111101",
+      "010110"
+    ],
+    "key": "A",
+    "explanation": "Inversion reverses itself. Change the even positions of 101001 to 1,1,0 while preserving the odd positions.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-42",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Sequence",
+    "marks": 1,
+    "en": "Complete the pattern 2, 6, 12, 20, 30, ?, 56, where each term is the product of consecutive positive integers.",
+    "options": [
+      "44",
+      "40",
+      "48",
+      "42"
+    ],
+    "key": "D",
+    "explanation": "The products run 1 × 2, 2 × 3 and so on through 7 × 8. The omitted product is 6 × 7.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-43",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Ordering",
+    "marks": 1,
+    "en": "A parcel receives three stamps in order, red before blue and green after red. If blue cannot be last, which stamp is second?",
+    "options": [
+      "Not determined",
+      "Red",
+      "Blue",
+      "Green"
+    ],
+    "key": "C",
+    "explanation": "Red must precede both of the others and hence comes first. Blue cannot be last, leaving the middle position.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-44",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Arithmetic reasoning",
+    "marks": 1,
+    "en": "A dealer packs bolts in lots of 15 and has 7 left. Packing the same stock in lots of 5 leaves how many loose bolts?",
+    "options": [
+      "7",
+      "3",
+      "0",
+      "2"
+    ],
+    "key": "D",
+    "explanation": "Each complete lot of fifteen forms three lots of five. The remaining seven make another lot of five and leave two.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-45",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Observation",
+    "marks": 1,
+    "en": "Which group contains exactly three distinct letters, with the first and last identical and the middle letter different from both its neighbours?",
+    "options": [
+      "ABBAA",
+      "ABBCA",
+      "ABCBA",
+      "AACCA"
+    ],
+    "key": "C",
+    "explanation": "In ABCBA the centre C differs from both Bs and the ends match. ABBAA has just two distinct letters. The other two have repeated letters touching the centre.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-46",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Reasoning",
+    "marks": 1,
+    "en": "A list contains all whole numbers from 1 to 100. Every fourth number is deleted and then every remaining multiple of 6 is deleted. How many numbers remain?",
+    "options": [
+      "75",
+      "59",
+      "66",
+      "67"
+    ],
+    "key": "D",
+    "explanation": "There are 25 multiples of four and 16 of six. Eight multiples of twelve are common. Delete 33 distinct numbers.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-47",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Logic",
+    "marks": 1,
+    "en": "If every certified gauge has been calibrated and no calibrated gauge is overdue, which observation contradicts these statements?",
+    "options": [
+      "An overdue certified gauge",
+      "An uncertified overdue gauge",
+      "A certified gauge within date",
+      "A calibrated uncertified gauge"
+    ],
+    "key": "A",
+    "explanation": "Certification forces calibration, which excludes being overdue. The reverse implication from calibration to certification is not given.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-48",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Counting",
+    "marks": 1,
+    "en": "A robot moves two spaces right then one space left, repeating without pause. It starts at zero. On which individual move does it first reach position 8, counting each rightward or leftward jump as one move?",
+    "options": [
+      "13th",
+      "15th",
+      "12th",
+      "16th"
+    ],
+    "key": "A",
+    "explanation": "Each two moves gain one space. After six pairs it is at 6, then the thirteenth move jumps to 8.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-49",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Classification",
+    "marks": 1,
+    "en": "Which pair does not consist of a quantity and a unit of that quantity?",
+    "options": [
+      "Energy and joule",
+      "Power and watt",
+      "Torque and pascal",
+      "Pressure and pascal"
+    ],
+    "key": "C",
+    "explanation": "Torque is measured in newton metres. A pascal is a newton per square metre and measures pressure.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-50",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Decision rules",
+    "marks": 1,
+    "en": "For a workshop, applicants with experience of at least three years enter directly. Others must score 70 or more in a test. Which person cannot enter under these rules?",
+    "options": [
+      "36 months and score 55",
+      "12 months and score 75",
+      "35 months and score 69",
+      "24 months and score 70"
+    ],
+    "key": "C",
+    "explanation": "Three years equals 36 months. The 35-month applicant misses that threshold and also falls one mark short on the test.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-51",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Ancient history",
+    "marks": 1,
+    "en": "Which archaeological site in Rajasthan yields evidence of a ploughed field with intersecting furrows associated with early Harappan occupation?",
+    "options": [
+      "Surkotada",
+      "Kalibangan",
+      "Ropar",
+      "Banawali"
+    ],
+    "key": "B",
+    "explanation": "Kalibangan in the Ghaggar region preserves the distinctive furrow pattern. The other sites are outside Rajasthan.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-52",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Buddhist history",
+    "marks": 1,
+    "en": "The Bhabru edict, which recommends certain Buddhist texts, is associated with which ruler?",
+    "options": [
+      "Kanishka",
+      "Bimbisara",
+      "Harsha",
+      "Ashoka"
+    ],
+    "key": "D",
+    "explanation": "The Bhabru or Bairat inscription expresses Ashoka’s devotion and names teachings for study by monks, nuns and lay followers.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-53",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Literature",
+    "marks": 1,
+    "en": "Which classical Tamil work tells the story of Kannagi seeking justice after Kovalan’s wrongful execution?",
+    "options": [
+      "Silappadikaram",
+      "Kural",
+      "Tolkappiyam",
+      "Manimekalai"
+    ],
+    "key": "A",
+    "explanation": "The anklet is key evidence in Silappadikaram. Manimekalai follows a different protagonist linked to the earlier narrative.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-54",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Medieval history",
+    "marks": 1,
+    "en": "Which Delhi Sultan ordered the transfer of the capital to Daulatabad and later permitted a return to Delhi?",
+    "options": [
+      "Muhammad bin Tughlaq",
+      "Qutbuddin Aibak",
+      "Sikandar Lodi",
+      "Alauddin Khalji"
+    ],
+    "key": "A",
+    "explanation": "Muhammad bin Tughlaq sought a more central location for governing territories extending into the Deccan. Daulatabad was the renamed Devagiri.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-55",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Trade history",
+    "marks": 1,
+    "en": "The Portuguese cartaz system in the Indian Ocean principally required merchants to obtain what?",
+    "options": [
+      "A land revenue grant",
+      "A farming lease",
+      "A guild apprenticeship",
+      "A naval safe-conduct pass"
+    ],
+    "key": "D",
+    "explanation": "A cartaz authorised specified voyages. The Portuguese used naval enforcement of these passes to control maritime trade.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-56",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Colonial India",
+    "marks": 1,
+    "en": "Which institution founded in 1784 by William Jones in Calcutta promoted study of Asian languages, antiquities and history?",
+    "options": [
+      "Fort William College",
+      "Asiatic Society",
+      "Indian Association",
+      "Hindu College"
+    ],
+    "key": "B",
+    "explanation": "Jones founded the Asiatic Society to encourage research. Fort William College was established later for another purpose, the training of officials.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-57",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Social reform",
+    "marks": 1,
+    "en": "Which reformer established the Satyashodhak Samaj in Maharashtra in 1873?",
+    "options": [
+      "Jyotirao Phule",
+      "M G Ranade",
+      "Keshab Chandra Sen",
+      "Ishwar Chandra Vidyasagar"
+    ],
+    "key": "A",
+    "explanation": "Phule founded the society to challenge caste inequality and promote social emancipation and education.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-58",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Freedom struggle",
+    "marks": 1,
+    "en": "The 1928 Bardoli satyagraha led by Vallabhbhai Patel primarily challenged which measure?",
+    "options": [
+      "The partition of Bengal",
+      "A tax on newspapers",
+      "An increase in land revenue assessment",
+      "A ban on cotton spinning"
+    ],
+    "key": "C",
+    "explanation": "Cultivators in Bardoli resisted an enhanced land revenue demand. The campaign was organised around withholding payment of the increase.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-59",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Art history",
+    "marks": 1,
+    "en": "Which school of painting is associated with the lyrical treatment of Radha and Krishna and the image popularly called Bani Thani?",
+    "options": [
+      "Kishangarh",
+      "Patna",
+      "Basohli",
+      "Bundi"
+    ],
+    "key": "A",
+    "explanation": "The Kishangarh school of Rajasthan is known for stylised elongated features, especially the celebrated image associated with Nihal Chand.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-60",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Performing arts",
+    "marks": 1,
+    "en": "Which form of masked dance from eastern India has regional traditions at Purulia, Seraikella and Mayurbhanj, with the last generally performed without masks?",
+    "options": [
+      "Chhau",
+      "Garba",
+      "Lavani",
+      "Yakshagana"
+    ],
+    "key": "A",
+    "explanation": "Chhau has these three major styles across West Bengal, Jharkhand and Odisha. Mask practice varies between them.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-61",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Geography",
+    "marks": 1,
+    "en": "Which river follows a course through a gorge across the Eastern Ghats at Papikonda before entering the Andhra delta?",
+    "options": [
+      "Mahi",
+      "Godavari",
+      "Sabarmati",
+      "Periyar"
+    ],
+    "key": "B",
+    "explanation": "The Papikonda hills flank the Godavari upstream of its delta. The other named rivers drain toward the Arabian Sea.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-62",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Minerals",
+    "marks": 1,
+    "en": "Which plateau region contains the Jharia coalfield and the mineral-rich belt around Singhbhum?",
+    "options": [
+      "Baghelkhand Plateau",
+      "Meghalaya Plateau",
+      "Malwa Plateau",
+      "Chota Nagpur Plateau"
+    ],
+    "key": "D",
+    "explanation": "Jharia and Singhbhum lie in the mineral-rich Jharkhand region of the Chota Nagpur Plateau, known for coal and iron ore.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-63",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Climatology",
+    "marks": 1,
+    "en": "A town lies immediately east of the Western Ghats opposite the wet Konkan coast. Which process best explains its lower southwest monsoon rainfall?",
+    "options": [
+      "Descending air cools to saturation",
+      "The Ghats generate polar easterlies",
+      "Descending air warms on the leeward side",
+      "The Arabian Sea branch approaches from the east"
+    ],
+    "key": "C",
+    "explanation": "Windward ascent removes moisture. Descent east of the crest warms the remaining air and lowers relative humidity, producing a rain shadow.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-64",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Soils",
+    "marks": 1,
+    "en": "Under alternating wet and dry tropical conditions, intense leaching removes bases and silica while iron and aluminium compounds accumulate. Which soil profile is characteristic?",
+    "options": [
+      "Lateritic",
+      "Desert saline",
+      "Peaty",
+      "Young alluvial"
+    ],
+    "key": "A",
+    "explanation": "Laterisation preferentially removes soluble material and leaves iron and aluminium-rich residues. Peat instead accumulates partly decomposed organic matter.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-65",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Coastal geography",
+    "marks": 1,
+    "en": "Which lagoon on the Odisha coast is connected to the Bay of Bengal and contains Nalabana Bird Sanctuary?",
+    "options": [
+      "Chilika",
+      "Pulicat",
+      "Vembanad",
+      "Ashtamudi"
+    ],
+    "key": "A",
+    "explanation": "Nalabana is an island sanctuary in Chilika. Pulicat lies much farther south near Andhra Pradesh and Tamil Nadu.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-66",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Neighbouring geography",
+    "marks": 1,
+    "en": "Which mountain system separates much of the Tibetan Plateau from the Tarim Basin to its north?",
+    "options": [
+      "Western Ghats",
+      "Satpura",
+      "Kunlun",
+      "Aravalli"
+    ],
+    "key": "C",
+    "explanation": "The Kunlun runs along the northern margin of the Tibetan Plateau, south of the Tarim Basin. The other ranges lie within India.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-67",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Map reading",
+    "marks": 1,
+    "en": "A map at 1:250000 shows two observation posts 7.2 cm apart. What distance separates them along the straight line on the ground?",
+    "options": [
+      "1.8 km",
+      "180 km",
+      "18 km",
+      "28.8 km"
+    ],
+    "key": "C",
+    "explanation": "Each centimetre represents 250000 cm, or 2.5 km. Multiplying by 7.2 gives 18 km.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-68",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Constitution",
+    "marks": 1,
+    "en": "What minimum interval must normally be allowed between giving notice of a resolution to remove the Lok Sabha Speaker and moving that resolution?",
+    "options": [
+      "30 days",
+      "60 days",
+      "7 days",
+      "14 days"
+    ],
+    "key": "D",
+    "explanation": "Article 94 requires at least fourteen days’ notice of the intention to move the removal resolution.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-69",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Constitution",
+    "marks": 1,
+    "en": "A President’s Rule proclamation ordinarily requires parliamentary approval within which period after issue, assuming the Lok Sabha remains constituted?",
+    "options": [
+      "Six months",
+      "Two months",
+      "One month",
+      "Fourteen days"
+    ],
+    "key": "B",
+    "explanation": "Article 356 specifies two months for initial approval. Six months concerns subsequent continuation after approval.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-70",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Fundamental duties",
+    "marks": 1,
+    "en": "Which of these responsibilities is specifically listed in Article 51A(h) of the Constitution?",
+    "options": [
+      "Joining a political party",
+      "Voting in every election",
+      "Developing scientific temper and a spirit of inquiry",
+      "Paying a uniform national property tax"
+    ],
+    "key": "C",
+    "explanation": "Clause (h) concerns scientific temper, humanism, inquiry and reform. The other actions do not appear as duties in that clause.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-71",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Parliament",
+    "marks": 1,
+    "en": "Which parliamentary device permits a member to call a minister’s attention to an urgent matter of public importance and seek a statement without a formal vote?",
+    "options": [
+      "No-confidence motion",
+      "Cut motion",
+      "Calling Attention",
+      "Guillotine"
+    ],
+    "key": "C",
+    "explanation": "Calling Attention seeks a ministerial response. A cut motion instead proposes reducing a demand for grants.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-72",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Constitutional history",
+    "marks": 1,
+    "en": "Which body’s recommendations led to the creation of the Constituent Assembly that first met in December 1946?",
+    "options": [
+      "Hunter Commission",
+      "States Reorganisation Commission",
+      "Cabinet Mission",
+      "Simon Commission"
+    ],
+    "key": "C",
+    "explanation": "The Cabinet Mission Plan of 1946 provided the composition and indirect election mechanism for the Assembly.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-73",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Federal arrangements",
+    "marks": 1,
+    "en": "Under Article 3, a proposed bill altering a state boundary is referred to that state’s legislature for views. Which statement correctly describes those views?",
+    "options": [
+      "They amount to a mandatory veto",
+      "Parliament is not bound by them",
+      "A unanimous vote is always required",
+      "They replace the need for a parliamentary bill"
+    ],
+    "key": "B",
+    "explanation": "The procedure provides an opportunity to express views within a specified period. It does not confer a power to block the change by withholding consent.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-74",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Local government",
+    "marks": 1,
+    "en": "A person is 23 and otherwise qualified for a panchayat election. Can disqualification rest solely on being younger than 25 under Article 243F?",
+    "options": [
+      "Yes, the minimum is always 25",
+      "No, the protected age threshold is 21",
+      "Yes, the minimum is 30",
+      "No, all minors may contest"
+    ],
+    "key": "B",
+    "explanation": "Article 243F protects a person who has attained 21 from disqualification merely for being under 25. Other eligibility conditions remain relevant.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-75",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Judiciary",
+    "marks": 1,
+    "en": "Which constitutional safeguard is served by the rule in Article 20(3) against compelling an accused person to be a witness against themselves?",
+    "options": [
+      "An automatic right to bail in every case",
+      "A prohibition on every form of investigation",
+      "Protection against compulsory self-incrimination",
+      "Freedom from all civil claims"
+    ],
+    "key": "C",
+    "explanation": "The protection concerns compelled self-incriminating testimony of an accused. It does not bar investigation as a whole.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-76",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Space research",
+    "marks": 1,
+    "en": "Which launch vehicle placed the joint NASA–ISRO NISAR observatory into orbit in July 2025?",
+    "options": [
+      "PSLV-C37",
+      "LVM3-M4",
+      "SSLV-D3",
+      "GSLV-F16"
+    ],
+    "key": "D",
+    "explanation": "GSLV-F16 carried the radar observatory. LVM3-M4 was associated with Chandrayaan-3 and PSLV-C37 with a multi-satellite launch.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-77",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Sports",
+    "marks": 1,
+    "en": "Which Himalayan state hosted the 38th National Games inaugurated at Dehradun in January 2025?",
+    "options": [
+      "Himachal Pradesh",
+      "Uttarakhand",
+      "Sikkim",
+      "Arunachal Pradesh"
+    ],
+    "key": "B",
+    "explanation": "The opening was in Dehradun and competitions were spread across Uttarakhand. The state hosted the 38th edition.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-78",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Economics",
+    "marks": 1,
+    "en": "A consumer basket has base expenditure shares of 60% on food and 40% on other items. With fixed quantities, food prices rise 15% and other prices fall 5%. Find the change in basket cost.",
+    "options": [
+      "7% rise",
+      "10% rise",
+      "11% rise",
+      "5% rise"
+    ],
+    "key": "A",
+    "explanation": "The food contribution is nine percentage points. The remaining goods subtract two points, leaving seven.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-79",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Public accounts",
+    "marks": 1,
+    "en": "Which fund receives money held by the Union as a banker, such as provident fund deposits, rather than its ordinary tax revenue?",
+    "options": [
+      "National Investment Fund",
+      "Public Account of India",
+      "Consolidated Fund alone",
+      "Contingency Fund alone"
+    ],
+    "key": "B",
+    "explanation": "Article 266 distinguishes other public money held on account from government revenues and borrowing in the Consolidated Fund.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-80",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Industry",
+    "marks": 1,
+    "en": "A factory’s average fixed cost is ₹40 at 300 units. If output rises to 480 units with unchanged total fixed cost, what does the average fixed cost become?",
+    "options": [
+      "₹30",
+      "₹64",
+      "₹25",
+      "₹35"
+    ],
+    "key": "C",
+    "explanation": "Total fixed cost is ₹12000. Spreading that sum over 480 units lowers the average to ₹25.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-81",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Money",
+    "marks": 1,
+    "en": "A household withdraws ₹5000 from a demand deposit as currency and keeps it at home. Ignoring secondary effects, how does the sum of public currency and demand deposits change?",
+    "options": [
+      "It is unchanged",
+      "It rises ₹10000",
+      "It rises ₹5000",
+      "It falls ₹5000"
+    ],
+    "key": "A",
+    "explanation": "Currency held by the public increases by exactly the decline in the household deposit. The two movements offset in the stated aggregate.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-82",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Demography",
+    "marks": 1,
+    "en": "A district records 1800 live births and 54 deaths before age one in a year. Find the conventional infant mortality rate per 1000 live births.",
+    "options": [
+      "3",
+      "30",
+      "33.3",
+      "54"
+    ],
+    "key": "B",
+    "explanation": "Divide deaths below age one by live births in the same period and multiply by 1000. The result is 54/1800 × 1000.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-83",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "National income",
+    "marks": 1,
+    "en": "Gross domestic product at market prices is ₹900 crore. Product taxes are ₹95 crore and product subsidies ₹25 crore. Find gross value added at basic prices.",
+    "options": [
+      "₹780 crore",
+      "₹830 crore",
+      "₹970 crore",
+      "₹805 crore"
+    ],
+    "key": "B",
+    "explanation": "GDP includes net product taxes in addition to basic-price GVA. Subtract 95 and restore 25, leaving 830.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-84",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Physics",
+    "marks": 1,
+    "en": "A person in a lift observes a spring balance supporting a 5 kg mass read 40 N. Taking g = 10 m/s², which acceleration is consistent with this reading?",
+    "options": [
+      "Zero",
+      "8 m/s² downward",
+      "2 m/s² downward",
+      "2 m/s² upward"
+    ],
+    "key": "C",
+    "explanation": "The true weight is 50 N. A net 10 N downward on 5 kg gives 2 m/s² downward, regardless of the direction of velocity.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-85",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Physics",
+    "marks": 1,
+    "en": "A ball of mass m and another of mass 4m have equal kinetic energies. What is the ratio of the lighter ball’s momentum to the heavier ball’s?",
+    "options": [
+      "1 to 2",
+      "1 to 4",
+      "2 to 1",
+      "1 to 1"
+    ],
+    "key": "A",
+    "explanation": "At fixed kinetic energy momentum magnitude is √(2mK). The fourfold mass gives twice the momentum.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-86",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Optics",
+    "marks": 1,
+    "en": "An object is 30 cm in front of a concave mirror with focal length magnitude 20 cm. How far apart are the object and its real image?",
+    "options": [
+      "10 cm",
+      "90 cm",
+      "60 cm",
+      "30 cm"
+    ],
+    "key": "D",
+    "explanation": "For real distances 1/v = 1/20 − 1/30 = 1/60. Both are in front of the mirror, so the separation is 60 − 30 cm.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-87",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Waves",
+    "marks": 1,
+    "en": "A pulse travels along a stretched string. If tension doubles and linear mass density is halved, how does its speed change?",
+    "options": [
+      "Doubles",
+      "Halves",
+      "Stays fixed",
+      "Increases by √2"
+    ],
+    "key": "A",
+    "explanation": "Wave speed is the square root of tension divided by linear density. The ratio inside the root quadruples.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-88",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Chemistry",
+    "marks": 1,
+    "en": "What mass of oxygen combines with 6 g carbon on complete combustion to carbon dioxide? Take atomic masses C = 12 and O = 16.",
+    "options": [
+      "16 g",
+      "22 g",
+      "8 g",
+      "32 g"
+    ],
+    "key": "A",
+    "explanation": "One mole of carbon consumes one mole of oxygen gas. Six grams is half a mole of carbon and needs half of 32 g oxygen.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-89",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Chemistry",
+    "marks": 1,
+    "en": "Iron filings mixed with sulphur can be separated magnetically before heating. Why does this fail after complete reaction to form iron sulphide?",
+    "options": [
+      "All iron atoms evaporated",
+      "Iron has become part of a compound with different properties",
+      "Sulphur became elemental iron",
+      "The mixture became a solution of free iron"
+    ],
+    "key": "B",
+    "explanation": "Reaction creates iron sulphide rather than retaining separate metallic particles. Ordinary magnetic separation relies on those free iron particles.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-90",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Chemical change",
+    "marks": 1,
+    "en": "What happens to the oxidation number of sulphur when sulphite is converted into sulphate?",
+    "options": [
+      "It rises from +4 to +6",
+      "It stays at +4",
+      "It falls from +6 to +4",
+      "It rises from −2 to zero"
+    ],
+    "key": "A",
+    "explanation": "Oxygen contributes −6 in sulphite and −8 in sulphate. Both ions have charge −2, requiring sulphur to contribute +4 and +6 respectively.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-91",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Biology",
+    "marks": 1,
+    "en": "Which structure normally prevents food from entering the windpipe during swallowing by helping cover the laryngeal opening?",
+    "options": [
+      "Ureter",
+      "Diaphragm",
+      "Epiglottis",
+      "Pyloric sphincter"
+    ],
+    "key": "C",
+    "explanation": "The epiglottis folds toward the airway during swallowing. The diaphragm primarily changes chest volume during breathing.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-92",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Plant biology",
+    "marks": 1,
+    "en": "In a variegated leaf experiment only green areas turn blue-black with iodine after destarching and exposure to sunlight. What does this show under the test conditions?",
+    "options": [
+      "Green regions lack chloroplasts",
+      "Starch formed where chlorophyll was present",
+      "White regions contained the most starch",
+      "Iodine detects oxygen directly"
+    ],
+    "key": "B",
+    "explanation": "Iodine reveals starch. Comparing illuminated green and non-green patches on one leaf links starch formation with chlorophyll-containing tissue.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-93",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Genetics",
+    "marks": 1,
+    "en": "Two parents have blood group genotypes Iᴬi and Iᴮi. Under standard ABO inheritance, what fraction of offspring is expected to have group O?",
+    "options": [
+      "1/4",
+      "3/4",
+      "Zero",
+      "1/2"
+    ],
+    "key": "A",
+    "explanation": "Each parent passes i with probability one half. Both must pass it for genotype ii, giving one quarter.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-94",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Atmosphere",
+    "marks": 1,
+    "en": "Which conversion by soil bacteria returns fixed nitrogen to the atmosphere as molecular nitrogen under oxygen-poor conditions?",
+    "options": [
+      "Nitrification",
+      "Nitrogen fixation",
+      "Denitrification",
+      "Ammonification"
+    ],
+    "key": "C",
+    "explanation": "During denitrification microbes reduce nitrate through intermediate forms to gases including N₂. Fixation moves nitrogen in the opposite direction.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-95",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Ecology",
+    "marks": 1,
+    "en": "A lichen growing on exposed rock helps release mineral particles and organic matter before grasses establish. Which ecological role does it illustrate?",
+    "options": [
+      "Parasite of established grasses",
+      "Final forest canopy",
+      "Top predator",
+      "Pioneer in primary succession"
+    ],
+    "key": "D",
+    "explanation": "Bare rock initially lacks developed soil. Early colonists contribute to weathering and accumulation of material that permits later plant growth.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-96",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Geophysics",
+    "marks": 1,
+    "en": "At a particular station the P wave arrives well before the S wave from an earthquake. If the distance increases in a uniform medium, how does that time gap change?",
+    "options": [
+      "It reverses sign",
+      "It remains fixed",
+      "It increases",
+      "It decreases to zero"
+    ],
+    "key": "C",
+    "explanation": "Both travel times scale with distance but S waves are slower. Their difference is distance times the positive difference of reciprocal speeds.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-97",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Technology",
+    "marks": 1,
+    "en": "A digital photograph has 1200 by 800 pixels at 24 bits per pixel. Ignoring file headers and compression, how many bytes store its pixel data?",
+    "options": [
+      "960000",
+      "23040000",
+      "2880000",
+      "3840000"
+    ],
+    "key": "C",
+    "explanation": "There are 960000 pixels. At three bytes per pixel the raw data occupy 2880000 bytes. The larger 23040000 figure counts bits.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-98",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Astronomy",
+    "marks": 1,
+    "en": "Why is the same lunar hemisphere usually visible from Earth even as the Moon orbits it?",
+    "options": [
+      "It completes two rotations per orbit",
+      "Earth blocks sunlight permanently on the far side",
+      "It never rotates relative to stars",
+      "Its rotation period equals its orbital period relative to stars"
+    ],
+    "key": "D",
+    "explanation": "Synchronous rotation turns the Moon once while it completes one revolution. Small variations in apparent orientation arise from libration.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-99",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Science",
+    "marks": 1,
+    "en": "A sealed syringe contains gas at constant volume. Starting at 27°C its absolute pressure doubles. Assuming ideal behaviour, what is the final Celsius temperature approximately?",
+    "options": [
+      "300°C",
+      "54°C",
+      "327°C",
+      "600°C"
+    ],
+    "key": "C",
+    "explanation": "Convert 27°C to about 300 K. Doubling pressure at fixed volume doubles absolute temperature to 600 K, or about 327°C.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-100",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Environment",
+    "marks": 1,
+    "en": "A river monitoring team records high biochemical oxygen demand immediately below a sewage outfall. Which feature of the water best explains the observation?",
+    "options": [
+      "Purely dissolved inert sand",
+      "Abundant biodegradable organic material",
+      "Absence of any microbial substrate",
+      "Greater atmospheric pressure alone"
+    ],
+    "key": "B",
+    "explanation": "Microorganisms consume oxygen when degrading organic material. High oxygen demand measures the potential depletion caused by that process.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-101",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Force systems",
+    "marks": 1,
+    "en": "Two forces of 30 N and 40 N have a resultant of 50 N. What is the magnitude of the resultant if the 40 N force is reversed?",
+    "options": [
+      "70 N",
+      "50 N",
+      "10 N",
+      "Zero"
+    ],
+    "key": "B",
+    "explanation": "The given magnitudes satisfy the right triangle relation, so the forces are perpendicular. Reversal preserves that angle and resultant magnitude.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-102",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Statics",
+    "marks": 1,
+    "en": "A cable holds a 600 N weight at a joint also connected to a horizontal tie. If the cable makes 30° with the vertical, what force acts in the tie?",
+    "options": [
+      "520 N",
+      "693 N",
+      "300 N",
+      "346 N approximately"
+    ],
+    "key": "D",
+    "explanation": "The cable’s vertical component carries the weight. Its horizontal component is therefore 600 tan 30°, balanced by the tie.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-103",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Friction",
+    "marks": 1,
+    "en": "A 100 N block on a level surface is pulled by 50 N at an upward angle with sine 0.6 and cosine 0.8. If the static friction coefficient is 0.5, what is the excess of horizontal pull over limiting friction?",
+    "options": [
+      "15 N",
+      "No excess",
+      "10 N",
+      "5 N"
+    ],
+    "key": "D",
+    "explanation": "Vertical pull reduces normal reaction to 70 N. Limiting friction is 35 N while horizontal pull is 40 N.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-104",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Work and energy",
+    "marks": 1,
+    "en": "A force parallel to travel rises uniformly from 20 to 60 N over 4 m, then stays at 60 N over 2 m. What work does it do?",
+    "options": [
+      "240 J",
+      "360 J",
+      "200 J",
+      "280 J"
+    ],
+    "key": "D",
+    "explanation": "The rising part contributes average force 40 N over four metres. Add 120 J from the final constant portion.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-105",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Momentum",
+    "marks": 1,
+    "en": "A stationary carriage of mass 200 kg ejects a 20 kg package horizontally backward at 11 m/s relative to the carriage. The stated carriage mass excludes the package. Find forward speed after ejection, neglecting external impulse.",
+    "options": [
+      "1.22 m/s",
+      "1 m/s",
+      "1.1 m/s",
+      "0.9 m/s"
+    ],
+    "key": "B",
+    "explanation": "If carriage speed is v, the package speed relative to ground is v − 11. Conservation gives 200v + 20(v − 11) = 0.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-106",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Rotational dynamics",
+    "marks": 1,
+    "en": "A flywheel accelerates uniformly from 300 to 900 rpm in 12 s. How many revolutions occur during the change?",
+    "options": [
+      "60",
+      "120",
+      "240",
+      "180"
+    ],
+    "key": "B",
+    "explanation": "Mean speed is 600 rpm for one fifth of a minute. Thus angular displacement is 120 revolutions.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-107",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Rolling motion",
+    "marks": 1,
+    "en": "A wheel rolls right without slip at centre speed 5 m/s. What is the instantaneous speed of its frontmost rim point relative to the ground?",
+    "options": [
+      "5 m/s",
+      "5√2 m/s",
+      "Zero",
+      "10 m/s"
+    ],
+    "key": "B",
+    "explanation": "At the front the rotational velocity is downward and equals the translational speed. The perpendicular components combine by the square root of their squared sum.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-108",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Impact",
+    "marks": 1,
+    "en": "A ball rebounds to 1.8 m after being dropped from 5 m onto a stationary hard floor. Neglect drag. Find the coefficient of restitution.",
+    "options": [
+      "0.4",
+      "0.36",
+      "0.8",
+      "0.6"
+    ],
+    "key": "D",
+    "explanation": "The speed ratio is the square root of the height ratio. Taking √(1.8/5) gives 0.6.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-109",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Equilibrium",
+    "marks": 1,
+    "en": "A uniform 6 m ladder rests against a smooth wall at 60° to a rough floor. Only its own weight acts. What minimum coefficient of floor friction maintains equilibrium?",
+    "options": [
+      "0.866",
+      "0.289",
+      "0.144",
+      "0.577"
+    ],
+    "key": "B",
+    "explanation": "Taking moments about the foot gives horizontal wall reaction W cot 60°/2. Floor normal equals W so the required coefficient is half cot 60°.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-110",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Mass moment",
+    "marks": 1,
+    "en": "A thin ring and a uniform solid disc have equal mass and equal rotational kinetic energy at the same angular speed about their central axes. What is disc radius divided by ring radius?",
+    "options": [
+      "1",
+      "2",
+      "√2",
+      "1/√2"
+    ],
+    "key": "C",
+    "explanation": "Equal energy and speed require equal inertia. Equating half the disc radius squared to the ring radius squared gives √2.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-111",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Stress",
+    "marks": 1,
+    "en": "A rod carries 15 kN tension across a section of 150 mm². A plane normal makes 60° with the load direction. Find normal stress on that plane.",
+    "options": [
+      "25 MPa",
+      "50 MPa",
+      "86.6 MPa",
+      "75 MPa"
+    ],
+    "key": "A",
+    "explanation": "Axial stress is 100 MPa. The normal component on an inclined plane is axial stress times cos²60°, giving 25 MPa.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-112",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Elastic constants",
+    "marks": 1,
+    "en": "An isotropic material has shear modulus 80 GPa and bulk modulus 160 GPa. Find Young’s modulus.",
+    "options": [
+      "213.3 GPa",
+      "205.7 GPa",
+      "192 GPa",
+      "240 GPa"
+    ],
+    "key": "B",
+    "explanation": "Use E = 9KG/(3K + G). Inserting 160 and 80 gives 115200/560 GPa.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-113",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Composite section",
+    "marks": 1,
+    "en": "Two perfectly bonded layers of equal width and 10 mm thickness each form a beam. The top material has three times the modulus of the bottom. Locate the elastic neutral axis above the bottom.",
+    "options": [
+      "7.5 mm",
+      "12.5 mm",
+      "15 mm",
+      "10 mm"
+    ],
+    "key": "B",
+    "explanation": "Weight the layer centroid heights 5 and 15 by axial stiffness ratio 1 to 3. The result is (5 + 45)/4.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-114",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Bending",
+    "marks": 1,
+    "en": "A solid square beam is rotated 45° about its longitudinal axis while carrying the same bending moment about a horizontal centroidal axis. How does the greatest bending stress change?",
+    "options": [
+      "Multiplied by √2",
+      "Doubled",
+      "Halved",
+      "Unchanged"
+    ],
+    "key": "A",
+    "explanation": "The square has equal centroidal moments about its symmetry axes and zero product of inertia there. Rotation leaves inertia unchanged but increases extreme fibre distance by √2.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-115",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Pressure vessels",
+    "marks": 1,
+    "en": "A thin closed cylindrical shell has hoop stress 90 MPa and Poisson ratio 0.30. With E = 200 GPa, find longitudinal strain in microstrain.",
+    "options": [
+      "180",
+      "90",
+      "315",
+      "225"
+    ],
+    "key": "B",
+    "explanation": "Axial stress is 45 MPa. Hoop contraction reduces the effective axial numerator to 45 − 0.3 × 90 = 18 MPa. Divide by 200000 and multiply by a million.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-116",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Torsion",
+    "marks": 1,
+    "en": "Two identical shafts connect the same rigid end plates in parallel. Together they transmit 400 N m through an angle of 0.02 rad. What is torsional stiffness per shaft?",
+    "options": [
+      "20000 N m/rad",
+      "10000 N m/rad",
+      "5000 N m/rad",
+      "40000 N m/rad"
+    ],
+    "key": "B",
+    "explanation": "Each shaft takes half the torque while twisting through the same angle. Divide 200 by 0.02.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-117",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Strain energy",
+    "marks": 1,
+    "en": "A linear bar carries a suddenly applied constant tensile load without initial impact velocity. With no damping, what is peak extension if static extension is 0.8 mm?",
+    "options": [
+      "1.13 mm",
+      "1.6 mm",
+      "2.4 mm",
+      "0.8 mm"
+    ],
+    "key": "B",
+    "explanation": "At peak displacement external work Px equals stored energy kx²/2. The nonzero solution x = 2P/k doubles static extension.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-118",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Columns",
+    "marks": 1,
+    "en": "A steel column of length 3 m has effective length factor 0.7 and least radius of gyration 35 mm. Find its slenderness ratio.",
+    "options": [
+      "120",
+      "60",
+      "85.7",
+      "42"
+    ],
+    "key": "B",
+    "explanation": "Multiply physical length by 0.7 to obtain 2100 mm. Dividing by the least radius 35 mm gives 60.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-119",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Failure theories",
+    "marks": 1,
+    "en": "A ductile material yields at 240 MPa in uniaxial tension. In pure shear, how much higher is the von Mises yield prediction than the Tresca prediction?",
+    "options": [
+      "40 MPa",
+      "Zero",
+      "69.3 MPa",
+      "18.6 MPa"
+    ],
+    "key": "D",
+    "explanation": "The predictions are 240/√3 and 240/2 MPa. Their difference is approximately 138.6 − 120.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-120",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Beam loading",
+    "marks": 1,
+    "en": "A simply supported beam of span 6 m carries a pure clockwise couple of 18 kN m at midspan. What are its left and right reactions respectively?",
+    "options": [
+      "Both 1.5 kN up",
+      "Both zero",
+      "3 kN up and 3 kN down",
+      "3 kN down and 3 kN up"
+    ],
+    "key": "D",
+    "explanation": "The applied couple has no net force. Equal opposite reactions must generate 18 kN m anticlockwise over 6 m.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-121",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Machine design",
+    "marks": 1,
+    "en": "A single rectangular sunk key transmits 300 N m on a 50 mm shaft. Key width is 12 mm and allowable shear is 50 MPa. Find minimum length for shear alone.",
+    "options": [
+      "25 mm",
+      "20 mm",
+      "10 mm",
+      "40 mm"
+    ],
+    "key": "B",
+    "explanation": "Tangential force is 300000/25 = 12000 N. Required shear area is 240 mm². Divide by 12 mm.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-122",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Riveted joints",
+    "marks": 1,
+    "en": "A 60 mm pitch joint uses one 20 mm diameter hole per pitch in an 8 mm plate. If allowable tensile stress is 100 MPa, what is the tearing strength per pitch?",
+    "options": [
+      "16 kN",
+      "32 kN",
+      "48 kN",
+      "64 kN"
+    ],
+    "key": "B",
+    "explanation": "The remaining ligament is 60 − 20 = 40 mm wide. Its net area of 320 mm² multiplied by allowable stress gives 32000 N.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-123",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Bearings",
+    "marks": 1,
+    "en": "Two ball bearings have equal dynamic load rating but run at speeds in ratio 2 to 1. At equal equivalent load, what is the ratio of their basic rating lives in operating hours?",
+    "options": [
+      "2 to 1",
+      "1 to 8",
+      "1 to 1",
+      "1 to 2"
+    ],
+    "key": "D",
+    "explanation": "Their computed lives in revolutions are equal. The faster bearing accumulates those revolutions in half the time.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-124",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Springs",
+    "marks": 1,
+    "en": "A spring of stiffness 20 N/mm is compressed by a rigid plate. A second spring of 30 N/mm engages only after a 4 mm gap closes. What total force holds the plate 10 mm from its starting position?",
+    "options": [
+      "420 N",
+      "500 N",
+      "380 N",
+      "300 N"
+    ],
+    "key": "C",
+    "explanation": "The first spring compresses 10 mm and the second only 6 mm. Add 20 × 10 and 30 × 6.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-125",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Fatigue",
+    "marks": 1,
+    "en": "A stress cycle runs from −60 to +180 MPa. For endurance limit 240 MPa and ultimate strength 480 MPa, find the modified Goodman utilisation before applying a safety factor.",
+    "options": [
+      "0.875",
+      "0.500",
+      "0.750",
+      "0.625"
+    ],
+    "key": "D",
+    "explanation": "Alternating stress is 120 MPa and mean is 60 MPa. Their normalised contributions are 120/240 and 60/480, summing to 0.625.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-126",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Kinematics",
+    "marks": 1,
+    "en": "A planar mechanism has six links including the frame, six lower pairs and one higher pair. With independent constraints what is its mobility?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "0"
+    ],
+    "key": "B",
+    "explanation": "Five moving links provide 15 freedoms. Lower pairs remove 12 and the higher pair removes one, leaving two.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-127",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Gears",
+    "marks": 1,
+    "en": "Two external spur gears have 20 and 50 teeth at a centre distance of 105 mm. Find the circular pitch.",
+    "options": [
+      "2π mm",
+      "3π mm",
+      "1.5π mm",
+      "6π mm"
+    ],
+    "key": "B",
+    "explanation": "Module is twice centre distance divided by total teeth, or 3 mm. Circular pitch is π times module.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-128",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Gear trains",
+    "marks": 1,
+    "en": "A simple planetary set has sun 24 teeth and internal ring 72 teeth. Ring speed is 100 rpm clockwise and sun speed 300 rpm anticlockwise. Find carrier speed.",
+    "options": [
+      "150 rpm clockwise",
+      "50 rpm anticlockwise",
+      "100 rpm clockwise",
+      "Zero"
+    ],
+    "key": "D",
+    "explanation": "The carrier speed is the tooth-weighted mean of the sun and ring speeds. Products 24 × −300 and 72 × 100 cancel.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-129",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Belts",
+    "marks": 1,
+    "en": "A belt transmits maximum power when centrifugal tension equals one third of its maximum permissible tension. For a permissible 900 N and mass per metre 0.48 kg/m, find optimum speed.",
+    "options": [
+      "30 m/s",
+      "12.5 m/s",
+      "25 m/s",
+      "43.3 m/s"
+    ],
+    "key": "C",
+    "explanation": "Centrifugal tension is 300 N. From T = mv² obtain v = √(300/0.48) = 25 m/s.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-130",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Brakes",
+    "marks": 1,
+    "en": "A band brake on a 0.4 m diameter drum has tight-side tension three times slack-side tension. At braking torque 120 N m, find tight-side tension.",
+    "options": [
+      "1800 N",
+      "300 N",
+      "900 N",
+      "600 N"
+    ],
+    "key": "C",
+    "explanation": "Tension difference is 120/0.2 = 600 N. This equals twice slack tension, so tight tension is 3 × 300 N.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-131",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Clutches",
+    "marks": 1,
+    "en": "A single-plate clutch has two active faces of inner and outer radii 60 and 100 mm. With uniform wear, friction coefficient 0.3 and axial load 2 kN, find torque capacity.",
+    "options": [
+      "96 N m",
+      "48 N m",
+      "120 N m",
+      "72 N m"
+    ],
+    "key": "A",
+    "explanation": "Uniform wear gives mean radius 0.08 m. Multiply two faces by 0.3 × 2000 × 0.08.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-132",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Balancing",
+    "marks": 1,
+    "en": "Two equal unbalances of 0.12 kg m lie in one plane, 120° apart. What mass at radius 0.2 m cancels their resultant?",
+    "options": [
+      "0.6 kg",
+      "1.2 kg",
+      "0.3 kg",
+      "1.04 kg"
+    ],
+    "key": "A",
+    "explanation": "The resultant is 2 × 0.12 cos 60° = 0.12 kg m. Divide by 0.2 m and place the mass opposite the bisector.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-133",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Vibrations",
+    "marks": 1,
+    "en": "A suspended mass extends a linear spring by 10 mm at rest. With g = 10 m/s² find the undamped natural frequency in hertz.",
+    "options": [
+      "5.03",
+      "31.62",
+      "10.00",
+      "15.81"
+    ],
+    "key": "A",
+    "explanation": "Angular frequency is √(g/δ) = √1000 rad/s. Divide by 2π to convert to cycles per second.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-134",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Governors",
+    "marks": 1,
+    "en": "A Watt governor runs at 120 rpm. To reach 150 rpm, by what percentage must its equilibrium height decrease?",
+    "options": [
+      "56.25%",
+      "25%",
+      "36%",
+      "20%"
+    ],
+    "key": "C",
+    "explanation": "Height is inversely proportional to speed squared. The new fraction is (120/150)² = 0.64, leaving a 36% reduction.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-135",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Cams",
+    "marks": 1,
+    "en": "A radial cam turns at 600 rpm. Its follower rises 30 mm over 120° with uniform velocity, ignoring end discontinuities. Find rise velocity.",
+    "options": [
+      "0.3 m/s",
+      "1.8 m/s",
+      "0.9 m/s",
+      "0.15 m/s"
+    ],
+    "key": "C",
+    "explanation": "A revolution takes 0.1 s. The rise uses one third of that time, so 0.03 m divided by 0.1/3 s gives 0.9 m/s.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-136",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Material testing",
+    "marks": 1,
+    "en": "A 10 mm ball in a Brinell test leaves a spherical indentation of depth 0.5 mm. For a 3000 kgf load, calculate the conventional hardness number using curved contact area.",
+    "options": [
+      "60 approximately",
+      "95.5 approximately",
+      "382 approximately",
+      "191 approximately"
+    ],
+    "key": "D",
+    "explanation": "The spherical cap area is πDh = 5π mm². Divide 3000 kgf by this area to obtain about 191.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-137",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Heat treatment",
+    "marks": 1,
+    "en": "After hardening a carbon steel shaft, the designer needs lower brittleness with some hardness retained. Which controlled reheating operation below the lower critical temperature is appropriate?",
+    "options": [
+      "Full annealing from austenite",
+      "Carburising",
+      "Normalising",
+      "Tempering"
+    ],
+    "key": "D",
+    "explanation": "Tempering relieves stresses and modifies brittle as-quenched martensite below the lower critical temperature. Hardness and toughness depend on time and temperature.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-138",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Phase diagrams",
+    "marks": 1,
+    "en": "At a temperature inside a two-phase field the tie-line endpoints are 10 and 70 wt% B. For an alloy containing 25 wt% B, what mass fraction is the B-rich phase?",
+    "options": [
+      "0.75",
+      "0.36",
+      "0.50",
+      "0.25"
+    ],
+    "key": "D",
+    "explanation": "The lever rule uses the opposite arm for the B-rich fraction. Divide 25 − 10 by 70 − 10.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-139",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Iron-carbon system",
+    "marks": 1,
+    "en": "A slowly cooled plain carbon steel contains 0.4% carbon, below eutectoid composition. Which constituents are expected just below the eutectoid temperature?",
+    "options": [
+      "Martensite alone",
+      "Proeutectoid ferrite and pearlite",
+      "Austenite and graphite only",
+      "Primary cementite and retained liquid"
+    ],
+    "key": "B",
+    "explanation": "Hypoeutectoid steel first forms ferrite. Remaining austenite transforms into pearlite on crossing the eutectoid temperature under slow cooling.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-140",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Material selection",
+    "marks": 1,
+    "en": "A cast iron contains graphite as rounded nodules instead of sharp flakes. What principal mechanical advantage follows?",
+    "options": [
+      "Lower tensile strength from sharper notches",
+      "Complete elimination of carbon",
+      "Higher ductility due to lower local stress concentration",
+      "No sensitivity to any defect"
+    ],
+    "key": "C",
+    "explanation": "Rounded graphite reduces crack initiation associated with sharp flake ends. This helps nodular iron tolerate more tensile deformation.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-141",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Casting",
+    "marks": 1,
+    "en": "Two geometrically similar castings solidify in identical mould material. The larger has twice every linear dimension. Under Chvorinov’s law with exponent two, how does solidification time change?",
+    "options": [
+      "Fourfold",
+      "Eightfold",
+      "Twofold",
+      "Sixteenfold"
+    ],
+    "key": "A",
+    "explanation": "Volume rises eightfold and area fourfold. Modulus V/A doubles. Squaring it gives four times the freezing time.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-142",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Patterns",
+    "marks": 1,
+    "en": "A cylindrical casting must finish at 100 mm outside diameter. Allow 2 mm machining stock on each radial surface and then a 1% linear pattern allowance on the as-cast dimension. Find pattern diameter.",
+    "options": [
+      "104.00 mm",
+      "103.02 mm",
+      "101.00 mm",
+      "105.04 mm"
+    ],
+    "key": "D",
+    "explanation": "Add radial stock twice to obtain 104 mm. The specified allowance is then 104 × 0.01, giving 105.04 mm.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-143",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Metal forming",
+    "marks": 1,
+    "en": "A strip is rolled with roll radius 250 mm and friction coefficient 0.2. Using the small-angle biting condition, estimate maximum draft without external pull.",
+    "options": [
+      "20 mm",
+      "5 mm",
+      "50 mm",
+      "10 mm"
+    ],
+    "key": "D",
+    "explanation": "Maximum draft is approximately μ²R. Thus 0.04 × 250 gives 10 mm.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-144",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Machining",
+    "marks": 1,
+    "en": "A lathe faces a disc from outer diameter 120 mm to a central bore 40 mm in diameter. At constant 400 rpm and feed 0.25 mm/rev, how much cutting time is needed without approach allowance?",
+    "options": [
+      "72 s",
+      "36 s",
+      "48 s",
+      "24 s"
+    ],
+    "key": "D",
+    "explanation": "Radial tool travel is half the diameter difference, or 40 mm. Feed rate 100 mm/min gives 0.4 minutes.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-145",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Tool life",
+    "marks": 1,
+    "en": "In Taylor’s equation VTⁿ = C, doubling speed reduces tool life to one sixteenth. Find n.",
+    "options": [
+      "4",
+      "0.5",
+      "0.25",
+      "0.125"
+    ],
+    "key": "C",
+    "explanation": "At unchanged C, 2(1/16)ⁿ = 1. As 16 = 2⁴, the exponent must satisfy 4n = 1.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-146",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Drilling",
+    "marks": 1,
+    "en": "A 20 mm drill runs at 600 rpm with feed 0.2 mm/rev. Ignoring the tip, what is the material removal rate in cm³/min during full engagement?",
+    "options": [
+      "120π",
+      "24π",
+      "6π",
+      "12π"
+    ],
+    "key": "D",
+    "explanation": "The bore area is 100π mm² and feed rate 120 mm/min. Convert 12000π mm³/min by dividing by 1000.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-147",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Grinding",
+    "marks": 1,
+    "en": "A wheel’s abrasive grains remain sharp but its spaces fill with chips from a soft workpiece. Identify this condition.",
+    "options": [
+      "Glazing",
+      "Burnishing by design",
+      "Loading",
+      "Chatter from imbalance only"
+    ],
+    "key": "C",
+    "explanation": "Loading blocks chip spaces with work material. Glazing instead describes exposed dull grains that are not released readily.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-148",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Welding",
+    "marks": 1,
+    "en": "A V-groove weld needs 360 cm³ of deposited steel of density 7.8 g/cm³. If 80% of the electrode metal becomes deposited metal, what electrode metal mass is consumed?",
+    "options": [
+      "2.25 kg",
+      "3.51 kg",
+      "2.81 kg",
+      "4.39 kg"
+    ],
+    "key": "B",
+    "explanation": "Deposited mass is 2808 g. Divide by the recovery fraction 0.8 to obtain 3510 g of electrode metal.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-149",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Metrology",
+    "marks": 1,
+    "en": "A sine bar has roller centres 200 mm apart. Slip gauge stacks under its ends measure 70 and 20 mm. What angle does the bar make with the datum?",
+    "options": [
+      "5.74°",
+      "20.49°",
+      "30°",
+      "14.48°"
+    ],
+    "key": "D",
+    "explanation": "Use the height difference of 50 mm. Its ratio to the 200 mm hypotenuse is 0.25, giving arcsin 0.25.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-150",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Limits and fits",
+    "marks": 1,
+    "en": "A hole spans 25.000 to 25.021 mm and its shaft spans 24.987 to 25.006 mm. Which statement characterises the fit?",
+    "options": [
+      "Clearance with minimum gap 0.013 mm",
+      "Interference with minimum overlap 0.006 mm",
+      "Transition with maximum interference 0.034 mm",
+      "Transition with maximum interference 0.006 mm"
+    ],
+    "key": "D",
+    "explanation": "Largest shaft minus smallest hole gives 0.006 mm interference. Largest hole minus smallest shaft permits 0.034 mm clearance. Both signs make a transition fit.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-151",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Thermodynamics",
+    "marks": 1,
+    "en": "A gas expands from 0.2 to 0.5 m³ as pressure falls linearly from 400 to 200 kPa. Heat supplied is 140 kJ. Ignoring kinetic changes, find internal energy change.",
+    "options": [
+      "−50 kJ",
+      "+50 kJ",
+      "+230 kJ",
+      "+80 kJ"
+    ],
+    "key": "B",
+    "explanation": "Boundary work is mean pressure 300 kPa times 0.3 m³, or 90 kJ. Subtract work from heat.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-152",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Steady flow",
+    "marks": 1,
+    "en": "A nozzle has inlet velocity 100 m/s and an enthalpy drop of 40 kJ/kg. Neglect heat and elevation changes. Find exit velocity.",
+    "options": [
+      "400 m/s",
+      "200 m/s",
+      "300 m/s",
+      "283 m/s"
+    ],
+    "key": "C",
+    "explanation": "Exit speed squared equals 100² + 2 × 40000. The resulting 90000 m²/s² gives 300 m/s.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-153",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Entropy",
+    "marks": 1,
+    "en": "Two large reservoirs at 500 K and 300 K exchange 150 kJ directly. Find total entropy generated.",
+    "options": [
+      "0.20 kJ/K",
+      "0.50 kJ/K",
+      "0.30 kJ/K",
+      "0.80 kJ/K"
+    ],
+    "key": "A",
+    "explanation": "The cold side gains 150/300 kJ/K while the hot side loses 150/500 kJ/K. Their net increase is 0.20.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-154",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Ideal gases",
+    "marks": 1,
+    "en": "A gas has cp = 1.05 and cv = 0.75 kJ/(kg K). A rigid vessel contains 2 kg at 400 K and 600 kPa. What volume does it occupy?",
+    "options": [
+      "1.4 m³",
+      "0.4 m³",
+      "1.0 m³",
+      "0.2 m³"
+    ],
+    "key": "B",
+    "explanation": "The gas constant is cp − cv = 0.30 kJ/(kg K). The ideal gas equation gives V = 2 × 0.30 × 400/600.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-155",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Polytropic process",
+    "marks": 1,
+    "en": "An ideal gas obeys pV^1.5 = constant. Its volume falls to one quarter during compression. If initial temperature is 300 K, find final temperature.",
+    "options": [
+      "600 K",
+      "2400 K",
+      "450 K",
+      "1200 K"
+    ],
+    "key": "A",
+    "explanation": "Eliminate pressure to obtain TV^0.5 constant. A fourfold volume ratio gives a twofold absolute temperature ratio.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-156",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Steam",
+    "marks": 1,
+    "en": "Wet steam has specific volume 0.081 m³/kg where liquid and vapour volumes are 0.001 and 0.101 m³/kg. How much liquid remains in 5 kg of mixture?",
+    "options": [
+      "1 kg",
+      "0.2 kg",
+      "0.8 kg",
+      "4 kg"
+    ],
+    "key": "A",
+    "explanation": "Quality is (0.081 − 0.001)/0.100 = 0.8. Liquid occupies a mass fraction 0.2, corresponding to 1 kg.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-157",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Rankine cycle",
+    "marks": 1,
+    "en": "In a plant the turbine produces 950 kJ/kg and feed pump consumes 10 kJ/kg. If the condenser rejects 2060 kJ/kg, what is thermal efficiency?",
+    "options": [
+      "45.63%",
+      "31.67%",
+      "31.33%",
+      "30.00%"
+    ],
+    "key": "C",
+    "explanation": "Net work is 940 kJ/kg. Heat input is the sum of net work and rejection, 3000 kJ/kg. Divide 940 by 3000.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-158",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Boilers",
+    "marks": 1,
+    "en": "A boiler produces 4500 kg/h steam with enthalpy rise 2500 kJ/kg using 500 kg/h fuel of 30000 kJ/kg. What fraction of fuel energy is lost?",
+    "options": [
+      "25%",
+      "75%",
+      "20%",
+      "33.33%"
+    ],
+    "key": "A",
+    "explanation": "Steam receives 11.25 million kJ/h from 15 million supplied. Useful fraction is 0.75, leaving 0.25 lost.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-159",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Compressors",
+    "marks": 1,
+    "en": "A compressor takes 0.6 kg/s of air and consumes 120 kW shaft power. It rejects 18 kW as heat. Neglecting speed changes, find air enthalpy rise.",
+    "options": [
+      "200 kJ/kg",
+      "170 kJ/kg",
+      "230 kJ/kg",
+      "102 kJ/kg"
+    ],
+    "key": "B",
+    "explanation": "Air gains 120 − 18 = 102 kJ/s. Divide by mass flow 0.6 kg/s to obtain specific enthalpy rise.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-160",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "IC engines",
+    "marks": 1,
+    "en": "A four-stroke engine has 2 litres total swept volume. It draws 1.8 kg of fresh air each minute at 1800 rpm. With inlet air density 1.2 kg/m³, find volumetric efficiency.",
+    "options": [
+      "83.33%",
+      "41.67%",
+      "90%",
+      "75%"
+    ],
+    "key": "A",
+    "explanation": "Theoretical intake is 900 cycles times 0.002 m³ or 1.8 m³/min. Actual intake is 1.8/1.2 = 1.5 m³/min. Divide the two.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-161",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "IC engines",
+    "marks": 1,
+    "en": "A dynamometer gives brake power 48 kW. A separate test estimates friction power at one fifth of indicated power. Find friction power.",
+    "options": [
+      "8 kW",
+      "12 kW",
+      "9.6 kW",
+      "16 kW"
+    ],
+    "key": "B",
+    "explanation": "Brake power is four fifths of indicated power, giving 60 kW indicated. The difference is 12 kW.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-162",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Combustion",
+    "marks": 1,
+    "en": "An engine requires 14.5 kg air per kg fuel for complete stoichiometric combustion. Actual fuel use is 8 kg/h at air supply 145 kg/h. Find excess air percentage.",
+    "options": [
+      "45%",
+      "25%",
+      "18.125%",
+      "20%"
+    ],
+    "key": "B",
+    "explanation": "Theoretical air requirement is 116 kg/h. Extra air is 29 kg/h. Refer this excess to theoretical air for 25%.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-163",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Refrigeration",
+    "marks": 1,
+    "en": "Liquid subcooling reduces refrigerant enthalpy entering a throttling valve by 12 kJ/kg. Compressor inlet and outlet states remain unchanged. At 0.15 kg/s, how much additional cooling is obtained?",
+    "options": [
+      "1.8 kW",
+      "80 kW",
+      "12 kW",
+      "0.8 kW"
+    ],
+    "key": "A",
+    "explanation": "Throttling preserves enthalpy, so evaporator inlet enthalpy also falls by 12 kJ/kg. The additional heat absorption rate is 0.15 × 12.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-164",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Heat pumps",
+    "marks": 1,
+    "en": "A reversible heat pump maintains a room at 300 K against outside air at 270 K. What minimum electrical input supplies 12 kW of heat?",
+    "options": [
+      "1.33 kW",
+      "4 kW",
+      "10.8 kW",
+      "1.2 kW"
+    ],
+    "key": "D",
+    "explanation": "Maximum heating COP is 300/(300 − 270) = 10. The minimum input equals required heat delivery divided by ten.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-165",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Psychrometry",
+    "marks": 1,
+    "en": "Air at constant atmospheric pressure is cooled sensibly without condensation. Which pair of properties remains unchanged, assuming no moisture exchange?",
+    "options": [
+      "Enthalpy and wet-bulb temperature",
+      "Humidity ratio and dew point",
+      "Relative humidity and dry-bulb temperature",
+      "Specific volume and relative humidity"
+    ],
+    "key": "B",
+    "explanation": "Moisture per kilogram of dry air stays fixed. At constant pressure this fixes water vapour partial pressure and therefore dew point.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-166",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Heat exchangers",
+    "marks": 1,
+    "en": "Hot and cold inlet temperatures are 120°C and 20°C. Heat capacity rates are 3 and 2 kW/K respectively. At effectiveness 0.7, find hot outlet temperature.",
+    "options": [
+      "66.67°C",
+      "73.33°C",
+      "50°C",
+      "90°C"
+    ],
+    "key": "B",
+    "explanation": "Maximum transfer is 2 × 100 = 200 kW. Actual transfer is 140 kW. The hot side drops by 140/3 degrees from 120.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-167",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Conduction",
+    "marks": 1,
+    "en": "A flat furnace wall of area 3 m² has total thermal resistance per unit area 0.6 m² K/W. At a 120 K temperature difference, how much heat crosses it in 10 minutes?",
+    "options": [
+      "360 kJ",
+      "120 kJ",
+      "600 kJ",
+      "36 kJ"
+    ],
+    "key": "A",
+    "explanation": "Flux is 200 W/m². Power through the whole wall is 600 W. Multiply by 600 s to obtain 360000 J.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-168",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Radiation",
+    "marks": 1,
+    "en": "A small grey surface at 600 K faces large surroundings at 300 K. What fraction of its gross emission remains as net outward radiation assuming absorptivity equals emissivity?",
+    "options": [
+      "15/16",
+      "1/2",
+      "1/16",
+      "7/8"
+    ],
+    "key": "A",
+    "explanation": "The absorbed fraction relative to emitted power is (300/600)⁴ = 1/16. Subtract it from unity.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-169",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Fins",
+    "marks": 1,
+    "en": "An insulated-tip fin has efficiency 0.75 and area ten times the base footprint it replaces. At equal convection coefficient, what is fin effectiveness?",
+    "options": [
+      "13.33",
+      "0.075",
+      "7.5",
+      "10"
+    ],
+    "key": "C",
+    "explanation": "Efficiency compares actual heat with an isothermal fin. Multiply by fin-to-footprint area ratio to compare with heat from the original exposed base.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-170",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Fluid properties",
+    "marks": 1,
+    "en": "A fluid follows τ = 4 + 0.2γ where τ is shear stress in Pa and γ is positive shear rate in reciprocal seconds. At what shear rate is apparent viscosity twice the plastic viscosity?",
+    "options": [
+      "80 per second",
+      "40 per second",
+      "10 per second",
+      "20 per second"
+    ],
+    "key": "D",
+    "explanation": "Apparent viscosity is τ/γ = 4/γ + 0.2. Equating this to 0.4 Pa s requires 4/γ = 0.2, giving γ = 20.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-171",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Hydrostatics",
+    "marks": 1,
+    "en": "An open tank has 1 m oil of relative density 0.8 over 2 m water. A water piezometer attached at the bottom reads how far below the oil surface?",
+    "options": [
+      "0.8 m",
+      "2.8 m",
+      "1 m",
+      "0.2 m"
+    ],
+    "key": "D",
+    "explanation": "Equivalent water head is 0.8 + 2 = 2.8 m. The oil surface stands 3 m above the tapping so the difference is 0.2 m.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-172",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Flow regime",
+    "marks": 1,
+    "en": "In a pipe, water flow has Reynolds number 1800. At unchanged discharge, what is Reynolds number if diameter increases by 50% and viscosity remains the same?",
+    "options": [
+      "4050",
+      "1200",
+      "800",
+      "2700"
+    ],
+    "key": "B",
+    "explanation": "At constant discharge mean speed varies as inverse diameter squared. Hence Reynolds number varies inversely with diameter and becomes 1800/1.5.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-173",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Hydraulic losses",
+    "marks": 1,
+    "en": "A pipe contains valves with total minor loss coefficient 6. The Darcy factor is 0.03 and internal diameter 150 mm. Find the equivalent extra straight length of the valves.",
+    "options": [
+      "7.5 m",
+      "120 m",
+      "200 m",
+      "30 m"
+    ],
+    "key": "D",
+    "explanation": "Equate K to fL/D for the same velocity head. Thus L = 6 × 0.15/0.03.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-174",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Turbines",
+    "marks": 1,
+    "en": "A Pelton runner moves at 18 m/s with jet speed 40 m/s. The lossless bucket reverses relative velocity by 180°. Find absolute exit whirl measured positive along the incoming jet.",
+    "options": [
+      "−4 m/s",
+      "+4 m/s",
+      "+22 m/s",
+      "−22 m/s"
+    ],
+    "key": "A",
+    "explanation": "Relative inlet velocity is 22 m/s. Reversal makes it −22 relative to the bucket. Add bucket speed 18 to obtain −4 m/s.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-175",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Hydraulic machines",
+    "marks": 1,
+    "en": "At a fixed speed a turbine develops 1 MW under 16 m head. For the same machine under similar operation at 25 m head, what speed ratio and power ratio are required relative to the original?",
+    "options": [
+      "1.5625 and 1.25",
+      "1.5625 and 2.441",
+      "1.25 and 1.953",
+      "1.25 and 1.5625"
+    ],
+    "key": "C",
+    "explanation": "Speed follows √H and power follows H raised to 1.5. Thus ratios are 5/4 and (5/4)³.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-176",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Pumps",
+    "marks": 1,
+    "en": "Two identical positive displacement pumps each deliver 12 litres per revolution at 150 rpm with volumetric efficiency 90%. Connected in parallel at the same speed, what combined actual discharge results?",
+    "options": [
+      "27 L/s",
+      "54 L/s",
+      "32.4 L/s",
+      "60 L/s"
+    ],
+    "key": "B",
+    "explanation": "Each displaces 1800 L/min theoretically and delivers 1620 L/min. Two supply 3240 L/min or 54 L/s.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-177",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Reciprocating pumps",
+    "marks": 1,
+    "en": "A single-acting pump gives 0.021 m³/s against a theoretical displacement rate 0.020 m³/s. Calculate percentage slip using theoretical rate as reference.",
+    "options": [
+      "+5%",
+      "+4.76%",
+      "−4.76%",
+      "−5%"
+    ],
+    "key": "D",
+    "explanation": "Slip is theoretical minus actual divided by theoretical. Actual flow exceeds displacement by 0.001, giving negative slip.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-178",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Pump cavitation",
+    "marks": 1,
+    "en": "A pump initially has available NPSH of 5.6 m with required NPSH 3.8 m. A rise in liquid temperature increases vapour pressure head by 1.2 m and a cleaner strainer reduces losses by 0.4 m. What margin remains?",
+    "options": [
+      "3.4 m",
+      "1.0 m",
+      "2.6 m",
+      "0.2 m"
+    ],
+    "key": "B",
+    "explanation": "Initial margin is 1.8 m. Higher vapour pressure consumes 1.2 m but reduced suction losses recover 0.4 m.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-179",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Fluid measurement",
+    "marks": 1,
+    "en": "A differential manometer using mercury of relative density 13.6 connects equal-elevation taps on a water line. A 50 mm level difference represents what water head difference?",
+    "options": [
+      "0.73 m",
+      "0.05 m",
+      "0.68 m",
+      "0.63 m"
+    ],
+    "key": "D",
+    "explanation": "Water occupies the connecting limbs. Use the density difference factor 13.6 − 1, multiplied by 0.05 m.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-180",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Fluid momentum",
+    "marks": 1,
+    "en": "A stationary flat plate normal to a water jet receives 15 L/s at 20 m/s. The plate is then inclined so the jet makes 30° with its surface. Neglect friction. Find force normal to the inclined plate.",
+    "options": [
+      "150 N",
+      "260 N",
+      "300 N",
+      "75 N"
+    ],
+    "key": "A",
+    "explanation": "Water mass flow is 15 kg/s. The normal velocity component 20 sin 30° is arrested while the tangential component persists, giving 150 N.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-181",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Production planning",
+    "marks": 1,
+    "en": "A factory must supply 420 units during a shift with 7 hours of net production time. Total task content per unit is 215 seconds. What is the theoretical minimum number of stations at the required output?",
+    "options": [
+      "6",
+      "4",
+      "3",
+      "5"
+    ],
+    "key": "B",
+    "explanation": "Cycle time cannot exceed 25200/420 = 60 seconds. Dividing 215 by 60 gives 3.58, requiring at least four stations even before precedence checks.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-182",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Work study",
+    "marks": 1,
+    "en": "An operator takes 48 seconds at a performance rating of 125%. Allowances occupy 20% of standard time. What is standard time?",
+    "options": [
+      "50 s",
+      "60 s",
+      "75 s",
+      "72 s"
+    ],
+    "key": "C",
+    "explanation": "Normal time is 48 × 1.25 = 60 seconds. This represents 80% of standard time, so divide by 0.8.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-183",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Inventory",
+    "marks": 1,
+    "en": "A store uses 60 bearings per day. Lead time ranges from four to seven days. With constant use and no extra reserve beyond covering the longest lead time, what safety stock above four days of use is required?",
+    "options": [
+      "180 bearings",
+      "420 bearings",
+      "660 bearings",
+      "240 bearings"
+    ],
+    "key": "A",
+    "explanation": "The longest wait adds three days beyond the four-day base. Cover those three days with 3 × 60 bearings.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-184",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Inventory costs",
+    "marks": 1,
+    "en": "At the classical economic order quantity, annual ordering cost is ₹2400. Demand doubles but setup and unit holding cost remain fixed. What is the approximate new minimum annual sum of ordering and holding costs?",
+    "options": [
+      "₹9600",
+      "₹6788",
+      "₹3394",
+      "₹4800"
+    ],
+    "key": "B",
+    "explanation": "The original minimum is twice ordering cost, or ₹4800. Minimum variable cost scales as √demand, giving ₹4800√2.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-185",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Quality control",
+    "marks": 1,
+    "en": "A p-chart uses samples of 400 items and a stable fraction defective of 0.04. Estimate its three-sigma upper control limit.",
+    "options": [
+      "0.0106",
+      "0.0498",
+      "0.1000",
+      "0.0694"
+    ],
+    "key": "D",
+    "explanation": "The standard error is √(0.04 × 0.96/400) = 0.009798. Add three standard errors to 0.04.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-186",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Reliability",
+    "marks": 1,
+    "en": "Two independent identical components each have reliability 0.9 for a mission. They form a parallel subsystem in series with a component of reliability 0.8. Find system reliability.",
+    "options": [
+      "0.998",
+      "0.792",
+      "0.720",
+      "0.648"
+    ],
+    "key": "B",
+    "explanation": "The parallel pair fails only if both fail, so its reliability is 0.99. Multiply by 0.8 for the series requirement.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-187",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Project networks",
+    "marks": 1,
+    "en": "An activity has earliest start day 6, duration 5 days and latest finish day 15. Its earliest successor starts on day 13. What are total float and free float?",
+    "options": [
+      "2 and 4 days",
+      "9 and 7 days",
+      "4 and 2 days",
+      "4 and 4 days"
+    ],
+    "key": "C",
+    "explanation": "Earliest finish is day 11. Total float extends to latest finish 15, while free float extends only to the successor start 13.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-188",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Industrial engineering",
+    "marks": 1,
+    "en": "A machine costs ₹600 per operating hour and needs a setup costing ₹1500 per batch. Production rate is 40 units/h. At what batch size does setup cost per item equal running cost per item?",
+    "options": [
+      "100",
+      "40",
+      "150",
+      "60"
+    ],
+    "key": "A",
+    "explanation": "Running cost per unit is ₹600/40 = ₹15. Divide the fixed setup charge by ₹15 to find the equal-cost quantity.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-189",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Maintenance",
+    "marks": 1,
+    "en": "A repairable machine averages 96 hours of operation between failures and four hours of repair per failure. What average downtime is expected in 7500 scheduled hours at steady availability?",
+    "options": [
+      "720 h",
+      "300 h",
+      "288 h",
+      "312.5 h"
+    ],
+    "key": "B",
+    "explanation": "A full cycle averages 100 hours including four down. Expected downtime is 4% of 7500 hours.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-190",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Productivity",
+    "marks": 1,
+    "en": "A cell raises accepted output by 20% while labour hours fall by 10%. What is the percentage gain in good units per labour hour?",
+    "options": [
+      "22.22%",
+      "33.33%",
+      "30%",
+      "10%"
+    ],
+    "key": "B",
+    "explanation": "Output per hour changes by 1.2/0.9 = 4/3. Subtract the original unit ratio before converting to percent.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-191",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Casting defects",
+    "marks": 1,
+    "en": "A casting shows a smooth seam where two streams of metal met but failed to fuse. Which defect best matches this observation?",
+    "options": [
+      "Sand erosion",
+      "Gas blowhole",
+      "Cold shut",
+      "Hot tear"
+    ],
+    "key": "C",
+    "explanation": "A cold shut retains the unfused meeting boundary of two fronts. Hot tearing arises later when restrained contraction cracks the solidifying casting.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-192",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Sheet metal",
+    "marks": 1,
+    "en": "In a blanking operation the required circular blank is 40 mm in diameter. Clearance is 0.10 mm per side. Which pair of punch and die diameters is appropriate?",
+    "options": [
+      "39.90 and 40.00 mm",
+      "40.00 and 39.80 mm",
+      "40.00 and 40.20 mm",
+      "39.80 and 40.00 mm"
+    ],
+    "key": "D",
+    "explanation": "The die determines blank size. Subtract twice the radial clearance from the die diameter to obtain punch diameter.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-193",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Forming",
+    "marks": 1,
+    "en": "In ideal wire drawing the cross-sectional area falls from 80 to 40 mm². What is the true longitudinal strain assuming no volume change?",
+    "options": [
+      "0.500",
+      "0.693",
+      "1.000",
+      "1.386"
+    ],
+    "key": "B",
+    "explanation": "Length doubles by volume conservation. True strain is the natural logarithm of final over initial length, ln 2.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-194",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Cutting tools",
+    "marks": 1,
+    "en": "In orthogonal cutting, cutting force is 800 N and thrust force 400 N. With zero rake angle, what is the friction angle at the chip–tool interface?",
+    "options": [
+      "63.43°",
+      "45°",
+      "26.57°",
+      "30°"
+    ],
+    "key": "C",
+    "explanation": "At zero rake friction equals thrust and normal force equals cutting force. The friction angle is arctan(400/800).",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-195",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Milling",
+    "marks": 1,
+    "en": "A milling cutter has eight teeth and rotates at 400 rpm. The table advances at 480 mm/min. If every second tooth is removed with speed unchanged, what feed per remaining tooth results?",
+    "options": [
+      "0.075 mm",
+      "0.30 mm",
+      "1.20 mm",
+      "0.15 mm"
+    ],
+    "key": "B",
+    "explanation": "Four active teeth produce 1600 engagements per minute. Share 480 mm travel among those engagements to obtain 0.30 mm.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-196",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Nontraditional machining",
+    "marks": 1,
+    "en": "Which process removes material from a hard conductive die by repeated controlled discharges across a dielectric gap without direct cutting contact?",
+    "options": [
+      "Abrasive water jet machining",
+      "Electrical discharge machining",
+      "Electrochemical machining",
+      "Ultrasonic machining"
+    ],
+    "key": "B",
+    "explanation": "EDM forms local thermal craters through spark discharges. Electrochemical machining uses anodic dissolution in an electrolyte.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-197",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Metrology",
+    "marks": 1,
+    "en": "During a comparator check, a 20.000 mm master reads +3 µm and a workpiece reads −5 µm. If sensitivity is correct and zero offset constant, find workpiece size.",
+    "options": [
+      "19.995 mm",
+      "19.998 mm",
+      "19.992 mm",
+      "20.008 mm"
+    ],
+    "key": "C",
+    "explanation": "Subtract the master reading from the work reading. The difference is −8 µm, so the part is 0.008 mm below the master.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-198",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Gauges",
+    "marks": 1,
+    "en": "A hole has allowable diameter 20.000 to 20.030 mm. Ignoring gauge tolerance and wear, which limit is checked by the full-form GO plug?",
+    "options": [
+      "20.015 mm",
+      "20.030 mm",
+      "19.970 mm",
+      "20.000 mm"
+    ],
+    "key": "D",
+    "explanation": "Maximum material for a hole occurs at minimum diameter. A full-form GO member must pass the complete length at that size.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-199",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Production economics",
+    "marks": 1,
+    "en": "Make cost is ₹50 per unit plus annual tooling of ₹90000. Purchase cost is ₹68 per unit. If expected demand is 6500 units a year, what annual saving comes from making rather than buying?",
+    "options": [
+      "₹27000",
+      "₹117000",
+      "₹90000",
+      "₹18000"
+    ],
+    "key": "A",
+    "explanation": "Gross variable saving is 6500 × ₹18 = ₹117000. Subtract the tooling charge to obtain the net saving.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_ME-01-200",
+    "section": "General Engineering · Mechanical",
+    "type": "MCQ",
+    "topic": "Machining power",
+    "marks": 1,
+    "en": "At a cutting speed of 120 m/min a lathe requires tangential cutting force 900 N. If transmission efficiency is 75%, what motor output power must be supplied to the drive?",
+    "options": [
+      "1.8 kW",
+      "1.35 kW",
+      "3.6 kW",
+      "2.4 kW"
+    ],
+    "key": "D",
+    "explanation": "Speed is 2 m/s and cutting power is 1800 W. Divide by 0.75 to obtain 2400 W at the transmission input.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Mechanical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  }
+]

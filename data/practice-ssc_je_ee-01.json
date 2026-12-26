@@ -1,0 +1,3802 @@
+[
+  {
+    "id": "SSC_JE_EE-01-1",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Coding",
+    "marks": 1,
+    "en": "In a one-to-one substitution, MAST is 6148 and STAY is 4812. Which number represents the reverse of MAY?",
+    "options": [
+      "612",
+      "216",
+      "816",
+      "261"
+    ],
+    "key": "B",
+    "explanation": "M, A and Y correspond to 6, 1 and 2. Reverse the letter order before encoding to get 216.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-2",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Pattern",
+    "marks": 1,
+    "en": "Rows are (2,5,29), (4,3,25), (6,2,?). Apply the same sum of like powers to each pair.",
+    "options": [
+      "64",
+      "32",
+      "40",
+      "36"
+    ],
+    "key": "C",
+    "explanation": "The outputs are 4 + 25 and 16 + 9. The same sum of squares gives 36 + 4.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-3",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Visual memory",
+    "marks": 1,
+    "en": "A dial has black marks at 1, 4 and 9 o’clock. Its image is reflected across the line joining 3 and 9. Where are the marks now?",
+    "options": [
+      "2, 7 and 9",
+      "2, 5 and 9",
+      "1, 4 and 9",
+      "3, 8 and 11"
+    ],
+    "key": "B",
+    "explanation": "The horizontal axis fixes 9. One reflects to five, and four reflects to two.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-4",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Order",
+    "marks": 1,
+    "en": "Sort REACT, REACH, READER, READY and REAL alphabetically. Which entry has exactly two entries after it?",
+    "options": [
+      "READY",
+      "REACT",
+      "REACH",
+      "READER"
+    ],
+    "key": "D",
+    "explanation": "After REA, C precedes D and L. REACH precedes REACT, then READER precedes READY, leaving REAL last.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-5",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Relationships",
+    "marks": 1,
+    "en": "Neha’s father and Dev’s father are brothers. Dev’s mother is the only daughter of Arun. Assuming no other ties, what must Arun be to Dev?",
+    "options": [
+      "Paternal grandfather",
+      "Father-in-law",
+      "Maternal uncle",
+      "Maternal grandfather"
+    ],
+    "key": "D",
+    "explanation": "Arun is father of Dev’s mother. The relationship of the two fathers supplies no link in this maternal chain.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-6",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Logic",
+    "marks": 1,
+    "en": "Every brass tag is round. Some round tags are etched. No etched tag is blue. Which conclusion is forced?",
+    "options": [
+      "Some brass tags are etched",
+      "Some round tags are not blue",
+      "No brass tag is blue",
+      "All non-blue tags are round"
+    ],
+    "key": "B",
+    "explanation": "The etched round tags witness the conclusion. Nothing places them inside the brass subset.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-7",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Number series",
+    "marks": 1,
+    "en": "Find the term following 1, 4, 10, 22, 46, using a constant multiplier followed by a constant addition.",
+    "options": [
+      "92",
+      "90",
+      "94",
+      "96"
+    ],
+    "key": "C",
+    "explanation": "The differences double, fixing the multiplier at two. Add two after each doubling, giving 2 × 46 + 2.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-8",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Directions",
+    "marks": 1,
+    "en": "A person starts facing south. At every red marker she turns 90° left and at every blue one she turns 45° right. After five red and six blue markers which way does she face?",
+    "options": [
+      "East",
+      "North",
+      "West",
+      "South"
+    ],
+    "key": "B",
+    "explanation": "Net turn is 450° left less 270° right. The resulting half turn reverses south.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-9",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Scheduling",
+    "marks": 1,
+    "en": "Exactly one of J and K attends. L attends only if K attends. M attends whenever J attends. M is absent. Who must attend?",
+    "options": [
+      "L",
+      "J",
+      "K",
+      "Both K and L"
+    ],
+    "key": "C",
+    "explanation": "Absence of M rules out J. Exactly one forces K. L requires K, but K does not require L.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-10",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Calendar",
+    "marks": 1,
+    "en": "A 28-day February has a maintenance shutdown every second and fourth Saturday. If its first day is Sunday, what is the sum of the two shutdown dates?",
+    "options": [
+      "40",
+      "42",
+      "38",
+      "44"
+    ],
+    "key": "B",
+    "explanation": "Saturdays are 7, 14, 21 and 28. The specified pair adds to 42.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-11",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Odd pair",
+    "marks": 1,
+    "en": "Which pair differs if each word is matched with the instrument that measures it?",
+    "options": [
+      "Speed and tachometer",
+      "Pressure and manometer",
+      "Current and ammeter",
+      "Humidity and hydrometer"
+    ],
+    "key": "D",
+    "explanation": "A hydrometer measures relative density of liquids. Humidity calls for a hygrometer, while a tachometer measures rotational speed.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-12",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Alphabet sequence",
+    "marks": 1,
+    "en": "Starting at C on a cyclic alphabet, advance 4, then 8, then 12, then 16 positions. Where do you land?",
+    "options": [
+      "Q",
+      "O",
+      "P",
+      "R"
+    ],
+    "key": "A",
+    "explanation": "Total advance is 40. After removing a full alphabet, advance fourteen from C to Q.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-13",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Counting",
+    "marks": 1,
+    "en": "Six lamps are in a row. In how many ways can exactly two be lit with at least two unlit lamps between them?",
+    "options": [
+      "3",
+      "6",
+      "10",
+      "9"
+    ],
+    "key": "B",
+    "explanation": "Allowed separations in positions are 3, 4 and 5. They allow 3, 2 and 1 placements respectively.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-14",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Symbols",
+    "marks": 1,
+    "en": "For positive integers let a ★ b mean the remainder on dividing a by b, plus b. Evaluate (29 ★ 6) ★ 4.",
+    "options": [
+      "7",
+      "5",
+      "11",
+      "3"
+    ],
+    "key": "A",
+    "explanation": "The first remainder is five, giving eleven. Eleven leaves three on division by four, so the outer result is seven.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-15",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Visual counting",
+    "marks": 1,
+    "en": "A square has both diagonals and one horizontal line through its centre. How many triangles have the centre as a vertex and their base on a vertical side of the square?",
+    "options": [
+      "6",
+      "2",
+      "8",
+      "4"
+    ],
+    "key": "A",
+    "explanation": "Each vertical side has two corners and a midpoint joined to the centre. Choose any two of these three for a base, giving three triangles per side.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-16",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Ordering",
+    "marks": 1,
+    "en": "Five technicians have distinct call numbers. R is exactly midway numerically between 24 and 42. S has a number three below R. Which one of 25, 29, 31 and 34 could be between S and R?",
+    "options": [
+      "29",
+      "25",
+      "34",
+      "31"
+    ],
+    "key": "D",
+    "explanation": "The midpoint is 33 and S is 30. Of the choices only 31 lies strictly inside this interval.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-17",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Arithmetic reasoning",
+    "marks": 1,
+    "en": "A library charges ₹3 per late day for the first four days and ₹5 per additional day. A payment of ₹52 includes a separate ₹10 fee. How many days late was the book?",
+    "options": [
+      "10",
+      "8",
+      "14",
+      "12"
+    ],
+    "key": "A",
+    "explanation": "Remove the fee and the first ₹12 to leave ₹30. Six additional days plus four initial days give ten.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-18",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Analogy",
+    "marks": 1,
+    "en": "Which relation most closely resembles blueprint to building in the sense of instructions for making a product?",
+    "options": [
+      "Recipe to dish",
+      "Compass to north",
+      "Lock to key",
+      "Book to author"
+    ],
+    "key": "A",
+    "explanation": "A blueprint guides construction and a recipe guides cooking. The product is the second member in each case.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-19",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Position",
+    "marks": 1,
+    "en": "Of 42 applicants, 17 scored strictly above Mira and 19 strictly below. How many other applicants tied with her?",
+    "options": [
+      "4",
+      "7",
+      "6",
+      "5"
+    ],
+    "key": "D",
+    "explanation": "Subtract 36 from 42 to obtain the six in Mira’s score group. Exclude Mira herself.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-20",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Classification",
+    "marks": 1,
+    "en": "Exactly one string fails to contain two occurrences of each of its three letters. Identify it.",
+    "options": [
+      "KLMKLK",
+      "MLLKKM",
+      "KMLMLK",
+      "LKMKML"
+    ],
+    "key": "A",
+    "explanation": "KLMKLK has three Ks and only one M. In the remaining strings each letter occurs twice.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-21",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Cube painting",
+    "marks": 1,
+    "en": "A 4 × 3 × 2 block of unit cubes is painted on the two 4 × 3 faces only, one red and one blue. How many unit cubes have neither colour?",
+    "options": [
+      "4",
+      "8",
+      "0",
+      "2"
+    ],
+    "key": "C",
+    "explanation": "The block is only two cubes thick. One layer touches the red face and the other the blue face, exhausting all 24 cubes.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-22",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Inference",
+    "marks": 1,
+    "en": "Only trains with permits may use line X. All express trains using X stop at Z. An express train passed Z without stopping. What follows?",
+    "options": [
+      "It used X without permission",
+      "It had no permit",
+      "It did not use X",
+      "It was not express"
+    ],
+    "key": "C",
+    "explanation": "An express train using X must stop. Failure to stop rules out use of X but says nothing about permit possession.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-23",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Word operations",
+    "marks": 1,
+    "en": "Move the last two letters of JOURNAL to the front without reversing them. Then interchange the second and fifth letters. What occupies the fourth position?",
+    "options": [
+      "U",
+      "O",
+      "R",
+      "J"
+    ],
+    "key": "B",
+    "explanation": "The rotation gives ALJOURN. Positions two and five change, leaving O in position four.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-24",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Number analogy",
+    "marks": 1,
+    "en": "Under one fixed linear rule 5 maps to 17 and 9 maps to 29. Which input maps to 50?",
+    "options": [
+      "16",
+      "15",
+      "18",
+      "17"
+    ],
+    "key": "A",
+    "explanation": "A rise of four produces twelve, giving slope three. The rule is 3x + 2. Subtract two from fifty and divide by three.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-25",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Clock",
+    "marks": 1,
+    "en": "A wall clock has its face rotated so the printed 3 lies at the top, with hands and dial rotated together. When the hands read 4:30, where does the minute hand point relative to the room?",
+    "options": [
+      "Down",
+      "Up",
+      "Left",
+      "Right"
+    ],
+    "key": "D",
+    "explanation": "At half past the minute hand indicates the printed 6. Rotating 3 to the top carries 6 to the right.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-26",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Letter coding",
+    "marks": 1,
+    "en": "A word is coded by writing its vowels in original order followed by its consonants in reverse order. What is the code for MACHINE?",
+    "options": [
+      "AIENHCM",
+      "AIENCHM",
+      "AIECHMN",
+      "EIANHCM"
+    ],
+    "key": "A",
+    "explanation": "Extract A, I, E. Reverse M, C, H, N to N, H, C, M and append.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-27",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Data sufficiency",
+    "marks": 1,
+    "en": "Which information determines a rectangle’s perimeter? I. Its area is 48 cm². II. Its diagonal is 10 cm.",
+    "options": [
+      "Neither even together",
+      "Both together only",
+      "II alone",
+      "I alone"
+    ],
+    "key": "B",
+    "explanation": "With sides a and b, (a+b)² = 100 + 2 × 48 = 196. Neither product nor sum of squares separately fixes the sum.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-28",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Visual series",
+    "marks": 1,
+    "en": "One tile shows top row ● ○ and bottom row ○ ○. Move the dot one corner clockwise, then two, then three. Where is it now?",
+    "options": [
+      "Bottom right",
+      "Top left",
+      "Top right",
+      "Bottom left"
+    ],
+    "key": "A",
+    "explanation": "Six quarter-turns amount to one complete turn and a half. The dot reaches the opposite corner.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-29",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Coding",
+    "marks": 1,
+    "en": "In an unordered code, ‘safe new wiring’ is ‘ta po ri’, ‘safe wiring checked’ is ‘po ri su’ and ‘new meter checked’ is ‘su ta lo’. Which word cannot be distinguished from safe using the messages?",
+    "options": [
+      "New",
+      "Wiring",
+      "Checked",
+      "Meter"
+    ],
+    "key": "B",
+    "explanation": "Safe and wiring appear together every time. The shared codes po and ri can be exchanged without affecting the messages.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-30",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Decision rules",
+    "marks": 1,
+    "en": "A team must include two engineers and one technician. A,B,C are engineers and D,E technicians. A cannot work with D and B requires E. Which team works?",
+    "options": [
+      "B C D",
+      "A D E",
+      "A B D",
+      "A C E"
+    ],
+    "key": "D",
+    "explanation": "A C E meets the count and avoids D. Teams containing B without E fail, and A D E has only one engineer.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-31",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Numerical reasoning",
+    "marks": 1,
+    "en": "A roll of cable is cut at every multiple of 6 m and every multiple of 8 m along its 48 m length. How many separate pieces result?",
+    "options": [
+      "13",
+      "14",
+      "12",
+      "11"
+    ],
+    "key": "C",
+    "explanation": "There are seven interior multiples of six and five of eight. The cut at 24 is common. Eleven distinct cuts make twelve pieces.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-32",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Seating",
+    "marks": 1,
+    "en": "Five marked seats in a row are initially occupied in order A B C D E. Every occupant simultaneously moves two seats to the right, wrapping around. Who is now immediately between E and B?",
+    "options": [
+      "D",
+      "Nobody",
+      "A",
+      "C"
+    ],
+    "key": "C",
+    "explanation": "D and E wrap to the first two seats. The resulting order D E A B C places A between E and B.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-33",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Letter patterns",
+    "marks": 1,
+    "en": "In the string ABCDEFGH swap letters in each adjacent pair, then reverse only the first four places. What are the two central letters in order?",
+    "options": [
+      "A E",
+      "B E",
+      "B F",
+      "D F"
+    ],
+    "key": "C",
+    "explanation": "Pair swaps give BADCFEHG. Reversing BADC gives CDAB, so positions four and five are B and F.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-34",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Counting",
+    "marks": 1,
+    "en": "How many integers from 20 through 59 inclusive contain exactly one digit 3?",
+    "options": [
+      "13",
+      "11",
+      "14",
+      "12"
+    ],
+    "key": "D",
+    "explanation": "In the thirties exclude 33, leaving nine. The other three decades contribute 23, 43 and 53.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-35",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Logic",
+    "marks": 1,
+    "en": "A display has either a faulty fuse or a faulty switch, but never both. If the fuse is faulty a lamp is off. If the switch is faulty a buzzer sounds. The buzzer is silent. What follows?",
+    "options": [
+      "Neither part is faulty",
+      "The switch is faulty",
+      "The lamp is on",
+      "The lamp is off"
+    ],
+    "key": "D",
+    "explanation": "Silence excludes a faulty switch. Exactly one fault leaves the fuse, which implies an unlit lamp.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-36",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Operations",
+    "marks": 1,
+    "en": "Begin with the ordered list 8, 2, 6, 4. Replace the two smallest numbers by their sum repeatedly until two numbers remain. What is their positive difference?",
+    "options": [
+      "2",
+      "6",
+      "4",
+      "0"
+    ],
+    "key": "C",
+    "explanation": "Adding 2 and 4 gives 6, leaving 6, 6, 8. Combining the two sixes leaves 12 and 8.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-37",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Route reasoning",
+    "marks": 1,
+    "en": "A courier must go from A to D via B and C in either order. Distances AB, AC, BC, BD, CD are 4, 7, 3, 8, 5 km respectively. How much shorter is the better of the two routes?",
+    "options": [
+      "4 km",
+      "6 km",
+      "5 km",
+      "3 km"
+    ],
+    "key": "B",
+    "explanation": "A–B–C–D costs 12 km and A–C–B–D costs 18 km. The common middle leg cancels in their difference.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-38",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Dictionary",
+    "marks": 1,
+    "en": "All distinct arrangements of the letters in EAST are listed alphabetically. How many entries precede EAST?",
+    "options": [
+      "6",
+      "12",
+      "7",
+      "5"
+    ],
+    "key": "A",
+    "explanation": "All six entries starting with A come first. Among those starting with E the suffix AST is already first.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-39",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Symbol substitution",
+    "marks": 1,
+    "en": "In a code, + swaps the first two positions of a triple and # swaps the last two. Starting from ABC apply + # + # in that order. What remains?",
+    "options": [
+      "CBA",
+      "BCA",
+      "CAB",
+      "ACB"
+    ],
+    "key": "C",
+    "explanation": "The successive states are BAC, BCA, CBA and CAB.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-40",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Spatial folding",
+    "marks": 1,
+    "en": "A paper strip marked 1 to 8 left to right is folded in half, right over left. The resulting four-position stack is folded right over left again. Which labels align with 1?",
+    "options": [
+      "2, 7, 8",
+      "4, 5, 8",
+      "3, 6, 8",
+      "2, 4, 6"
+    ],
+    "key": "B",
+    "explanation": "The first fold pairs 1 with 8 and 4 with 5. The second brings positions 1 and 4 together.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-41",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Venn reasoning",
+    "marks": 1,
+    "en": "Among 70 staff, 42 know CAD and 35 know GIS. Eight know neither. How many know exactly one package?",
+    "options": [
+      "55",
+      "47",
+      "15",
+      "62"
+    ],
+    "key": "B",
+    "explanation": "The union is 62. Overlap is 42 + 35 − 62 = 15. Remove those fifteen from the union.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-42",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Family tree",
+    "marks": 1,
+    "en": "L is the sister of M. N is M’s son and P is N’s daughter. Assuming full siblings, how is P related to L?",
+    "options": [
+      "Grandniece",
+      "Granddaughter",
+      "Niece",
+      "Aunt"
+    ],
+    "key": "A",
+    "explanation": "N is a nephew of L. A nephew’s daughter is a grandniece, one generation below a niece.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-43",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Classification",
+    "marks": 1,
+    "en": "Which item has no line of reflection symmetry, assuming ordinary non-degenerate figures?",
+    "options": [
+      "Isosceles trapezium",
+      "Rectangle",
+      "Rhombus",
+      "Scalene triangle"
+    ],
+    "key": "D",
+    "explanation": "A scalene triangle has no equal sides to exchange under reflection. The others each admit at least one mirror axis.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-44",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Letter positions",
+    "marks": 1,
+    "en": "Write the English alphabet in reverse order and delete every third entry starting with X. What is the seventh surviving letter?",
+    "options": [
+      "P",
+      "S",
+      "Q",
+      "R"
+    ],
+    "key": "C",
+    "explanation": "The surviving sequence begins Z Y W V T S Q. X, U and R have been dropped.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-45",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Number series",
+    "marks": 1,
+    "en": "Read 31, 28, 82, 79, 97, 94, ? by alternating a fixed subtraction with digit reversal. Find the next term.",
+    "options": [
+      "91",
+      "59",
+      "49",
+      "46"
+    ],
+    "key": "C",
+    "explanation": "Subtract three and reverse the result in alternating moves. The last subtraction produces 94, whose reversal is 49.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-46",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Arrangement",
+    "marks": 1,
+    "en": "Three books A, B and C lie in a row. A is not in its alphabetic position, B is not in the middle and C is not last. If A is last, what is the order?",
+    "options": [
+      "B C A",
+      "A C B",
+      "B A C",
+      "C B A"
+    ],
+    "key": "A",
+    "explanation": "With A last, B cannot occupy the middle and therefore goes first. C takes the remaining position.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-47",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Observation",
+    "marks": 1,
+    "en": "In the row 6 2 8 3 9 4 7, how many neighbouring pairs have a sum strictly greater than 11?",
+    "options": [
+      "1",
+      "3",
+      "2",
+      "4"
+    ],
+    "key": "C",
+    "explanation": "Adjacent sums are 8, 10, 11, 12, 13 and 11. Only 12 and 13 exceed the threshold.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-48",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Logical order",
+    "marks": 1,
+    "en": "Every invoice goes through checking before posting and approval before payment. Posting must precede payment. Which order is ruled out by these constraints?",
+    "options": [
+      "Approval, posting, checking, payment",
+      "Approval, checking, posting, payment",
+      "Checking, approval, posting, payment",
+      "Checking, posting, approval, payment"
+    ],
+    "key": "A",
+    "explanation": "Posting before checking violates an explicit precedence. Approval may otherwise come before or after posting as long as payment follows both.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-49",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Arithmetic puzzle",
+    "marks": 1,
+    "en": "A digital counter uses only digits 0 to 4. It runs 00, 01, ... 04, 10 and so on. How many single advances take it from 13 to 31?",
+    "options": [
+      "10",
+      "12",
+      "8",
+      "18"
+    ],
+    "key": "C",
+    "explanation": "In base five the readings represent 8 and 16. Subtract the starting value to get eight advances.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-50",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Visual reasoning",
+    "marks": 1,
+    "en": "A row of four switches reads ON OFF OFF ON. Each move flips three consecutive switches. After using each possible three-switch block once, what remains?",
+    "options": [
+      "ON OFF OFF ON",
+      "All off",
+      "All on",
+      "OFF ON ON OFF"
+    ],
+    "key": "B",
+    "explanation": "The two end switches flip once each. The two middle switches flip twice and return to off.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-51",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Ancient India",
+    "marks": 1,
+    "en": "The rock-cut caves at Barabar bear inscriptions recording Mauryan patronage of which ascetic community?",
+    "options": [
+      "Sufis",
+      "Alvars",
+      "Lingayats",
+      "Ajivikas"
+    ],
+    "key": "D",
+    "explanation": "Ashokan dedications at Barabar mention the Ajivikas. The other movements belong to different historical contexts.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-52",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Ancient learning",
+    "marks": 1,
+    "en": "Which Chinese traveller studied at Nalanda in the time of Harsha and left an account of seventh-century India?",
+    "options": [
+      "Xuanzang",
+      "Faxian",
+      "Marco Polo",
+      "Ibn Battuta"
+    ],
+    "key": "A",
+    "explanation": "Xuanzang visited during Harsha’s reign. Faxian travelled earlier in the Gupta period and the other two came much later.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-53",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Medieval administration",
+    "marks": 1,
+    "en": "In the Mughal mansab system, which component specifically indicated the cavalry contingent associated with a rank?",
+    "options": [
+      "Jizya",
+      "Sawar",
+      "Khalisa",
+      "Zat"
+    ],
+    "key": "B",
+    "explanation": "Zat expressed personal rank. Sawar referred to mounted service obligations, whereas khalisa designated crown revenue lands.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-54",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Architecture",
+    "marks": 1,
+    "en": "A large temple gateway tower marking entry through an enclosure in a South Indian temple complex is called what?",
+    "options": [
+      "Mandapa",
+      "Garbhagriha",
+      "Gopuram",
+      "Amalaka"
+    ],
+    "key": "C",
+    "explanation": "The gopuram marks an entrance. A mandapa is a hall and the garbhagriha houses the central sacred image.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-55",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Modern India",
+    "marks": 1,
+    "en": "The Ilbert Bill controversy arose over a proposal concerning whose judicial powers?",
+    "options": [
+      "British merchants appointing judges",
+      "Village councils fixing railway fares",
+      "Princes taxing company imports",
+      "Indian judges trying European British subjects"
+    ],
+    "key": "D",
+    "explanation": "The proposal challenged racial restrictions on criminal jurisdiction exercised by Indian judges over European British subjects.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-56",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Press history",
+    "marks": 1,
+    "en": "Which colonial measure of 1878 specifically sought to control publications in Indian languages while exempting English-language newspapers?",
+    "options": [
+      "Charter Act of 1813",
+      "Regulating Act",
+      "Vernacular Press Act",
+      "Pitt’s India Act"
+    ],
+    "key": "C",
+    "explanation": "The language-based distinction identifies the Vernacular Press Act enacted under Lytton. The other laws predate it and concern broader governance.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-57",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "National movement",
+    "marks": 1,
+    "en": "Which organisation did Motilal Nehru and C R Das establish to enter legislative councils and obstruct colonial governance from within?",
+    "options": [
+      "East India Association",
+      "Servants of India Society",
+      "Ghadar Party",
+      "Swaraj Party"
+    ],
+    "key": "D",
+    "explanation": "The Swarajists pursued council entry after suspension of the Non-Cooperation Movement. Their tactic was obstruction through elected positions.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-58",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Indian culture",
+    "marks": 1,
+    "en": "The ritual theatre Kutiyattam, traditionally staged in temple theatres called koothambalams, is associated with which state?",
+    "options": [
+      "Assam",
+      "Kerala",
+      "Rajasthan",
+      "Manipur"
+    ],
+    "key": "B",
+    "explanation": "Kutiyattam preserves a Sanskrit theatre tradition in Kerala. The koothambalam is the specialised performance space.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-59",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Indian music",
+    "marks": 1,
+    "en": "In Hindustani music, what do the matras of a tala measure?",
+    "options": [
+      "Number of strings",
+      "Number of ragas in a concert",
+      "Pitch range of a singer",
+      "Time units in a rhythmic cycle"
+    ],
+    "key": "D",
+    "explanation": "Matras are beats grouped into divisions of a recurring tala. A raga instead organises melodic material.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-60",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Mountain geography",
+    "marks": 1,
+    "en": "Which range forms the southern boundary of the Kashmir Valley and separates it from much of the Jammu region?",
+    "options": [
+      "Aravalli",
+      "Garo Hills",
+      "Pir Panjal",
+      "Satpura"
+    ],
+    "key": "C",
+    "explanation": "The Pir Panjal forms the southwestern mountain barrier of the valley. The other ranges are outside this Himalayan region.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-61",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "River geography",
+    "marks": 1,
+    "en": "Which pair of rivers leaves the central Indian highlands westward and reaches the Gulf of Khambhat through estuaries?",
+    "options": [
+      "Narmada and Tapi",
+      "Cauvery and Pennar",
+      "Krishna and Godavari",
+      "Mahanadi and Brahmani"
+    ],
+    "key": "A",
+    "explanation": "The Narmada and Tapi flow into the Arabian Sea through the Gulf of Khambhat. The other pairs reach the east coast.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-62",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Oceanography",
+    "marks": 1,
+    "en": "Why is the surface salinity of the northern Bay of Bengal generally lower than that of the northern Arabian Sea?",
+    "options": [
+      "Large freshwater inputs and rainfall dilute it",
+      "It receives no river discharge",
+      "Evaporation removes dissolved salt directly",
+      "Sea ice forms throughout summer"
+    ],
+    "key": "A",
+    "explanation": "Large river systems and monsoon rain add water without comparable salt. Evaporation in contrast leaves most dissolved salts behind.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-63",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Agriculture",
+    "marks": 1,
+    "en": "Tea estates on humid hill slopes require adequate drainage despite heavy rainfall. Which soil condition is most suitable?",
+    "options": [
+      "Waterlogged alkaline clay",
+      "Highly saline coastal sand",
+      "Well-drained acidic soil rich in humus",
+      "Permanently frozen subsoil"
+    ],
+    "key": "C",
+    "explanation": "Tea favours acidic soil with organic matter. Drainage protects the root zone from oxygen deficiency during prolonged rain.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-64",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Neighbouring geography",
+    "marks": 1,
+    "en": "The river known as the Yarlung Tsangpo before its great bend enters India in which state?",
+    "options": [
+      "Uttarakhand",
+      "Himachal Pradesh",
+      "Arunachal Pradesh",
+      "Sikkim"
+    ],
+    "key": "C",
+    "explanation": "After the bend in Tibet it enters Arunachal Pradesh as the Siang or Dihang before joining other rivers in Assam.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-65",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Geomorphology",
+    "marks": 1,
+    "en": "An isolated crescent lake on a floodplain retains the shape of a former river loop. Which process most directly formed it?",
+    "options": [
+      "Volcanic crater collapse",
+      "Glacial cirque excavation",
+      "Meander neck cutoff",
+      "Wind deflation in a desert"
+    ],
+    "key": "C",
+    "explanation": "A river can take a shortcut across a narrow meander neck. Sediment seals the abandoned loop, creating an oxbow lake.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-66",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Latitude",
+    "marks": 1,
+    "en": "At which latitude is the noon Sun directly overhead at the June solstice to the nearest half degree?",
+    "options": [
+      "0°",
+      "66.5° N",
+      "23.5° S",
+      "23.5° N"
+    ],
+    "key": "D",
+    "explanation": "At the June solstice solar declination reaches its northern maximum near the Tropic of Cancer, approximately 23.5° north.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-67",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Islands",
+    "marks": 1,
+    "en": "The southernmost extremity of Indian territory lies on which island, as distinct from the mainland tip at Kanyakumari?",
+    "options": [
+      "Great Nicobar",
+      "Minicoy",
+      "Car Nicobar",
+      "Little Andaman"
+    ],
+    "key": "A",
+    "explanation": "Indira Point is on Great Nicobar. It lies farther south than Kanyakumari and the other named islands.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-68",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Polity",
+    "marks": 1,
+    "en": "If a state legislature seeks creation of a Legislative Council under Article 169, which combination is required for the Assembly resolution?",
+    "options": [
+      "Unanimity of all state voters",
+      "Approval by the Governor alone",
+      "Majority of total membership and two-thirds present and voting",
+      "Simple majority present only"
+    ],
+    "key": "C",
+    "explanation": "Both Assembly thresholds must be met before Parliament may legislate. The resolution alone does not create the Council.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-69",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Fundamental rights",
+    "marks": 1,
+    "en": "Which provision expressly prohibits discrimination on listed grounds in access to shops, public restaurants and certain public facilities?",
+    "options": [
+      "Article 19(1)(a)",
+      "Article 15(2)",
+      "Article 24",
+      "Article 16(4)"
+    ],
+    "key": "B",
+    "explanation": "Article 15(2) addresses specified forms of public access. Article 16 deals with public employment and Article 24 with child labour.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-70",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Judiciary",
+    "marks": 1,
+    "en": "Which constitutional article expressly empowers the Supreme Court to review its own judgments subject to governing law and rules?",
+    "options": [
+      "143",
+      "280",
+      "226",
+      "137"
+    ],
+    "key": "D",
+    "explanation": "Article 137 provides review power. Article 143 deals with presidential references and 226 concerns High Court writs.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-71",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Elections",
+    "marks": 1,
+    "en": "Which group participates in the election of the Vice-President of India but not in the election of the President?",
+    "options": [
+      "Elected members of state assemblies",
+      "Nominated members of Parliament",
+      "Elected Rajya Sabha members",
+      "Elected Lok Sabha members"
+    ],
+    "key": "B",
+    "explanation": "The vice-presidential college includes members of both Houses, including nominees. The presidential college includes elected MPs and specified elected assembly members.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-72",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Parliament",
+    "marks": 1,
+    "en": "The Rajya Sabha adopts a resolution under Article 312 supported by at least two-thirds of members present and voting. What may Parliament then create by law in the national interest?",
+    "options": [
+      "A new fundamental duty by ordinary law",
+      "An All India Service",
+      "A second Supreme Court",
+      "A municipal finance commission for every ward"
+    ],
+    "key": "B",
+    "explanation": "Article 312 gives the Council of States a special initiating role for services common to the Union and states. A parliamentary law follows the resolution.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-73",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Constitution",
+    "marks": 1,
+    "en": "Which schedule allocates seats in the Council of States among the states and Union territories?",
+    "options": [
+      "Fourth",
+      "Second",
+      "Seventh",
+      "Tenth"
+    ],
+    "key": "A",
+    "explanation": "The Fourth Schedule deals with Rajya Sabha representation. The Seventh divides legislative subjects and the Tenth addresses defection.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-74",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Federalism",
+    "marks": 1,
+    "en": "Under the Seventh Schedule, which subject appears in the Concurrent List, allowing both Union and state legislation subject to constitutional rules?",
+    "options": [
+      "Police",
+      "Currency",
+      "Electricity",
+      "Foreign affairs"
+    ],
+    "key": "C",
+    "explanation": "Electricity is entry 38 in the Concurrent List. Currency and foreign affairs are Union subjects while police is ordinarily a state subject.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-75",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Constitution",
+    "marks": 1,
+    "en": "If the President returns an ordinary bill for reconsideration and both Houses pass it again unchanged, what does Article 111 require on its presentation again?",
+    "options": [
+      "A national referendum",
+      "Assent may no longer be withheld",
+      "Automatic dissolution of both Houses",
+      "A second mandatory return"
+    ],
+    "key": "B",
+    "explanation": "The reconsideration power allows one return of a non-Money Bill. After repassage the constitutional proviso requires assent.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-76",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Sports",
+    "marks": 1,
+    "en": "Which state was the principal host of the seventh Khelo India Youth Games in 2025, with events spread across cities including Rajgir and Bhagalpur?",
+    "options": [
+      "Odisha",
+      "Assam",
+      "Bihar",
+      "Jharkhand"
+    ],
+    "key": "C",
+    "explanation": "Rajgir and Bhagalpur were among the Bihar venues. Some events also used facilities in New Delhi.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-77",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Spaceflight",
+    "marks": 1,
+    "en": "Which role did Shubhanshu Shukla perform aboard the four-person Axiom Mission 4 crew in 2025?",
+    "options": [
+      "Ground flight director",
+      "Pilot",
+      "Space station commander",
+      "Mission commander"
+    ],
+    "key": "B",
+    "explanation": "Shukla served as the pilot aboard the visiting spacecraft. Mission command was held by Peggy Whitson.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-78",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Economics",
+    "marks": 1,
+    "en": "A farmer sells cotton for ₹80, a mill sells yarn made from it for ₹130 and a weaver sells the finished cloth to a consumer for ₹210. Ignoring other inputs, what is the combined value added by the mill and weaver?",
+    "options": [
+      "₹340",
+      "₹210",
+      "₹80",
+      "₹130"
+    ],
+    "key": "D",
+    "explanation": "The mill adds ₹50 and the weaver adds ₹80. Exclude the farmer’s contribution from the final ₹210.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-79",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Banking",
+    "marks": 1,
+    "en": "When a bank issues a loan by crediting a customer’s deposit account, what is the immediate balance-sheet effect before any withdrawal?",
+    "options": [
+      "Assets and liabilities rise equally",
+      "Only assets rise",
+      "Only bank equity rises",
+      "Both sides fall equally"
+    ],
+    "key": "A",
+    "explanation": "The loan is a receivable asset. The newly created deposit is an equal amount owed to the customer.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-80",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Taxation",
+    "marks": 1,
+    "en": "A trader buys goods for ₹1000 plus 12% GST and sells them for ₹1500 plus 12% GST. All input tax credit is eligible. What net GST does the trader remit on these transactions?",
+    "options": [
+      "₹60",
+      "₹180",
+      "₹120",
+      "₹300"
+    ],
+    "key": "A",
+    "explanation": "Output tax is ₹180. Credit of ₹120 already paid on purchases leaves ₹60 payable.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-81",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Demography",
+    "marks": 1,
+    "en": "A district has 18000 people aged 0–14, 60000 aged 15–64 and 12000 aged 65 or above. Using these age bands, how many dependants are there per 100 working-age residents?",
+    "options": [
+      "30",
+      "33.3",
+      "20",
+      "50"
+    ],
+    "key": "D",
+    "explanation": "Combine the two dependent groups to obtain 30000. Divide by 60000 working-age residents and multiply by 100.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-82",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Trade",
+    "marks": 1,
+    "en": "A country’s export price index rises from 100 to 120 and import price index from 100 to 150. What is the new net barter terms-of-trade index with base 100?",
+    "options": [
+      "80",
+      "90",
+      "70",
+      "125"
+    ],
+    "key": "A",
+    "explanation": "Divide export prices by import prices and multiply by 100. The decline means a given export quantity purchases fewer imports at these prices.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-83",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Physics",
+    "marks": 1,
+    "en": "Two satellites in the same circular orbit have masses in ratio 1 to 4. Neglecting mutual attraction, what is the ratio of their orbital periods?",
+    "options": [
+      "1 to 4",
+      "1 to 2",
+      "2 to 1",
+      "1 to 1"
+    ],
+    "key": "D",
+    "explanation": "Gravitational and inertial masses cancel in the circular motion equation. The orbital radius and central mass determine the period.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-84",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Physics",
+    "marks": 1,
+    "en": "A small air bubble rises slowly through water at constant temperature. Neglecting surface tension, how does its volume change as absolute pressure drops from 150 to 100 kPa?",
+    "options": [
+      "Remains constant",
+      "Increases by 25%",
+      "Increases by 50%",
+      "Falls by one third"
+    ],
+    "key": "C",
+    "explanation": "For a fixed amount of gas under isothermal conditions the pressure-volume product stays constant. Volume increases by the ratio 150/100.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-85",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Light",
+    "marks": 1,
+    "en": "White light passes through a glass prism under normal dispersion. Which colour has the lowest speed in the glass and generally deviates most?",
+    "options": [
+      "Violet",
+      "Red",
+      "Yellow",
+      "Orange"
+    ],
+    "key": "A",
+    "explanation": "Violet light encounters a higher refractive index than red. Since speed is c divided by refractive index, it travels more slowly and bends more.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-86",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Thermal physics",
+    "marks": 1,
+    "en": "Two thin walls made of the same material are placed in series without contact resistance. One is twice as thick as the other. Under steady one-dimensional conduction across equal areas, how is a total 30 K drop divided?",
+    "options": [
+      "30 K across the thinner only",
+      "15 K across each",
+      "10 K across the thicker and 20 K across the thinner",
+      "20 K across the thicker wall and 10 K across the thinner"
+    ],
+    "key": "D",
+    "explanation": "Heat flow is common to both layers. Thermal resistance is proportional to thickness, so the thicker layer takes two thirds of the drop.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-87",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Sound",
+    "marks": 1,
+    "en": "Two tuning forks produce four beats per second. One is 256 Hz. Adding a little wax to the other reduces the beat frequency without crossing zero. What was its original frequency?",
+    "options": [
+      "252 Hz",
+      "254 Hz",
+      "260 Hz",
+      "264 Hz"
+    ],
+    "key": "C",
+    "explanation": "A four-hertz difference allows 252 or 260. Wax lowers frequency. Only the higher fork moves closer to 256 when lowered.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-88",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Chemistry",
+    "marks": 1,
+    "en": "Equal volumes of 0.10 M hydrochloric acid and 0.06 M sodium hydroxide are mixed. Assuming complete reaction and additive volumes, what is the remaining hydrogen ion concentration?",
+    "options": [
+      "0.02 M",
+      "0.08 M",
+      "0.16 M",
+      "0.04 M"
+    ],
+    "key": "A",
+    "explanation": "For one litre of each solution the acid excess is 0.04 mol. The combined two litres dilute this to 0.02 mol/L.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-89",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Chemistry",
+    "marks": 1,
+    "en": "When dry hydrogen chloride gas contacts completely dry blue litmus and then moist blue litmus, which result is expected?",
+    "options": [
+      "Both turn red immediately",
+      "Only the moist paper turns red",
+      "The moist paper turns green",
+      "Only the dry paper turns red"
+    ],
+    "key": "B",
+    "explanation": "Water allows hydrogen chloride to form hydronium ions. Moist litmus responds to the resulting acidic solution.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-90",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Materials",
+    "marks": 1,
+    "en": "Which property explains why graphite conducts along its layers despite being a non-metallic form of carbon?",
+    "options": [
+      "Four localised single bonds per atom as in diamond",
+      "Water trapped between all layers",
+      "Freely moving carbon nuclei",
+      "Delocalised electrons associated with the sheets"
+    ],
+    "key": "D",
+    "explanation": "Each sheet carbon forms three sigma bonds. Remaining p electrons participate in a delocalised system that carries current along the layer.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-91",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Biology",
+    "marks": 1,
+    "en": "A mature human red blood cell lacks mitochondria. How does it obtain most of its ATP while carrying oxygen?",
+    "options": [
+      "Photosynthesis",
+      "The nuclear division cycle",
+      "Glycolysis in the cytoplasm",
+      "Oxidative phosphorylation in mitochondria"
+    ],
+    "key": "C",
+    "explanation": "Without mitochondria the cell relies on glycolysis with lactate production. It avoids consuming its oxygen cargo through mitochondrial respiration.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-92",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Nutrition",
+    "marks": 1,
+    "en": "Which vitamin can be synthesised in human skin from a sterol precursor under suitable ultraviolet B exposure?",
+    "options": [
+      "Vitamin C",
+      "Vitamin D₃",
+      "Vitamin B₁₂",
+      "Vitamin K₁"
+    ],
+    "key": "B",
+    "explanation": "UVB converts a skin sterol into previtamin D₃, which rearranges to vitamin D₃. This differs from dietary intake of the other listed vitamins.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-93",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Botany",
+    "marks": 1,
+    "en": "Which tissue adds secondary xylem toward the inside and secondary phloem toward the outside of a typical woody dicot stem?",
+    "options": [
+      "Leaf epidermis",
+      "Vascular cambium",
+      "Root cap",
+      "Cork alone"
+    ],
+    "key": "B",
+    "explanation": "Vascular cambium is a lateral meristem that increases stem girth by producing new conducting tissues on its two faces.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-94",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Ecology",
+    "marks": 1,
+    "en": "Two unrelated desert plants evolve fleshy water-storing stems independently. Which evolutionary process best describes their similar adaptation?",
+    "options": [
+      "Convergent evolution",
+      "Genetic drift alone as a necessary cause",
+      "Divergence from a shared succulent ancestor",
+      "Artificial selection by breeders"
+    ],
+    "key": "A",
+    "explanation": "Similar dry environments can favour similar traits in distinct lineages. Independent origins under comparable pressures characterise convergence.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-95",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Earth science",
+    "marks": 1,
+    "en": "Which observation is strongest evidence that Earth’s outer core behaves as a liquid?",
+    "options": [
+      "All P waves stop at the crust",
+      "Direct seismic S waves do not traverse it",
+      "Day length varies with latitude",
+      "Ocean tides occur twice daily everywhere"
+    ],
+    "key": "B",
+    "explanation": "Shear waves require resistance to shear deformation. A liquid outer core cannot transmit ordinary seismic shear waves, while compressional waves can pass.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-96",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Environment",
+    "marks": 1,
+    "en": "A lake receives a sudden nutrient load followed by an algal bloom and later oxygen depletion. What directly consumes much of the oxygen as the bloom decays?",
+    "options": [
+      "Nitrogen entering from air alone",
+      "Evaporation of dissolved phosphate",
+      "Absorption of sunlight by nitrate",
+      "Aerobic microbial decomposition"
+    ],
+    "key": "D",
+    "explanation": "Microorganisms oxidise dead organic matter and consume dissolved oxygen. Nutrient enrichment initiates the sequence indirectly.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-97",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Geology",
+    "marks": 1,
+    "en": "Which pair gives the parent rock followed by its common metamorphic product?",
+    "options": [
+      "Marble and limestone",
+      "Slate and shale",
+      "Sandstone and quartzite",
+      "Granite and basalt"
+    ],
+    "key": "C",
+    "explanation": "Recrystallisation of quartz-rich sandstone forms quartzite. Limestone to marble and shale to slate run opposite to the listed orders.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-98",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Computing",
+    "marks": 1,
+    "en": "A spreadsheet formula in C2 is =$A2+B$1. It is copied one column right and two rows down. What formula appears in D4?",
+    "options": [
+      "=$A4+C$1",
+      "=$A2+B$1",
+      "=$B4+C$3",
+      "=$A4+B$3"
+    ],
+    "key": "A",
+    "explanation": "The dollar signs hold column A and row 1 fixed. The relative row 2 advances to 4 and relative column B advances to C.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-99",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Science",
+    "marks": 1,
+    "en": "A short-lived isotope falls to 12.5% of its original undecayed population in 18 hours. How long does the next fall to 6.25% take?",
+    "options": [
+      "3 hours",
+      "6 hours",
+      "18 hours",
+      "9 hours"
+    ],
+    "key": "B",
+    "explanation": "One eighth represents three half-lives. Each lasts six hours and one further halving takes the population to one sixteenth.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-100",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Indian economy",
+    "marks": 1,
+    "en": "Which institution publishes the monthly All India Consumer Price Index for Rural, Urban and Combined sectors under the Ministry of Statistics and Programme Implementation?",
+    "options": [
+      "Reserve Bank of India",
+      "Finance Commission",
+      "National Statistical Office",
+      "Securities and Exchange Board of India"
+    ],
+    "key": "C",
+    "explanation": "The NSO compiles and releases these consumer price series. The central bank uses inflation statistics for monetary policy but is not their compiling office.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-101",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "DC networks",
+    "marks": 1,
+    "en": "A 12 V source feeds a 6 Ω resistor in series with a parallel pair of 3 Ω and 6 Ω. How much power does the 3 Ω branch dissipate?",
+    "options": [
+      "9 W",
+      "6 W",
+      "12 W",
+      "3 W"
+    ],
+    "key": "D",
+    "explanation": "The pair equals 2 Ω and takes 3 V of the 12 V. Branch power is 3²/3.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-102",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Source loading",
+    "marks": 1,
+    "en": "A voltmeter reading 20 V on open circuit falls to 16 V when a 40 Ω resistor is connected across an unknown linear source. Neglect meter current. What short-circuit current does the model predict?",
+    "options": [
+      "0.4 A",
+      "1.6 A",
+      "5 A",
+      "2 A"
+    ],
+    "key": "D",
+    "explanation": "Loaded current is 0.4 A and internal drop 4 V. The equivalent 10 Ω series resistance limits short current to 20/10.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-103",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Bridge circuits",
+    "marks": 1,
+    "en": "A balanced Wheatstone bridge has ratio arms 100 Ω and 200 Ω. Both ratio arms are heated equally and undergo the same fractional increase. The other arms are unchanged. What happens to detector current?",
+    "options": [
+      "Becomes half the supply current",
+      "Doubles",
+      "Reverses direction",
+      "Remains zero"
+    ],
+    "key": "D",
+    "explanation": "Balance depends on resistance ratios. Equal fractional changes preserve the ratio 1 to 2 and the detector terminals remain equipotential.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-104",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Resistivity",
+    "marks": 1,
+    "en": "A conductor of fixed volume is drawn until its resistance becomes nine times the original at the same temperature. By what factor did its diameter change?",
+    "options": [
+      "1/√3",
+      "√3",
+      "1/3",
+      "1/9"
+    ],
+    "key": "A",
+    "explanation": "At constant volume resistance varies inversely as area squared. Area falls to one third, so diameter falls to 1/√3.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-105",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Capacitance",
+    "marks": 1,
+    "en": "An ideal 2 µF capacitor initially at 3 V receives a constant 4 mA charging current for 1 ms followed by a constant 1 mA discharge for 2 ms. Find the final voltage.",
+    "options": [
+      "6 V",
+      "4 V",
+      "5 V",
+      "2 V"
+    ],
+    "key": "B",
+    "explanation": "The pulses add 4 µC then remove 2 µC. The net 2 µC on 2 µF raises voltage by 1 V above the initial 3 V.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-106",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Transients",
+    "marks": 1,
+    "en": "A capacitor initially at +10 V is switched through a resistor to a −10 V source. At what time does its voltage first reach zero if RC = 2 ms?",
+    "options": [
+      "4.605 ms",
+      "0.693 ms",
+      "2 ms",
+      "1.386 ms"
+    ],
+    "key": "D",
+    "explanation": "Voltage follows −10 + 20 exp(−t/RC). It crosses zero when the exponential halves, giving RC ln 2.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-107",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Networks",
+    "marks": 1,
+    "en": "A node connects through 2 Ω to +12 V and through 4 Ω to −4 V. What additional resistance to ground sets the node to +4 V?",
+    "options": [
+      "2 Ω",
+      "8 Ω",
+      "4 Ω",
+      "6 Ω"
+    ],
+    "key": "A",
+    "explanation": "At the desired voltage 4 A enters from the positive rail and 2 A flows to the negative rail. Ground must take 2 A at 4 V.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-108",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Power matching",
+    "marks": 1,
+    "en": "A resistive load is changed from 5 Ω to 20 Ω on a source with 10 Ω internal resistance. For constant emf what is the ratio of new to old load power?",
+    "options": [
+      "1/4",
+      "2",
+      "4",
+      "1"
+    ],
+    "key": "D",
+    "explanation": "Power scales as R/(10 + R)². Both 20/900 and 5/225 reduce to the same value, since the loads straddle the matching resistance reciprocally.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-109",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Cells",
+    "marks": 1,
+    "en": "Identical cells each have emf 1.5 V and internal resistance 0.2 Ω. Two parallel strings each contain four series cells. What is the terminal voltage on a 2.6 Ω load?",
+    "options": [
+      "5.2 V",
+      "6 V",
+      "2.6 V",
+      "4.6 V"
+    ],
+    "key": "A",
+    "explanation": "Each string has 6 V emf and 0.8 Ω resistance. The pair has 0.4 Ω internal resistance, delivering 2 A into the load.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-110",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Magnetic circuits",
+    "marks": 1,
+    "en": "An iron path 0.4 m long has relative permeability 2000 and an air gap 0.4 mm. With uniform area and negligible fringing what fraction of total mmf appears across the gap?",
+    "options": [
+      "1/2",
+      "1/3",
+      "2/3",
+      "4/5"
+    ],
+    "key": "C",
+    "explanation": "The iron path is equivalent to 0.2 mm of air. The gap therefore accounts for 0.4 of the 0.6 mm equivalent total.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-111",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Hysteresis",
+    "marks": 1,
+    "en": "At fixed peak flux density, a core loses 40 W by hysteresis and 20 W by classical eddy currents at 50 Hz. Estimate their combined loss at 75 Hz.",
+    "options": [
+      "90 W",
+      "120 W",
+      "135 W",
+      "105 W"
+    ],
+    "key": "D",
+    "explanation": "Hysteresis scales with frequency and eddy loss with its square. Add 40 × 1.5 to 20 × 2.25.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-112",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Mutual induction",
+    "marks": 1,
+    "en": "Two coupled coils give series inductances of 90 mH aiding and 42 mH opposing. Find mutual inductance.",
+    "options": [
+      "24 mH",
+      "12 mH",
+      "33 mH",
+      "48 mH"
+    ],
+    "key": "B",
+    "explanation": "The two arrangements differ by 4M because the mutual terms are +2M and −2M. Divide 48 mH by four.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-113",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Induction",
+    "marks": 1,
+    "en": "An ideal straight conductor of active length 0.5 m moves at 8 m/s at 30° to a uniform 0.6 T field. Its length is perpendicular to both velocity and field. Find motional emf magnitude.",
+    "options": [
+      "2.08 V",
+      "1.2 V",
+      "2.4 V",
+      "0.6 V"
+    ],
+    "key": "B",
+    "explanation": "Only the transverse speed 8 sin 30° cuts flux. Multiply this 4 m/s component by B and length.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-114",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Magnetic circuits",
+    "marks": 1,
+    "en": "Two parallel magnetic limbs carry total flux 6 mWb. Their reluctances are in ratio 1 to 2. If only the higher reluctance doubles and total flux is kept fixed, how much does flux in the first limb increase?",
+    "options": [
+      "1.2 mWb",
+      "0.8 mWb",
+      "0.4 mWb",
+      "2 mWb"
+    ],
+    "key": "B",
+    "explanation": "Flux divides inversely. The first limb initially carries 6 × 2/3 = 4 mWb and then 6 × 4/5 = 4.8 mWb.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-115",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "AC waveforms",
+    "marks": 1,
+    "en": "A periodic current is +6 A for one quarter of each period and −2 A otherwise. What are its mean and RMS values respectively?",
+    "options": [
+      "0 A and √12 A",
+      "0 A and 2 A",
+      "2 A and √20 A",
+      "3 A and 4 A"
+    ],
+    "key": "A",
+    "explanation": "Signed contributions cancel. The mean square is 36/4 + 3 × 4/4 = 12 A².",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-116",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Phasors",
+    "marks": 1,
+    "en": "Two parallel branches draw 8 A at unity power factor and 10 A at 0.6 power factor leading. Find supply current magnitude.",
+    "options": [
+      "14 A",
+      "√164 A",
+      "18 A",
+      "√260 A"
+    ],
+    "key": "D",
+    "explanation": "The second current has in-phase component 6 A and leading component 8 A. The resulting 14 + j8 A has squared magnitude 260.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-117",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Series resonance",
+    "marks": 1,
+    "en": "A resonant series RLC circuit receives an extra series resistor equal to its original total resistance. With L and C unchanged, how are bandwidth and resonant frequency affected?",
+    "options": [
+      "Bandwidth doubles and resonance frequency stays fixed",
+      "Bandwidth stays fixed and resonance frequency halves",
+      "Both double",
+      "Bandwidth halves and resonance frequency stays fixed"
+    ],
+    "key": "A",
+    "explanation": "Bandwidth in hertz is R/(2πL), whereas the reactance cancellation frequency depends only on L and C. Doubling R affects only bandwidth.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-118",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Bandwidth",
+    "marks": 1,
+    "en": "A resonant series circuit has half-power frequencies 400 and 625 Hz. Find the resonant frequency.",
+    "options": [
+      "512.5 Hz",
+      "500 Hz",
+      "225 Hz",
+      "1025 Hz"
+    ],
+    "key": "B",
+    "explanation": "The half-power frequencies have product equal to the square of resonance frequency. Take √250000 rather than their arithmetic mean.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-119",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Power factor",
+    "marks": 1,
+    "en": "A load takes 12 kW and 16 kvar inductive. A capacitor provides 7 kvar. At fixed voltage what percentage of the old line current remains?",
+    "options": [
+      "90%",
+      "60%",
+      "56.25%",
+      "75%"
+    ],
+    "key": "D",
+    "explanation": "Initial apparent power is 20 kVA. Remaining reactive demand is 9 kvar, giving 15 kVA. Current scales as 15/20.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-120",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Three-phase circuits",
+    "marks": 1,
+    "en": "A balanced star load has one 20 Ω resistor per phase on a 400 V line supply. One line opens with no neutral. What total power remains?",
+    "options": [
+      "2.67 kW",
+      "8 kW",
+      "4 kW",
+      "12 kW"
+    ],
+    "key": "C",
+    "explanation": "The surviving two resistors form a 40 Ω series path across 400 V. Total power is 400²/40.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-121",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Phase sequence",
+    "marks": 1,
+    "en": "A balanced ABC supply feeds a three-phase motor. Interchange A with B and then interchange the wires now on terminals B and C. How does the final rotating field compare with the original?",
+    "options": [
+      "Same direction",
+      "Opposite direction",
+      "Pulsating only",
+      "Stationary"
+    ],
+    "key": "A",
+    "explanation": "Each pair exchange reverses the phase sequence. Two exchanges give a cyclic permutation and restore the initial direction.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-122",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "AC impedance",
+    "marks": 1,
+    "en": "A coil takes 5 A on 60 V DC and 3 A on 60 V RMS AC. Neglect temperature and core losses. Find its AC reactance.",
+    "options": [
+      "20 Ω",
+      "16 Ω",
+      "8 Ω",
+      "12 Ω"
+    ],
+    "key": "B",
+    "explanation": "DC gives resistance 12 Ω while AC gives impedance magnitude 20 Ω. The reactance is √(400 − 144).",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-123",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Reactive power",
+    "marks": 1,
+    "en": "A sinusoidal voltage source supplies an ideal capacitor. Which statement describes instantaneous power over one complete supply cycle?",
+    "options": [
+      "It changes sign four times with zero mean",
+      "It oscillates at supply frequency only",
+      "It remains positive throughout",
+      "It vanishes at every instant"
+    ],
+    "key": "A",
+    "explanation": "Quadrature sine and cosine multiply to a double-frequency sinusoid. Two full cycles have four sign reversals and zero net energy transfer.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-124",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "AC fundamentals",
+    "marks": 1,
+    "en": "A 50 Hz sinusoid reaches its positive maximum 2 ms after a reference sinusoid of the same frequency. What is its relative phase?",
+    "options": [
+      "36° lag",
+      "72° lead",
+      "18° lag",
+      "36° lead"
+    ],
+    "key": "A",
+    "explanation": "A 20 ms cycle represents 360°. The delay is one tenth of the period, hence a lag of 36°.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-125",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Networks",
+    "marks": 1,
+    "en": "An ideal current source of 3 A in parallel with 6 Ω feeds a 12 Ω load. What fraction of the source current bypasses the load through the internal resistor?",
+    "options": [
+      "1/2",
+      "1/3",
+      "3/4",
+      "2/3"
+    ],
+    "key": "D",
+    "explanation": "Conductance of the 6 Ω path is twice that of the load. It therefore takes 2 A out of the supplied 3 A.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-126",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Instrument loading",
+    "marks": 1,
+    "en": "An ammeter with internal resistance 0.5 Ω inserted in a branch reduces current from 2 A to 1.8 A. Assuming a fixed ideal voltage source, find the original branch resistance.",
+    "options": [
+      "0.45 Ω",
+      "5 Ω",
+      "9 Ω",
+      "4.5 Ω"
+    ],
+    "key": "D",
+    "explanation": "Equate the unchanged source voltage before and after insertion. From 2R = 1.8(R + 0.5), the original resistance is 4.5 Ω.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-127",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Instrument errors",
+    "marks": 1,
+    "en": "A voltmeter reads 2 V at zero input and 100 V at a true 98 V. Assuming a linear relation, what correction should be applied to an indicated 60 V?",
+    "options": [
+      "No correction",
+      "Add 2 V",
+      "Multiply by 0.98",
+      "Subtract 2 V"
+    ],
+    "key": "D",
+    "explanation": "The slope from the two calibration points is (100 − 2)/98 = 1. The error is a constant positive offset, so true voltage is 58 V.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-128",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Wattmeters",
+    "marks": 1,
+    "en": "For a balanced lagging load the two wattmeters initially show one positive reading and one negative. During continuous power factor correction toward unity, at what power factor does the negative reading first become zero?",
+    "options": [
+      "0.707",
+      "1",
+      "0.5",
+      "0.866"
+    ],
+    "key": "C",
+    "explanation": "The smaller reading is proportional to cos(30° + φ). Its zero occurs at φ = 60°, whose cosine is 0.5.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-129",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Energy meters",
+    "marks": 1,
+    "en": "A disc rotates slowly and continuously with the voltage coil energised and the current coil open. Which provision directly checks this unwanted motion in an induction energy meter?",
+    "options": [
+      "Anti-creep holes in the disc",
+      "A larger current transformer ratio",
+      "An additional starting capacitor",
+      "A higher load current"
+    ],
+    "key": "A",
+    "explanation": "No-load motion is creeping. Holes or slots disturb the eddy-current path at the pole and help arrest the disc at very low driving torque.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-130",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Instrument range",
+    "marks": 1,
+    "en": "A 2 mA movement with 50 Ω resistance is shunted to read 2 A. At full scale how much power is dissipated in the shunt alone?",
+    "options": [
+      "0.1998 W",
+      "0.1000 W",
+      "0.2002 W",
+      "0.0002 W"
+    ],
+    "key": "A",
+    "explanation": "The movement establishes 0.1 V across the shunt. The shunt carries 2 − 0.002 = 1.998 A, giving 0.1998 W.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-131",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Bridges",
+    "marks": 1,
+    "en": "A Kelvin double bridge uses an auxiliary set of ratio arms. Which source of error is it designed to suppress in very low resistance measurement?",
+    "options": [
+      "Dielectric loss in capacitors",
+      "Resistance of links and contacts",
+      "Magnetic saturation of a current transformer",
+      "Stray frequency modulation"
+    ],
+    "key": "B",
+    "explanation": "Matched auxiliary ratios prevent the connecting link voltage drop from corrupting the balance of the low resistance comparison.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-132",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Oscilloscopes",
+    "marks": 1,
+    "en": "An oscilloscope shows two same-frequency sinusoids with one cycle spanning eight divisions. The second upward zero crossing is displaced 1.5 divisions to the right of the corresponding first-channel crossing. What phase difference is indicated?",
+    "options": [
+      "67.5° lag",
+      "67.5° lead",
+      "45° lag",
+      "90° lead"
+    ],
+    "key": "A",
+    "explanation": "Rightward displacement means later arrival. The delay spans 1.5/8 of a cycle, or 67.5 degrees.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-133",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Instrument transformers",
+    "marks": 1,
+    "en": "A 400/5 A current transformer feeds a 5 A meter whose scale shows 320 A primary equivalent. What is the actual burden current neglecting errors?",
+    "options": [
+      "5 A",
+      "3.2 A",
+      "0.8 A",
+      "4 A"
+    ],
+    "key": "D",
+    "explanation": "The current ratio is 80. Divide the primary-equivalent reading 320 A by 80 to recover the secondary current.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-134",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Measurements",
+    "marks": 1,
+    "en": "A moving-iron meter has spring control and nearly constant dL/dθ. At half rated current what fraction of full angular deflection is expected?",
+    "options": [
+      "One eighth",
+      "One half",
+      "One quarter",
+      "Three quarters"
+    ],
+    "key": "C",
+    "explanation": "Deflecting torque is proportional to current squared times the inductance gradient. The spring torque is linear in angle, so halving current quarters deflection.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-135",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Transformer losses",
+    "marks": 1,
+    "en": "Two identical transformers each have 200 W iron loss and 800 W full-load copper loss. A load of 80% of one unit’s rating can be shared equally. How much loss is saved by using both instead of one?",
+    "options": [
+      "112 W",
+      "56 W",
+      "No saving",
+      "256 W"
+    ],
+    "key": "B",
+    "explanation": "One unit loses 200 + 800 × 0.64 = 712 W. Two lose 2(200 + 800 × 0.16) = 656 W. Splitting load saves 56 W despite added iron loss.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-136",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Transformer tests",
+    "marks": 1,
+    "en": "A 10 kVA transformer takes rated current at 5% rated voltage on short circuit. Input power is 300 W. Find percentage reactance.",
+    "options": [
+      "3%",
+      "5.83%",
+      "4%",
+      "2%"
+    ],
+    "key": "C",
+    "explanation": "Resistance in percent is 100 × 300/10000 = 3. With impedance 5%, the quadrature component is √(25 − 9).",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-137",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Autotransformers",
+    "marks": 1,
+    "en": "A 10 kVA, 200/50 V two-winding transformer is reconnected as a 250/200 V additive autotransformer. What is the maximum ideal through rating respecting winding current limits?",
+    "options": [
+      "50 kVA",
+      "20 kVA",
+      "40 kVA",
+      "12.5 kVA"
+    ],
+    "key": "A",
+    "explanation": "The 50 V series winding can carry 200 A. At the 250 V terminals that gives 50 kVA. The common winding then carries the 50 A difference.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-138",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Transformer windings",
+    "marks": 1,
+    "en": "A 1000-turn primary with a 200-turn secondary supplies 46 V on no load from 230 V. Which primary turn count gives the same secondary voltage if the supply rises to 241.5 V?",
+    "options": [
+      "950",
+      "1050",
+      "1100",
+      "1005"
+    ],
+    "key": "B",
+    "explanation": "Maintaining 46 V on 200 secondary turns requires 0.23 V per turn. Divide the new supply by this value to obtain 1050 primary turns.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-139",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Parallel transformers",
+    "marks": 1,
+    "en": "Two transformers of equal kVA rating and voltage ratio have per-unit leakage impedances 0.04 and 0.06 with identical angles. What share of total current does the first carry?",
+    "options": [
+      "40%",
+      "66.7%",
+      "50%",
+      "60%"
+    ],
+    "key": "D",
+    "explanation": "Currents divide inversely with impedances. The first receives 0.06/(0.04 + 0.06).",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-140",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "DC machines",
+    "marks": 1,
+    "en": "A four-pole armature has 600 active conductors in a simplex lap winding. Armature current is 80 A. What total current loading in ampere-conductors is distributed around the armature?",
+    "options": [
+      "12000",
+      "24000",
+      "6000",
+      "48000"
+    ],
+    "key": "A",
+    "explanation": "The four parallel paths each carry 20 A. Every one of the 600 conductors carries that path current, giving 12000 ampere-conductors.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-141",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "DC shunt motors",
+    "marks": 1,
+    "en": "At 220 V a motor takes 20 A armature current through 0.5 Ω. Flux weakens by 10% while armature current rises to 40 A. Estimate new to old speed ratio.",
+    "options": [
+      "0.857",
+      "1.058",
+      "0.952",
+      "1.111"
+    ],
+    "key": "B",
+    "explanation": "Back emfs are 210 and 200 V. Speed varies as back emf over flux, giving 200/(210 × 0.9).",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-142",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "DC machines",
+    "marks": 1,
+    "en": "A DC motor takes 25 A armature current at 240 V. Armature resistance is 0.4 Ω and rotational loss is 350 W. Ignore brush loss. What shaft output is available?",
+    "options": [
+      "6.00 kW",
+      "5.40 kW",
+      "5.65 kW",
+      "5.75 kW"
+    ],
+    "key": "B",
+    "explanation": "Armature input is 6000 W. Deduct 250 W copper loss and then 350 W rotational loss.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-143",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "DC machines",
+    "marks": 1,
+    "en": "What is the main function of interpoles connected in series with a DC armature?",
+    "options": [
+      "Reduce shaft speed by gearing",
+      "Convert lap winding to wave winding",
+      "Maintain constant field current independently",
+      "Provide load-dependent commutating emf"
+    ],
+    "key": "D",
+    "explanation": "Armature current tracks load. Series interpoles provide a corresponding reversing emf in coils undergoing commutation to reduce sparking.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-144",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Induction machines",
+    "marks": 1,
+    "en": "An induction motor shaft turns at 960 rpm and develops 100 N m of shaft torque. If input power is 12 kW, find efficiency.",
+    "options": [
+      "87.3%",
+      "76.4%",
+      "80.0%",
+      "83.8%"
+    ],
+    "key": "D",
+    "explanation": "Angular speed is 2π × 960/60 rad/s. Torque times angular speed gives about 10.05 kW output. Divide by 12 kW.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-145",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Induction machines",
+    "marks": 1,
+    "en": "An idealised cage motor runs at slip 0.04 when two stator leads are interchanged for plugging. Before speed changes, what is rotor frequency on a 50 Hz supply?",
+    "options": [
+      "98 Hz",
+      "48 Hz",
+      "2 Hz",
+      "52 Hz"
+    ],
+    "key": "A",
+    "explanation": "The field reverses against a rotor moving at 0.96 synchronous speed. Relative speed is 1.96 times synchronous, so rotor frequency is 98 Hz.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-146",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Rotor resistance",
+    "marks": 1,
+    "en": "In a wound-rotor machine each phase has a 0.2 Ω internal resistance and a 0.3 Ω external resistance. At one operating point the total three-phase slip power is 2 kW. Neglect rotor iron losses. How much heat develops in the external resistors per minute?",
+    "options": [
+      "24 kJ",
+      "72 kJ",
+      "120 kJ",
+      "48 kJ"
+    ],
+    "key": "B",
+    "explanation": "The same phase current flows through both resistances. External resistors take 0.3/0.5 of slip power, or 1.2 kW. Multiply by 60 seconds.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-147",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Motor starting",
+    "marks": 1,
+    "en": "An ideal autotransformer starter applies 80% voltage to a cage motor. The motor would draw 250 A at direct start. Find the approximate current drawn from the mains through the starter.",
+    "options": [
+      "250 A",
+      "128 A",
+      "200 A",
+      "160 A"
+    ],
+    "key": "D",
+    "explanation": "Motor current scales to 200 A. The transformer refers that current to the supply by multiplying by the voltage ratio 0.8 again.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-148",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Induction machines",
+    "marks": 1,
+    "en": "A four-pole 50 Hz induction machine is driven at 1530 rpm while connected to a stiff grid. Identify the slip and operating mode.",
+    "options": [
+      "−2%, generating",
+      "+3%, generating",
+      "−3%, plugging",
+      "+2%, motoring"
+    ],
+    "key": "A",
+    "explanation": "Synchronous speed is 1500 rpm. Slip (1500 − 1530)/1500 is negative, indicating supersynchronous generation.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-149",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Single-phase motors",
+    "marks": 1,
+    "en": "In a capacitor-start induction motor, why place a capacitor in series with the auxiliary winding?",
+    "options": [
+      "Increase phase separation between winding currents",
+      "Make both currents exactly in phase",
+      "Reduce the number of stator poles",
+      "Remove the need for a rotor"
+    ],
+    "key": "A",
+    "explanation": "The spatially separated windings need temporally displaced currents for a strong starting field. The capacitor changes the auxiliary current phase.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-150",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Special machines",
+    "marks": 1,
+    "en": "A stepper motor has 1.8° full steps. Under half stepping, how many pulses produce three quarters of one revolution?",
+    "options": [
+      "400",
+      "200",
+      "150",
+      "300"
+    ],
+    "key": "D",
+    "explanation": "Each pulse advances 0.9°. Divide 270° by 0.9° to obtain 300 pulses.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-151",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Alternators",
+    "marks": 1,
+    "en": "An isolated 10-pole generator initially supplies 50 Hz. Its speed falls by 24 rpm. Find the new frequency.",
+    "options": [
+      "48 Hz",
+      "47.6 Hz",
+      "46 Hz",
+      "49 Hz"
+    ],
+    "key": "A",
+    "explanation": "The frequency change is PΔN/120 = 10 × 24/120 = 2 Hz. Subtract it from 50 Hz.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-152",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Alternators",
+    "marks": 1,
+    "en": "To suppress the fifth harmonic using the smallest positive short-pitch angle, what electrical span should an alternator coil have?",
+    "options": [
+      "108°",
+      "144°",
+      "162°",
+      "150°"
+    ],
+    "key": "B",
+    "explanation": "The pitch factor cos(5α/2) vanishes first at α = 36°. Subtract this chording angle from 180°.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-153",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Synchronous machines",
+    "marks": 1,
+    "en": "A cylindrical alternator supplies half its maximum real power at a stable angle on an infinite bus. At constant input power its excitation doubles. Neglect resistance and saturation. Find the new stable angle.",
+    "options": [
+      "About 7.2°",
+      "About 14.5°",
+      "60°",
+      "30°"
+    ],
+    "key": "B",
+    "explanation": "Maximum power doubles with excitation. The new sine is one quarter, giving the acute angle arcsin(0.25).",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-154",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Synchronous motors",
+    "marks": 1,
+    "en": "At fixed shaft load and voltage a synchronous motor moves from underexcitation through unity power factor to overexcitation. How does armature current vary?",
+    "options": [
+      "Remains fixed",
+      "Falls to zero and stays zero",
+      "Rises continuously",
+      "Falls to a minimum then rises"
+    ],
+    "key": "D",
+    "explanation": "The real component is nearly fixed. Reactive current falls to zero and reverses, giving a V curve for current magnitude.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-155",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Synchronisation",
+    "marks": 1,
+    "en": "An incoming alternator has correct phase sequence but runs 0.25 Hz faster than the bus. How often do corresponding phase voltages return to phase coincidence?",
+    "options": [
+      "Every 8 s",
+      "Every 2 s",
+      "Every 0.25 s",
+      "Every 4 s"
+    ],
+    "key": "D",
+    "explanation": "Relative phase gains 0.25 cycle per second. One complete relative revolution takes four seconds.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-156",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Special machines",
+    "marks": 1,
+    "en": "Which machine develops torque by sequentially exciting stator poles to attract a salient iron rotor without windings or magnets?",
+    "options": [
+      "Permanent magnet DC motor",
+      "Wound rotor induction motor",
+      "Universal motor",
+      "Switched reluctance motor"
+    ],
+    "key": "D",
+    "explanation": "Excitation pulls the rotor toward minimum reluctance. Switching successively between phases maintains rotation without rotor current.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-157",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Generation",
+    "marks": 1,
+    "en": "A 30 MW plant can run for only 18 hours daily because of fuel limits. What is the highest daily load factor possible if its actual maximum demand is 24 MW and generation is zero for the other six hours?",
+    "options": [
+      "80%",
+      "100%",
+      "75%",
+      "60%"
+    ],
+    "key": "C",
+    "explanation": "Generation can stay at the actual maximum for at most 18 hours. The maximum average is therefore 18 MW. Divide by the actual peak of 24 MW.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-158",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Generation",
+    "marks": 1,
+    "en": "A hydro unit produces 7.848 MW at 50 m net head and 80% efficiency. If head falls to 40 m and efficiency to 75%, how much flow is required to maintain output? Use water unit weight 9.81 kN/m³.",
+    "options": [
+      "30 m³/s",
+      "25 m³/s",
+      "20 m³/s",
+      "26.67 m³/s"
+    ],
+    "key": "D",
+    "explanation": "Each cubic metre per second now yields 9.81 × 40 × 0.75 kW. Divide 7848 by 294.3 to recover required flow.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-159",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Thermal plant",
+    "marks": 1,
+    "en": "A plant has net heat rate 9000 kJ/kWh. How much thermal energy is rejected or otherwise lost per net electrical kWh?",
+    "options": [
+      "3600 kJ",
+      "5400 kJ",
+      "9000 kJ",
+      "2250 kJ"
+    ],
+    "key": "B",
+    "explanation": "One electrical kWh equals 3600 kJ. Subtract useful output from 9000 kJ input to obtain total losses.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-160",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Distribution",
+    "marks": 1,
+    "en": "A 100 kVA transformer already supplies 60 kW at 0.8 lagging power factor. How much additional unity power factor load can be added without exceeding the rating?",
+    "options": [
+      "20 kW",
+      "29.3 kW",
+      "40 kW",
+      "25 kW"
+    ],
+    "key": "B",
+    "explanation": "Existing reactive demand is 45 kvar. Keeping it fixed permits total real power √(100² − 45²) = 89.3 kW. Subtract 60 kW.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-161",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Transmission",
+    "marks": 1,
+    "en": "A feeder transmits fixed real power at constant voltage. Power factor improves from 0.75 to 0.90 lagging. By what percentage do conductor losses fall?",
+    "options": [
+      "30.56%",
+      "20%",
+      "44%",
+      "16.67%"
+    ],
+    "key": "A",
+    "explanation": "Current changes by 0.75/0.90. Loss follows its square, leaving 25/36 of the original. The saving is 11/36.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-162",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Transmission",
+    "marks": 1,
+    "en": "Which shunt equipment at the receiving end absorbs excess reactive power to limit the voltage rise of a lightly loaded long AC line?",
+    "options": [
+      "Series capacitor",
+      "Capacitor bank",
+      "Reactor",
+      "Overexcited synchronous condenser"
+    ],
+    "key": "C",
+    "explanation": "Line capacitance supplies charging vars. An inductive shunt reactor absorbs these and reduces the Ferranti rise.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-163",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Overhead lines",
+    "marks": 1,
+    "en": "For unchanged conductor weight per metre, span increases from 160 to 200 m. How much must horizontal tension rise to hold level-span sag fixed in the parabolic approximation?",
+    "options": [
+      "25%",
+      "56.25%",
+      "100%",
+      "20%"
+    ],
+    "key": "B",
+    "explanation": "Sag varies as span squared over horizontal tension. Tension must therefore increase by a factor (200/160)² = 1.5625.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-164",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Insulators",
+    "marks": 1,
+    "en": "A three-disc string carries 30 kV. Grading reduces the maximum disc voltage from 12 to 10.5 kV. Find the new string efficiency.",
+    "options": [
+      "83.33%",
+      "87.50%",
+      "95.24%",
+      "90%"
+    ],
+    "key": "C",
+    "explanation": "Divide the string voltage by three times the most stressed disc voltage. After grading this is 30/31.5.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-165",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Cables",
+    "marks": 1,
+    "en": "For fixed outer sheath inner radius R, peak dielectric stress varies inversely as r ln(R/r). Which conductor radius minimises it?",
+    "options": [
+      "R/√2",
+      "R/2",
+      "R/10",
+      "R/e"
+    ],
+    "key": "D",
+    "explanation": "Maximise r ln(R/r). Its derivative ln(R/r) − 1 vanishes at R/r = e and the second derivative is negative.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-166",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Protection",
+    "marks": 1,
+    "en": "A downstream relay clears a fault in 0.45 s including its breaker. An upstream relay must wait a further 0.30 s before issuing a trip. If its operating time is 1.5 s at time multiplier one and scales linearly, what minimum multiplier is required?",
+    "options": [
+      "0.30",
+      "0.50",
+      "0.75",
+      "0.20"
+    ],
+    "key": "B",
+    "explanation": "The earliest permitted upstream trip is at 0.75 s. Divide this by the unit-multiplier time 1.5 s to get 0.50.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-167",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Protection",
+    "marks": 1,
+    "en": "Why might transformer differential protection restrain operation during a high second-harmonic current immediately after switching on?",
+    "options": [
+      "To avoid tripping on magnetising inrush",
+      "To reverse CT polarity",
+      "To force tap changes",
+      "To increase the fault current"
+    ],
+    "key": "A",
+    "explanation": "Asymmetric saturation on energisation produces harmonic-rich inrush. Harmonic restraint helps distinguish this transient from internal faults.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-168",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Fault levels",
+    "marks": 1,
+    "en": "A bus has three-phase fault level 250 MVA. A series reactor adds 0.05 pu on a 50 MVA base. Neglect resistance and assume 1 pu prefault voltage. Find revised fault level.",
+    "options": [
+      "312.5 MVA",
+      "240 MVA",
+      "125 MVA",
+      "200 MVA"
+    ],
+    "key": "D",
+    "explanation": "Initial reactance is 50/250 = 0.20 pu. The new total 0.25 pu gives 50/0.25 MVA.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-169",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Distribution",
+    "marks": 1,
+    "en": "A two-wire DC distributor 100 m long feeds 10 A at 40 m and 15 A at the far end. Loop resistance is 0.002 Ω per route metre. Find far-end voltage drop.",
+    "options": [
+      "7.6 V",
+      "3.8 V",
+      "3 V",
+      "5 V"
+    ],
+    "key": "B",
+    "explanation": "The first 40 m carry 25 A and the last 60 m carry 15 A. Sum 0.002(25 × 40 + 15 × 60). Loop resistance includes the return.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-170",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Tariffs",
+    "marks": 1,
+    "en": "A utility offers ₹6 per unit with no fixed charge or ₹450 per month plus ₹4.50 per unit. Above which monthly use does the second tariff become cheaper?",
+    "options": [
+      "450 kWh",
+      "75 kWh",
+      "100 kWh",
+      "300 kWh"
+    ],
+    "key": "D",
+    "explanation": "The second plan saves ₹1.50 per unit. Recovering its fixed ₹450 requires 300 units. Above that level savings exceed the charge.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-171",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Estimation",
+    "marks": 1,
+    "en": "A wiring take-off gives 28 m of route shared by three single-core conductors and another 12 m by two. Allow 10% extra on the total. How many whole metres must be ordered at minimum?",
+    "options": [
+      "118 m",
+      "132 m",
+      "108 m",
+      "119 m"
+    ],
+    "key": "D",
+    "explanation": "Conductor length is 84 + 24 = 108 m. Including allowance gives 118.8 m, rounded upward for procurement.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-172",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Costing",
+    "marks": 1,
+    "en": "Two lighting schemes cost ₹24000 and ₹36000 initially. The second reduces demand by 0.5 kW for 3000 hours per year at ₹8/kWh. Ignoring maintenance and interest, find simple payback for the difference.",
+    "options": [
+      "2 years",
+      "3 years",
+      "0.5 year",
+      "1 year"
+    ],
+    "key": "D",
+    "explanation": "Annual savings equal 1500 kWh or ₹12000. The extra initial cost is also ₹12000.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-173",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Illumination",
+    "marks": 1,
+    "en": "Two isotropic lamps of 100 cd and 400 cd are 9 m apart. Where between them would a two-sided photometer screen normal to the line receive equal illumination on both faces?",
+    "options": [
+      "3 m from the weaker lamp",
+      "6 m from the weaker lamp",
+      "1.8 m from the weaker lamp",
+      "4.5 m from the weaker lamp"
+    ],
+    "key": "A",
+    "explanation": "Equal illumination requires distances proportional to square roots of intensities. Split 9 m in ratio 1 to 2, putting the screen nearer the weaker lamp.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-174",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Illumination",
+    "marks": 1,
+    "en": "A luminaire emits 3600 lumens, of which 2700 travel below the horizontal. Its lamp input is 30 W and driver losses are 6 W. What is downward luminous efficacy based on mains input?",
+    "options": [
+      "75 lm/W",
+      "100 lm/W",
+      "90 lm/W",
+      "120 lm/W"
+    ],
+    "key": "A",
+    "explanation": "Only 2700 lumens count for the specified hemisphere. The driver raises total input to 36 W. Dividing gives 75 lm/W.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-175",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Electric heating",
+    "marks": 1,
+    "en": "A furnace element takes 20 A at switch-on from 200 V and 16 A at steady temperature. What percentage increase in resistance occurs?",
+    "options": [
+      "25%",
+      "16%",
+      "20%",
+      "12.5%"
+    ],
+    "key": "A",
+    "explanation": "Cold resistance is 10 Ω and hot resistance is 12.5 Ω. The increase of 2.5 Ω is one quarter of the cold value.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-176",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Traction",
+    "marks": 1,
+    "en": "A train accelerates uniformly from rest to 54 km/h in 30 s, cruises for 60 s and stops uniformly in 15 s. Find interstation distance.",
+    "options": [
+      "1237.5 m",
+      "1125 m",
+      "1350 m",
+      "1575 m"
+    ],
+    "key": "A",
+    "explanation": "Peak speed is 15 m/s. Area under the speed plot is 15 × (15 + 60 + 7.5) m.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-177",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Traction",
+    "marks": 1,
+    "en": "A drive returns 72 MJ to the DC link on braking. If 80% is accepted by the supply, what energy reaches the supply?",
+    "options": [
+      "16 kWh",
+      "20 kWh",
+      "25 kWh",
+      "57.6 kWh"
+    ],
+    "key": "A",
+    "explanation": "The supply receives 57.6 MJ. A kilowatt-hour is 3.6 MJ, giving 16 kWh.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-178",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Welding",
+    "marks": 1,
+    "en": "A resistance weld uses a 4 kA pulse lasting 0.18 s. With contact resistance unchanged, what duration at 6 kA produces the same ideal heat?",
+    "options": [
+      "0.405 s",
+      "0.27 s",
+      "0.08 s",
+      "0.12 s"
+    ],
+    "key": "C",
+    "explanation": "Joule heat fixes I²t. Multiply 0.18 by (4/6)² to obtain 0.08 s.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-179",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Heating methods",
+    "marks": 1,
+    "en": "Which process heats poorly conducting plastic throughout its volume using a high-frequency alternating electric field?",
+    "options": [
+      "Dielectric heating",
+      "Induction melting by circulating currents",
+      "Direct resistance heating through metal contacts",
+      "Arc heating between electrodes"
+    ],
+    "key": "A",
+    "explanation": "Polarisation losses release heat inside the dielectric. Induction heating instead relies principally on induced currents in conductors.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-180",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Solar generation",
+    "marks": 1,
+    "en": "A module delivers 32 V at 8 A at maximum power. Four identical modules form a series string and three such strings are paralleled under uniform conditions. Find array voltage and current at that point.",
+    "options": [
+      "128 V and 24 A",
+      "384 V and 8 A",
+      "96 V and 32 A",
+      "32 V and 96 A"
+    ],
+    "key": "A",
+    "explanation": "Four series modules add voltages to 128 V. Three equal-voltage strings then contribute 8 A each.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-181",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Diodes",
+    "marks": 1,
+    "en": "A silicon diode with constant forward drop 0.7 V connects a 5 V source through 430 Ω to a node held at 2.15 V. With the anode toward the source, find current.",
+    "options": [
+      "10 mA",
+      "6.63 mA",
+      "0 mA",
+      "5 mA"
+    ],
+    "key": "D",
+    "explanation": "The resistor sees 5 − 0.7 − 2.15 = 2.15 V. Dividing by 430 Ω gives a positive forward current of 5 mA.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-182",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Zener regulation",
+    "marks": 1,
+    "en": "A 6 V Zener is supplied from 15 V through 300 Ω. To maintain at least 5 mA through it, what minimum load resistance can be connected in parallel?",
+    "options": [
+      "240 Ω",
+      "200 Ω",
+      "300 Ω",
+      "1200 Ω"
+    ],
+    "key": "A",
+    "explanation": "The series current is 30 mA. Reserving 5 mA leaves 25 mA at 6 V, requiring at least 240 Ω.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-183",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Transistors",
+    "marks": 1,
+    "en": "A BJT draws emitter current 2.04 mA with collector current 2 mA. Under unchanged operating conditions, how many electrons per second correspond approximately to the base current? Take e = 1.6 × 10⁻¹⁹ C.",
+    "options": [
+      "1.25 × 10¹⁶",
+      "4 × 10¹³",
+      "2.5 × 10¹⁴",
+      "2.5 × 10¹⁶"
+    ],
+    "key": "C",
+    "explanation": "Base current is the difference, 40 µA. Divide charge per second by 1.6 × 10⁻¹⁹ C per electron.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-184",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Biasing",
+    "marks": 1,
+    "en": "A voltage-divider biased transistor has a 3 V base Thevenin source with 10 kΩ series resistance and a 1 kΩ emitter resistor. Take β = 99 and VBE = 0.8 V. Find emitter current in active operation.",
+    "options": [
+      "1.98 mA",
+      "0.2 mA",
+      "2.2 mA",
+      "2 mA"
+    ],
+    "key": "D",
+    "explanation": "The emitter resistor reflects as 100 kΩ into the base loop. Base current is 2.2 V/110 kΩ = 20 µA. Multiply by β + 1.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-185",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Amplifiers",
+    "marks": 1,
+    "en": "A common-emitter amplifier loses its emitter bypass capacitor through an open circuit. The bias resistor remains intact. What usually happens at midband?",
+    "options": [
+      "Gain becomes infinite",
+      "Gain magnitude falls while DC bias is nearly unchanged",
+      "Voltage gain changes to positive unity",
+      "DC collector current necessarily vanishes"
+    ],
+    "key": "B",
+    "explanation": "The capacitor was open to DC already. Its loss introduces AC emitter degeneration, lowering gain without removing the bias path.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-186",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Feedback",
+    "marks": 1,
+    "en": "A negative-feedback amplifier is designed for gain 25 with open-loop gain 100. What feedback fraction must the network return?",
+    "options": [
+      "0.25",
+      "0.04",
+      "0.01",
+      "0.03"
+    ],
+    "key": "D",
+    "explanation": "The gain reduction is fourfold. Hence 1 + 100β = 4 and β = 0.03.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-187",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Operational amplifiers",
+    "marks": 1,
+    "en": "An ideal non-inverting amplifier has a 30 kΩ feedback resistor and a 10 kΩ resistor from the inverting input to a +1 V reference. With +2 V at the other input and adequate supply rails, find output.",
+    "options": [
+      "3 V",
+      "4 V",
+      "8 V",
+      "5 V"
+    ],
+    "key": "D",
+    "explanation": "The inverting node sits at 2 V. Current to the reference is 0.1 mA, requiring a 3 V drop from output to that node.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-188",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Rectifiers",
+    "marks": 1,
+    "en": "A centre-tapped full-wave rectifier has 20 V peak from either end to the centre tap. Ignore diode drops. What peak inverse voltage must each diode withstand without a filter?",
+    "options": [
+      "20 V",
+      "28.3 V",
+      "10 V",
+      "40 V"
+    ],
+    "key": "D",
+    "explanation": "One end rises to +20 V and sets the cathode potential while the opposite anode is at −20 V. The reverse difference reaches 40 V.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-189",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Semiconductors",
+    "marks": 1,
+    "en": "At unchanged temperature a uniformly doped bar has electron density twice its hole density. Electron mobility is three times hole mobility. What fraction of drift conductivity comes from electrons?",
+    "options": [
+      "3/4",
+      "2/3",
+      "6/7",
+      "1/7"
+    ],
+    "key": "C",
+    "explanation": "Each contribution is charge times density times mobility. Electrons contribute 2 × 3 = 6 times the hole contribution, or six sevenths of the total.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-190",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Oscillators",
+    "marks": 1,
+    "en": "An ideal unloaded Wien bridge returns one third of its output at zero phase shift at resonance. What steady amplifier gain sustains oscillation?",
+    "options": [
+      "9",
+      "1",
+      "1/3",
+      "3"
+    ],
+    "key": "D",
+    "explanation": "Steady loop gain magnitude must be unity. With feedback factor 1/3 the forward gain must be three.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-191",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Thyristors",
+    "marks": 1,
+    "en": "An SCR has latching current 40 mA and holding current 15 mA. Current reaches 60 mA before the gate pulse ends and then settles at 22 mA. What happens under sustained forward supply?",
+    "options": [
+      "It stays conducting",
+      "It enters reverse breakdown",
+      "It turns off immediately below 40 mA",
+      "It requires continuous gate current"
+    ],
+    "key": "A",
+    "explanation": "Initial current exceeds latching current. Once latched, current need only stay above 15 mA, which 22 mA does.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-192",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Controlled rectifiers",
+    "marks": 1,
+    "en": "A continuous-current single-phase full converter supplied by AC has an ideal no-delay mean voltage of 200 V. An active DC source maintains 5 A in the allowed direction at 120° firing delay. What is the ideal power flow?",
+    "options": [
+      "500 W from DC to AC",
+      "1000 W from DC to AC",
+      "Zero",
+      "500 W from AC to DC"
+    ],
+    "key": "A",
+    "explanation": "The mean voltage is 200 cos 120° = −100 V. With positive 5 A, DC output power is −500 W, indicating inversion.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-193",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "DC converters",
+    "marks": 1,
+    "en": "An ideal continuous boost converter draws 5 A at 24 V and supplies a 30 Ω resistor. Determine output current.",
+    "options": [
+      "4 A",
+      "1.25 A",
+      "2 A",
+      "5 A"
+    ],
+    "key": "C",
+    "explanation": "Power conservation gives 120 W at the resistor. Using I²R = 120 yields I = 2 A, compatible with a boosted 60 V output.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-194",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "DC converters",
+    "marks": 1,
+    "en": "A buck inductor has a triangular current ripple of 2 A peak to peak about a 3 A mean. Neglecting other ripple components, estimate RMS current for copper-loss calculation.",
+    "options": [
+      "3.162 A",
+      "3.606 A",
+      "3.055 A",
+      "4 A"
+    ],
+    "key": "C",
+    "explanation": "The zero-mean triangular part has peak 1 A and mean square 1/3 A². Add this to 3² and take the square root.",
+    "difficulty": "Hard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-195",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Inverters",
+    "marks": 1,
+    "en": "A full bridge alternates its output between +100 V and −100 V for equal half cycles across a 25 Ω resistor. Find average real power.",
+    "options": [
+      "400 W",
+      "0 W",
+      "800 W",
+      "200 W"
+    ],
+    "key": "A",
+    "explanation": "Average voltage is zero, but its square is always 10000 V². Dividing by resistance gives 400 W.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-196",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Power devices",
+    "marks": 1,
+    "en": "A power MOSFET carries rectangular 10 A pulses for 40% of the time. With on resistance 0.05 Ω and negligible switching loss, find average conduction loss.",
+    "options": [
+      "0.8 W",
+      "2 W",
+      "1 W",
+      "5 W"
+    ],
+    "key": "B",
+    "explanation": "Instantaneous conduction loss is 10² × 0.05 = 5 W. Multiply by duty fraction 0.4, using mean square current.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-197",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Switching losses",
+    "marks": 1,
+    "en": "A device dissipates 0.3 mJ at turn-on and 0.2 mJ at turn-off. What is its maximum switching frequency if switching loss alone must stay within 8 W?",
+    "options": [
+      "16 kHz",
+      "8 kHz",
+      "40 kHz",
+      "26.7 kHz"
+    ],
+    "key": "A",
+    "explanation": "One complete switching cycle dissipates 0.5 mJ. Divide 8 J/s by 0.0005 J per cycle.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-198",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Freewheeling",
+    "marks": 1,
+    "en": "An inductive DC load has a reverse-connected freewheeling diode across it. Immediately after its series switch opens, which statement is correct?",
+    "options": [
+      "Load current continues in its previous direction through the diode loop",
+      "Diode remains reverse biased until current vanishes",
+      "All magnetic energy disappears at once",
+      "Inductor current reverses instantaneously"
+    ],
+    "key": "A",
+    "explanation": "Inductor current cannot jump for finite voltage. Winding voltage changes polarity and forward biases the diode, providing a decay path.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-199",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Motor drives",
+    "marks": 1,
+    "en": "A constant V/f drive feeds a four-pole motor at 30 Hz. Measured slip frequency remains 1.5 Hz while motoring. What is the rotor speed?",
+    "options": [
+      "855 rpm",
+      "945 rpm",
+      "900 rpm",
+      "870 rpm"
+    ],
+    "key": "A",
+    "explanation": "The rotating field corresponds to 30 Hz and rotor electrical speed to 28.5 Hz. Multiply 28.5 by 120/4.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_JE_EE-01-200",
+    "section": "General Engineering · Electrical",
+    "type": "MCQ",
+    "topic": "Energy efficiency",
+    "marks": 1,
+    "en": "A motor operates 2000 h yearly at 9 kW shaft output. Replacing a 90% efficient unit by one of 95% efficiency saves approximately how much input energy per year?",
+    "options": [
+      "1053 kWh",
+      "900 kWh",
+      "526 kWh",
+      "1800 kWh"
+    ],
+    "key": "A",
+    "explanation": "Input demand changes from 10 kW to 9/0.95 = 9.474 kW. Multiply the difference by 2000 hours.",
+    "difficulty": "Standard",
+    "syllabus": "SSC JE 2026 §14.2 · General Engineering · Electrical",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  }
+]

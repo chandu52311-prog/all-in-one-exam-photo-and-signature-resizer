@@ -1,0 +1,1427 @@
+[
+  {
+    "id": "RRB_ALP-16-1",
+    "topic": "Arithmetic",
+    "section": "Mathematics",
+    "en": "A club pays ₹720 for a hall plus ₹45 per attendee. The bill is split equally and each pays ₹75. How many attend?",
+    "options": [
+      "30",
+      "20",
+      "16",
+      "24"
+    ],
+    "key": "D",
+    "explanation": "Each contributes ₹30 to the fixed charge. Divide 720 by thirty.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) A",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-2",
+    "topic": "Ratio",
+    "section": "Mathematics",
+    "en": "Two equal-length trains take 18 and 24 seconds to clear a pole. Find the faster train's speed as a fraction of their combined speeds.",
+    "options": [
+      "3/4",
+      "3/7",
+      "4/7",
+      "7/12"
+    ],
+    "key": "C",
+    "explanation": "Speeds vary inversely with times, giving 4:3. The faster supplies four of seven parts.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) A",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-3",
+    "topic": "Percentages",
+    "section": "Mathematics",
+    "en": "A student's marks are raised by 10% on review, but the revised marks are capped at 80. Starting from 75, what is the actual percentage rise?",
+    "options": [
+      "10%",
+      "6⅔%",
+      "5%",
+      "8⅓%"
+    ],
+    "key": "B",
+    "explanation": "The unrestricted score 82.5 is capped at 80. The gain is five out of 75, or 6⅔%.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) A",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-4",
+    "topic": "Geometry",
+    "section": "Mathematics",
+    "en": "In triangle ABC, AB=AC and the external angle at B is 112°. Find angle A.",
+    "options": [
+      "68°",
+      "34°",
+      "44°",
+      "56°"
+    ],
+    "key": "C",
+    "explanation": "Both base angles equal 180−112=68 degrees. Subtract twice 68 from 180.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) A",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-5",
+    "topic": "Speed",
+    "section": "Mathematics",
+    "en": "A truck normally takes 4 h on a route. Roadworks reduce speed by 25% over half the distance. How many extra minutes are needed?",
+    "options": [
+      "40",
+      "30",
+      "20",
+      "60"
+    ],
+    "key": "A",
+    "explanation": "The affected half normally takes two hours. At three quarters speed it takes 160 minutes instead of 120.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Hard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) A",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-6",
+    "topic": "Algebra",
+    "section": "Mathematics",
+    "en": "A fraction has numerator 5 less than denominator. Adding 4 to its numerator alone gives 9/10. Find the original numerator.",
+    "options": [
+      "4",
+      "6",
+      "9",
+      "5"
+    ],
+    "key": "D",
+    "explanation": "The revised numerator is one less than the denominator. The denominator must be ten, giving original numerator five.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Hard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) A",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-7",
+    "topic": "Mensuration",
+    "section": "Mathematics",
+    "en": "A sphere fits snugly inside a closed cylinder of radius 6 cm and height 12 cm. What fraction of the cylinder is unoccupied?",
+    "options": [
+      "1/2",
+      "2/3",
+      "1/3",
+      "1/4"
+    ],
+    "key": "C",
+    "explanation": "The cylinder volume is 432π and sphere volume 288π. The difference 144π is one third.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Hard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) A",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-8",
+    "topic": "Interest",
+    "section": "Mathematics",
+    "en": "A debt earns 15% simple interest annually. A delay of 80 days adds ₹240 interest using a 360-day year. Find the principal in rupees.",
+    "options": [
+      "5400",
+      "8400",
+      "7200",
+      "6000"
+    ],
+    "key": "C",
+    "explanation": "The time fraction is 2/9. Applying 15% for that period gives 1/30 of principal, so multiply ₹240 by thirty.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Hard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) A",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-9",
+    "topic": "Trigonometry",
+    "section": "Mathematics",
+    "en": "A slope rises 7 m for every 24 m horizontally. How many metres along the slope does a cyclist travel to gain 42 m vertically?",
+    "options": [
+      "175",
+      "168",
+      "150",
+      "144"
+    ],
+    "key": "C",
+    "explanation": "The right triangle has hypotenuse 25 m. Six such rises reach 42 m, requiring 6×25 metres.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) A",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-10",
+    "topic": "Profit",
+    "section": "Mathematics",
+    "en": "A farmer sells tomatoes at ₹28/kg earning 12%. If transport adds ₹2/kg to the original cost, what new rate in rupees per kg keeps the same percentage gain?",
+    "options": [
+      "30.24",
+      "29.68",
+      "31.36",
+      "30"
+    ],
+    "key": "A",
+    "explanation": "The additional ₹2 must also earn 12%. Add ₹2.24 to the old selling price.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) A",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-11",
+    "topic": "Fractions",
+    "section": "Mathematics",
+    "en": "A ticket collector checks 3/8 of passengers before stop A. Half of those still unchecked are checked before B. If 55 remain unchecked, find the initial passenger count assuming no changes aboard.",
+    "options": [
+      "220",
+      "176",
+      "144",
+      "160"
+    ],
+    "key": "B",
+    "explanation": "Half of the remaining five eighths is 5/16. Each sixteenth represents eleven passengers.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Hard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) A",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-12",
+    "topic": "Pipes",
+    "section": "Mathematics",
+    "en": "A tank fills in 30 minutes. After ten minutes a second pipe starts, doubling total inflow. Five minutes later the first pipe closes. When does filling finish, in minutes from the start?",
+    "options": [
+      "25",
+      "20",
+      "30",
+      "22.5"
+    ],
+    "key": "A",
+    "explanation": "Measure in single-pipe minutes. The first two stages deliver 10+10=20. Ten more single minutes finish at minute 25.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) A",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-13",
+    "topic": "Ages",
+    "section": "Mathematics",
+    "en": "A family record gives a birth date of 29 February 2004. How many actual 29 February birthdays, excluding birth itself, occurred by 1 March 2025?",
+    "options": [
+      "21",
+      "6",
+      "5",
+      "4"
+    ],
+    "key": "C",
+    "explanation": "The matching dates were in 2008, 2012, 2016, 2020 and 2024, giving five actual leap-day anniversaries.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) A",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-14",
+    "topic": "HCF",
+    "section": "Mathematics",
+    "en": "A carpenter must cut 126 cm and 198 cm planks into equal longest pieces without waste. How many cuts are needed if planks are cut separately?",
+    "options": [
+      "17",
+      "16",
+      "18",
+      "20"
+    ],
+    "key": "B",
+    "explanation": "The greatest length is 18 cm, giving seven and eleven pieces. Each plank requires one fewer cut than pieces.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) A",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-15",
+    "topic": "Clock",
+    "section": "Mathematics",
+    "en": "A timer beeps every 45 seconds starting 12:00:15. At what time does its twentieth beep occur, counting the start?",
+    "options": [
+      "12:14:15",
+      "12:15:00",
+      "12:15:15",
+      "12:14:30"
+    ],
+    "key": "D",
+    "explanation": "Nineteen intervals span 855 seconds. Add fourteen minutes fifteen seconds to the starting display.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) A",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-16",
+    "topic": "Decimals",
+    "section": "Mathematics",
+    "en": "A vehicle uses 7.5 L per 100 km. Fuel costs ₹96.40 per litre. What is the cost in rupees for 160 km?",
+    "options": [
+      "1084.50",
+      "1205.00",
+      "1100.40",
+      "1156.80"
+    ],
+    "key": "D",
+    "explanation": "Fuel needed is 1.6×7.5=12 litres. Multiply by ₹96.40.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) A",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-17",
+    "topic": "Geometry",
+    "section": "Mathematics",
+    "en": "A square of area 98 cm² has its diagonal used as the side of another square. Find the second perimeter in cm.",
+    "options": [
+      "64",
+      "56",
+      "49",
+      "28"
+    ],
+    "key": "B",
+    "explanation": "The diagonal squared equals twice the original area or 196. The next side is fourteen, giving perimeter 56.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Hard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) A",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-18",
+    "topic": "Number system",
+    "section": "Mathematics",
+    "en": "How many positive two-digit multiples of 7 leave remainder 2 on division by 5?",
+    "options": [
+      "3",
+      "5",
+      "2",
+      "4"
+    ],
+    "key": "C",
+    "explanation": "The first qualifying value is 42 because 7 also qualifies but has one digit. The next is 77, followed by 112.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) A",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-19",
+    "topic": "Work",
+    "section": "Mathematics",
+    "en": "A tailor makes 3 shirts in the time an apprentice makes 2. Working together they produce 85 shirts. How many more does the tailor make?",
+    "options": [
+      "15",
+      "17",
+      "34",
+      "51"
+    ],
+    "key": "B",
+    "explanation": "Five ratio units equal 85 shirts. The difference of one unit is seventeen.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) A",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-20",
+    "topic": "Algebra",
+    "section": "Mathematics",
+    "en": "Two numbers sum to 18 and the sum of their squares is 194. Find their positive difference.",
+    "options": [
+      "4",
+      "8",
+      "6",
+      "10"
+    ],
+    "key": "B",
+    "explanation": "Twice the sum of the individual squares minus the square of the sum gives 388−324=64. Its square root is eight.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Hard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) A",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-21",
+    "topic": "Discount",
+    "section": "Mathematics",
+    "en": "A price is reduced by 20% and then increased by ₹96, restoring the original price. What is the reduced price in rupees?",
+    "options": [
+      "480",
+      "576",
+      "400",
+      "384"
+    ],
+    "key": "D",
+    "explanation": "The reduction was ₹96 or one fifth of the original. The remaining four fifths equal four times 96.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) A",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-22",
+    "topic": "Mensuration",
+    "section": "Mathematics",
+    "en": "A rectangular room is 8 m by 6 m by 4 m. Two doors of area 2 m² each and three windows of area 1.5 m² each are excluded. Find the wall area to paint in m².",
+    "options": [
+      "112",
+      "103.5",
+      "105.5",
+      "151.5"
+    ],
+    "key": "B",
+    "explanation": "Walls total 2(8+6)×4=112. Deduct 4+4.5 for openings.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Hard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) A",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-23",
+    "topic": "LCM",
+    "section": "Mathematics",
+    "en": "Two positive numbers have product 432 and LCM 72. How many common positive divisors do they have?",
+    "options": [
+      "8",
+      "3",
+      "4",
+      "6"
+    ],
+    "key": "C",
+    "explanation": "The gcd is 432/72=6. Its divisors are 1,2,3 and 6.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Hard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) A",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-24",
+    "topic": "Statistics",
+    "section": "Mathematics",
+    "en": "A sorted list is 2,4,4,7,8. One integer is appended and the new median is 5. Which integer was added?",
+    "options": [
+      "6",
+      "8",
+      "7",
+      "5"
+    ],
+    "key": "A",
+    "explanation": "The middle pair must sum to ten. With the third value four, the new fourth must be six.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) A",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-25",
+    "topic": "Square roots",
+    "section": "Mathematics",
+    "en": "A square orchard has 625 trees at equal spacing in a square grid. The outer row on every side is removed once. How many trees are removed?",
+    "options": [
+      "92",
+      "100",
+      "96",
+      "104"
+    ],
+    "key": "C",
+    "explanation": "The side count falls from 25 to 23. The difference of squares is 48×2=96.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) A",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-26",
+    "topic": "Ordering",
+    "section": "Mental Ability",
+    "en": "Sort 0.62, 5/8, 61% and 0.602 from least to greatest. Which appears third?",
+    "options": [
+      "0.602",
+      "5/8",
+      "61%",
+      "0.62"
+    ],
+    "key": "D",
+    "explanation": "The decimal values in order are 0.602,0.610,0.620,0.625. The third is 0.62.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) B",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-27",
+    "topic": "Coding",
+    "section": "Mental Ability",
+    "en": "A word is written backwards and only its first two resulting letters are exchanged. Which input produces ODRNOC?",
+    "options": [
+      "CORDON",
+      "CONDOR",
+      "CORNOD",
+      "CONROD"
+    ],
+    "key": "D",
+    "explanation": "Undo the swap to recover DORNOC. Reversing this produces CONROD.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) B",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-28",
+    "topic": "Data interpretation",
+    "section": "Mental Ability",
+    "en": "Sales in April were 25% above March. May sales were 20 units below April. If March and May sales were equal, find April sales.",
+    "options": [
+      "120",
+      "80",
+      "100",
+      "90"
+    ],
+    "key": "C",
+    "explanation": "The 20-unit increase from March to April equals one quarter of March. Hence March had 80 and April 100.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) B",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-29",
+    "topic": "Directions",
+    "section": "Mental Ability",
+    "en": "A right turn from direction X points opposite to north-east. What is X?",
+    "options": [
+      "North-west",
+      "West",
+      "South-east",
+      "North-east"
+    ],
+    "key": "C",
+    "explanation": "The target direction is south-west. Reverse the right turn by ninety degrees to obtain south-east.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) B",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-30",
+    "topic": "Syllogism",
+    "section": "Mental Ability",
+    "en": "Each trained guard knows first aid. Some guards who know first aid are volunteers. Which extra premise guarantees at least one trained volunteer?",
+    "options": [
+      "Every volunteer is trained",
+      "No paid guard volunteers",
+      "All trained guards wear badges",
+      "Some trained guards are paid"
+    ],
+    "key": "A",
+    "explanation": "A volunteer exists by the second statement. The first option gives that volunteer the required training.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) B",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-31",
+    "topic": "Series",
+    "section": "Mental Ability",
+    "en": "Write 1, then 2 twice, then 3 three times, continuing similarly. Which number occupies position 50?",
+    "options": [
+      "8",
+      "10",
+      "9",
+      "11"
+    ],
+    "key": "B",
+    "explanation": "The first nine groups contain 45 entries. Positions 46 through 55 belong to group ten.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Hard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) B",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-32",
+    "topic": "Relations",
+    "section": "Mental Ability",
+    "en": "Ravi's mother has only one sibling, a brother. Sita is married to that brother. What is Ravi to Sita, given that Ravi is male?",
+    "options": [
+      "Husband's uncle",
+      "Husband's nephew",
+      "Father's nephew",
+      "Brother"
+    ],
+    "key": "B",
+    "explanation": "Ravi is the son of Sita's husband's sister, hence her husband's nephew.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) B",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-33",
+    "topic": "Operations",
+    "section": "Mental Ability",
+    "en": "An operator applied to a number multiplies it by 3 and removes its units digit. What is obtained after applying it twice to 157?",
+    "options": [
+      "15",
+      "13",
+      "47",
+      "14"
+    ],
+    "key": "D",
+    "explanation": "First 471 loses its last digit to become 47. Then 141 becomes 14.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) B",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-34",
+    "topic": "Classification",
+    "section": "Mental Ability",
+    "en": "Which word cannot be made from the letters of TRANSPORT, respecting multiplicities?",
+    "options": [
+      "PARTS",
+      "ROAST",
+      "SPORT",
+      "STARTS"
+    ],
+    "key": "D",
+    "explanation": "STARTS needs two copies of S but TRANSPORT contains just one. The other words fit the available letters.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) B",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-35",
+    "topic": "Calendar",
+    "section": "Mental Ability",
+    "en": "A school opens on 3 April, a Monday. The 25th school day is on what date if classes run Monday to Friday and there are no holidays?",
+    "options": [
+      "5 May",
+      "4 May",
+      "8 May",
+      "7 May"
+    ],
+    "key": "A",
+    "explanation": "Twenty-five school days form five complete workweeks. The fifth Friday is 32 calendar days after 3 April.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) B",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-36",
+    "topic": "Data sufficiency",
+    "section": "Mental Ability",
+    "en": "Is rectangle R a square? I. Its diagonals are equal. II. Its diagonals intersect at right angles. Which suffices?",
+    "options": [
+      "I alone",
+      "II alone",
+      "Neither together",
+      "Both required"
+    ],
+    "key": "B",
+    "explanation": "All rectangles have equal diagonals. Perpendicular diagonals in a rectangle require equal adjacent sides.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Hard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) B",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-37",
+    "topic": "Alphabet",
+    "section": "Mental Ability",
+    "en": "List A through Z, then move the last five letters to the beginning in their existing order. Which letter is now tenth?",
+    "options": [
+      "E",
+      "F",
+      "D",
+      "J"
+    ],
+    "key": "A",
+    "explanation": "V through Z occupy the first five slots. The next five run from A to E.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) B",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-38",
+    "topic": "Sets",
+    "section": "Mental Ability",
+    "en": "A group has 45 members. Each owns at least one of a bicycle or scooter. There are 12 more bicycle owners than scooter owners and 9 own both. How many own only a scooter?",
+    "options": [
+      "21",
+      "12",
+      "15",
+      "24"
+    ],
+    "key": "B",
+    "explanation": "Exclusive groups sum to 36 and differ by twelve. The smaller is (36−12)/2=12.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Hard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) B",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-39",
+    "topic": "Seating",
+    "section": "Mental Ability",
+    "en": "At four corners of a square, A sits opposite B. C is immediately clockwise from B. Starting with A and reading clockwise, which order is correct?",
+    "options": [
+      "ACBD",
+      "ABCD",
+      "ADCB",
+      "ADBC"
+    ],
+    "key": "D",
+    "explanation": "B is third when A is first. C follows B in fourth position, leaving D second.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) B",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-40",
+    "topic": "Decisions",
+    "section": "Mental Ability",
+    "en": "A candidate must score at least 40 in each of two sections and average at least 55. If the first score is 68, what minimum second score qualifies?",
+    "options": [
+      "55",
+      "42",
+      "46",
+      "40"
+    ],
+    "key": "B",
+    "explanation": "The total must reach 110. Subtract 68 to get 42, which also clears the individual minimum.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) B",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-41",
+    "topic": "Coding",
+    "section": "Mental Ability",
+    "en": "A rule replaces vowels by their order of occurrence counted from right to left and retains consonants. What should COACH become under that rule?",
+    "options": [
+      "C11CH",
+      "C2A1H",
+      "C21CH",
+      "C12CH"
+    ],
+    "key": "C",
+    "explanation": "The rightmost vowel A receives 1 and O receives 2. Both Cs and the final H remain unchanged.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) B",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-42",
+    "topic": "Ranking",
+    "section": "Mental Ability",
+    "en": "In a class test 12 pupils score higher than Ira and 5 others tie with her. Competition ranking skips places after ties. What rank comes immediately after Ira's tied group?",
+    "options": [
+      "19",
+      "14",
+      "18",
+      "17"
+    ],
+    "key": "A",
+    "explanation": "The six tied pupils occupy places 13 through 18. The next lower score is ranked 19.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) B",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-43",
+    "topic": "Logic",
+    "section": "Mental Ability",
+    "en": "Two lamps cannot both be on. The left lamp is on whenever the fan is on. The right lamp is on now. What is certain?",
+    "options": [
+      "Both lamps are off",
+      "The fan is off",
+      "The fan is on",
+      "The left lamp is on"
+    ],
+    "key": "B",
+    "explanation": "The right lamp rules out the left. A running fan would require the left lamp, so the fan must be off.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) B",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-44",
+    "topic": "Jumbling",
+    "section": "Mental Ability",
+    "en": "Arrange blocks EN, GIN, EER and ING to name a technical discipline. Which two letters straddle the boundary between the second and third blocks?",
+    "options": [
+      "GI",
+      "NE",
+      "IN",
+      "ER"
+    ],
+    "key": "B",
+    "explanation": "ENGINEERING splits as EN GIN EER ING. The second block ends with N and the third starts with E.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Hard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) B",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-45",
+    "topic": "Data interpretation",
+    "section": "Mental Ability",
+    "en": "A bar represents 48 km using 6 equal divisions. Another bar is 2.5 divisions shorter. What distance in km does the second represent?",
+    "options": [
+      "28",
+      "20",
+      "32",
+      "24"
+    ],
+    "key": "A",
+    "explanation": "Each division represents eight kilometres. The shorter bar has 3.5 divisions, giving 28.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) B",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-46",
+    "topic": "Assumptions",
+    "section": "Mental Ability",
+    "en": "A company says fewer warranty claims prove better reliability. Which additional figure is most important to assess the claim?",
+    "options": [
+      "Number of display shelves",
+      "Number of units sold under comparable warranty terms",
+      "Colour of the packing cartons",
+      "Size of the company logo"
+    ],
+    "key": "B",
+    "explanation": "Fewer sales alone can reduce claims. Comparable claims per unit provide a more useful measure of reliability.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) B",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-47",
+    "topic": "Analogy",
+    "section": "Mental Ability",
+    "en": "Which pair matches a wheelbarrow to a second-class lever, linking a device to its operating principle?",
+    "options": [
+      "Scissors and first-class lever",
+      "Electric bell and evaporation",
+      "Hammer handle and solar cell",
+      "Prism and combustion"
+    ],
+    "key": "A",
+    "explanation": "The pivot of scissors lies between effort and load. That arrangement makes scissors first-class levers.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) B",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-48",
+    "topic": "Numbers",
+    "section": "Mental Ability",
+    "en": "In the list 81, 64, 125, 36 and 216, how many are either a perfect square or a perfect cube but not both?",
+    "options": [
+      "2",
+      "4",
+      "5",
+      "3"
+    ],
+    "key": "B",
+    "explanation": "Only 64 is both 8² and 4³. The other four satisfy exactly one condition.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Hard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) B",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-49",
+    "topic": "Logical deduction",
+    "section": "Mental Ability",
+    "en": "A train arrives before 10 only if it leaves by 8. It left at 08:10. Which conclusion is valid?",
+    "options": [
+      "Arrival cannot be before 10",
+      "Arrival occurred before 10",
+      "Arrival must be at 10:10",
+      "Arrival must be exactly 10"
+    ],
+    "key": "A",
+    "explanation": "The necessary departure condition was missed. The rule excludes an early arrival without fixing an exact later time.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) B",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-50",
+    "topic": "Reasoning",
+    "section": "Mental Ability",
+    "en": "A sheet is folded exactly in half twice, making four layers. Two holes are punched through all layers away from folds and with distinct unfolded locations. How many holes appear on opening?",
+    "options": [
+      "16",
+      "8",
+      "6",
+      "4"
+    ],
+    "key": "B",
+    "explanation": "Each punch pierces four distinct points of the original sheet. Two punches produce eight holes.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) B",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-51",
+    "topic": "Motion",
+    "section": "General Science",
+    "en": "A pebble is released from a rising balloon moving at 10 m/s. Ignoring drag, how many metres above its release point does the pebble rise before turning? Take g=10 m/s².",
+    "options": [
+      "10",
+      "20",
+      "15",
+      "5"
+    ],
+    "key": "D",
+    "explanation": "The pebble initially shares the balloon's velocity. At the top v=0, so the rise is 10²/(2×10)=5 m.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) C",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-52",
+    "topic": "Force",
+    "section": "General Science",
+    "en": "Two horizontal forces of 8 N and 6 N act at right angles on a 5 kg cart. What is the acceleration magnitude in m/s²?",
+    "options": [
+      "10",
+      "0.4",
+      "2.8",
+      "2"
+    ],
+    "key": "D",
+    "explanation": "The perpendicular forces combine to √(64+36)=10 N. Divide by five kilograms.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) C",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-53",
+    "topic": "Optics",
+    "section": "General Science",
+    "en": "An image formed by a lens has signed magnification −0.25. A vertical object is 12 cm tall. Which description fits the image?",
+    "options": [
+      "Inverted and 48 cm tall",
+      "Upright and 3 cm tall",
+      "Inverted and 3 cm tall",
+      "Upright and 48 cm tall"
+    ],
+    "key": "C",
+    "explanation": "The sign denotes inversion. The height magnitude is one quarter of twelve centimetres.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Hard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) C",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-54",
+    "topic": "Electricity",
+    "section": "General Science",
+    "en": "A wire of resistance 20 Ω is folded exactly in half and its two free ends are joined. Find resistance in ohms between the joined ends and the fold.",
+    "options": [
+      "5",
+      "40",
+      "20",
+      "10"
+    ],
+    "key": "A",
+    "explanation": "The two halves each have resistance 10 Ω. They connect across the same terminals so their parallel resistance is 5 Ω.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) C",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-55",
+    "topic": "Energy",
+    "section": "General Science",
+    "en": "A machine uses 600 J to lift a box weighing 80 N. With efficiency 60%, what height in metres is reached?",
+    "options": [
+      "5",
+      "4.5",
+      "3.6",
+      "7.5"
+    ],
+    "key": "B",
+    "explanation": "Useful work is 360 J. Dividing by the weight gives a vertical distance of 4.5 metres.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Hard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) C",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-56",
+    "topic": "Heat",
+    "section": "General Science",
+    "en": "A few drops of perfume spread their smell across a still room more rapidly when warm. Which explanation fits the particle model?",
+    "options": [
+      "Gravity ceases to act",
+      "The molecules grow larger",
+      "Molecules evaporate and diffuse more rapidly",
+      "All air molecules become stationary"
+    ],
+    "key": "C",
+    "explanation": "Higher temperature increases average molecular motion and promotes evaporation. Vapour then disperses through the air.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) C",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-57",
+    "topic": "Magnetism",
+    "section": "General Science",
+    "en": "Two magnetic field lines are drawn crossing at a point with nonzero field. Why is this diagram invalid?",
+    "options": [
+      "It assigns two directions to the field at one point",
+      "Field lines can occur only inside iron",
+      "All fields point vertically",
+      "All field lines must be straight"
+    ],
+    "key": "A",
+    "explanation": "The tangent to a field line gives the local direction. Two different tangents would contradict the unique resultant field.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) C",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-58",
+    "topic": "Sound",
+    "section": "General Science",
+    "en": "An audible wave has a period of 0.004 s. What distance in metres separates a compression and the nearest rarefaction at 340 m/s?",
+    "options": [
+      "2.72",
+      "0.34",
+      "0.68",
+      "1.36"
+    ],
+    "key": "C",
+    "explanation": "Wavelength equals speed times period or 1.36 m. Adjacent compression and rarefaction centres are half a wavelength apart.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) C",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-59",
+    "topic": "Light",
+    "section": "General Science",
+    "en": "A diver looks upward from water toward air. At an incidence angle larger than the critical angle, which outcome occurs at the smooth surface?",
+    "options": [
+      "Refraction toward the normal",
+      "Absorption of all light",
+      "Total internal reflection",
+      "Complete transmission without bending"
+    ],
+    "key": "C",
+    "explanation": "Light travels from higher to lower refractive index. Above the critical angle no propagating refracted ray emerges into air.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) C",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-60",
+    "topic": "Metals",
+    "section": "General Science",
+    "en": "Which property makes a metal useful as a fuse element when its size and resistance are suitably chosen?",
+    "options": [
+      "Relatively low melting point",
+      "Extremely high melting point",
+      "Inability to heat under current",
+      "Complete electrical insulation"
+    ],
+    "key": "A",
+    "explanation": "Excess current heats the fuse until it melts. Opening the circuit limits further heating of protected wiring.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) C",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-61",
+    "topic": "Reactions",
+    "section": "General Science",
+    "en": "In the thermal decomposition 2KClO₃ → 2KCl + 3O₂, how many moles of oxygen form from 0.8 mol of potassium chlorate on complete decomposition?",
+    "options": [
+      "0.8",
+      "1.2",
+      "2.4",
+      "0.4"
+    ],
+    "key": "B",
+    "explanation": "The equation gives three moles of oxygen per two of chlorate. Multiply 0.8 by 3/2.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) C",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-62",
+    "topic": "Carbon compounds",
+    "section": "General Science",
+    "en": "Which compound can produce carbon dioxide and water as its only products on complete combustion in sufficient oxygen?",
+    "options": [
+      "Ethanol",
+      "Magnesium",
+      "Ammonia",
+      "Sodium chloride"
+    ],
+    "key": "A",
+    "explanation": "Ethanol contains carbon, hydrogen and oxygen. Its complete combustion follows C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) C",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-63",
+    "topic": "Acids and bases",
+    "section": "General Science",
+    "en": "A colourless solution turns turmeric paper reddish brown. Adding enough dilute acid restores yellow. What was the starting solution most likely to be?",
+    "options": [
+      "Aqueous sodium hydroxide",
+      "Distilled water",
+      "Sugar solution",
+      "Dilute nitric acid"
+    ],
+    "key": "A",
+    "explanation": "Turmeric changes from yellow to reddish brown under alkaline conditions. Acid removes the alkalinity and restores yellow.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) C",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-64",
+    "topic": "Chemical bonding",
+    "section": "General Science",
+    "en": "Why is ordinary table salt generally nonvolatile at room temperature compared with a molecular substance like perfume?",
+    "options": [
+      "Its ions are permanently uncharged",
+      "Strong ion attractions hold the crystal together",
+      "It contains only hydrogen bonds",
+      "Its particles have no mass"
+    ],
+    "key": "B",
+    "explanation": "Separating particles from the sodium chloride lattice requires substantial energy to overcome electrostatic attraction.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) C",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-65",
+    "topic": "Atomic structure",
+    "section": "General Science",
+    "en": "An element forms a singly positive ion having ten electrons. What is the charge on the nucleus in units of elementary positive charge?",
+    "options": [
+      "11",
+      "12",
+      "10",
+      "9"
+    ],
+    "key": "A",
+    "explanation": "A net positive charge of one means there is one more proton than electron. Ten electrons therefore correspond to eleven protons.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Hard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) C",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-66",
+    "topic": "Mixtures",
+    "section": "General Science",
+    "en": "A liquid contains fine insoluble particles that settle extremely slowly. Which method accelerates their separation using rapid rotation?",
+    "options": [
+      "Sublimation",
+      "Crystallisation",
+      "Centrifugation",
+      "Distillation"
+    ],
+    "key": "C",
+    "explanation": "Centrifugation accelerates separation of components of different densities, allowing fine solids to collect rapidly.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) C",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-67",
+    "topic": "Reactions",
+    "section": "General Science",
+    "en": "In 2CuO + C → 2Cu + CO₂, which substance is oxidised?",
+    "options": [
+      "Copper oxide",
+      "Copper metal",
+      "Carbon dioxide",
+      "Carbon"
+    ],
+    "key": "D",
+    "explanation": "Carbon gains oxygen to form carbon dioxide. Copper oxide loses oxygen and is reduced.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) C",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-68",
+    "topic": "Life processes",
+    "section": "General Science",
+    "en": "Why does the human heart have a septum separating its right and left sides?",
+    "options": [
+      "To filter urine",
+      "To absorb food particles",
+      "To limit mixing of oxygen-rich and oxygen-poor blood",
+      "To produce digestive enzymes"
+    ],
+    "key": "C",
+    "explanation": "Separation keeps the pulmonary and systemic blood streams distinct and supports efficient oxygen delivery to tissues.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) C",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-69",
+    "topic": "Respiration",
+    "section": "General Science",
+    "en": "Which molecule supplies energy directly for most work done inside a cell after energy has been extracted from food?",
+    "options": [
+      "ATP",
+      "DNA",
+      "Haemoglobin",
+      "Cellulose"
+    ],
+    "key": "A",
+    "explanation": "Respiration transfers energy into ATP. ATP hydrolysis can then be coupled to cellular processes requiring energy.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) C",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-70",
+    "topic": "Coordination",
+    "section": "General Science",
+    "en": "A seedling's roots bend toward a moist patch even when light is uniform. What is this directional response called?",
+    "options": [
+      "Positive hydrotropism",
+      "Negative phototropism",
+      "Negative gravitropism",
+      "Positive thigmotropism"
+    ],
+    "key": "A",
+    "explanation": "The directional stimulus is moisture. Growth toward that stimulus is positive hydrotropism.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) C",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-71",
+    "topic": "Reproduction",
+    "section": "General Science",
+    "en": "What feature of spores helps many fungi survive dry conditions between periods of favourable growth?",
+    "options": [
+      "A resistant protective wall",
+      "An exposed root system",
+      "Dependence on a large leaf surface",
+      "Continuous flowering"
+    ],
+    "key": "A",
+    "explanation": "A protective covering limits damage while the spore remains dormant. Germination can resume when moisture returns.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) C",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-72",
+    "topic": "Ecology",
+    "section": "General Science",
+    "en": "Why does a discarded cotton cloth generally disappear faster in moist soil than an ordinary polyethylene bag?",
+    "options": [
+      "Microbes can break down cellulose more readily",
+      "Soil organisms digest only metals",
+      "Polyethylene always dissolves first",
+      "Cotton contains no carbon"
+    ],
+    "key": "A",
+    "explanation": "Cellulose is susceptible to microbial enzymes. Conventional polyethylene resists rapid biological breakdown under ordinary soil conditions.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) C",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-73",
+    "topic": "Cell biology",
+    "section": "General Science",
+    "en": "An onion epidermal cell is placed in pure water after plasmolysis. Which observation indicates recovery of turgor?",
+    "options": [
+      "The nucleus leaves the cell",
+      "The wall disappears immediately",
+      "The protoplast expands against the wall",
+      "The vacuole continues shrinking"
+    ],
+    "key": "C",
+    "explanation": "Water re-enters by osmosis, expanding the vacuole and pressing the living contents against the wall.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) C",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-74",
+    "topic": "Heredity",
+    "section": "General Science",
+    "en": "A pea plant has two identical alleles for seed shape but two different alleles for seed colour. Which genotype fits if R and r describe shape and Y and y describe colour?",
+    "options": [
+      "rrYy",
+      "Rryy",
+      "RrYY",
+      "RrYy"
+    ],
+    "key": "A",
+    "explanation": "The shape pair must be identical and the colour pair must differ. Only rrYy has both properties.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) C",
+    "review": "Local editorial practice. Independent review pending."
+  },
+  {
+    "id": "RRB_ALP-16-75",
+    "topic": "Nutrition",
+    "section": "General Science",
+    "en": "Which part of a tooth contains nerves and blood vessels, explaining pain when decay extends deep inside?",
+    "options": [
+      "Enamel",
+      "Outer cementum only",
+      "Pulp",
+      "Surface plaque"
+    ],
+    "key": "C",
+    "explanation": "The central pulp contains sensory nerves and blood vessels. Damage reaching it can stimulate pain receptors.",
+    "marks": 1,
+    "type": "MCQ",
+    "difficulty": "Standard",
+    "syllabus": "CEN 01/2026 §12.1(c)(vi) C",
+    "review": "Local editorial practice. Independent review pending."
+  }
+]

@@ -1,0 +1,902 @@
+[
+  {
+    "id": "SUBJECT_APTITUDE-01-1",
+    "type": "MCQ",
+    "section": "Quantitative aptitude",
+    "topic": "Averages",
+    "en": "A class of 32 averages 64 marks. Two pupils scoring 44 and 54 leave. Find the remaining average.",
+    "options": [
+      "65",
+      "66",
+      "64.5",
+      "63"
+    ],
+    "key": "A",
+    "marks": 1,
+    "difficulty": "Standard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Remove 98 from 32×64 and divide the remaining 1950 marks by 30."
+  },
+  {
+    "id": "SUBJECT_APTITUDE-01-2",
+    "type": "MCQ",
+    "section": "Quantitative aptitude",
+    "topic": "Rates",
+    "en": "A machine labels 45 boxes in 12 minutes. How many labels can it apply in 1 hour 16 minutes at the same rate?",
+    "options": [
+      "270",
+      "285",
+      "280",
+      "300"
+    ],
+    "key": "B",
+    "marks": 1,
+    "difficulty": "Standard",
+    "review": "Author checked · independent review pending",
+    "explanation": "There are 76 minutes, so the output is 45×76/12=285."
+  },
+  {
+    "id": "SUBJECT_APTITUDE-01-3",
+    "type": "MCQ",
+    "section": "Quantitative aptitude",
+    "topic": "Cost",
+    "en": "An article priced at ₹840 after a 16% reduction had what pre-discount price?",
+    "options": [
+      "₹974.40",
+      "₹1050",
+      "₹1000",
+      "₹960"
+    ],
+    "key": "C",
+    "marks": 1,
+    "difficulty": "Standard",
+    "review": "Author checked · independent review pending",
+    "explanation": "The remaining 84 percent equals ₹840. One percent is ₹10."
+  },
+  {
+    "id": "SUBJECT_APTITUDE-01-4",
+    "type": "MCQ",
+    "section": "Quantitative aptitude",
+    "topic": "Ratio",
+    "en": "Red, gold and black beads occur in the ratio 4:7:9. Black exceeds red by 35. How many gold beads are there?",
+    "options": [
+      "42",
+      "35",
+      "63",
+      "49"
+    ],
+    "key": "D",
+    "marks": 1,
+    "difficulty": "Standard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Five shares equal 35 so one share is seven. Gold has seven shares."
+  },
+  {
+    "id": "SUBJECT_APTITUDE-01-5",
+    "type": "MCQ",
+    "section": "Quantitative aptitude",
+    "topic": "Interest",
+    "en": "A deposit earns ₹48 per month at a simple annual rate of 9.6%. What is the principal?",
+    "options": [
+      "₹5000",
+      "₹6000",
+      "₹7200",
+      "₹4800"
+    ],
+    "key": "B",
+    "marks": 1,
+    "difficulty": "Standard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Annual interest is ₹576. Dividing by 0.096 gives ₹6000."
+  },
+  {
+    "id": "SUBJECT_APTITUDE-01-6",
+    "type": "MCQ",
+    "section": "Quantitative aptitude",
+    "topic": "Travel",
+    "en": "A 180 km journey includes a 20-minute rest. Driving speed is 60 km/h. Find the overall speed in km/h.",
+    "options": [
+      "57",
+      "50",
+      "54",
+      "56"
+    ],
+    "key": "C",
+    "marks": 1,
+    "difficulty": "Standard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Driving takes three hours and total time is ten thirds of an hour. Divide 180 by that time."
+  },
+  {
+    "id": "SUBJECT_APTITUDE-01-7",
+    "type": "MCQ",
+    "section": "Quantitative aptitude",
+    "topic": "Proportions",
+    "en": "A map uses 4 cm for 15 km. Two sites appear 6 mm apart. How far apart are they?",
+    "options": [
+      "22.5 km",
+      "1.6 km",
+      "0.225 km",
+      "2.25 km"
+    ],
+    "key": "D",
+    "marks": 1,
+    "difficulty": "Standard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Convert 6 mm to 0.6 cm, then multiply by 15/4 kilometres per centimetre."
+  },
+  {
+    "id": "SUBJECT_APTITUDE-01-8",
+    "type": "MCQ",
+    "section": "Quantitative aptitude",
+    "topic": "Rounding",
+    "en": "A meter reading of 64.3 L was rounded to the nearest tenth, with halves rounded up. Which reading could underlie it?",
+    "options": [
+      "64.35",
+      "64.39",
+      "64.25",
+      "64.24"
+    ],
+    "key": "C",
+    "marks": 1,
+    "difficulty": "Standard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Values from 64.25 inclusive to 64.35 exclusive round to 64.3."
+  },
+  {
+    "id": "SUBJECT_APTITUDE-01-9",
+    "type": "MCQ",
+    "section": "Quantitative aptitude",
+    "topic": "Time",
+    "en": "A seminar spans 10:35 to 14:10 with two 15-minute breaks. What is actual instruction time?",
+    "options": [
+      "195 min",
+      "175 min",
+      "205 min",
+      "185 min"
+    ],
+    "key": "D",
+    "marks": 1,
+    "difficulty": "Standard",
+    "review": "Author checked · independent review pending",
+    "explanation": "The elapsed interval is 215 minutes. Remove both breaks totalling 30."
+  },
+  {
+    "id": "SUBJECT_APTITUDE-01-10",
+    "type": "MCQ",
+    "section": "Quantitative aptitude",
+    "topic": "Unit conversion",
+    "en": "A square plot covers 0.49 hectares. Find the cost of fencing it once at ₹12 per metre without a gate.",
+    "options": [
+      "₹1680",
+      "₹5880",
+      "₹840",
+      "₹3360"
+    ],
+    "key": "D",
+    "marks": 1,
+    "difficulty": "Standard",
+    "review": "Author checked · independent review pending",
+    "explanation": "The area is 4900 m² so each side is 70 m. Multiply the 280 m boundary by 12."
+  },
+  {
+    "id": "SUBJECT_APTITUDE-01-11",
+    "type": "MCQ",
+    "section": "Quantitative aptitude",
+    "topic": "Allocation",
+    "en": "A fund pays 30% to A and 40% of the balance to B. C receives ₹6300 more than B from the final balance. Find the initial fund.",
+    "options": [
+      "₹63000",
+      "₹35000",
+      "₹45000",
+      "₹52500"
+    ],
+    "key": "C",
+    "marks": 1,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "A leaves 70%. B gets 28% of the total and C gets 42%. Their 14-point gap equals ₹6300."
+  },
+  {
+    "id": "SUBJECT_APTITUDE-01-12",
+    "type": "MCQ",
+    "section": "Quantitative aptitude",
+    "topic": "Work",
+    "en": "A does a task in 12 days and B in 18. A starts alone and B joins after three days. How many days from the start until completion?",
+    "options": [
+      "7.2",
+      "9",
+      "8.4",
+      "8"
+    ],
+    "key": "C",
+    "marks": 1,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "A completes one quarter first. Divide the remaining three quarters by 5/36 per day, obtaining 5.4 more days."
+  },
+  {
+    "id": "SUBJECT_APTITUDE-01-13",
+    "type": "MCQ",
+    "section": "Quantitative aptitude",
+    "topic": "Partnership",
+    "en": "An investor provides ₹8000 for a year, adding ₹4000 after five months. Another maintains ₹10000 throughout. How should profits be divided, first to second?",
+    "options": [
+      "6:5",
+      "5:6",
+      "31:30",
+      "29:30"
+    ],
+    "key": "C",
+    "marks": 1,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "The first provides 96000+28000 capital-months against 120000. Reduce 124:120 by four."
+  },
+  {
+    "id": "SUBJECT_APTITUDE-01-14",
+    "type": "MCQ",
+    "section": "Quantitative aptitude",
+    "topic": "Production",
+    "en": "Waste falls from 12% of raw input to 4% while input drops by 10%. How does usable output change relative to before?",
+    "options": [
+      "Rises 1.82%",
+      "Falls 2%",
+      "Falls about 1.82%",
+      "Rises 8%"
+    ],
+    "key": "C",
+    "marks": 1,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "From 100 initial input usable output moves from 88 to 90×0.96=86.4. The drop is 1.6/88."
+  },
+  {
+    "id": "SUBJECT_APTITUDE-01-15",
+    "type": "MCQ",
+    "section": "Quantitative aptitude",
+    "topic": "Discounts",
+    "en": "A list price includes a 25% margin on that list price. What discount on list leaves profit of 10% on cost?",
+    "options": [
+      "15%",
+      "17.5%",
+      "20%",
+      "12%"
+    ],
+    "key": "B",
+    "marks": 1,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Take list as ₹100 and cost as ₹75. A 10% gain needs ₹82.50, so the discount is ₹17.50."
+  },
+  {
+    "id": "SUBJECT_APTITUDE-01-16",
+    "type": "MCQ",
+    "section": "Quantitative aptitude",
+    "topic": "Ages",
+    "en": "Six years ago a mother was five times her daughter’s age. Six years hence she will be twice her daughter’s age. Find the mother’s present age.",
+    "options": [
+      "26",
+      "36",
+      "30",
+      "32"
+    ],
+    "key": "A",
+    "marks": 1,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Let the earlier daughter age be d. Then 5d+12=2(d+12), giving d=4. Mother is now 20+6."
+  },
+  {
+    "id": "SUBJECT_APTITUDE-01-17",
+    "type": "MCQ",
+    "section": "Quantitative aptitude",
+    "topic": "Interest",
+    "en": "A sum doubles in nine years at fixed annual compound growth. In how many years will the interest alone equal seven times the principal?",
+    "options": [
+      "63",
+      "27",
+      "18",
+      "36"
+    ],
+    "key": "B",
+    "marks": 1,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Interest of seven principals means a final balance of eight principals. Three doubling periods take 27 years."
+  },
+  {
+    "id": "SUBJECT_APTITUDE-01-18",
+    "type": "MCQ",
+    "section": "Quantitative aptitude",
+    "topic": "Profit",
+    "en": "A merchant buys 120 cups at ₹25 each. Eight break. At what price per intact cup must all remaining cups sell to earn 12% overall?",
+    "options": [
+      "₹30",
+      "₹32",
+      "₹31.25",
+      "₹28"
+    ],
+    "key": "A",
+    "marks": 1,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Total revenue must be ₹3000×1.12=₹3360. Divide by the 112 saleable cups."
+  },
+  {
+    "id": "SUBJECT_APTITUDE-01-19",
+    "type": "MCQ",
+    "section": "Quantitative aptitude",
+    "topic": "Data",
+    "en": "An office completes 60% of Monday’s 250 cases. Tuesday receives 140 new cases and clears 75% of the combined backlog and arrivals. How many remain?",
+    "options": [
+      "35",
+      "60",
+      "72",
+      "90"
+    ],
+    "key": "B",
+    "marks": 1,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Monday leaves 100. Tuesday has 240 in all, of which a quarter or 60 remain."
+  },
+  {
+    "id": "SUBJECT_APTITUDE-01-20",
+    "type": "MCQ",
+    "section": "Quantitative aptitude",
+    "topic": "Relative speed",
+    "en": "A runner starts 150 m ahead on a straight track. After 40 s the faster runner is 10 m ahead instead. If the slower runs at 5 m/s, find the faster speed.",
+    "options": [
+      "8.5 m/s",
+      "8.75 m/s",
+      "10 m/s",
+      "9 m/s"
+    ],
+    "key": "D",
+    "marks": 1,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "The faster runner gains 160 m in 40 s, so the speed advantage is 4 m/s."
+  },
+  {
+    "id": "SUBJECT_APTITUDE-01-21",
+    "type": "MCQ",
+    "section": "Quantitative aptitude",
+    "topic": "Blending",
+    "en": "Rice costing ₹54 and ₹78 per kg is mixed and sold at ₹80 per kg for 25% gain. Find the mass ratio of cheaper to dearer rice.",
+    "options": [
+      "5:7",
+      "3:5",
+      "7:5",
+      "2:1"
+    ],
+    "key": "C",
+    "marks": 1,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Cost must be ₹64 per kg. Distances from the mean are 10 and 14, so weights are inversely 14:10."
+  },
+  {
+    "id": "SUBJECT_APTITUDE-01-22",
+    "type": "MCQ",
+    "section": "Quantitative aptitude",
+    "topic": "Measurement",
+    "en": "An open rectangular tank measures 4 m by 3 m internally and is 2 m deep. Find the area in contact with water when it is three quarters full by volume.",
+    "options": [
+      "45 m²",
+      "33 m²",
+      "40 m²",
+      "30 m²"
+    ],
+    "key": "B",
+    "marks": 1,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Depth is 1.5 m. Wetted walls total 2(4+3)×1.5=21 m² and the floor adds 12."
+  },
+  {
+    "id": "SUBJECT_APTITUDE-01-23",
+    "type": "MCQ",
+    "section": "Quantitative aptitude",
+    "topic": "Fuel",
+    "en": "A vehicle runs 150 km at 15 km/L then 240 km at 20 km/L. Fuel costs ₹99 per litre. What is the trip fuel cost per km to two decimals?",
+    "options": [
+      "₹5.58",
+      "₹5.50",
+      "₹5.28",
+      "₹5.66"
+    ],
+    "key": "A",
+    "marks": 1,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Usage is 10+12=22 litres. Divide ₹2178 by 390 km, obtaining approximately ₹5.58."
+  },
+  {
+    "id": "SUBJECT_APTITUDE-01-24",
+    "type": "MCQ",
+    "section": "Quantitative aptitude",
+    "topic": "Installments",
+    "en": "An interest-free purchase needs an initial 20% payment and eight equal monthly payments. After three monthly payments ₹7500 is outstanding. Find the price.",
+    "options": [
+      "₹10000",
+      "₹15000",
+      "₹12000",
+      "₹18750"
+    ],
+    "key": "B",
+    "marks": 1,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Five remaining payments of ₹1500 imply ₹12000 financed. This was 80% of the purchase price."
+  },
+  {
+    "id": "SUBJECT_APTITUDE-01-25",
+    "type": "MCQ",
+    "section": "Quantitative aptitude",
+    "topic": "Time zones",
+    "en": "A flight departs at 23:15 local time from UTC+5:30. It lands at 04:30 the next local day in UTC+3. What was the elapsed time?",
+    "options": [
+      "5 h 15 min",
+      "7 h 45 min",
+      "8 h 15 min",
+      "2 h 45 min"
+    ],
+    "key": "B",
+    "marks": 1,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "UTC departure is 17:45. Landing is 01:30 UTC next day, giving 7 hours 45 minutes."
+  },
+  {
+    "id": "SUBJECT_APTITUDE-01-26",
+    "type": "MCQ",
+    "section": "Quantitative aptitude",
+    "topic": "Data",
+    "en": "A factory reports 90% attendance for 120 day staff and 75% for 80 night staff. Of those present one sixth need retraining. How many present staff do not need it?",
+    "options": [
+      "168",
+      "140",
+      "132",
+      "150"
+    ],
+    "key": "B",
+    "marks": 1,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Attendance totals 108+60=168. Five sixths of 168 equals 140."
+  },
+  {
+    "id": "SUBJECT_APTITUDE-01-27",
+    "type": "MCQ",
+    "section": "Quantitative aptitude",
+    "topic": "Inverse rates",
+    "en": "A pump rated 18 litres per minute runs for 50 minutes daily. A replacement loses 20% of its nominal flow and runs for 45 minutes. What nominal rate matches the old volume?",
+    "options": [
+      "25 L/min",
+      "22.5 L/min",
+      "27 L/min",
+      "20 L/min"
+    ],
+    "key": "A",
+    "marks": 1,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Match 900 litres to 45×0.8 times nominal flow. The effective time factor is 36."
+  },
+  {
+    "id": "SUBJECT_APTITUDE-01-28",
+    "type": "MCQ",
+    "section": "Quantitative aptitude",
+    "topic": "Margin",
+    "en": "Revenue grows 20% and expenses grow 15%. If profit was initially 25% of revenue, what is the growth rate of profit?",
+    "options": [
+      "35%",
+      "28%",
+      "23.75%",
+      "5%"
+    ],
+    "key": "A",
+    "marks": 1,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "From 100 revenue and 75 expenses, profit moves from 25 to 120−86.25=33.75. Divide 8.75 by 25."
+  },
+  {
+    "id": "SUBJECT_APTITUDE-01-29",
+    "type": "MCQ",
+    "section": "Quantitative aptitude",
+    "topic": "Pipes",
+    "en": "An empty tank has a tap filling it in 10 hours. A leak at half height drains at one full tank per 30 hours only while covered. Find filling time.",
+    "options": [
+      "15 h",
+      "11 h",
+      "12.5 h",
+      "10 h"
+    ],
+    "key": "C",
+    "marks": 1,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "The lower half takes 5 h. The upper half fills at 1/10−1/30=1/15 tank per hour, needing 7.5 h."
+  },
+  {
+    "id": "SUBJECT_APTITUDE-01-30",
+    "type": "MCQ",
+    "section": "Quantitative aptitude",
+    "topic": "Weighted price",
+    "en": "A shop offers three items for the cost of two. A buyer takes 14 identical items, paying full price on ungrouped leftovers. Find effective discount.",
+    "options": [
+      "2/7",
+      "3/7",
+      "1/4",
+      "1/3"
+    ],
+    "key": "A",
+    "marks": 1,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Four complete groups supply four free items. Saving four out of fourteen list prices gives 2/7."
+  },
+  {
+    "id": "SUBJECT_APTITUDE-01-31",
+    "type": "MCQ",
+    "section": "Quantitative aptitude",
+    "topic": "Time allocation",
+    "en": "A 90-minute test allots twice as much time per hard item as per easy item. There are 18 hard and 24 easy items with six minutes reserved for review. Find seconds per hard item.",
+    "options": [
+      "126",
+      "180",
+      "144",
+      "168"
+    ],
+    "key": "D",
+    "marks": 1,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Available time is 5040 seconds over 60 easy-equivalent units. Each hard item gets twice 84 seconds."
+  },
+  {
+    "id": "SUBJECT_APTITUDE-01-32",
+    "type": "MCQ",
+    "section": "Quantitative aptitude",
+    "topic": "Pacing",
+    "en": "A clock loses two real minutes of displayed time per hour. Set correctly at noon, how many true minutes pass before it reads 2:54 pm?",
+    "options": [
+      "182",
+      "178",
+      "180",
+      "174"
+    ],
+    "key": "C",
+    "marks": 1,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "The display advances 58 minutes per true hour. Advancing 174 minutes requires exactly three true hours."
+  },
+  {
+    "id": "SUBJECT_APTITUDE-01-33",
+    "type": "MCQ",
+    "section": "Quantitative aptitude",
+    "topic": "Price index",
+    "en": "A basket contains 3 kg of fruit at ₹40/kg and 5 kg of grain at ₹24/kg. Fruit rises by 30% and grain falls by 10%. What is the change in basket cost?",
+    "options": [
+      "No change",
+      "5% rise",
+      "20% rise",
+      "10% rise"
+    ],
+    "key": "D",
+    "marks": 1,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Initial expenditures are equal at ₹120 each, so the weighted change is the average of +30% and −10%."
+  },
+  {
+    "id": "SUBJECT_APTITUDE-01-34",
+    "type": "MCQ",
+    "section": "Quantitative aptitude",
+    "topic": "Population",
+    "en": "A town has 5400 residents with a 5:4 adult-child ratio. A further 300 adults and 100 children arrive. How many adults would then have to leave to restore the ratio?",
+    "options": [
+      "175",
+      "200",
+      "150",
+      "125"
+    ],
+    "key": "A",
+    "marks": 1,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "After arrivals there are 3300 adults and 2500 children. The required adult count is 3125, leaving excess 175."
+  },
+  {
+    "id": "SUBJECT_APTITUDE-01-35",
+    "type": "MCQ",
+    "section": "Quantitative aptitude",
+    "topic": "Work cycles",
+    "en": "One machine runs 15 minutes then rests 5, starting with a run. It produces four parts per active minute. When is the 280th part finished?",
+    "options": [
+      "100 min",
+      "85 min",
+      "95 min",
+      "90 min"
+    ],
+    "key": "D",
+    "marks": 1,
+    "difficulty": "Hard",
+    "review": "Author checked · independent review pending",
+    "explanation": "Seventy active minutes require four complete runs with four rests before the last ten active minutes. Total elapsed is 90."
+  },
+  {
+    "id": "SUBJECT_APTITUDE-01-36",
+    "type": "MCQ",
+    "section": "Quantitative aptitude",
+    "topic": "Optimisation",
+    "en": "A bus firm has 30-seat and 44-seat vehicles costing ₹2100 and ₹2860 per trip. At least 150 seats are needed, with at most four buses. Find minimum cost.",
+    "options": [
+      "₹9160",
+      "₹10680",
+      "₹10560",
+      "₹11440"
+    ],
+    "key": "B",
+    "marks": 1,
+    "difficulty": "Advanced",
+    "review": "Author checked · independent review pending",
+    "explanation": "Three buses cannot suffice. Four small start at 120 seats. Two upgrades give 148, so three upgrades are needed. Three large and one small cost ₹10680."
+  },
+  {
+    "id": "SUBJECT_APTITUDE-01-37",
+    "type": "MCQ",
+    "section": "Quantitative aptitude",
+    "topic": "Cash flow",
+    "en": "A ₹20000 loan grows at 10% annually. A payment of ₹7000 is made at the end of year one. What equal payment at the ends of years two and three clears the debt, nearest rupee?",
+    "options": [
+      "₹9075",
+      "₹8250",
+      "₹8643",
+      "₹9000"
+    ],
+    "key": "C",
+    "marks": 1,
+    "difficulty": "Advanced",
+    "review": "Author checked · independent review pending",
+    "explanation": "Year one ends at ₹15000. At year three 15000×1.1²=18150 must equal 2.1 payments. Divide and round."
+  },
+  {
+    "id": "SUBJECT_APTITUDE-01-38",
+    "type": "MCQ",
+    "section": "Quantitative aptitude",
+    "topic": "Work sharing",
+    "en": "A and B together take 8 days, B and C take 12, C and A take 16. Find A’s fraction of the job if all work together throughout.",
+    "options": [
+      "5/13",
+      "7/13",
+      "6/13",
+      "3/13"
+    ],
+    "key": "A",
+    "marks": 1,
+    "difficulty": "Advanced",
+    "review": "Author checked · independent review pending",
+    "explanation": "A’s share is (1/8+1/16−1/12)/(1/8+1/16+1/12). Common units of 1/48 give (6+3−4)/13."
+  },
+  {
+    "id": "SUBJECT_APTITUDE-01-39",
+    "type": "MCQ",
+    "section": "Quantitative aptitude",
+    "topic": "Catch-up",
+    "en": "A cyclist leaves at 8 am at 15 km/h. Another starts at 9 at 25 km/h, resting 12 minutes after each full riding hour. When does the second first catch the first?",
+    "options": [
+      "10:42 am",
+      "11:00 am",
+      "10:48 am",
+      "10:30 am"
+    ],
+    "key": "B",
+    "marks": 1,
+    "difficulty": "Advanced",
+    "review": "Author checked · independent review pending",
+    "explanation": "At 10 the gap is 5 km. Rest adds 3 km to the gap. Closing 8 km at 10 km/h takes 48 minutes after 10:12, giving 11:00."
+  },
+  {
+    "id": "SUBJECT_APTITUDE-01-40",
+    "type": "MCQ",
+    "section": "Quantitative aptitude",
+    "topic": "Break-even",
+    "en": "A theatre sells adult and child tickets for ₹180 and ₹100. Variable costs are ₹60 per visitor and fixed costs ₹12000. With 160 visitors, how many adult tickets are needed to avoid loss?",
+    "options": [
+      "60",
+      "90",
+      "70",
+      "80"
+    ],
+    "key": "C",
+    "marks": 1,
+    "difficulty": "Advanced",
+    "review": "Author checked · independent review pending",
+    "explanation": "If all paid child rates, contribution would be ₹6400. Each upgrade adds ₹80, so 5600/80=70 are needed."
+  },
+  {
+    "id": "SUBJECT_APTITUDE-01-41",
+    "type": "MCQ",
+    "section": "Quantitative aptitude",
+    "topic": "Mixture",
+    "en": "A 60 L vessel contains milk and water in ratio 2:1. Remove some mixture, replace it with water, then add 10 L pure milk. Final milk fraction is 1/2. How much was removed?",
+    "options": [
+      "30 L",
+      "15 L",
+      "25 L",
+      "22.5 L"
+    ],
+    "key": "D",
+    "marks": 1,
+    "difficulty": "Advanced",
+    "review": "Author checked · independent review pending",
+    "explanation": "Final milk is 35 L, so before the last addition 25 L remained from 40 L. Losing 15 L milk required 15×3/2 L mixture."
+  },
+  {
+    "id": "SUBJECT_APTITUDE-01-42",
+    "type": "MCQ",
+    "section": "Quantitative aptitude",
+    "topic": "Rounding bounds",
+    "en": "Two prices rounded independently to the nearest rupee are ₹36 and ₹64. Rounding halves upward, which interval contains every possible exact total and no impossible totals for real-valued prices?",
+    "options": [
+      "[100,101]",
+      "(99,101]",
+      "[99,101)",
+      "[99,100)"
+    ],
+    "key": "C",
+    "marks": 1,
+    "difficulty": "Advanced",
+    "review": "Author checked · independent review pending",
+    "explanation": "Exact intervals are [35.5,36.5) and [63.5,64.5). Add corresponding endpoints and preserve open upper bounds."
+  },
+  {
+    "id": "SUBJECT_APTITUDE-01-43",
+    "type": "MCQ",
+    "section": "Quantitative aptitude",
+    "topic": "Weighted average",
+    "en": "A class averages 72. Removing the top five leaves average 69, while removing the bottom five leaves average 75. If the top five average 90, what is the bottom-five average?",
+    "options": [
+      "60",
+      "57",
+      "51",
+      "54"
+    ],
+    "key": "D",
+    "marks": 1,
+    "difficulty": "Advanced",
+    "review": "Author checked · independent review pending",
+    "explanation": "Top removal gives 72n−450=69(n−5), so n=35. The bottom group sums to 72×35−75×30=270."
+  },
+  {
+    "id": "SUBJECT_APTITUDE-01-44",
+    "type": "MCQ",
+    "section": "Quantitative aptitude",
+    "topic": "Resource planning",
+    "en": "A van carries at most 11 packages and 120 kg. There are eight 18 kg and fourteen 6 kg packages. Find the minimum number of trips.",
+    "options": [
+      "5",
+      "3",
+      "2",
+      "4"
+    ],
+    "key": "C",
+    "marks": 1,
+    "difficulty": "Advanced",
+    "review": "Author checked · independent review pending",
+    "explanation": "Weight 228 and count 22 both require two trips. Four heavy and seven light per trip weigh 114 kg, achieving the bound."
+  },
+  {
+    "id": "SUBJECT_APTITUDE-01-45",
+    "type": "MCQ",
+    "section": "Quantitative aptitude",
+    "topic": "Sequential rates",
+    "en": "A team completes 30% in six days. Its rate then increases by 50% for four days before falling by 20% relative to the improved rate. How long does the whole job take?",
+    "options": [
+      "18 days",
+      "16⅔ days",
+      "16 days",
+      "17½ days"
+    ],
+    "key": "B",
+    "marks": 1,
+    "difficulty": "Advanced",
+    "review": "Author checked · independent review pending",
+    "explanation": "Initial daily rate 5% becomes 7.5% for four days, leaving 40%. Final rate is 6%, needing 6⅔ extra days."
+  },
+  {
+    "id": "SUBJECT_APTITUDE-01-46",
+    "type": "MCQ",
+    "section": "Quantitative aptitude",
+    "topic": "Data consistency",
+    "en": "A survey has 180 people, 110 use buses and 100 trains. Exactly 20 use neither. Among those using both, 60% walk to the station. How many use both without walking?",
+    "options": [
+      "40",
+      "12",
+      "30",
+      "20"
+    ],
+    "key": "D",
+    "marks": 1,
+    "difficulty": "Advanced",
+    "review": "Author checked · independent review pending",
+    "explanation": "Union is 160. The 50 common users include 30 walkers. Subtract to obtain 20."
+  },
+  {
+    "id": "SUBJECT_APTITUDE-01-47",
+    "type": "MCQ",
+    "section": "Quantitative aptitude",
+    "topic": "Average speed",
+    "en": "A driver travels equal times at 30 and 50 km/h, then drives the same total distance again at 60 km/h. Find the overall average in km/h.",
+    "options": [
+      "50",
+      "48",
+      "45",
+      "46⅔"
+    ],
+    "key": "B",
+    "marks": 1,
+    "difficulty": "Advanced",
+    "review": "Author checked · independent review pending",
+    "explanation": "Equal times average to 40 on the first half of distance. The equal-distance mean of 40 and 60 is 48."
+  },
+  {
+    "id": "SUBJECT_APTITUDE-01-48",
+    "type": "MCQ",
+    "section": "Quantitative aptitude",
+    "topic": "Profit sharing",
+    "en": "A and B invest in ratio 2:3. A receives 10% of total profit for management before the remainder is split in capital ratio. If B receives ₹2160 more, what was total profit?",
+    "options": [
+      "₹18000",
+      "₹12000",
+      "₹21600",
+      "₹27000"
+    ],
+    "key": "D",
+    "marks": 1,
+    "difficulty": "Advanced",
+    "review": "Author checked · independent review pending",
+    "explanation": "A gets 10%+36%=46%, B gets 54%. Their difference 8% equals ₹2160."
+  },
+  {
+    "id": "SUBJECT_APTITUDE-01-49",
+    "type": "MCQ",
+    "section": "Quantitative aptitude",
+    "topic": "Depreciation",
+    "en": "A machine loses 20% of value in year one. An upgrade adds ₹12000 immediately before year two, when the combined value falls by 25%. Final value equals original cost minus ₹15000. Find original cost.",
+    "options": [
+      "₹60000",
+      "₹45000",
+      "₹75000",
+      "₹90000"
+    ],
+    "key": "A",
+    "marks": 1,
+    "difficulty": "Advanced",
+    "review": "Author checked · independent review pending",
+    "explanation": "Set 0.75(0.8x+12000)=x−15000. Rearranging gives 0.4x=24000."
+  },
+  {
+    "id": "SUBJECT_APTITUDE-01-50",
+    "type": "MCQ",
+    "section": "Quantitative aptitude",
+    "topic": "Rate comparison",
+    "en": "For a 360 km route, service A costs ₹600 plus ₹2/km. Service B costs ₹3/km plus ₹200 and charges 5% on its subtotal. How much cheaper is the cheaper service?",
+    "options": [
+      "₹64",
+      "₹16",
+      "₹24",
+      "₹40"
+    ],
+    "key": "C",
+    "marks": 1,
+    "difficulty": "Advanced",
+    "review": "Author checked · independent review pending",
+    "explanation": "A costs ₹1320. B costs 1.05×1280=₹1344. The difference is ₹24."
+  }
+]

@@ -1,0 +1,81 @@
+[
+  {
+    "slug": "subject-see-mock-01",
+    "title": "AC circuits and machines",
+    "group": "SSC JE · EE",
+    "difficulty": "Applied",
+    "duration_mins": 6,
+    "questions_json": [
+      {
+        "id": "ssc_je_ee_m01_q006",
+        "number": 1,
+        "section": "AC circuits and machines",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "A series RL circuit with R = 16 Ω and X_L = 22 Ω is connected across a 226 V RMS AC source. Calculate the RMS current I.",
+        "options": [
+          "11.75 A",
+          "4.16 A",
+          "8.31 A",
+          "14.12 A"
+        ],
+        "correct": 2,
+        "explanation": "Resistance and reactance are perpendicular components. The magnitude is √(16²+22²) ≈ 27.20 Ω. Divide 226 by this magnitude to get 8.31 A."
+      },
+      {
+        "id": "ssc_je_ee_m01_q016",
+        "number": 2,
+        "section": "AC circuits and machines",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "An induction motor has synchronous speed 1000 rpm and slip 2%. Find rotor speed.",
+        "options": [
+          "980 rpm",
+          "490 rpm",
+          "1,470 rpm",
+          "1,960 rpm"
+        ],
+        "correct": 0,
+        "explanation": "Rotor speed is the fraction 1−s of synchronous speed. With 2% slip, multiply 1000 by 0.98 to obtain 980 rpm."
+      },
+      {
+        "id": "ssc_je_ee_m01_q018",
+        "number": 3,
+        "section": "AC circuits and machines",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "Find capacitive reactance of C=10 μF at 50 Hz.",
+        "options": [
+          "477.465 Ω",
+          "636.62 Ω",
+          "318.31 Ω",
+          "159.155 Ω"
+        ],
+        "correct": 2,
+        "explanation": "Capacitive reactance magnitude is 1/(2πfC). Inserting 50 Hz and 0.000010 F gives 318.31 Ω."
+      },
+      {
+        "id": "ssc_je_ee_m01_q027",
+        "number": 4,
+        "section": "AC circuits and machines",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "Assume sinusoidal flux. A transformer winding has 100 turns, 50 Hz supply and peak flux 0.02 Wb. Find induced RMS emf.",
+        "options": [
+          "666 V",
+          "888 V",
+          "444 V",
+          "222 V"
+        ],
+        "correct": 2,
+        "explanation": "For sinusoidal flux the RMS induced emf is approximately 4.44 f N Φmax. Multiply 4.44 × 50 × 100 × 0.02 to get 444 V."
+      }
+    ],
+    "total_marks": 4,
+    "question_count": 4
+  }
+]

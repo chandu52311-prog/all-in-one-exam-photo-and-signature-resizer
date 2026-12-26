@@ -1,0 +1,132 @@
+[
+  {
+    "slug": "subject-science-mock-01",
+    "title": "Ecology and plant science",
+    "group": "General science · PSC and railways",
+    "difficulty": "Foundation",
+    "duration_mins": 5,
+    "questions_json": [
+      {
+        "id": "appsc_group_1_m03_q148",
+        "number": 1,
+        "section": "Ecology and plant science",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "Which organism or process is associated with nitrogen fixation in legume root nodules?",
+        "options": [
+          "Decomposition",
+          "Rhizobium bacteria",
+          "Transpiration",
+          "Evaporation"
+        ],
+        "correct": 1,
+        "explanation": "Rhizobium bacteria in legume root nodules convert atmospheric nitrogen to forms the plant can use. The plant supplies energy-rich compounds."
+      },
+      {
+        "id": "appsc_group_1_m03_q149",
+        "number": 2,
+        "section": "Ecology and plant science",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "Which organism or process is associated with green pigment that captures light for photosynthesis?",
+        "options": [
+          "Chlorophyll",
+          "Evaporation",
+          "Producers",
+          "Decomposition"
+        ],
+        "correct": 0,
+        "explanation": "Chlorophyll absorbs light for photosynthesis. Its relatively low absorption of green light contributes to the green appearance of leaves."
+      },
+      {
+        "id": "appsc_group_1_m03_q150",
+        "number": 3,
+        "section": "Ecology and plant science",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "Which organism or process is associated with loss of water vapour from leaves?",
+        "options": [
+          "Rhizobium bacteria",
+          "Transpiration",
+          "Decomposition",
+          "Producers"
+        ],
+        "correct": 1,
+        "explanation": "Water vapour leaves the plant mainly through stomata. Transpiration names this plant process, while evaporation also occurs from non-living surfaces."
+      },
+      {
+        "id": "appsc_group_1_m04_q144",
+        "number": 4,
+        "section": "Ecology and plant science",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "Which organism or process is associated with absorption of harmful ultraviolet radiation in the stratosphere?",
+        "options": [
+          "Ozone layer",
+          "Rhizobium bacteria",
+          "Evaporation",
+          "Producers"
+        ],
+        "correct": 0,
+        "explanation": "Stratospheric ozone absorbs ultraviolet radiation. It protects living tissue by reducing the amount reaching the surface."
+      },
+      {
+        "id": "appsc_group_1_m04_q145",
+        "number": 5,
+        "section": "Ecology and plant science",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "Which organism or process is associated with conversion of liquid water into vapour at a surface?",
+        "options": [
+          "Decomposition",
+          "Evaporation",
+          "Rhizobium bacteria",
+          "Condensation"
+        ],
+        "correct": 1,
+        "explanation": "Surface molecules can escape into the vapour phase below the boiling point. This is evaporation. Condensation reverses the change."
+      },
+      {
+        "id": "appsc_group_1_m04_q146",
+        "number": 6,
+        "section": "Ecology and plant science",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "Which organism or process is associated with breakdown of dead organic matter?",
+        "options": [
+          "Transpiration",
+          "Evaporation",
+          "Decomposition",
+          "Producers"
+        ],
+        "correct": 2,
+        "explanation": "Decomposition breaks complex material in dead organisms into simpler substances. This returns nutrients for use by other organisms."
+      },
+      {
+        "id": "appsc_group_1_m04_q147",
+        "number": 7,
+        "section": "Ecology and plant science",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "Which organism or process is associated with first trophic level of a food chain?",
+        "options": [
+          "Evaporation",
+          "Decomposition",
+          "Transpiration",
+          "Producers"
+        ],
+        "correct": 3,
+        "explanation": "Producers build organic matter from inorganic inputs. The next trophic level depends on that stored energy, making producers the first level."
+      }
+    ],
+    "total_marks": 7,
+    "question_count": 7
+  }
+]

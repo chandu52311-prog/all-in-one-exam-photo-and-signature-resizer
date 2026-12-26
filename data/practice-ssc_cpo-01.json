@@ -1,0 +1,1907 @@
+[
+  {
+    "id": "SSC_CPO-01-1",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Letter clusters",
+    "marks": 1,
+    "en": "Consider the pairs CFI : EJM and DGJ : FKN. In each pair the first letter advances two places and the other two advance four. Which cluster completes HKN : ?",
+    "options": [
+      "LOR",
+      "JOS",
+      "JMR",
+      "JOR"
+    ],
+    "key": "D",
+    "explanation": "Move H to J, K to O and N to R. Each position follows its own specified shift.",
+    "difficulty": "Standard",
+    "syllabus": "SSC CPO Paper I 2026 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-2",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Figural reasoning",
+    "marks": 1,
+    "en": "A panel contains a hollow circle above a solid triangle. In every step the two shapes exchange positions. On every second step only, both also reverse their shading. What appears at the top after seven steps?",
+    "options": [
+      "Solid circle",
+      "Hollow triangle",
+      "Hollow circle",
+      "Solid triangle"
+    ],
+    "key": "B",
+    "explanation": "Seven exchanges put the original lower triangle at the top. It changes shade at steps 2,4,6, so three reversals make it hollow.",
+    "difficulty": "Advanced",
+    "syllabus": "SSC CPO Paper I 2026 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-3",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Numerical analogy",
+    "marks": 1,
+    "en": "Use the rule (a,b) → a²−b². The pair (13,5) gives 144. Which pair gives the same result?",
+    "options": [
+      "15,9",
+      "17,10",
+      "16,8",
+      "14,6"
+    ],
+    "key": "A",
+    "explanation": "Factor as (a−b)(a+b). For 15 and 9 the product is 6×24=144. The others yield 192,189 and 160.",
+    "difficulty": "Standard",
+    "syllabus": "SSC CPO Paper I 2026 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-4",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Statement and conclusion",
+    "marks": 1,
+    "en": "No grant is both provisional and transferable. Every research grant is transferable. Some training grants are provisional. Which follows necessarily?",
+    "options": [
+      "All training grants are research grants.",
+      "Some research grants are provisional.",
+      "All transferable grants are research grants.",
+      "Some training grants are not research grants."
+    ],
+    "key": "D",
+    "explanation": "The provisional training grants cannot be transferable. Since all research grants are transferable those examples cannot be research grants.",
+    "difficulty": "Hard",
+    "syllabus": "SSC CPO Paper I 2026 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-5",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Word formation",
+    "marks": 1,
+    "en": "Which option can be made from RECONSIDERATION without using any occurrence of a letter twice?",
+    "options": [
+      "CONNECTION",
+      "RECESSION",
+      "CREATION",
+      "DECISIONAL"
+    ],
+    "key": "C",
+    "explanation": "CREATION uses available letters once each. RECESSION needs two S letters, CONNECTION needs two Cs and DECISIONAL requires L.",
+    "difficulty": "Standard",
+    "syllabus": "SSC CPO Paper I 2026 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-6",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Series",
+    "marks": 1,
+    "en": "Use the sequence 1, 4, 10, 20, 35, 56. If the first differences continue as consecutive triangular numbers, which value comes two places after 56?",
+    "options": [
+      "126",
+      "112",
+      "120",
+      "84"
+    ],
+    "key": "C",
+    "explanation": "The gaps are 3,6,10,15,21. Add the next two, 28 and 36, to reach 120.",
+    "difficulty": "Hard",
+    "syllabus": "SSC CPO Paper I 2026 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-7",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Coding",
+    "marks": 1,
+    "en": "Encode a word by arranging its letters into two equal halves, reversing each half separately and interleaving them starting with the first half. How is PLANET encoded?",
+    "options": [
+      "ATLEPN",
+      "ATEPLN",
+      "ATLPEN",
+      "TANLEP"
+    ],
+    "key": "A",
+    "explanation": "PLA and NET become ALP and TEN. Take A,T then L,E then P,N.",
+    "difficulty": "Advanced",
+    "syllabus": "SSC CPO Paper I 2026 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-8",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Logical analysis",
+    "marks": 1,
+    "en": "A railway notice states that whenever both inspection teams are present, the platform remains closed unless the station manager grants clearance. Both teams are present and the platform is open. What follows?",
+    "options": [
+      "One team must have left.",
+      "Clearance was refused.",
+      "The manager granted clearance.",
+      "The platform opens automatically when both arrive."
+    ],
+    "key": "C",
+    "explanation": "Presence of both teams together with no clearance would require closure. The stated opening rules out absence of clearance.",
+    "difficulty": "Hard",
+    "syllabus": "SSC CPO Paper I 2026 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-9",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Spatial orientation",
+    "marks": 1,
+    "en": "A sign with four arms was originally aligned with the compass. After accidental rotation the arm marked North points south-east. Which original label now points north-east?",
+    "options": [
+      "East",
+      "West",
+      "South",
+      "North"
+    ],
+    "key": "B",
+    "explanation": "North has turned 135° clockwise. Apply the same turn to west at 270° to reach 405°, equivalent to 45° or north-east.",
+    "difficulty": "Advanced",
+    "syllabus": "SSC CPO Paper I 2026 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-10",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Ordering",
+    "marks": 1,
+    "en": "Seven people stand in increasing order of distinct heights. Mira has exactly two people taller than her. Noor stands immediately below Mira in height and Dev is halfway in rank between Noor and the shortest person, excluding both endpoints. What is wrong with this description?",
+    "options": [
+      "Noor must be shortest.",
+      "There is no integral middle rank between Noor and the shortest.",
+      "Dev must be taller than Mira.",
+      "Mira must be tallest."
+    ],
+    "key": "B",
+    "explanation": "Mira is fifth shortest and Noor fourth. The mean rank of 1 and 4 is 2.5, so a person cannot be exactly midway in rank.",
+    "difficulty": "Advanced",
+    "syllabus": "SSC CPO Paper I 2026 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-11",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Letter operations",
+    "marks": 1,
+    "en": "Remove every letter occupying an even alphabetical position from the word INSPECTION. Which string remains in order?",
+    "options": [
+      "INSEIO",
+      "ISECIO",
+      "ISPCIO",
+      "SECION"
+    ],
+    "key": "B",
+    "explanation": "Keep I=9, S=19, E=5, C=3, I=9 and O=15. N,P,T,N are even-positioned.",
+    "difficulty": "Hard",
+    "syllabus": "SSC CPO Paper I 2026 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-12",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Relationship reasoning",
+    "marks": 1,
+    "en": "A family tree lists the parent of each child as follows. Isha has sons Jatin and Kiran. Kiran has daughters Leela and Meera. Leela has a son named Neel. Which pair has the same relationship to Isha?",
+    "options": [
+      "Jatin and Neel",
+      "Leela and Meera",
+      "Meera and Neel",
+      "Kiran and Leela"
+    ],
+    "key": "B",
+    "explanation": "Leela and Meera are both daughters of Isha's son. They are granddaughters. The other pairs mix generations.",
+    "difficulty": "Standard",
+    "syllabus": "SSC CPO Paper I 2026 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-13",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Visualisation",
+    "marks": 1,
+    "en": "A square sheet is cut along both diagonals. From each of the resulting pieces a small triangle is trimmed off at the vertex formerly at the centre, parallel to the opposite edge. What shape is each larger remainder?",
+    "options": [
+      "A regular pentagon",
+      "An isosceles trapezium",
+      "A right triangle",
+      "A rhombus"
+    ],
+    "key": "B",
+    "explanation": "Each original piece is an isosceles triangle. A cut parallel to its base leaves two parallel sides of unequal length and two equal sloping sides.",
+    "difficulty": "Advanced",
+    "syllabus": "SSC CPO Paper I 2026 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-14",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Number classification",
+    "marks": 1,
+    "en": "Which number cannot be expressed as the sum of two consecutive positive odd integers?",
+    "options": [
+      "126",
+      "144",
+      "132",
+      "156"
+    ],
+    "key": "A",
+    "explanation": "Two consecutive odds have sum 4k for some integer k. The last three are multiples of four, but 126 is not.",
+    "difficulty": "Hard",
+    "syllabus": "SSC CPO Paper I 2026 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-15",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Arrangement",
+    "marks": 1,
+    "en": "Five labelled drawers A to E form a vertical column. B is immediately above C. A is below D but above B. Exactly one drawer separates E and A. If C is at the bottom, which drawer is on top?",
+    "options": [
+      "D",
+      "E",
+      "B",
+      "A"
+    ],
+    "key": "B",
+    "explanation": "Number from top to bottom. C and B occupy 5 and 4. If A were 2, E would have to occupy 4. Thus A is 3, E is 1 and D is 2.",
+    "difficulty": "Advanced",
+    "syllabus": "SSC CPO Paper I 2026 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-16",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Reasoning",
+    "marks": 1,
+    "en": "A signal board displays a number. If it is a multiple of three, replace it by one third. Otherwise replace it by twice the number plus one. Starting at 10, which number appears after five operations?",
+    "options": [
+      "15",
+      "7",
+      "5",
+      "11"
+    ],
+    "key": "D",
+    "explanation": "The successive displays are 21,7,15,5,11. The fifth is 11.",
+    "difficulty": "Hard",
+    "syllabus": "SSC CPO Paper I 2026 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-17",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Dictionary order",
+    "marks": 1,
+    "en": "Which word comes immediately before PROTECT in the alphabetical list PROTRACT, PROTEIN, PROTEST, PROTECT, PROPEL, PROPER?",
+    "options": [
+      "PROPER",
+      "PROTEST",
+      "PROPEL",
+      "PROTEIN"
+    ],
+    "key": "A",
+    "explanation": "PROPEL precedes PROPER. The PROP words come before the PROT words, among which PROTECT precedes PROTEIN, PROTEST and PROTRACT.",
+    "difficulty": "Hard",
+    "syllabus": "SSC CPO Paper I 2026 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-18",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Problem solving",
+    "marks": 1,
+    "en": "A club has four members holding library cards only, six holding travel passes only, and eight holding both. Exactly half of all members have travel passes. How many have neither?",
+    "options": [
+      "14",
+      "8",
+      "12",
+      "10"
+    ],
+    "key": "D",
+    "explanation": "Fourteen members hold passes including dual holders. Total membership is 28, of whom 18 hold at least one item. The remainder is ten.",
+    "difficulty": "Hard",
+    "syllabus": "SSC CPO Paper I 2026 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-19",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Series",
+    "marks": 1,
+    "en": "A clock-like pattern uses the cycle A, B, C, D, E, F, G repeatedly. Starting with A in position 1, which pair occupies positions 100 and 101?",
+    "options": [
+      "F,G",
+      "B,C",
+      "C,D",
+      "A,B"
+    ],
+    "key": "B",
+    "explanation": "Position 98 finishes fourteen cycles. Positions 99,100,101 restart with A,B,C.",
+    "difficulty": "Standard",
+    "syllabus": "SSC CPO Paper I 2026 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-20",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Data sufficiency",
+    "marks": 1,
+    "en": "What is the two-digit number? I. Reversing its digits decreases it by 27. II. Its digits multiply to 18. Which information suffices?",
+    "options": [
+      "II alone only",
+      "Both statements together only",
+      "The two statements together still fail",
+      "I alone only"
+    ],
+    "key": "B",
+    "explanation": "The tens digit exceeds the units digit by three. Factor pairs for 18 are 2,9 and 3,6 among digits. Only 6 and 3 have the required order and difference.",
+    "difficulty": "Advanced",
+    "syllabus": "SSC CPO Paper I 2026 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-21",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Analogy",
+    "marks": 1,
+    "en": "Which capital letter in plain symmetric block type also remains unchanged under a half-turn but not under reflection in a vertical mirror?",
+    "options": [
+      "U",
+      "Z",
+      "A",
+      "T"
+    ],
+    "key": "B",
+    "explanation": "The diagonal and the two bars of Z exchange ends under a half-turn and reproduce Z. Its vertical mirror has the opposite diagonal. A,T,U have vertical symmetry instead.",
+    "difficulty": "Hard",
+    "syllabus": "SSC CPO Paper I 2026 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-22",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Symbolic operations",
+    "marks": 1,
+    "en": "An operation x ★ y takes the remainder when x²+y is divided by 7. Find (5 ★ 1) ★ (3 ★ 4).",
+    "options": [
+      "2",
+      "3",
+      "6",
+      "5"
+    ],
+    "key": "B",
+    "explanation": "The inner results are 26 mod 7=5 and 13 mod 7=6. The final remainder is 31 mod 7=3.",
+    "difficulty": "Advanced",
+    "syllabus": "SSC CPO Paper I 2026 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-23",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Decision making",
+    "marks": 1,
+    "en": "A panel admits candidates who clear at least three of four tasks, provided they pass task 2. A candidate who clears just two tasks including task 2 is referred for review. Which record requires review? P indicates a pass.",
+    "options": [
+      "P P P F",
+      "F P F P",
+      "P F P P",
+      "F P F F"
+    ],
+    "key": "B",
+    "explanation": "F P F P passes exactly tasks 2 and 4. The second omits the mandatory task, the third qualifies directly and the last has only one pass.",
+    "difficulty": "Hard",
+    "syllabus": "SSC CPO Paper I 2026 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-24",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Figural classification",
+    "marks": 1,
+    "en": "A figure consists of two intersecting straight lines and a circle whose centre is the point of intersection. The smaller angle is 60°. How many sectors with angle 120° are formed by the full lines?",
+    "options": [
+      "4",
+      "3",
+      "2",
+      "1"
+    ],
+    "key": "C",
+    "explanation": "The four angles alternate between 60° and its supplement 120°. Opposite sectors have identical angles.",
+    "difficulty": "Standard",
+    "syllabus": "SSC CPO Paper I 2026 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-25",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Directions",
+    "marks": 1,
+    "en": "A signpost has arrows to towns P, Q and R at clockwise bearings 065°, 175° and 310°. From the arrow to R, what is the smaller rotation needed to point at Q?",
+    "options": [
+      "135° anticlockwise",
+      "115° clockwise",
+      "135° clockwise",
+      "155° anticlockwise"
+    ],
+    "key": "A",
+    "explanation": "Subtract 175° from 310°. The direct anticlockwise turn is 135° and the alternative clockwise turn is 225°. The bearing to P is irrelevant.",
+    "difficulty": "Hard",
+    "syllabus": "SSC CPO Paper I 2026 · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-26",
+    "section": "General Knowledge and General Awareness",
+    "type": "MCQ",
+    "topic": "Current affairs",
+    "marks": 1,
+    "en": "Which field earned Lucknow membership in UNESCO's Creative Cities Network in 2025?",
+    "options": [
+      "Music",
+      "Literature",
+      "Design",
+      "Gastronomy"
+    ],
+    "key": "D",
+    "explanation": "Lucknow joined for its culinary heritage. The designation recognises gastronomy as an element of urban culture.",
+    "difficulty": "Standard",
+    "syllabus": "SSC CPO Paper I 2026 · General Knowledge and General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-27",
+    "section": "General Knowledge and General Awareness",
+    "type": "MCQ",
+    "topic": "Space research",
+    "marks": 1,
+    "en": "ISRO's November 2025 LVM3-M5 mission placed CMS-03 into orbit. Which broad service is the satellite intended to provide?",
+    "options": [
+      "Communication",
+      "Lunar surface mapping",
+      "Solar observation",
+      "Navigation timing only"
+    ],
+    "key": "A",
+    "explanation": "CMS-03 is a communications satellite. LVM3-M5 identifies the launch vehicle flight and does not describe the satellite's function.",
+    "difficulty": "Standard",
+    "syllabus": "SSC CPO Paper I 2026 · General Knowledge and General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-28",
+    "section": "General Knowledge and General Awareness",
+    "type": "MCQ",
+    "topic": "Science news",
+    "marks": 1,
+    "en": "Which international year observed in 2025 marked a century since major developments in the mathematical formulation of quantum mechanics?",
+    "options": [
+      "International Year of Quantum Science and Technology",
+      "International Year of Light",
+      "International Year of Astronomy",
+      "International Year of the Periodic Table"
+    ],
+    "key": "A",
+    "explanation": "The 2025 observance highlighted quantum science. The other international years correspond to 2015, 2019 and 2009 respectively.",
+    "difficulty": "Standard",
+    "syllabus": "SSC CPO Paper I 2026 · General Knowledge and General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-29",
+    "section": "General Knowledge and General Awareness",
+    "type": "MCQ",
+    "topic": "Polity",
+    "marks": 1,
+    "en": "Which institution settles disputes concerning the election of a President or Vice-President of India under Article 71?",
+    "options": [
+      "Supreme Court",
+      "Delhi High Court",
+      "Election Commission",
+      "Parliament in joint sitting"
+    ],
+    "key": "A",
+    "explanation": "Article 71 entrusts adjudication of these disputes to the Supreme Court. Conducting the election and deciding an election dispute are separate functions.",
+    "difficulty": "Hard",
+    "syllabus": "SSC CPO Paper I 2026 · General Knowledge and General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-30",
+    "section": "General Knowledge and General Awareness",
+    "type": "MCQ",
+    "topic": "Constitution",
+    "marks": 1,
+    "en": "Which directive principle specifically calls for separation of the judiciary from the executive in the public services of the state?",
+    "options": [
+      "Article 48A",
+      "Article 39A",
+      "Article 50",
+      "Article 44"
+    ],
+    "key": "C",
+    "explanation": "Article 50 concerns separation of judicial and executive functions. The other articles address legal aid, a uniform civil code and environmental protection respectively.",
+    "difficulty": "Hard",
+    "syllabus": "SSC CPO Paper I 2026 · General Knowledge and General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-31",
+    "section": "General Knowledge and General Awareness",
+    "type": "MCQ",
+    "topic": "Parliament",
+    "marks": 1,
+    "en": "Which expenditure is charged on the Consolidated Fund of India and is therefore discussed but not put to a vote in the Lok Sabha?",
+    "options": [
+      "Salary of the Speaker of the Lok Sabha",
+      "Ordinary grants for an agricultural scheme",
+      "Routine construction of a new highway",
+      "An annual education programme grant"
+    ],
+    "key": "A",
+    "explanation": "Article 112 includes the Speaker's salary and allowances among charged expenditure. Demands for voted expenditure follow a different procedure.",
+    "difficulty": "Advanced",
+    "syllabus": "SSC CPO Paper I 2026 · General Knowledge and General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-32",
+    "section": "General Knowledge and General Awareness",
+    "type": "MCQ",
+    "topic": "Indian polity",
+    "marks": 1,
+    "en": "A national emergency is proclaimed specifically on the ground of armed rebellion. Which statement about Article 19 is correct under Article 358?",
+    "options": [
+      "It is deleted until the emergency ends.",
+      "Its automatic suspension does not follow on that ground.",
+      "It automatically ceases only in Union territories.",
+      "Its operation is automatically suspended on every emergency ground."
+    ],
+    "key": "B",
+    "explanation": "After the 44th Amendment, Article 358 is tied to emergencies grounded in war or external aggression. Armed rebellion alone does not activate it.",
+    "difficulty": "Advanced",
+    "syllabus": "SSC CPO Paper I 2026 · General Knowledge and General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-33",
+    "section": "General Knowledge and General Awareness",
+    "type": "MCQ",
+    "topic": "History",
+    "marks": 1,
+    "en": "Which pair of seats of learning is located in present-day Bihar?",
+    "options": [
+      "Vallabhi and Vikramashila",
+      "Kanchipuram and Vallabhi",
+      "Nalanda and Vikramashila",
+      "Takshashila and Nalanda"
+    ],
+    "key": "C",
+    "explanation": "Nalanda and Vikramashila were centres of learning in Bihar. Takshashila is in present-day Pakistan and Vallabhi in Gujarat.",
+    "difficulty": "Standard",
+    "syllabus": "SSC CPO Paper I 2026 · General Knowledge and General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-34",
+    "section": "General Knowledge and General Awareness",
+    "type": "MCQ",
+    "topic": "History",
+    "marks": 1,
+    "en": "The Persian translation of the Mahabharata prepared under Akbar is known by which title?",
+    "options": [
+      "Tuzuk-i-Jahangiri",
+      "Padshahnama",
+      "Akbarnama",
+      "Razmnama"
+    ],
+    "key": "D",
+    "explanation": "Razmnama was the Persian rendering of the epic. Akbarnama chronicles Akbar's reign, while Tuzuk-i-Jahangiri is associated with Jahangir's memoirs.",
+    "difficulty": "Hard",
+    "syllabus": "SSC CPO Paper I 2026 · General Knowledge and General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-35",
+    "section": "General Knowledge and General Awareness",
+    "type": "MCQ",
+    "topic": "Colonial history",
+    "marks": 1,
+    "en": "What did the Ilbert Bill controversy of 1883 primarily concern?",
+    "options": [
+      "Jurisdiction of senior Indian judges over European British subjects",
+      "Rates of land revenue in Bombay",
+      "Compulsory use of English in village schools",
+      "A ban on overseas travel by civil servants"
+    ],
+    "key": "A",
+    "explanation": "The bill sought to remove racial restrictions on criminal jurisdiction. Opposition centred on Indian judges trying European British defendants.",
+    "difficulty": "Advanced",
+    "syllabus": "SSC CPO Paper I 2026 · General Knowledge and General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-36",
+    "section": "General Knowledge and General Awareness",
+    "type": "MCQ",
+    "topic": "Freedom movement",
+    "marks": 1,
+    "en": "Which organisation was founded in 1905 by Gopal Krishna Gokhale to train workers for public service?",
+    "options": [
+      "East India Association",
+      "Servants of India Society",
+      "Indian Association",
+      "Home Rule League of Annie Besant"
+    ],
+    "key": "B",
+    "explanation": "Gokhale founded the Servants of India Society at Pune in 1905. Besant's Home Rule League came later, in 1916.",
+    "difficulty": "Standard",
+    "syllabus": "SSC CPO Paper I 2026 · General Knowledge and General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-37",
+    "section": "General Knowledge and General Awareness",
+    "type": "MCQ",
+    "topic": "Culture",
+    "marks": 1,
+    "en": "The performance tradition of Kutiyattam is especially associated with which language and region?",
+    "options": [
+      "Marathi theatre in Manipur",
+      "Tamil folk theatre in Gujarat",
+      "Assamese theatre in Odisha",
+      "Sanskrit theatre in Kerala"
+    ],
+    "key": "D",
+    "explanation": "Kutiyattam preserves a Sanskrit theatre tradition in Kerala, with local performance practices and elaborate gesture.",
+    "difficulty": "Hard",
+    "syllabus": "SSC CPO Paper I 2026 · General Knowledge and General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-38",
+    "section": "General Knowledge and General Awareness",
+    "type": "MCQ",
+    "topic": "Geography",
+    "marks": 1,
+    "en": "A ship sailing from the Persian Gulf into the Gulf of Oman must pass through which strait?",
+    "options": [
+      "Hormuz",
+      "Malacca",
+      "Bab el-Mandeb",
+      "Bosporus"
+    ],
+    "key": "A",
+    "explanation": "Hormuz links the Persian Gulf and Gulf of Oman. Bab el-Mandeb instead connects the Red Sea to the Gulf of Aden.",
+    "difficulty": "Standard",
+    "syllabus": "SSC CPO Paper I 2026 · General Knowledge and General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-39",
+    "section": "General Knowledge and General Awareness",
+    "type": "MCQ",
+    "topic": "Geography",
+    "marks": 1,
+    "en": "The Teesta, after crossing from India into Bangladesh, joins which river system directly?",
+    "options": [
+      "Brahmaputra or Jamuna",
+      "Meghna above its confluence with the Padma",
+      "Mahanadi",
+      "Indus"
+    ],
+    "key": "A",
+    "explanation": "The Teesta flows through Sikkim and West Bengal and joins the Brahmaputra, known in Bangladesh as the Jamuna.",
+    "difficulty": "Hard",
+    "syllabus": "SSC CPO Paper I 2026 · General Knowledge and General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-40",
+    "section": "General Knowledge and General Awareness",
+    "type": "MCQ",
+    "topic": "Agriculture",
+    "marks": 1,
+    "en": "Which combination of soil conditions and crop is most closely associated with the hill slopes of Assam's tea-growing areas?",
+    "options": [
+      "Saline tidal soil and tea",
+      "Desert sand and jute",
+      "Waterlogged alkaline soil and coffee",
+      "Acidic, well-drained soil and tea"
+    ],
+    "key": "D",
+    "explanation": "Tea favours acidic soil with adequate moisture and good drainage. Sloping ground helps prevent prolonged waterlogging.",
+    "difficulty": "Standard",
+    "syllabus": "SSC CPO Paper I 2026 · General Knowledge and General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-41",
+    "section": "General Knowledge and General Awareness",
+    "type": "MCQ",
+    "topic": "Physical geography",
+    "marks": 1,
+    "en": "Why does the summit of a high mountain near the equator sometimes support permanent snow?",
+    "options": [
+      "Ozone blocks all heat at the summit.",
+      "Air temperature generally decreases with height in the troposphere.",
+      "The equator receives no sunlight in winter.",
+      "Air pressure increases with elevation."
+    ],
+    "key": "B",
+    "explanation": "Rising air expands as pressure falls and cools. Sufficient altitude can put a summit above the local snow line despite low latitude.",
+    "difficulty": "Hard",
+    "syllabus": "SSC CPO Paper I 2026 · General Knowledge and General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-42",
+    "section": "General Knowledge and General Awareness",
+    "type": "MCQ",
+    "topic": "Economy",
+    "marks": 1,
+    "en": "Which change increases net domestic product at constant prices when gross domestic product stays fixed?",
+    "options": [
+      "More replacement investment with equal depreciation",
+      "Lower consumption of fixed capital",
+      "A larger population alone",
+      "Higher depreciation"
+    ],
+    "key": "B",
+    "explanation": "Net domestic product is gross domestic product less consumption of fixed capital. At a fixed gross level a smaller deduction increases the net figure.",
+    "difficulty": "Advanced",
+    "syllabus": "SSC CPO Paper I 2026 · General Knowledge and General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-43",
+    "section": "General Knowledge and General Awareness",
+    "type": "MCQ",
+    "topic": "Economy",
+    "marks": 1,
+    "en": "A national statistical office calculates an index using the quantities of commodities purchased in the base year as fixed weights for comparing prices. Which price index is being used?",
+    "options": [
+      "A simple unweighted average of price relatives",
+      "Laspeyres",
+      "Paasche",
+      "Fisher ideal"
+    ],
+    "key": "B",
+    "explanation": "A Laspeyres index values a fixed base-period basket at current and base prices. Paasche uses current quantities and Fisher combines both.",
+    "difficulty": "Advanced",
+    "syllabus": "SSC CPO Paper I 2026 · General Knowledge and General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-44",
+    "section": "General Knowledge and General Awareness",
+    "type": "MCQ",
+    "topic": "Biology",
+    "marks": 1,
+    "en": "A tissue section shows dead, elongated cells with heavily lignified walls that lend mechanical support to a mature plant part. Which simple permanent tissue fits best?",
+    "options": [
+      "Collenchyma",
+      "Apical meristem",
+      "Sclerenchyma",
+      "Parenchyma"
+    ],
+    "key": "C",
+    "explanation": "Sclerenchyma fibres are generally dead at maturity and possess thick lignified secondary walls. Collenchyma supports younger parts with living cells.",
+    "difficulty": "Standard",
+    "syllabus": "SSC CPO Paper I 2026 · General Knowledge and General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-45",
+    "section": "General Knowledge and General Awareness",
+    "type": "MCQ",
+    "topic": "Chemistry",
+    "marks": 1,
+    "en": "Among four solutions of equal molar concentration, which would normally conduct electricity most strongly in water at dilute concentration?",
+    "options": [
+      "Glucose",
+      "Hydrochloric acid",
+      "Ethanol",
+      "Acetic acid"
+    ],
+    "key": "B",
+    "explanation": "Hydrochloric acid dissociates extensively and supplies highly mobile ions. Acetic acid ionises incompletely, while glucose and ethanol are molecular solutes.",
+    "difficulty": "Hard",
+    "syllabus": "SSC CPO Paper I 2026 · General Knowledge and General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-46",
+    "section": "General Knowledge and General Awareness",
+    "type": "MCQ",
+    "topic": "Physics",
+    "marks": 1,
+    "en": "When a rotating skater pulls her arms in, which combination is expected if external torque is negligible?",
+    "options": [
+      "Both angular speed and angular momentum fall.",
+      "Angular speed rises and angular momentum remains constant.",
+      "Angular speed falls and angular momentum remains constant.",
+      "Both angular speed and angular momentum rise."
+    ],
+    "key": "B",
+    "explanation": "With negligible external torque, angular momentum Iω is conserved. Reducing moment of inertia I increases angular speed.",
+    "difficulty": "Hard",
+    "syllabus": "SSC CPO Paper I 2026 · General Knowledge and General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-47",
+    "section": "General Knowledge and General Awareness",
+    "type": "MCQ",
+    "topic": "Environment",
+    "marks": 1,
+    "en": "A region is classified as a biodiversity hotspot partly on the basis of exceptional plant endemism. What does an endemic species mean in this context?",
+    "options": [
+      "A species extinct in the wild by definition",
+      "A species naturally restricted to a particular geographical area",
+      "A species found in all climatic regions",
+      "A species introduced widely by cultivation"
+    ],
+    "key": "B",
+    "explanation": "Endemism concerns the natural geographical range. It does not by itself establish a particular threat category.",
+    "difficulty": "Standard",
+    "syllabus": "SSC CPO Paper I 2026 · General Knowledge and General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-48",
+    "section": "General Knowledge and General Awareness",
+    "type": "MCQ",
+    "topic": "Geography of neighbours",
+    "marks": 1,
+    "en": "Which neighbouring country of India has a coastline on the Bay of Bengal as well as a land boundary with Thailand?",
+    "options": [
+      "Myanmar",
+      "Bhutan",
+      "Sri Lanka",
+      "Bangladesh"
+    ],
+    "key": "A",
+    "explanation": "Myanmar lies east of the Bay of Bengal and shares a land border with Thailand. Bangladesh borders India and Myanmar but not Thailand.",
+    "difficulty": "Hard",
+    "syllabus": "SSC CPO Paper I 2026 · General Knowledge and General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-49",
+    "section": "General Knowledge and General Awareness",
+    "type": "MCQ",
+    "topic": "Science",
+    "marks": 1,
+    "en": "What is the main reason radio telescopes can observe astronomical sources through clouds of interstellar dust that obscure visible light?",
+    "options": [
+      "Many radio wavelengths are much larger than typical dust grains.",
+      "Dust emits no radiation of any kind.",
+      "Radio waves require no energy to travel.",
+      "Radio signals propagate instantaneously."
+    ],
+    "key": "A",
+    "explanation": "Long wavelengths interact less strongly with typical small dust grains. Some radio bands can therefore probe regions hidden at optical wavelengths.",
+    "difficulty": "Advanced",
+    "syllabus": "SSC CPO Paper I 2026 · General Knowledge and General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-50",
+    "section": "General Knowledge and General Awareness",
+    "type": "MCQ",
+    "topic": "Sports",
+    "marks": 1,
+    "en": "In a standard five-game table tennis match, the score in the deciding game reaches 5–3. What change of ends is required?",
+    "options": [
+      "The players change ends as soon as one first reaches five in that game.",
+      "They never change ends during a deciding game.",
+      "They change ends after every point from 5–3.",
+      "They wait until both have scored five."
+    ],
+    "key": "A",
+    "explanation": "In the last possible game, players switch ends when one side first scores five. This is separate from the service rotation.",
+    "difficulty": "Hard",
+    "syllabus": "SSC CPO Paper I 2026 · General Knowledge and General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-51",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Surds",
+    "marks": 1,
+    "en": "If a=√7+√5 and b=√7−√5, what is a/b+b/a?",
+    "options": [
+      "12",
+      "24",
+      "6",
+      "14"
+    ],
+    "key": "A",
+    "explanation": "Combine into (a²+b²)/(ab). The numerator is 24 and ab=2, so the result is 12.",
+    "difficulty": "Advanced",
+    "syllabus": "SSC CPO Paper I 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-52",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Triangle centres",
+    "marks": 1,
+    "en": "The medians of a triangle meet at G. If the distance from G to the midpoint of BC is 4 cm and BC is 10 cm, what is the length of the median from A?",
+    "options": [
+      "14 cm",
+      "12 cm",
+      "8 cm",
+      "6 cm"
+    ],
+    "key": "B",
+    "explanation": "The centroid divides each median 2:1 from the vertex. The shorter segment is a third of the whole. BC does not enter the calculation.",
+    "difficulty": "Standard",
+    "syllabus": "SSC CPO Paper I 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-53",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Tangents",
+    "marks": 1,
+    "en": "Two circles of radii 9 cm and 4 cm have centres 13 cm apart. Find the distance between the points of contact of a common external tangent.",
+    "options": [
+      "5 cm",
+      "10 cm",
+      "12 cm",
+      "13 cm"
+    ],
+    "key": "C",
+    "explanation": "The common external tangent segment forms a right triangle with the difference of radii and the centre distance. Thus length is √(169−25)=12.",
+    "difficulty": "Advanced",
+    "syllabus": "SSC CPO Paper I 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-54",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Similarity",
+    "marks": 1,
+    "en": "A line DE parallel to BC cuts triangle ABC with AD:DB=2:3. If the area of quadrilateral DBCE is 84 cm², find the area of ADE.",
+    "options": [
+      "16 cm²",
+      "32 cm²",
+      "24 cm²",
+      "56 cm²"
+    ],
+    "key": "A",
+    "explanation": "Similar triangles have side ratio 2/5. The small area is 4/25 of the whole and the remaining 21/25 is 84. Four area parts give 16.",
+    "difficulty": "Advanced",
+    "syllabus": "SSC CPO Paper I 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-55",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Trigonometry",
+    "marks": 1,
+    "en": "For an acute angle θ, sec θ+tan θ=3. Find sin θ.",
+    "options": [
+      "4/5",
+      "3/5",
+      "5/6",
+      "2/3"
+    ],
+    "key": "A",
+    "explanation": "The reciprocal expression sec θ−tan θ equals 1/3. Addition and subtraction give sec θ=5/3 and tan θ=4/3. Their ratio gives sin θ.",
+    "difficulty": "Advanced",
+    "syllabus": "SSC CPO Paper I 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-56",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Algebra",
+    "marks": 1,
+    "en": "For nonzero x and y with x+y=9 and xy=14, evaluate x²/y+y²/x.",
+    "options": [
+      "27",
+      "351/14",
+      "81/14",
+      "225/14"
+    ],
+    "key": "B",
+    "explanation": "The expression equals (x³+y³)/xy. The numerator is 9³−3×14×9=351. Divide by 14.",
+    "difficulty": "Advanced",
+    "syllabus": "SSC CPO Paper I 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-57",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Geometry",
+    "marks": 1,
+    "en": "A convex polygon has all but one exterior angle equal to 30°. The exceptional angle is 60°. How many sides are there?",
+    "options": [
+      "10",
+      "11",
+      "13",
+      "12"
+    ],
+    "key": "B",
+    "explanation": "The remaining exterior angles sum to 300°, giving ten ordinary angles. Include the exceptional angle to obtain eleven.",
+    "difficulty": "Standard",
+    "syllabus": "SSC CPO Paper I 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-58",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Pyramid",
+    "marks": 1,
+    "en": "A regular square pyramid has base edge 10 cm and vertical height 12 cm. What is its lateral surface area?",
+    "options": [
+      "240 cm²",
+      "360 cm²",
+      "300 cm²",
+      "260 cm²"
+    ],
+    "key": "D",
+    "explanation": "The slant height to the midpoint of a base edge is √(12²+5²)=13. Each of four faces has area 10×13/2.",
+    "difficulty": "Advanced",
+    "syllabus": "SSC CPO Paper I 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-59",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Graphs",
+    "marks": 1,
+    "en": "The lines 2x+y=10 and x−y=2 intersect at P. What is the area of the triangle with vertices P, the origin and the x-intercept of the first line?",
+    "options": [
+      "10 square units",
+      "5 square units",
+      "4 square units",
+      "8 square units"
+    ],
+    "key": "B",
+    "explanation": "Adding gives 3x=12 so P=(4,2). The x-intercept is (5,0). Use base 5 and altitude 2.",
+    "difficulty": "Hard",
+    "syllabus": "SSC CPO Paper I 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-60",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Mensuration",
+    "marks": 1,
+    "en": "A cylindrical roller of radius 35 cm covers 154 m² in 50 full turns without overlap. Using π=22/7, find its width.",
+    "options": [
+      "2.8 m",
+      "1.4 m",
+      "1.1 m",
+      "0.7 m"
+    ],
+    "key": "B",
+    "explanation": "Each revolution advances 2.2 m. The total distance is 110 m, so the roller width is 154/110.",
+    "difficulty": "Standard",
+    "syllabus": "SSC CPO Paper I 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-61",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Time and work",
+    "marks": 1,
+    "en": "A, B and C together finish a task in 6 days. A and B together take 10 days and B and C together take 12 days. How long does B alone take?",
+    "options": [
+      "60 days",
+      "30 days",
+      "20 days",
+      "24 days"
+    ],
+    "key": "A",
+    "explanation": "Adding the pair rates counts B twice. Subtract the team rate to obtain B's rate 1/10+1/12−1/6=1/60.",
+    "difficulty": "Advanced",
+    "syllabus": "SSC CPO Paper I 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-62",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Mixtures",
+    "marks": 1,
+    "en": "A drum is 30% salt solution by mass. After 12 kg of pure water evaporates, the concentration becomes 36%. How much salt is in the drum?",
+    "options": [
+      "24 kg",
+      "25.2 kg",
+      "18 kg",
+      "21.6 kg"
+    ],
+    "key": "D",
+    "explanation": "If the original mass is m then 0.30m=0.36(m−12), giving m=72. Its salt mass is 0.30×72.",
+    "difficulty": "Hard",
+    "syllabus": "SSC CPO Paper I 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-63",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Percentage",
+    "marks": 1,
+    "en": "A survey revises the count of households upwards by 8% and the number of rooms downwards by 1%. What percentage change occurs in the mean rooms per household?",
+    "options": [
+      "7% decrease",
+      "8⅓% increase",
+      "9% decrease",
+      "8⅓% decrease"
+    ],
+    "key": "D",
+    "explanation": "The new mean is 0.99/1.08=11/12 of the old one. The fall is therefore one twelfth.",
+    "difficulty": "Hard",
+    "syllabus": "SSC CPO Paper I 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-64",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Discount",
+    "marks": 1,
+    "en": "A catalogue advertises three items at ₹600, ₹800 and ₹1,000. An offer discounts the cheapest by 50% and the other two by 10% each. What single discount on the total bill is equivalent?",
+    "options": [
+      "23⅓%",
+      "20%",
+      "18%",
+      "22%"
+    ],
+    "key": "B",
+    "explanation": "The reductions are 300,80,100 summing to 480. On the ₹2400 list total this is 20%.",
+    "difficulty": "Standard",
+    "syllabus": "SSC CPO Paper I 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-65",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Time and distance",
+    "marks": 1,
+    "en": "A patrol goes 24 km out and returns on the same route. Its return speed is 4 km/h lower than its outward speed. Total moving time is five hours. What was the outward speed?",
+    "options": [
+      "10 km/h",
+      "12 km/h",
+      "16 km/h",
+      "8 km/h"
+    ],
+    "key": "B",
+    "explanation": "Substitute v into 24/v+24/(v−4)=5. The feasible root is 12: two hours out and three back. The smaller root is below 4.",
+    "difficulty": "Hard",
+    "syllabus": "SSC CPO Paper I 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-66",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Statistics",
+    "marks": 1,
+    "en": "The frequencies of scores 1,2,3,4 are 3,k,5,2. If the arithmetic mean is 2.5, find k.",
+    "options": [
+      "2",
+      "6",
+      "4",
+      "5"
+    ],
+    "key": "A",
+    "explanation": "The score total is 26+2k and the frequency is 10+k. Setting their ratio to 2.5 gives k=2.",
+    "difficulty": "Hard",
+    "syllabus": "SSC CPO Paper I 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-67",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Interest",
+    "marks": 1,
+    "en": "On a sum invested at simple interest, the ratio of principal to the amount after five years is 4:7. How long from the start until the amount reaches 2.5 times the principal?",
+    "options": [
+      "7.5 years",
+      "12.5 years",
+      "10 years",
+      "8 years"
+    ],
+    "key": "C",
+    "explanation": "Five years add three quarters of the principal. Reaching 2.5 times principal requires an increase of 1.5 times principal, twice as much.",
+    "difficulty": "Hard",
+    "syllabus": "SSC CPO Paper I 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-68",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Number sense",
+    "marks": 1,
+    "en": "What is the units digit of 1!+2!+3!+…+50!?",
+    "options": [
+      "0",
+      "1",
+      "7",
+      "3"
+    ],
+    "key": "D",
+    "explanation": "Every factorial from 5! onwards contains factors 2 and 5. The first four sum to 1+2+6+24=33, ending in three.",
+    "difficulty": "Standard",
+    "syllabus": "SSC CPO Paper I 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-69",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Heights and distances",
+    "marks": 1,
+    "en": "From the top of a 30 m tower, two points on the same horizontal ray from its foot have depression angles 30° and 60°. How far apart are the points?",
+    "options": [
+      "10√3 m",
+      "30√3 m",
+      "40√3 m",
+      "20√3 m"
+    ],
+    "key": "D",
+    "explanation": "Their distances from the foot are 30√3 and 30/√3=10√3. They lie on the same side, so subtract.",
+    "difficulty": "Advanced",
+    "syllabus": "SSC CPO Paper I 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-70",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Profit and loss",
+    "marks": 1,
+    "en": "A seller earns 12% profit on cost. Had the cost been ₹80 lower with selling price unchanged, the profit would have been 20%. Find the actual selling price.",
+    "options": [
+      "₹1,120",
+      "₹1,344",
+      "₹1,200",
+      "₹1,440"
+    ],
+    "key": "B",
+    "explanation": "Equate 1.12C and 1.20(C−80). Then C=1200 and the selling price is 1344.",
+    "difficulty": "Advanced",
+    "syllabus": "SSC CPO Paper I 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-71",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Trigonometry",
+    "marks": 1,
+    "en": "For 0°<x<45°, simplify cos(90°−x)cos x + sin(90°−x)sin x.",
+    "options": [
+      "1",
+      "sin 2x",
+      "0",
+      "cos 2x"
+    ],
+    "key": "B",
+    "explanation": "Replace the complementary functions by sin x and cos x. The sum is twice sin x cos x.",
+    "difficulty": "Hard",
+    "syllabus": "SSC CPO Paper I 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-72",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Mensuration",
+    "marks": 1,
+    "en": "A solid hemisphere of radius 6 cm is placed with its flat face on the flat top of a cylinder of radius 6 cm and height 10 cm. Find the total exposed area including the bottom.",
+    "options": [
+      "300π cm²",
+      "264π cm²",
+      "192π cm²",
+      "228π cm²"
+    ],
+    "key": "D",
+    "explanation": "Exposed areas are hemisphere 72π, curved cylinder 120π and base 36π. Neither contact face is exposed.",
+    "difficulty": "Advanced",
+    "syllabus": "SSC CPO Paper I 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-73",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Histogram",
+    "marks": 1,
+    "en": "A histogram has class intervals 0–10, 10–30 and 30–35 with respective frequency densities 2, 1.5 and 4 per unit. Which class contains the median of the 70 observations?",
+    "options": [
+      "Exactly the boundary at 30",
+      "0–10",
+      "10–30",
+      "30–35"
+    ],
+    "key": "C",
+    "explanation": "Multiply widths by densities to get frequencies 20,30,20. Both middle observations, 35 and 36, lie in the second class.",
+    "difficulty": "Hard",
+    "syllabus": "SSC CPO Paper I 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-74",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Partnership",
+    "marks": 1,
+    "en": "Two partners start with equal capital. After three months one doubles her investment while the other withdraws half. What is their ratio of profit shares at the end of twelve months if apportioned by capital-time?",
+    "options": [
+      "3:1",
+      "4:1",
+      "7:2",
+      "14:5"
+    ],
+    "key": "D",
+    "explanation": "In units of starting capital, the first contributes 3+18=21 capital-months and the second 3+4.5=7.5. Their ratio is 42:15.",
+    "difficulty": "Advanced",
+    "syllabus": "SSC CPO Paper I 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-75",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Circles",
+    "marks": 1,
+    "en": "From an external point, a secant intersects a circle after 4 cm and leaves it 12 cm later. What is the length of a tangent from the same point?",
+    "options": [
+      "16 cm",
+      "8 cm",
+      "12 cm",
+      "4√3 cm"
+    ],
+    "key": "B",
+    "explanation": "The full secant measures 16 cm. The tangent squared equals the product of external and full lengths, 4×16=64.",
+    "difficulty": "Hard",
+    "syllabus": "SSC CPO Paper I 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-76",
+    "section": "English Comprehension",
+    "type": "MCQ",
+    "topic": "Vocabulary",
+    "marks": 1,
+    "en": "Choose the word nearest in meaning to “circumspect” in “The panel was circumspect about announcing a date.”",
+    "options": [
+      "Enthusiastic",
+      "Cautious",
+      "Indifferent",
+      "Evasive"
+    ],
+    "key": "B",
+    "explanation": "Circumspect describes weighing risks carefully before acting. Evasive implies avoiding an answer, which the sentence does not establish.",
+    "difficulty": "Standard",
+    "syllabus": "SSC CPO Paper I 2026 · English Comprehension",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-77",
+    "section": "English Comprehension",
+    "type": "MCQ",
+    "topic": "Antonyms",
+    "marks": 1,
+    "en": "Which word is most nearly opposite in meaning to “transient” when describing an effect?",
+    "options": [
+      "Fleeting",
+      "Temporary",
+      "Enduring",
+      "Intermittent"
+    ],
+    "key": "C",
+    "explanation": "Transient means lasting only briefly. Enduring expresses persistence. Intermittent concerns recurrence rather than permanence.",
+    "difficulty": "Standard",
+    "syllabus": "SSC CPO Paper I 2026 · English Comprehension",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-78",
+    "section": "English Comprehension",
+    "type": "MCQ",
+    "topic": "Spelling",
+    "marks": 1,
+    "en": "Which spelling is correct for a person who receives correspondence?",
+    "options": [
+      "Addresee",
+      "Addressee",
+      "Addresssee",
+      "Adressee"
+    ],
+    "key": "B",
+    "explanation": "Start with address, keeping both d and both s letters, then append ee to indicate the recipient.",
+    "difficulty": "Standard",
+    "syllabus": "SSC CPO Paper I 2026 · English Comprehension",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-79",
+    "section": "English Comprehension",
+    "type": "MCQ",
+    "topic": "Idioms",
+    "marks": 1,
+    "en": "What does “draw a line under the dispute” mean in a report of negotiations?",
+    "options": [
+      "Publish a summary of each demand",
+      "Delay negotiations until a later date",
+      "Emphasise how bitter the dispute was",
+      "Treat the dispute as concluded"
+    ],
+    "key": "D",
+    "explanation": "Drawing a line under a matter figuratively closes it so that people can move on.",
+    "difficulty": "Standard",
+    "syllabus": "SSC CPO Paper I 2026 · English Comprehension",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-80",
+    "section": "English Comprehension",
+    "type": "MCQ",
+    "topic": "Articles",
+    "marks": 1,
+    "en": "Choose the articles in order. She gave ___ honest account of ___ one-day seminar held at our college yesterday.",
+    "options": [
+      "an, the",
+      "an, an",
+      "a, a",
+      "a, the"
+    ],
+    "key": "A",
+    "explanation": "Honest has a silent h and starts with a vowel sound. The specified college event takes the definite article.",
+    "difficulty": "Hard",
+    "syllabus": "SSC CPO Paper I 2026 · English Comprehension",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-81",
+    "section": "English Comprehension",
+    "type": "MCQ",
+    "topic": "Prepositions",
+    "marks": 1,
+    "en": "Select the best completion. This summary is consistent ___ the evidence but differs ___ the earlier draft in two particulars.",
+    "options": [
+      "with, from",
+      "for, to",
+      "to, with",
+      "in, by"
+    ],
+    "key": "A",
+    "explanation": "Consistent takes with. Differ from compares things, whereas differ with often refers to disagreement with a person.",
+    "difficulty": "Hard",
+    "syllabus": "SSC CPO Paper I 2026 · English Comprehension",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-82",
+    "section": "English Comprehension",
+    "type": "MCQ",
+    "topic": "Sentence structure",
+    "marks": 1,
+    "en": "Choose the revision that makes the items parallel. The job involves checking receipts, preparing reports and to answer queries.",
+    "options": [
+      "checking receipts, to prepare reports and answering queries",
+      "to check receipts, preparing reports and answer queries",
+      "checking receipts, preparing reports and answering queries",
+      "checking receipts, reports to prepare and answering queries"
+    ],
+    "key": "C",
+    "explanation": "All three complements of involves should share the same grammatical form. The coordinated gerunds achieve this.",
+    "difficulty": "Standard",
+    "syllabus": "SSC CPO Paper I 2026 · English Comprehension",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-83",
+    "section": "English Comprehension",
+    "type": "MCQ",
+    "topic": "Voice",
+    "marks": 1,
+    "en": "Choose the passive equivalent of “Someone must have moved the files before noon.”",
+    "options": [
+      "The files must be moved before noon.",
+      "The files might be moving before noon.",
+      "The files had to move before noon.",
+      "The files must have been moved before noon."
+    ],
+    "key": "D",
+    "explanation": "The modal perfect must have moved becomes must have been moved. The past deduction and time reference are both retained.",
+    "difficulty": "Hard",
+    "syllabus": "SSC CPO Paper I 2026 · English Comprehension",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-84",
+    "section": "English Comprehension",
+    "type": "MCQ",
+    "topic": "Narration",
+    "marks": 1,
+    "en": "On Monday Ravi said, “I submitted the form yesterday.” Which report on Friday most clearly preserves the date and uses standard backshift?",
+    "options": [
+      "Ravi said that he would submit the form on Sunday.",
+      "Ravi said that he has submitted the form tomorrow.",
+      "Ravi said that he had submitted the form on Thursday.",
+      "Ravi said that he had submitted the form on Sunday."
+    ],
+    "key": "D",
+    "explanation": "Yesterday relative to Monday was Sunday. The earlier action is expressed by had submitted in the past report.",
+    "difficulty": "Advanced",
+    "syllabus": "SSC CPO Paper I 2026 · English Comprehension",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-85",
+    "section": "English Comprehension",
+    "type": "MCQ",
+    "topic": "Usage",
+    "marks": 1,
+    "en": "Identify the faulty part. A: There is / B: several reasons / C: for postponing / D: the outdoor event.",
+    "options": [
+      "B",
+      "D",
+      "A",
+      "C"
+    ],
+    "key": "C",
+    "explanation": "The plural phrase several reasons calls for there are in edited formal English. For postponing is correctly formed.",
+    "difficulty": "Hard",
+    "syllabus": "SSC CPO Paper I 2026 · English Comprehension",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-86",
+    "section": "English Comprehension",
+    "type": "MCQ",
+    "topic": "Word substitution",
+    "marks": 1,
+    "en": "Which single word denotes a statement that seems self-contradictory but may express a truth?",
+    "options": [
+      "Parody",
+      "Prologue",
+      "Paraphrase",
+      "Paradox"
+    ],
+    "key": "D",
+    "explanation": "A paradox challenges expectation through an apparent contradiction. A paraphrase restates an idea and a parody imitates it for comic effect.",
+    "difficulty": "Standard",
+    "syllabus": "SSC CPO Paper I 2026 · English Comprehension",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-87",
+    "section": "English Comprehension",
+    "type": "MCQ",
+    "topic": "Phrasal verbs",
+    "marks": 1,
+    "en": "Choose the phrase that best completes the sentence. The journalist promised to ___ the allegations before publishing an account.",
+    "options": [
+      "look into",
+      "look up to",
+      "look down on",
+      "look out for"
+    ],
+    "key": "A",
+    "explanation": "Look into means investigate. Look out for means watch for something and would not establish the truth of existing allegations.",
+    "difficulty": "Hard",
+    "syllabus": "SSC CPO Paper I 2026 · English Comprehension",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-88",
+    "section": "English Comprehension",
+    "type": "MCQ",
+    "topic": "Conditionals",
+    "marks": 1,
+    "en": "Complete the sentence. Had the clerk checked the postal code, the package ___ the wrong office yesterday.",
+    "options": [
+      "would not reach",
+      "will not reach",
+      "would not have reached",
+      "had not reached"
+    ],
+    "key": "C",
+    "explanation": "Had the clerk checked is an inverted unreal past condition. Its consequence takes would have plus the past participle.",
+    "difficulty": "Advanced",
+    "syllabus": "SSC CPO Paper I 2026 · English Comprehension",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-89",
+    "section": "English Comprehension",
+    "type": "MCQ",
+    "topic": "Confusable words",
+    "marks": 1,
+    "en": "Choose the right word in each gap. The new rule will ___ most staff, but its full ___ may take months to measure.",
+    "options": [
+      "affect, affect",
+      "effect, affect",
+      "effect, effect",
+      "affect, effect"
+    ],
+    "key": "D",
+    "explanation": "The first gap requires the verb meaning influence. The second requires the noun meaning result.",
+    "difficulty": "Standard",
+    "syllabus": "SSC CPO Paper I 2026 · English Comprehension",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-90",
+    "section": "English Comprehension",
+    "type": "MCQ",
+    "topic": "Sentence improvement",
+    "marks": 1,
+    "en": "Which phrase removes the error in “The principal insisted that the notice was display prominently” while retaining the sense of a demand?",
+    "options": [
+      "had displaying prominently",
+      "be displayed prominently",
+      "is display prominently",
+      "being displayed prominently"
+    ],
+    "key": "B",
+    "explanation": "A demand after insisted that can use the mandative subjunctive. The passive is be displayed because the notice receives the action.",
+    "difficulty": "Advanced",
+    "syllabus": "SSC CPO Paper I 2026 · English Comprehension",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-91",
+    "section": "English Comprehension",
+    "type": "MCQ",
+    "topic": "Antonyms",
+    "marks": 1,
+    "en": "Which word best contrasts with “meticulous” in a description of record keeping?",
+    "options": [
+      "Exacting",
+      "Methodical",
+      "Painstaking",
+      "Slapdash"
+    ],
+    "key": "D",
+    "explanation": "Meticulous implies careful attention to detail. Slapdash suggests hurried and careless execution.",
+    "difficulty": "Hard",
+    "syllabus": "SSC CPO Paper I 2026 · English Comprehension",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-92",
+    "section": "English Comprehension",
+    "type": "MCQ",
+    "topic": "Sentence completion",
+    "marks": 1,
+    "en": "Choose the most logical connector. The original estimate excluded maintenance. ___, the revised budget includes it for five years.",
+    "options": [
+      "By contrast",
+      "In other words",
+      "Similarly",
+      "For instance"
+    ],
+    "key": "A",
+    "explanation": "The second statement reverses the treatment of maintenance. It contrasts with the first instead of restating or illustrating it.",
+    "difficulty": "Hard",
+    "syllabus": "SSC CPO Paper I 2026 · English Comprehension",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-93",
+    "section": "English Comprehension",
+    "type": "MCQ",
+    "topic": "Grammar",
+    "marks": 1,
+    "en": "Which sentence correctly uses the verb “explain” to identify both the information and its recipient?",
+    "options": [
+      "The witness explained the sequence us.",
+      "The witness explained us the sequence.",
+      "The witness explained the sequence to us.",
+      "The witness explained us about the sequence."
+    ],
+    "key": "C",
+    "explanation": "Explain takes the information as its direct object. The recipient follows to, as in explained the sequence to us.",
+    "difficulty": "Hard",
+    "syllabus": "SSC CPO Paper I 2026 · English Comprehension",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-94",
+    "section": "English Comprehension",
+    "type": "MCQ",
+    "topic": "Spelling",
+    "marks": 1,
+    "en": "Identify the incorrectly spelt word.",
+    "options": [
+      "Indispensible",
+      "Compatible",
+      "Responsible",
+      "Accessible"
+    ],
+    "key": "A",
+    "explanation": "The adjective from dispense is indispensable, ending in able. The other three words correctly end in ible.",
+    "difficulty": "Standard",
+    "syllabus": "SSC CPO Paper I 2026 · English Comprehension",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-95",
+    "section": "English Comprehension",
+    "type": "MCQ",
+    "topic": "Vocabulary",
+    "marks": 1,
+    "en": "In “The decision was rescinded before it took effect,” what happened to the decision?",
+    "options": [
+      "It was enforced ahead of time.",
+      "It was clarified in writing.",
+      "It was confirmed without debate.",
+      "It was formally revoked."
+    ],
+    "key": "D",
+    "explanation": "Rescind means cancel or revoke an earlier decision. The time clause indicates that implementation had not yet begun.",
+    "difficulty": "Hard",
+    "syllabus": "SSC CPO Paper I 2026 · English Comprehension",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CPO-01-96",
+    "section": "English Comprehension",
+    "type": "MCQ",
+    "topic": "Comprehension",
+    "marks": 1,
+    "en": "What was the purpose of marking the bed with numbered stakes?",
+    "options": [
+      "To determine which seeds were cheapest",
+      "To predict the exact date of the first rain",
+      "To compare changes at identifiable locations",
+      "To keep visitors away from the footpath"
+    ],
+    "key": "C",
+    "explanation": "The stakes gave the group fixed reference locations. Without these it would be difficult to compare successive observations in the same places.",
+    "difficulty": "Standard",
+    "syllabus": "SSC CPO Paper I 2026 · English Comprehension",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate.",
+    "context": "A gardening group wanted to know why parts of a community flower bed remained bare after the first June rain. The gardeners divided the bed into squares and placed numbered stakes at their corners. Every week they recorded which squares showed new growth. They left the soil untouched, although one volunteer had offered to bring fresh topsoil.\n\nAt first the bare squares seemed to follow the line of a busy footpath. A closer inspection revealed several more beside a wall too far from the path for walkers to tread on them. Water lingered there long after the rest of the bed had dried. The group now wondered whether differences in drainage could account for the pattern."
+  },
+  {
+    "id": "SSC_CPO-01-97",
+    "section": "English Comprehension",
+    "type": "MCQ",
+    "topic": "Inference",
+    "marks": 1,
+    "en": "Which observation challenges the claim that the path was the only cause of bare patches?",
+    "options": [
+      "The first rain fell in June.",
+      "The group returned each week.",
+      "Some bare squares lay beyond the reach of walkers.",
+      "The stakes were numbered."
+    ],
+    "key": "C",
+    "explanation": "If walking alone explained every bare patch, one would not expect the same pattern where nobody stepped. The distant patches provide contrary evidence.",
+    "difficulty": "Advanced",
+    "syllabus": "SSC CPO Paper I 2026 · English Comprehension",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate.",
+    "context": "A gardening group wanted to know why parts of a community flower bed remained bare after the first June rain. The gardeners divided the bed into squares and placed numbered stakes at their corners. Every week they recorded which squares showed new growth. They left the soil untouched, although one volunteer had offered to bring fresh topsoil.\n\nAt first the bare squares seemed to follow the line of a busy footpath. A closer inspection revealed several more beside a wall too far from the path for walkers to tread on them. Water lingered there long after the rest of the bed had dried. The group now wondered whether differences in drainage could account for the pattern."
+  },
+  {
+    "id": "SSC_CPO-01-98",
+    "section": "English Comprehension",
+    "type": "MCQ",
+    "topic": "Vocabulary in context",
+    "marks": 1,
+    "en": "What does “account for” mean in the final sentence?",
+    "options": [
+      "Take responsibility for",
+      "Pay for",
+      "Explain",
+      "Count individually"
+    ],
+    "key": "C",
+    "explanation": "The writer is asking whether differences in drainage can explain the pattern. Financial settlement and personal responsibility do not fit.",
+    "difficulty": "Hard",
+    "syllabus": "SSC CPO Paper I 2026 · English Comprehension",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate.",
+    "context": "A gardening group wanted to know why parts of a community flower bed remained bare after the first June rain. The gardeners divided the bed into squares and placed numbered stakes at their corners. Every week they recorded which squares showed new growth. They left the soil untouched, although one volunteer had offered to bring fresh topsoil.\n\nAt first the bare squares seemed to follow the line of a busy footpath. A closer inspection revealed several more beside a wall too far from the path for walkers to tread on them. Water lingered there long after the rest of the bed had dried. The group now wondered whether differences in drainage could account for the pattern."
+  },
+  {
+    "id": "SSC_CPO-01-99",
+    "section": "English Comprehension",
+    "type": "MCQ",
+    "topic": "Comprehension",
+    "marks": 1,
+    "en": "Why did the group avoid adding fresh soil during the observation period?",
+    "options": [
+      "It might have changed the conditions being studied.",
+      "They had already identified the cause with certainty.",
+      "The gardeners had concluded that all soil was identical.",
+      "It would have made the stakes invisible from the path."
+    ],
+    "key": "A",
+    "explanation": "Adding soil could alter water retention or growth independently of the original site conditions. Leaving it alone preserved the comparison.",
+    "difficulty": "Hard",
+    "syllabus": "SSC CPO Paper I 2026 · English Comprehension",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate.",
+    "context": "A gardening group wanted to know why parts of a community flower bed remained bare after the first June rain. The gardeners divided the bed into squares and placed numbered stakes at their corners. Every week they recorded which squares showed new growth. They left the soil untouched, although one volunteer had offered to bring fresh topsoil.\n\nAt first the bare squares seemed to follow the line of a busy footpath. A closer inspection revealed several more beside a wall too far from the path for walkers to tread on them. Water lingered there long after the rest of the bed had dried. The group now wondered whether differences in drainage could account for the pattern."
+  },
+  {
+    "id": "SSC_CPO-01-100",
+    "section": "English Comprehension",
+    "type": "MCQ",
+    "topic": "Critical reading",
+    "marks": 1,
+    "en": "Which next step would directly test the group's final question?",
+    "options": [
+      "Compare how quickly water drains from matched bare and covered squares.",
+      "Count pedestrians only at the entrance gate.",
+      "List all plants sold at the nearest nursery.",
+      "Replace every stake with one of a different colour."
+    ],
+    "key": "A",
+    "explanation": "The proposed explanation involves drainage. Comparing water movement across comparable squares with different growth addresses that variable directly.",
+    "difficulty": "Hard",
+    "syllabus": "SSC CPO Paper I 2026 · English Comprehension",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate.",
+    "context": "A gardening group wanted to know why parts of a community flower bed remained bare after the first June rain. The gardeners divided the bed into squares and placed numbered stakes at their corners. Every week they recorded which squares showed new growth. They left the soil untouched, although one volunteer had offered to bring fresh topsoil.\n\nAt first the bare squares seemed to follow the line of a busy footpath. A closer inspection revealed several more beside a wall too far from the path for walkers to tread on them. Water lingered there long after the rest of the bed had dried. The group now wondered whether differences in drainage could account for the pattern."
+  }
+]

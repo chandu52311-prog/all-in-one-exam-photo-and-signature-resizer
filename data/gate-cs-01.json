@@ -1,0 +1,1031 @@
+[
+  {
+    "id": "CS01-1",
+    "section": "GA",
+    "topic": "Language",
+    "math": false,
+    "marks": 1,
+    "type": "MCQ",
+    "en": "Choose the grammatically correct completion. The files, together with the index, ___ missing.",
+    "options": [
+      "is",
+      "are",
+      "was",
+      "has been"
+    ],
+    "key": "B",
+    "explanation": "The head noun files is plural. The intervening phrase does not change the agreement."
+  },
+  {
+    "id": "CS01-2",
+    "section": "GA",
+    "topic": "Vocabulary",
+    "math": false,
+    "marks": 1,
+    "type": "MCQ",
+    "en": "An instruction that can be interpreted in more than one way is best described as what?",
+    "options": [
+      "Concise",
+      "Mandatory",
+      "Ambiguous",
+      "Redundant"
+    ],
+    "key": "C",
+    "explanation": "Ambiguity permits multiple interpretations. Brevity alone does not."
+  },
+  {
+    "id": "CS01-3",
+    "section": "GA",
+    "topic": "Percentages",
+    "math": false,
+    "marks": 1,
+    "type": "MCQ",
+    "en": "A reservoir is 15% full. Adding 144 kilolitres raises it to 75%. What is its capacity in kilolitres?",
+    "options": [
+      "180",
+      "216",
+      "240",
+      "288"
+    ],
+    "key": "C",
+    "explanation": "A 60 percentage point rise uses 144 kilolitres. Divide 144 by 0.60 to obtain 240."
+  },
+  {
+    "id": "CS01-4",
+    "section": "GA",
+    "topic": "Reasoning",
+    "math": false,
+    "marks": 1,
+    "type": "MCQ",
+    "en": "P is taller than Q. R is shorter than Q. S is taller than P. Who is shortest?",
+    "options": [
+      "S",
+      "R",
+      "P",
+      "Q"
+    ],
+    "key": "B",
+    "explanation": "The order from tallest to shortest is S, P, Q, R."
+  },
+  {
+    "id": "CS01-5",
+    "section": "GA",
+    "topic": "Counting",
+    "math": false,
+    "marks": 1,
+    "type": "MCQ",
+    "en": "A printer labels pages 1 through 100. How many times does it print the digit zero in these labels?",
+    "options": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "key": "C",
+    "explanation": "The nine positive multiples of ten below 100 each contribute one zero. Page 100 contributes two more."
+  },
+  {
+    "id": "CS01-6",
+    "section": "GA",
+    "topic": "Geometry",
+    "math": false,
+    "marks": 2,
+    "type": "MCQ",
+    "en": "A square wire frame is reshaped into a circle without changing its length. A second square is inscribed in this circle. What fraction of the original square area does the second square occupy?",
+    "options": [
+      "8/π²",
+      "π/4",
+      "4/π²",
+      "2/π"
+    ],
+    "key": "A",
+    "explanation": "For original side s the radius is 2s/π. The inscribed square has diagonal twice this radius and area half the diagonal squared. Divide by s²."
+  },
+  {
+    "id": "CS01-7",
+    "section": "GA",
+    "topic": "Rates",
+    "math": false,
+    "marks": 2,
+    "type": "MCQ",
+    "en": "A train takes 18 seconds to pass a person walking in the same direction at 6 km/h and 15 seconds to pass another walking towards it at 6 km/h. At this speed how long does the train take to clear a 250 m platform?",
+    "options": [
+      "24 s",
+      "27 s",
+      "30 s",
+      "33 s"
+    ],
+    "key": "C",
+    "explanation": "Equal lengths imply 18(v−6)=15(v+6), so v=66 km/h. The train length is 18 times 60/3.6, or 300 m. Clearing 550 m at 66/3.6 m/s takes 30 seconds."
+  },
+  {
+    "id": "CS01-8",
+    "section": "GA",
+    "topic": "Inference",
+    "math": false,
+    "marks": 2,
+    "type": "MCQ",
+    "en": "Every funded team filed a report. At least one funded team used a shared lab. No team using that lab owned a spectrometer. Which conclusion must hold?",
+    "options": [
+      "All reporting teams were funded",
+      "Some reporting team lacked a spectrometer of its own",
+      "No funded team owned a spectrometer",
+      "Every lab user filed a report"
+    ],
+    "key": "B",
+    "explanation": "Take the funded team known to use the lab. It filed a report and owned no spectrometer. The premises impose no such restriction on funded teams outside that lab."
+  },
+  {
+    "id": "CS01-9",
+    "section": "GA",
+    "topic": "Paths",
+    "math": false,
+    "marks": 2,
+    "type": "MCQ",
+    "en": "A robot moves only east or north one unit at a time from (0,0) to (4,3). It must avoid both (1,1) and (3,2). How many routes remain?",
+    "options": [
+      "3",
+      "5",
+      "7",
+      "9"
+    ],
+    "key": "C",
+    "explanation": "Of 35 routes, 2×10 pass the first point and 10×2 pass the second. The 2×3×2 passing both were removed twice. Restoring them gives 35−40+12=7."
+  },
+  {
+    "id": "CS01-10",
+    "section": "GA",
+    "topic": "Work",
+    "math": false,
+    "marks": 2,
+    "type": "MCQ",
+    "en": "A can finish a job in 10 days and B in 15. They alternate full days beginning with B, stopping as soon as the job ends. After four days A doubles the original daily output while B continues unchanged. When does the job finish?",
+    "options": [
+      "End of day 8",
+      "Halfway through day 9",
+      "One third of the way through day 10",
+      "End of day 10"
+    ],
+    "key": "C",
+    "explanation": "In four days they finish one third. Two further pairs of days add 8/15, leaving 2/15. B does 1/15 on day 9. A needs one third of a day for the rest."
+  },
+  {
+    "id": "CS01-11",
+    "section": "CS",
+    "topic": "Sets",
+    "math": true,
+    "marks": 1,
+    "type": "MCQ",
+    "en": "Let A have six elements. How many ordered pairs of subsets (X,Y) satisfy X ⊆ Y ⊆ A and X ≠ Y?",
+    "options": [
+      "635",
+      "664",
+      "665",
+      "729"
+    ],
+    "key": "C",
+    "explanation": "Each element is outside Y, in Y alone or in both. Remove the 2⁶ assignments with no element in Y alone from 3⁶, leaving 665."
+  },
+  {
+    "id": "CS01-12",
+    "section": "CS",
+    "topic": "Graph theory",
+    "math": true,
+    "marks": 1,
+    "type": "MSQ",
+    "en": "A simple graph has eight vertices. Four vertices have degree 5 and the rest have degree 3. Which statements about its complement hold?",
+    "options": [
+      "It has 12 edges",
+      "It is regular",
+      "Its maximum degree is four",
+      "It has an isolated vertex"
+    ],
+    "key": "AC",
+    "explanation": "The degree sum is 32, hence there are 16 edges. The complete graph has 28, leaving 12 in the complement. Each degree d becomes 7−d, so degrees two and four both occur."
+  },
+  {
+    "id": "CS01-13",
+    "section": "CS",
+    "topic": "Logic",
+    "math": true,
+    "marks": 1,
+    "type": "MSQ",
+    "en": "For propositions P and Q, which formulas are tautologies? The arrow denotes material implication.",
+    "options": [
+      "((P → Q) AND P) → Q",
+      "(P → Q) → (Q → P)",
+      "(P → Q) OR (Q → P)",
+      "(P OR Q) → (P AND Q)"
+    ],
+    "key": "AC",
+    "explanation": "The first is modus ponens. Both directions of implication cannot be false at once, so their disjunction always holds. Setting P false and Q true refutes both remaining statements."
+  },
+  {
+    "id": "CS01-14",
+    "section": "CS",
+    "topic": "Combinatorics",
+    "math": true,
+    "marks": 1,
+    "type": "MCQ",
+    "en": "How many onto functions are there from a labelled three-element set to a labelled two-element set?",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "key": "A",
+    "explanation": "There are eight functions. Remove the two constant functions that miss a target."
+  },
+  {
+    "id": "CS01-15",
+    "section": "CS",
+    "topic": "Linear algebra",
+    "math": true,
+    "marks": 1,
+    "type": "MCQ",
+    "en": "A real skew-symmetric matrix has odd order. Find its determinant.",
+    "options": [
+      "1",
+      "-1",
+      "2",
+      "0"
+    ],
+    "key": "D",
+    "explanation": "Transposing preserves determinant, while negating an odd-order matrix reverses its sign. Both can agree only at zero."
+  },
+  {
+    "id": "CS01-16",
+    "section": "CS",
+    "topic": "Architecture",
+    "math": false,
+    "marks": 1,
+    "type": "MCQ",
+    "en": "A 32-bit instruction has an 8-bit opcode and two 5-bit register fields. How many bits remain for an immediate?",
+    "options": [
+      "10",
+      "14",
+      "16",
+      "22"
+    ],
+    "key": "B",
+    "explanation": "Subtract the 8 opcode bits and 10 register bits from the fixed width."
+  },
+  {
+    "id": "CS01-17",
+    "section": "CS",
+    "topic": "Boolean logic",
+    "math": false,
+    "marks": 1,
+    "type": "MCQ",
+    "en": "A circuit has u=A NAND A, v=B NAND C and w=u NAND v. Which expression is the complement of w?",
+    "options": [
+      "A + B′C′",
+      "A′(B′ + C′)",
+      "A(B+C)",
+      "A′BC"
+    ],
+    "key": "B",
+    "explanation": "The first two gates output A′ and (BC)′. Complementing the last NAND gives their product A′(B′+C′)."
+  },
+  {
+    "id": "CS01-18",
+    "section": "CS",
+    "topic": "Data structures",
+    "math": false,
+    "marks": 1,
+    "type": "MCQ",
+    "en": "A perfect binary tree has 31 nodes. How many leaves does it have?",
+    "options": [
+      "15",
+      "31",
+      "16",
+      "8"
+    ],
+    "key": "C",
+    "explanation": "Every internal node has two children. With L leaves there are L−1 internal nodes, so 2L−1 = 31."
+  },
+  {
+    "id": "CS01-19",
+    "section": "CS",
+    "topic": "Algorithms",
+    "math": false,
+    "marks": 1,
+    "type": "MSQ",
+    "en": "Which algorithms give shortest paths from a single source in every connected undirected graph with unit edge weights?",
+    "options": [
+      "Breadth-first search",
+      "Depth-first search tree distances",
+      "Dijkstra",
+      "Bellman–Ford"
+    ],
+    "key": "ACD",
+    "explanation": "BFS explores increasing distance layers. The two weighted shortest-path methods also handle unit weights. DFS need not discover a shortest path first."
+  },
+  {
+    "id": "CS01-20",
+    "section": "CS",
+    "topic": "C programming",
+    "math": false,
+    "marks": 1,
+    "type": "MCQ",
+    "en": "In standard C, what is the result of integer division −17 / 5 under C99 or later?",
+    "options": [
+      "-4",
+      "-3",
+      "3",
+      "4"
+    ],
+    "key": "B",
+    "explanation": "Signed integer division truncates toward zero. The associated remainder is −2."
+  },
+  {
+    "id": "CS01-21",
+    "section": "CS",
+    "topic": "Scheduling",
+    "math": false,
+    "marks": 1,
+    "type": "MCQ",
+    "en": "Ready jobs P,Q,R arrive together in that order with CPU bursts of 5,3,1 units. Which scheduler produces completion times 9,8,5 respectively, with zero dispatch cost?",
+    "options": [
+      "FCFS",
+      "Nonpreemptive shortest job first",
+      "Round robin with quantum 2",
+      "Round robin with quantum 1"
+    ],
+    "key": "C",
+    "explanation": "With quantum two, P runs from 0 to 2 and Q from 2 to 4. R finishes at 5. P runs to 7, Q finishes at 8 and P at 9. With quantum one R would finish at 3."
+  },
+  {
+    "id": "CS01-22",
+    "section": "CS",
+    "topic": "SQL",
+    "math": false,
+    "marks": 1,
+    "type": "MCQ",
+    "en": "Sales has one row per purchase and amount is never NULL. After GROUP BY shop, which HAVING condition selects shops with at least two sales and no sale below 50?",
+    "options": [
+      "COUNT(*) >= 2 AND MAX(amount) >= 50",
+      "COUNT(*) >= 2 AND MIN(amount) >= 50",
+      "SUM(amount) >= 100",
+      "COUNT(*) > 2 AND AVG(amount) >= 50"
+    ],
+    "key": "B",
+    "explanation": "The minimum tests every sale against the threshold. A high maximum, total or mean can mask a low sale. Exactly two sales are allowed."
+  },
+  {
+    "id": "CS01-23",
+    "section": "CS",
+    "topic": "Networks",
+    "math": false,
+    "marks": 1,
+    "type": "MCQ",
+    "en": "A network uses IPv4 prefix /27. How many addresses are in its block including reserved endpoints?",
+    "options": [
+      "32",
+      "30",
+      "27",
+      "64"
+    ],
+    "key": "A",
+    "explanation": "The suffix has five bits. Its 32 patterns include network and broadcast addresses."
+  },
+  {
+    "id": "CS01-24",
+    "section": "CS",
+    "topic": "Language classes",
+    "math": false,
+    "marks": 1,
+    "type": "MCQ",
+    "en": "Which language over {0,1} is nonregular? Here #0 and #1 denote symbol counts.",
+    "options": [
+      "Strings with #0 and #1 of equal parity",
+      "Strings in which every 1 immediately follows a 0",
+      "Strings with (#0−#1) divisible by 3",
+      "Strings with #0 exactly twice #1"
+    ],
+    "key": "D",
+    "explanation": "Finite memory tracks parity, the preceding bit or a residue modulo three. Intersecting the last language with 0*1* yields strings of 2n zeros followed by n ones. Pumping a nonempty prefix of zeros breaks that ratio."
+  },
+  {
+    "id": "CS01-25",
+    "section": "CS",
+    "topic": "Scanning",
+    "math": false,
+    "marks": 1,
+    "type": "MCQ",
+    "en": "A scanner uses longest match. Rules in priority order are token IF for if, token ID for a nonempty lowercase letter sequence, and token EQ for =. Which tokens are emitted for ifif=if?",
+    "options": [
+      "ID EQ IF",
+      "IF IF EQ IF",
+      "ID EQ ID",
+      "IF ID EQ ID"
+    ],
+    "key": "A",
+    "explanation": "The four-letter identifier wins the first match by length. After the equals sign, both rules match two letters and IF wins the priority tie."
+  },
+  {
+    "id": "CS01-26",
+    "section": "CS",
+    "topic": "Algorithms",
+    "math": false,
+    "marks": 1,
+    "type": "MCQ",
+    "en": "A sorted array stores 63 distinct keys. What is the worst number of key probes for a successful standard midpoint binary search?",
+    "options": [
+      "5",
+      "7",
+      "8",
+      "6"
+    ],
+    "key": "D",
+    "explanation": "A perfect search tree of six levels contains 2⁶−1 = 63 positions. The deepest hit requires six probes."
+  },
+  {
+    "id": "CS01-27",
+    "section": "CS",
+    "topic": "Memory",
+    "math": false,
+    "marks": 1,
+    "type": "MCQ",
+    "en": "A cache has 128 sets. How many binary index bits select a set?",
+    "options": [
+      "8",
+      "7",
+      "6",
+      "9"
+    ],
+    "key": "B",
+    "explanation": "A binary index with seven bits distinguishes 128 sets."
+  },
+  {
+    "id": "CS01-28",
+    "section": "CS",
+    "topic": "Arithmetic circuits",
+    "math": false,
+    "marks": 1,
+    "type": "MCQ",
+    "en": "A two-bit ripple adder adds 11 and 01 with carry-in 1. What pair (sum bit, carry-out) does its most significant stage produce?",
+    "options": [
+      "00",
+      "01",
+      "10",
+      "11"
+    ],
+    "key": "B",
+    "explanation": "The low stage adds three ones and propagates carry one. The upper stage adds one, zero and that carry, producing sum zero and carry one."
+  },
+  {
+    "id": "CS01-29",
+    "section": "CS",
+    "topic": "Transport",
+    "math": false,
+    "marks": 1,
+    "type": "MSQ",
+    "en": "On an established TCP connection, which events are possible without violating the service offered to applications?",
+    "options": [
+      "A single application write is delivered across multiple reads",
+      "Two writes are returned in a single read",
+      "The receiver application obtains the same byte twice solely because an ACK was lost",
+      "A later byte is delivered to the application before an earlier byte of the same stream"
+    ],
+    "key": "AB",
+    "explanation": "TCP presents an ordered byte stream. Write boundaries need not be preserved. Sequence numbers support reassembly and suppress duplicated bytes caused by retransmission."
+  },
+  {
+    "id": "CS01-30",
+    "section": "CS",
+    "topic": "Data structures",
+    "math": false,
+    "marks": 1,
+    "type": "NAT",
+    "en": "A FIFO queue receives 5, 9, 4, then removes two items and appends 7. Which item is now at the front?",
+    "options": [],
+    "key": "4",
+    "explanation": "Remove the two earliest insertions, 5 and 9. The new item follows 4.",
+    "tolerance": 1e-07
+  },
+  {
+    "id": "CS01-31",
+    "section": "CS",
+    "topic": "Deadlock",
+    "math": false,
+    "marks": 1,
+    "type": "MSQ",
+    "en": "Every lock has a distinct integer rank. A thread may request a lock only when its rank exceeds the ranks of all locks currently held by that thread. Which properties are still possible?",
+    "options": [
+      "Mutual exclusion",
+      "Holding a lock while waiting for another",
+      "Circular wait among compliant threads",
+      "No forced removal of held locks"
+    ],
+    "key": "ABD",
+    "explanation": "A cycle would require strictly increasing ranks back to the initial rank. The rule does not prevent exclusive ownership, waiting while holding lower locks or voluntary release only."
+  },
+  {
+    "id": "CS01-32",
+    "section": "CS",
+    "topic": "Relational algebra",
+    "math": false,
+    "marks": 1,
+    "type": "MCQ",
+    "en": "Relations Enrolled(s,c) and Required(c) are sets. Required is nonempty. Write S for the set of students in Enrolled. Which expression returns precisely students taking every required course? Here πs projects onto s.",
+    "options": [
+      "S − πs(Enrolled − (S × Required))",
+      "S − πs((S × Required) − Enrolled)",
+      "πs(Enrolled ⋈ Required)",
+      "πs(Enrolled − (S × Required))"
+    ],
+    "key": "B",
+    "explanation": "The product lists every required pair. Subtract actual enrolments to obtain missing pairs, then project to identify students with any omission. Removing those students implements division."
+  },
+  {
+    "id": "CS01-33",
+    "section": "CS",
+    "topic": "Automata",
+    "math": false,
+    "marks": 1,
+    "type": "MCQ",
+    "en": "A DFA over {a,b} accepts exactly the strings containing neither aa nor bbb as a substring. How many states does a smallest complete DFA require?",
+    "options": [
+      "3",
+      "4",
+      "6",
+      "5"
+    ],
+    "key": "D",
+    "explanation": "Use states for start, suffix a, suffix b, suffix bb and a rejecting sink. The four live states are distinguished by which of a, b and bb can still be appended. The empty continuation separates the sink."
+  },
+  {
+    "id": "CS01-34",
+    "section": "CS",
+    "topic": "C arrays",
+    "math": false,
+    "marks": 1,
+    "type": "MCQ",
+    "en": "Given int a[5]={1,2,3,4,5}, for i from 1 to 4 in increasing order execute a[i] += a[i-1]. Then for i from 3 down to 0 execute a[i] = a[i+1] - a[i]. What is the final a[0]?",
+    "options": [
+      "-5",
+      "5",
+      "-1",
+      "2"
+    ],
+    "key": "A",
+    "explanation": "The first pass yields 1,3,6,10,15. The second reads updated entries on its right. The new values from a[3] down are 5, −1, −4, −5."
+  },
+  {
+    "id": "CS01-35",
+    "section": "CS",
+    "topic": "Algorithms",
+    "math": false,
+    "marks": 1,
+    "type": "MSQ",
+    "en": "Which sorting methods have worst-case O(n log n) time in their standard comparison-based versions?",
+    "options": [
+      "Heap sort",
+      "Insertion sort",
+      "Merge sort",
+      "First-element pivot quicksort"
+    ],
+    "key": "AC",
+    "explanation": "Heap operations give a logarithmic bound and merge sort combines balanced halves. The other two can degenerate to quadratic work."
+  },
+  {
+    "id": "CS01-36",
+    "section": "CS",
+    "topic": "Planarity",
+    "math": true,
+    "marks": 2,
+    "type": "MCQ",
+    "en": "A connected simple plane graph has 18 vertices, all of degree 4. Every face including the exterior has boundary length 3 or 4. How many triangular faces are there?",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "12"
+    ],
+    "key": "C",
+    "explanation": "Degree sum 72 gives 36 edges and Euler gives 20 faces. Counting edge sides gives 3t+4(20−t)=72, so t=8."
+  },
+  {
+    "id": "CS01-37",
+    "section": "CS",
+    "topic": "Probability",
+    "math": true,
+    "marks": 2,
+    "type": "NAT",
+    "en": "A fair coin is tossed until the first head. What is the probability that the first head occurs on an even toss, to three decimals?",
+    "options": [],
+    "key": "0.333",
+    "explanation": "Even stopping probabilities start at 1/4 and shrink by a factor of 1/4. The geometric sum is 1/3.",
+    "tolerance": 0.0005
+  },
+  {
+    "id": "CS01-38",
+    "section": "CS",
+    "topic": "Calculus",
+    "math": true,
+    "marks": 2,
+    "type": "NAT",
+    "en": "Find the maximum of x²(1−x) over [0,1] to three decimals.",
+    "options": [],
+    "key": "0.148",
+    "explanation": "The interior stationary point is 2/3. Its value 4/27 exceeds the zero endpoint values.",
+    "tolerance": 0.0005
+  },
+  {
+    "id": "CS01-39",
+    "section": "CS",
+    "topic": "Relations",
+    "math": true,
+    "marks": 2,
+    "type": "MSQ",
+    "en": "On the set of all binary strings define xRy when x occurs as a subsequence of y. The empty string is allowed. Which statements hold?",
+    "options": [
+      "R is a partial order",
+      "Every pair has an upper bound",
+      "A pair can have two incomparable minimal upper bounds",
+      "Every pair has a least upper bound"
+    ],
+    "key": "ABC",
+    "explanation": "Subsequence inclusion is reflexive and transitive. Mutual inclusion forces equal lengths and identical strings. Concatenation is an upper bound. For 0 and 1, both 01 and 10 are minimal and neither is below the other, excluding a least upper bound."
+  },
+  {
+    "id": "CS01-40",
+    "section": "CS",
+    "topic": "Pipelining",
+    "math": false,
+    "marks": 2,
+    "type": "NAT",
+    "en": "An unpipelined circuit has five successive logic delays of 90, 130, 80, 110 and 70 ps. A pipeline must partition them into exactly three nonempty contiguous stages. Each stage adds 20 ps of register overhead. With no stalls and the best partition, how many ps are needed for 48 inputs including fill and drain?",
+    "options": [],
+    "key": "11500",
+    "explanation": "Groups (90), (130,80), (110,70) give maximum delay 210. Any smaller maximum forces both 90 and 130 into singleton groups, leaving 260. Thus the best period is 230 ps and 50 cycles take 11500 ps.",
+    "tolerance": 0
+  },
+  {
+    "id": "CS01-41",
+    "section": "CS",
+    "topic": "Cache tags",
+    "math": false,
+    "marks": 2,
+    "type": "MCQ",
+    "en": "A direct-mapped cache uses 32-bit byte addresses and 64-byte lines. Each line has a tag, one valid bit and one dirty bit. What is the largest power-of-two number of lines whose data and metadata together fit in 34 KiB?",
+    "options": [
+      "256",
+      "512",
+      "1024",
+      "2048"
+    ],
+    "key": "B",
+    "explanation": "With 512 lines the tag needs 32−9−6=17 bits. Each line takes 531 bits and 512 lines use 33984 bytes, below 34816. The data alone for 1024 lines exceeds the budget."
+  },
+  {
+    "id": "CS01-42",
+    "section": "CS",
+    "topic": "Paging",
+    "math": false,
+    "marks": 2,
+    "type": "MSQ",
+    "en": "A two-level 32-bit paging system splits a byte address into 10, 10 and 12 bits. Each allocated table, including the root, occupies 4 KiB. Only virtual pages 0 through 1024 and 3071 through 3072 inclusive are mapped. Lower tables are allocated only when needed. Which statements about the allocated tables are true?",
+    "options": [
+      "There are three lower tables",
+      "Table space totals 20 KiB",
+      "Exactly four root entries point to lower tables",
+      "The pages 3071 and 3072 use the same lower table"
+    ],
+    "key": "BC",
+    "explanation": "Dividing page numbers by 1024 and taking floors gives root indices 0,1,2,3. Four lower tables plus the root occupy 5×4 KiB. The final two mapped pages straddle a root boundary."
+  },
+  {
+    "id": "CS01-43",
+    "section": "CS",
+    "topic": "Paging",
+    "math": false,
+    "marks": 2,
+    "type": "NAT",
+    "en": "Three initially empty frames use LRU on references 1,2,3,1,4,2,1. Find page faults.",
+    "options": [],
+    "key": "5",
+    "explanation": "The first three fault. The next 1 refreshes it. Page 4 evicts 2 and page 2 evicts 3. The final 1 hits.",
+    "tolerance": 1e-07
+  },
+  {
+    "id": "CS01-44",
+    "section": "CS",
+    "topic": "Scheduling",
+    "math": false,
+    "marks": 2,
+    "type": "NAT",
+    "en": "A nonpreemptive shortest-job-first scheduler receives jobs (arrival,burst) in ms as (0,6), (1,5), (2,2), (7,1), (8,4). Ignore switching time. Find the mean turnaround time in ms.",
+    "options": [],
+    "key": "7.2",
+    "explanation": "The first job finishes at 6. The third, fourth, fifth and second finish at 8,9,13,18. Subtract arrivals to obtain turnaround times 6,6,2,5,17. Their sum is 36, so the mean is 7.2.",
+    "tolerance": 0
+  },
+  {
+    "id": "CS01-45",
+    "section": "CS",
+    "topic": "Concurrency",
+    "math": false,
+    "marks": 2,
+    "type": "MSQ",
+    "en": "Two threads each execute one non-atomic increment of a shared integer initially 10. Under sequential consistency, with each increment a read followed by a write of read value plus one, which final values are possible?",
+    "options": [
+      "10",
+      "11",
+      "12",
+      "13"
+    ],
+    "key": "BC",
+    "explanation": "Both may read 10 and write 11, or one reads the other’s completed 11 and writes 12. No write can produce 10 or 13."
+  },
+  {
+    "id": "CS01-46",
+    "section": "CS",
+    "topic": "Loop analysis",
+    "math": false,
+    "marks": 2,
+    "type": "NAT",
+    "en": "For i=1,2,4,...,512, start j at i and repeatedly increment j by i while j ≤ 1000, executing one addition per iteration for the loop body. How many body additions occur in total?",
+    "options": [],
+    "key": "1994",
+    "explanation": "Sum floor(1000/i) over the powers of two. The terms 1000,500,250,125,62,31,15,7,3,1 sum to 1994.",
+    "tolerance": 0
+  },
+  {
+    "id": "CS01-47",
+    "section": "CS",
+    "topic": "Recurrences",
+    "math": false,
+    "marks": 2,
+    "type": "NAT",
+    "en": "For powers of two let T(1)=1 and T(n)=2T(n/2)+n. Find T(16).",
+    "options": [],
+    "key": "80",
+    "explanation": "Each of four internal levels contributes 16 and the 16 leaves contribute one each. Total is 64+16.",
+    "tolerance": 1e-07
+  },
+  {
+    "id": "CS01-48",
+    "section": "CS",
+    "topic": "Spanning trees",
+    "math": false,
+    "marks": 2,
+    "type": "MCQ",
+    "en": "The only edges of an undirected graph are AB=1, BC=2, AC=4, CD=3, BD=6, DE=2, CE=5. Find the minimum total weight of a spanning tree that must contain BD.",
+    "options": [
+      "11",
+      "8",
+      "10",
+      "12"
+    ],
+    "key": "A",
+    "explanation": "Contract the required edge BD of weight 6. The cheapest links for A, C and E cost 1,2,2. They introduce no cycle, so the constrained total is 11."
+  },
+  {
+    "id": "CS01-49",
+    "section": "CS",
+    "topic": "Hashing",
+    "math": false,
+    "marks": 2,
+    "type": "NAT",
+    "en": "Insert 10, 17, 24, 31 into an empty seven-slot table using key modulo 7 and linear probing with indices 0 through 6. At what index does 31 land?",
+    "options": [],
+    "key": "6",
+    "explanation": "All keys start at index 3. The first three occupy 3, 4 and 5 so the last reaches 6.",
+    "tolerance": 1e-07
+  },
+  {
+    "id": "CS01-50",
+    "section": "CS",
+    "topic": "Heaps",
+    "math": false,
+    "marks": 2,
+    "type": "NAT",
+    "en": "A binary heap occupies array positions 1 through 100. How many nodes have exactly one child?",
+    "options": [],
+    "key": "1",
+    "explanation": "Node 50 has child 100 and no position 101. Smaller indices have two children and larger ones have none.",
+    "tolerance": 1e-07
+  },
+  {
+    "id": "CS01-51",
+    "section": "CS",
+    "topic": "Recursion",
+    "math": false,
+    "marks": 2,
+    "type": "NAT",
+    "en": "A function f on nonnegative integers returns 1 for n below 2 and otherwise returns f(n−1)+2f(n−2). No calls are memoized. Find the difference between f(8) and the number of times f(0) is evaluated in computing it.",
+    "options": [],
+    "key": "158",
+    "explanation": "Values from f(2) through f(8) are 3,5,11,21,43,85,171. The factor two multiplies a single return value. Counts of calls to f(0) start 1,0 and each later count sums the previous two. At 8 this is 13, giving 158.",
+    "tolerance": 0
+  },
+  {
+    "id": "CS01-52",
+    "section": "CS",
+    "topic": "Automata",
+    "math": false,
+    "marks": 2,
+    "type": "MCQ",
+    "en": "A minimal complete DFA recognises binary strings with an even number of zeros and a number of ones divisible by three. How many states does it need?",
+    "options": [
+      "2",
+      "3",
+      "5",
+      "6"
+    ],
+    "key": "D",
+    "explanation": "Track two zero parities and three residues for ones. All six pairs are reachable and a suffix completing one pair to acceptance separates it from every other pair."
+  },
+  {
+    "id": "CS01-53",
+    "section": "CS",
+    "topic": "Grammars",
+    "math": false,
+    "marks": 2,
+    "type": "MSQ",
+    "en": "For the grammar S → aSb or SS or ε, which statements are true?",
+    "options": [
+      "It generates aabbab",
+      "It admits more than one parse tree for ab",
+      "It generates abba",
+      "Every generated string has equally many a and b symbols"
+    ],
+    "key": "ABD",
+    "explanation": "Concatenating aabb with ab works. The word ab comes from aSb directly or from SS with an empty sibling. Each rule preserves balance and no prefix can contain more b than a, ruling out abba."
+  },
+  {
+    "id": "CS01-54",
+    "section": "CS",
+    "topic": "Parsing",
+    "math": false,
+    "marks": 2,
+    "type": "MSQ",
+    "en": "Take start symbol E and rules E → T R, R → + T R or ε, T → ( E ) or id. Which symbols belong to FOLLOW(T)?",
+    "options": [
+      "id",
+      "+",
+      "Closing parenthesis",
+      "Opening parenthesis"
+    ],
+    "key": "BC",
+    "explanation": "A nonempty R contributes plus. Since R is nullable, FOLLOW(E) propagates to T, including the closing parenthesis from nested expressions and the end marker. Opening parentheses and identifiers start factors instead."
+  },
+  {
+    "id": "CS01-55",
+    "section": "CS",
+    "topic": "Dependencies",
+    "math": false,
+    "marks": 2,
+    "type": "NAT",
+    "en": "For R(A,B,C,D,E) the only dependencies apart from those implied are AB→C, C→D, D→A and E→B. How many candidate keys are there?",
+    "options": [],
+    "key": "3",
+    "explanation": "E is unavoidable and supplies B. Adding any one of A, C or D completes the cycle and determines everything. E alone cannot enter that cycle. Thus EA, EC and ED are exactly the minimal keys.",
+    "tolerance": 0
+  },
+  {
+    "id": "CS01-56",
+    "section": "CS",
+    "topic": "Databases",
+    "math": false,
+    "marks": 2,
+    "type": "NAT",
+    "en": "Relation R has three rows with join key 1 and two with key 2. S has four with key 1 and five with key 3. Under bag semantics find the inner equijoin row count.",
+    "options": [],
+    "key": "12",
+    "explanation": "Only key 1 is shared. Its three left rows pair with each of four right rows, giving twelve matches.",
+    "tolerance": 1e-07
+  },
+  {
+    "id": "CS01-57",
+    "section": "CS",
+    "topic": "External sorting",
+    "math": false,
+    "marks": 2,
+    "type": "NAT",
+    "en": "A file of 1001 blocks is sorted with 11 buffer blocks. Initial sorted runs each use up to 11 blocks. In every later pass reserve one output buffer and use one per input run. Every pass reads and writes the entire file including the last pass. Find the total number of block transfers.",
+    "options": [],
+    "key": "6006",
+    "explanation": "The initial pass yields 91 runs. Ten-way merging reduces them to 10 and then 1. Three full read-write passes cost 6×1001 transfers.",
+    "tolerance": 0
+  },
+  {
+    "id": "CS01-58",
+    "section": "CS",
+    "topic": "Networks",
+    "math": false,
+    "marks": 2,
+    "type": "NAT",
+    "en": "Transmit a 1500-byte frame on a 12 Mbit/s link across 200 km with propagation speed 2 × 10⁸ m/s. Ignoring overhead, find last-bit arrival time from transmission start in ms.",
+    "options": [],
+    "key": "2",
+    "explanation": "Serialization uses 12000/12000000 s = 1 ms. Propagation adds 200000/(2 × 10⁸) s = 1 ms.",
+    "tolerance": 1e-07
+  },
+  {
+    "id": "CS01-59",
+    "section": "CS",
+    "topic": "Networks",
+    "math": false,
+    "marks": 2,
+    "type": "NAT",
+    "en": "A stop-and-wait link spends 2 ms transmitting a frame with 9 ms one-way propagation. ACK transmission and processing times are negligible. Find utilisation in percent.",
+    "options": [],
+    "key": "10",
+    "explanation": "Each cycle needs 2 + 2 × 9 = 20 ms. The sender transmits for 2 ms of that cycle.",
+    "tolerance": 1e-07
+  },
+  {
+    "id": "CS01-60",
+    "section": "CS",
+    "topic": "Networks",
+    "math": false,
+    "marks": 2,
+    "type": "MCQ",
+    "en": "A Selective Repeat protocol uses equal sender and receiver windows and three-bit sequence numbers. Find the maximum safe window size in frames.",
+    "options": [
+      "3",
+      "4",
+      "7",
+      "8"
+    ],
+    "key": "B",
+    "explanation": "To separate delayed old frames from new arrivals the two windows together cannot exceed the sequence space of eight."
+  },
+  {
+    "id": "CS01-61",
+    "section": "CS",
+    "topic": "Logic synthesis",
+    "math": false,
+    "marks": 2,
+    "type": "MCQ",
+    "en": "A four-variable function with index order ABCD is 1 at 0,2,8,10 and unspecified at 1,3,9,11. All other entries are zero. Which expression is a valid minimum-literal sum of products?",
+    "options": [
+      "B′D′",
+      "B′",
+      "D′",
+      "A′C′"
+    ],
+    "key": "B",
+    "explanation": "Combining the required and unspecified cells fills precisely the half-map with B zero. A constant is impossible because both output values are required. B′D′ is valid but uses an unnecessary literal."
+  },
+  {
+    "id": "CS01-62",
+    "section": "CS",
+    "topic": "Performance",
+    "math": false,
+    "marks": 2,
+    "type": "NAT",
+    "en": "An original CPU spends 60% of execution time in arithmetic, 25% in memory stalls and the rest in control. A redesign doubles arithmetic throughput and removes 40% of stall time, with control time unchanged. It then adds an overhead of 5% of the original total time. Find the percentage reduction in execution time.",
+    "options": [],
+    "key": "35",
+    "explanation": "Relative to 100 original units the redesigned portions cost 30,15 and 15. Add 5 overhead to get 65 units, a reduction of 35%.",
+    "tolerance": 0
+  },
+  {
+    "id": "CS01-63",
+    "section": "CS",
+    "topic": "Algorithms",
+    "math": false,
+    "marks": 2,
+    "type": "MCQ",
+    "en": "For a comparison sorting decision tree with five distinct keys, find the smallest integer lower bound obtained by taking the ceiling of log₂(5!).",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "key": "C",
+    "explanation": "Five factorial is 120. Six binary comparisons distinguish at most 64 leaves, while seven permit 128."
+  },
+  {
+    "id": "CS01-64",
+    "section": "CS",
+    "topic": "File allocation",
+    "math": false,
+    "marks": 2,
+    "type": "NAT",
+    "en": "An inode contains 8 direct pointers, one single-indirect pointer and one double-indirect pointer. Blocks are 1 KiB and pointers are 4 bytes. For a dense file of 521 KiB, how many additional blocks are occupied by pointer tables alone? Exclude the inode.",
+    "options": [],
+    "key": "4",
+    "explanation": "Eight data blocks are direct and 256 need one single-indirect block. The remaining 257 require a double-indirect root and two children, giving four metadata blocks.",
+    "tolerance": 0
+  },
+  {
+    "id": "CS01-65",
+    "section": "CS",
+    "topic": "Stacks",
+    "math": false,
+    "marks": 2,
+    "type": "NAT",
+    "en": "The integers 1 through 5 arrive in increasing order at a stack. Each must be pushed exactly once and popped exactly once. How many distinct output permutations begin with 3 and end with 1?",
+    "options": [],
+    "key": "5",
+    "explanation": "To pop 3 first the stack must hold 1,2,3. Keep 1 untouched until last. The middle outputs are attainable in orders 245,254,425,452,542. The missing 524 would require popping 2 below 4.",
+    "tolerance": 0
+  }
+]

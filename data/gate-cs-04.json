@@ -1,0 +1,1035 @@
+[
+  {
+    "id": "CS04-1",
+    "section": "GA",
+    "math": false,
+    "marks": 1,
+    "topic": "Usage",
+    "en": "Which word completes the sentence? The committee decided to ___ the meeting until all members had arrived.",
+    "options": [
+      "defer",
+      "infer",
+      "confer",
+      "refer"
+    ],
+    "key": "A",
+    "explanation": "To defer is to postpone. Inferring draws a conclusion, conferring involves discussion, and referring directs attention elsewhere.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS04-2",
+    "section": "GA",
+    "math": false,
+    "marks": 1,
+    "topic": "Comparison",
+    "en": "Select the sentence that compares like quantities.",
+    "options": [
+      "The cost of steel is higher than copper.",
+      "Steel costs higher than the price of copper.",
+      "The cost of steel is higher than that of copper.",
+      "The cost of steel is more expensive than copper."
+    ],
+    "key": "C",
+    "explanation": "The pronoun that stands for the cost. Both quantities being compared are then costs, rather than a cost and a material.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS04-3",
+    "section": "GA",
+    "math": false,
+    "marks": 1,
+    "topic": "Fractions",
+    "en": "A ribbon is cut into three pieces. The shortest is one fifth of the total and the longest is twice as long as the middle piece. What fraction is the longest?",
+    "options": [
+      "2/5",
+      "8/15",
+      "3/5",
+      "4/15"
+    ],
+    "key": "B",
+    "explanation": "The two longer pieces share four fifths in the ratio 2 to 1. The larger share is two thirds of four fifths.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS04-4",
+    "section": "GA",
+    "math": false,
+    "marks": 1,
+    "topic": "Spatial reasoning",
+    "en": "On a cube the opposite face pairs are P–Q, R–S and T–U. Which triple cannot meet at a vertex?",
+    "options": [
+      "P,R,T",
+      "Q,S,U",
+      "Q,R,U",
+      "P,T,Q"
+    ],
+    "key": "D",
+    "explanation": "At a vertex one face is chosen from each opposite pair. P and Q lie on parallel planes and cannot meet.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS04-5",
+    "section": "GA",
+    "math": false,
+    "marks": 1,
+    "topic": "Sequences",
+    "en": "An arithmetic progression has seventh term 19 and its first 13 terms sum to S. Which value must S have?",
+    "options": [
+      "133",
+      "228",
+      "247",
+      "Cannot be determined"
+    ],
+    "key": "C",
+    "explanation": "Pairing terms equidistant from the centre gives a mean equal to the seventh term. Thus S is 13 times 19.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS04-6",
+    "section": "GA",
+    "math": false,
+    "marks": 2,
+    "topic": "Data sufficiency",
+    "en": "For nonnegative real x and y, can one determine whether x exceeds y? Statement I says x²+y²=25. Statement II says 2x+y=10. Which is correct?",
+    "options": [
+      "I alone suffices",
+      "II alone suffices",
+      "Both together suffice but neither alone does",
+      "Even both together do not suffice"
+    ],
+    "key": "D",
+    "explanation": "Substitution gives 5x²−40x+75=0. The pairs (3,4) and (5,0) arise, giving opposite comparisons.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS04-7",
+    "section": "GA",
+    "math": false,
+    "marks": 2,
+    "topic": "Sets",
+    "en": "In an office of 80 workers, 45 use the bus, 37 use a train and 26 cycle. Exactly 12 use none and 8 use all three. How many use exactly two modes?",
+    "options": [
+      "16",
+      "24",
+      "32",
+      "40"
+    ],
+    "key": "B",
+    "explanation": "There are 68 users and 108 memberships. The excess of 40 counts each double user once and each triple user twice. Subtract 16 to obtain 24.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS04-8",
+    "section": "GA",
+    "math": false,
+    "marks": 2,
+    "topic": "Optimization",
+    "en": "An open rectangular enclosure beside a straight wall uses 60 m of fencing for its other three sides. One extra fence perpendicular to the wall divides it into two pens. The 60 m includes this divider. What is the largest possible enclosed area in square metres?",
+    "options": [
+      "225",
+      "300",
+      "400",
+      "450"
+    ],
+    "key": "B",
+    "explanation": "With depth d there are three runs of length d and one of length 60−3d. The area d(60−3d) peaks at d=10, giving 300.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS04-9",
+    "section": "GA",
+    "math": false,
+    "marks": 2,
+    "topic": "Inference",
+    "en": "A study found that people who voluntarily attended a budgeting class saved more the next year than those who declined. Which design change best separates the effect of the class from pre-existing motivation?",
+    "options": [
+      "Admit only those already saving regularly",
+      "Measure savings only for attendees",
+      "Randomly assign willing participants to immediate or delayed classes and compare savings before the delayed class",
+      "Double the number of volunteers in the original design"
+    ],
+    "key": "C",
+    "explanation": "Random assignment makes motivation comparable on average. Measuring both groups before the delayed class creates a comparison group that has not yet received instruction.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS04-10",
+    "section": "GA",
+    "math": false,
+    "marks": 2,
+    "topic": "Scheduling",
+    "en": "A printer takes 4 minutes to print a booklet and a binder takes 7 minutes to bind it. A second identical binder is available. Machines work independently and each booklet must be printed before binding. Starting empty, when can the sixth booklet first be finished?",
+    "options": [
+      "28 minutes",
+      "31 minutes",
+      "35 minutes",
+      "42 minutes"
+    ],
+    "key": "B",
+    "explanation": "Printing finishes every four minutes. Alternating binders gives each eight minutes between arrivals, enough for seven minutes of work. The last booklet finishes at 24+7.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS04-11",
+    "section": "CS",
+    "math": true,
+    "marks": 1,
+    "topic": "Algebra",
+    "en": "On the integers define a ⋆ b = a+b−3. Which statements hold?",
+    "options": [
+      "The identity is 3",
+      "The inverse of a is 3−a",
+      "The operation is associative",
+      "The operation is commutative"
+    ],
+    "key": "ACD",
+    "explanation": "Adding 3 and subtracting 3 leaves the other operand unchanged. Both bracketings give a+b+c−6. The inverse must sum with a to 6 before subtraction.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS04-12",
+    "section": "CS",
+    "math": true,
+    "marks": 1,
+    "topic": "Matching",
+    "en": "A bipartite graph has left vertices p,q,r,s and right vertices 1,2,3,4. The left neighbourhoods are {1,2}, {2}, {1,2}, {3,4} respectively. What is the maximum matching size?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "key": "C",
+    "explanation": "The first three vertices have only two possible partners. A matching of p to 1, q to 2 and s to 3 reaches the upper bound of three.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS04-13",
+    "section": "CS",
+    "math": true,
+    "marks": 1,
+    "topic": "Matrices",
+    "en": "A real 3 by 3 matrix has two identical rows and two linearly independent columns. What is the dimension of its solution space for Ax=0?",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "key": "B",
+    "explanation": "Two identical rows bound the rank above by two. The independent columns attain that bound. Subtract the rank from three.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS04-14",
+    "section": "CS",
+    "math": true,
+    "marks": 1,
+    "topic": "Statistics",
+    "en": "A data set has mean 10 and population variance 9. Replace each observation x by 5−2x. Which quantities describe the transformed data?",
+    "options": [
+      "Mean −15",
+      "Variance 18",
+      "Standard deviation 6",
+      "Variance 36"
+    ],
+    "key": "ACD",
+    "explanation": "The transformed mean is 5−20. Standard deviation scales by the absolute multiplier two. Variance scales by four.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS04-15",
+    "section": "CS",
+    "math": true,
+    "marks": 1,
+    "topic": "Calculus",
+    "en": "For f(x)=x³−3x on [0,2], how many distinct points in (0,2) satisfy the mean value theorem equality for this interval?",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "key": "B",
+    "explanation": "The chord slope is one. Solving 3x²−3=1 gives two real roots but only the positive root is in the open interval.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS04-16",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Encoding",
+    "en": "A four-bit reflected Gray code word is 1101. Which unsigned integer does it encode? Convert by copying the leading bit and XORing each remaining Gray bit with the preceding decoded bit.",
+    "options": [
+      "8",
+      "9",
+      "11",
+      "13"
+    ],
+    "key": "B",
+    "explanation": "Starting with one, the decoded bits are 1,0,0,1. Binary 1001 represents nine.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS04-17",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Logic circuits",
+    "en": "A decoder with active-high outputs produces all minterms of three inputs. Connecting output lines 1,2,4 and 7 to an OR gate implements which functions?",
+    "options": [
+      "Odd parity",
+      "Three-input majority",
+      "Sum bit of a full adder",
+      "Carry bit of a full adder"
+    ],
+    "key": "AC",
+    "explanation": "Those indices contain one or three set bits. This is odd parity and hence the sum bit. Majority and carry also require indices with exactly two ones.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS04-18",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "I/O",
+    "en": "A DMA unit transfers 4096 bytes using one bus cycle per four bytes. The bus runs at 100 MHz and DMA receives every fourth cycle during a transfer. Ignoring startup and measuring complete groups of four cycles, how long in microseconds is the transfer?",
+    "options": [
+      "10.24",
+      "16.384",
+      "40.96",
+      "163.84"
+    ],
+    "key": "C",
+    "explanation": "There are 1024 transfers requiring 4096 bus cycles overall. Each cycle takes 0.01 microseconds.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS04-19",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Control unit",
+    "en": "A microinstruction has one field selecting one of 15 mutually exclusive ALU operations or idle. It also has independent single-bit enables for 5 registers and a 7-bit next address. What minimum width in bits is needed?",
+    "options": [
+      "12",
+      "15",
+      "16",
+      "28"
+    ],
+    "key": "C",
+    "explanation": "The 16 ALU choices require four bits. Independent enables consume five more and the next address contributes seven.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS04-20",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Programming",
+    "en": "In C the function void step(int *a,int b){*a+=b; b=*a+1;} is called as step(&x,x) with x initially 4. Which statements are true immediately after the call?",
+    "options": [
+      "x is 8",
+      "The final assignment updates x through b",
+      "The parameter b initially holds a copy of 4",
+      "The call necessarily has undefined behaviour"
+    ],
+    "key": "AC",
+    "explanation": "Both arguments are evaluated before the function body. The pointer accesses x but b is a separate local copy. The second assignment changes only that copy.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS04-21",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Linked lists",
+    "en": "A list consists of a tail of 3 nodes leading into a cycle of 5 nodes. Two cursors start at the head and move respectively one and two links per round. After how many positive rounds do they first meet?",
+    "options": [],
+    "key": "5",
+    "explanation": "Once both are in the cycle, the difference in travelled links must be a multiple of five. Round five is the first such round after the slow cursor enters.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS04-22",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Algorithms",
+    "en": "A deterministic algorithm processes n records by building a binary heap in linear time and repeatedly extracting its minimum until empty. All keys are distinct, and it uses only comparisons to order them. What is the tight worst-case total running time?",
+    "options": [
+      "Θ(log n)",
+      "Θ(n)",
+      "Θ(n log n)",
+      "Θ(n²)"
+    ],
+    "key": "C",
+    "explanation": "Extraction costs at most logarithmic time per record. Reading the extracted keys in order sorts the original input, so the comparison sorting lower bound supplies the matching worst-case lower bound.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS04-23",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Merging",
+    "en": "Two sorted lists each contain four keys, with all eight keys distinct. A merge compares the current smallest remaining keys and moves the smaller to the output. Once one list is empty it copies the other without comparisons. What is the maximum number of key comparisons?",
+    "options": [],
+    "key": "7",
+    "explanation": "Each comparison emits one key. When one key remains no comparison is needed. Alternating the two lists in sorted order forces seven comparisons.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS04-24",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Automata",
+    "en": "A DFA has states 0,1,2, starts at 0 and accepts only at 0. Reading a bit b moves state i to (2i+b) mod 3. Which inputs are accepted?",
+    "options": [
+      "ε",
+      "101",
+      "110",
+      "1001"
+    ],
+    "key": "ACD",
+    "explanation": "The state is the binary value modulo three. Empty input gives zero, and the nonempty values are five, six and nine.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS04-25",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Parsing",
+    "en": "Which grammar transformation directly removes immediate left recursion from E → E + n or n, preserving its language? The start symbol remains E.",
+    "options": [
+      "E → n R and R → + n R or ε",
+      "E → n R and R → n + R or ε",
+      "E → + n E or n",
+      "E → n + E or ε"
+    ],
+    "key": "A",
+    "explanation": "Every sentence consists of one n followed by zero or more copies of + n. Only the first grammar describes exactly this form.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS04-26",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Memory",
+    "en": "A system uses 8 KiB pages. Its fully associative TLB holds 128 translations for distinct pages of one process. What is the largest virtual memory span in MiB it can cover without gaps?",
+    "options": [
+      "1",
+      "4",
+      "8",
+      "128"
+    ],
+    "key": "A",
+    "explanation": "Consecutive translations cover 128 times 8 KiB, which is 1024 KiB or one MiB.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS04-27",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Operating systems",
+    "en": "A process blocks waiting for disk input. Which events may occur before it next runs?",
+    "options": [
+      "Another process runs",
+      "Its disk request finishes",
+      "It becomes ready but remains off the CPU",
+      "It executes its next user instruction while still blocked"
+    ],
+    "key": "ABC",
+    "explanation": "Blocking releases the CPU. Completion can put the process in the ready queue, but dispatch may be delayed. User execution requires a running process.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS04-28",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Transactions",
+    "en": "A schedule is strict in the database recovery sense. Which properties follow?",
+    "options": [
+      "No transaction reads an uncommitted write by another",
+      "Every transaction is read-only",
+      "The schedule is recoverable",
+      "No transaction overwrites another active transaction's uncommitted write"
+    ],
+    "key": "ACD",
+    "explanation": "Strictness blocks both reads and writes of a value written by an uncommitted transaction until it ends. This prevents dirty reads and therefore also ensures recoverability.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS04-29",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "ER model",
+    "en": "Each employee belongs to exactly one department and each department has at least two employees. With 39 employees, what is the largest possible number of departments?",
+    "options": [
+      "18",
+      "20",
+      "21",
+      "19"
+    ],
+    "key": "D",
+    "explanation": "Each department consumes at least two distinct employee assignments. Nineteen pairs fit and the one remaining employee can join an existing department.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS04-30",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "SQL",
+    "en": "Table A has 4 rows and B has 7 rows. If the tables share no attribute names, what is the cardinality of their natural join under set semantics?",
+    "options": [],
+    "key": "28",
+    "explanation": "Without common names there is no equality test to restrict pairs. The result is the Cartesian product of four and seven tuples.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS04-31",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Network performance",
+    "en": "A packet traverses a single link. Holding its length, distance and propagation speed fixed, which delays must decrease when the transmission rate doubles?",
+    "options": [
+      "Propagation delay",
+      "Serialization delay",
+      "Processing delay",
+      "All three delays"
+    ],
+    "key": "B",
+    "explanation": "Serialization is packet bits divided by rate. Propagation depends on distance and signal speed. No processing speed change is implied.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS04-32",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Web protocols",
+    "en": "A browser requests a resource using HTTP and has no cached address for its host name. Which statements hold under ordinary DNS resolution and HTTP/1.1 over TCP?",
+    "options": [
+      "A DNS query can obtain an address",
+      "A TCP connection may serve more than one request",
+      "HTTP mandates a fresh connection for every object",
+      "DNS necessarily carries the requested object body"
+    ],
+    "key": "AB",
+    "explanation": "DNS resolves the name. Persistent HTTP connections permit reuse, and the object body comes from the HTTP server.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS04-33",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Hashing",
+    "en": "A hash function maps keys to the remainder modulo 13. Which key pairs necessarily collide under this function?",
+    "options": [
+      "−1 and 12 using nonnegative residues",
+      "17 and 43",
+      "13 and 27",
+      "0 and 39"
+    ],
+    "key": "ABD",
+    "explanation": "Two integers collide when their difference is a multiple of 13. The absolute differences are 13,26,14 and 39.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS04-34",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Compiler design",
+    "en": "In a parse tree for E → E + T or T and T → id, how many nonterminal nodes occur in the derivation of id+id+id?",
+    "options": [],
+    "key": "6",
+    "explanation": "There are three E nodes in the left spine and one T for each identifier. The plus signs and identifiers are terminals.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS04-35",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "File systems",
+    "en": "A file occupies four 1024-byte data blocks, numbered 15,8,40,9 in logical order. With zero-based byte offsets, in which disk block does file offset 2048 lie?",
+    "options": [
+      "8",
+      "9",
+      "15",
+      "40"
+    ],
+    "key": "D",
+    "explanation": "The first two blocks cover offsets 0 through 2047. The next byte starts the third logical block, stored in physical block 40.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS04-36",
+    "section": "CS",
+    "math": true,
+    "marks": 2,
+    "topic": "Generating functions",
+    "en": "How many nonnegative integer triples (x,y,z) satisfy x+y+z=10, x≤3 and y≤4?",
+    "options": [
+      "12",
+      "20",
+      "24",
+      "66"
+    ],
+    "key": "B",
+    "explanation": "Choose x in four ways and y in five. Their sum never exceeds seven, so each such choice gives exactly one nonnegative z. Equivalently this is the coefficient of t¹⁰ in (1+t+t²+t³)(1+t+t²+t³+t⁴)/(1−t).",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS04-37",
+    "section": "CS",
+    "math": true,
+    "marks": 2,
+    "topic": "LU factorization",
+    "en": "With unit diagonal L and no pivoting, factor the matrix with rows (2,4,2), (4,9,7), (2,7,12) as LU. Find the bottom-right entry of U.",
+    "options": [],
+    "key": "1",
+    "explanation": "Subtract twice row one from row two and row one from row three. The new rows are (0,1,3) and (0,3,10). Subtract three times the second from the third, leaving the pivot 1.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS04-38",
+    "section": "CS",
+    "math": true,
+    "marks": 2,
+    "topic": "Conditional probability",
+    "en": "A factory receives 60% of parts from A and 40% from B. Their defect rates are 1% and 3% respectively. A test flags 90% of defective parts and 10% of good parts, independently of supplier given quality. What is the probability that a randomly selected part comes from B and is flagged? Give four decimal places.",
+    "options": [],
+    "key": "0.0496",
+    "explanation": "Within B the flag probability is 0.03×0.9+0.97×0.1=0.124. Multiplying by the supplier probability 0.4 gives 0.0496. Conditioning on a flag instead would require normalization.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS04-39",
+    "section": "CS",
+    "math": true,
+    "marks": 2,
+    "topic": "Graph theory",
+    "en": "A connected undirected graph has 7 vertices. Removing a particular bridge splits it into complete graphs on three and four vertices. How many spanning trees did the original graph have?",
+    "options": [],
+    "key": "48",
+    "explanation": "Every spanning tree contains the bridge and independently chooses a spanning tree in each clique. A triangle has three. K4 has four stars and 4!/2 paths, giving sixteen. Multiply 3 by 16.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS04-40",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Sequential circuits",
+    "en": "A two-bit register AB uses simultaneous updates A(next)=A XOR B and B(next)=NOT B. Starting from 00, which statements hold?",
+    "options": [
+      "State 10 is visited before the first return to 00",
+      "The least positive period is 4",
+      "Exactly one of the four states is unreachable",
+      "After 2026 transitions the state is 10"
+    ],
+    "key": "ABD",
+    "explanation": "The sequence is 00,01,10,11,00. It visits all states and repeats every four transitions. The remainder of 2026 divided by four is two.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS04-41",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Arithmetic",
+    "en": "Unsigned eight-bit integers x and y sum to 302 in ordinary arithmetic. Their eight-bit representations are instead interpreted as signed two's complement. Which signed sums are possible before truncation?",
+    "options": [
+      "46",
+      "−210",
+      "302",
+      "−82"
+    ],
+    "key": "AB",
+    "explanation": "At least one high bit is set. If exactly one is set subtract 256, as for 202 and 100. If both are set subtract 512, as for 151 and 151. These exhaust the possible corrections.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS04-42",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Architecture",
+    "en": "A processor uses 16-bit instructions with 16 registers. A two-register instruction uses two four-bit register fields. A one-register instruction uses one such field. If there are 250 distinct two-register operations and no other formats, what is the maximum number of one-register operations under an expanding opcode scheme?",
+    "options": [],
+    "key": "96",
+    "explanation": "There are 256 eight-bit prefixes. After allocating 250 of them, each of six remaining prefixes has four further opcode bits. The resulting capacity is 6×16.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS04-43",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Cache mapping",
+    "en": "An empty direct-mapped cache has eight 16-byte lines. A loop makes three passes over byte addresses 0,16,128,32,144,48 in that order. No other data is accessed. How many cache hits occur?",
+    "options": [
+      "0",
+      "2",
+      "4",
+      "6"
+    ],
+    "key": "C",
+    "explanation": "Blocks 0 and 8 compete for line zero and blocks 1 and 9 compete for line one. They miss on every pass. Blocks 2 and 3 stay resident after their first accesses, yielding two hits on each later pass.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS04-44",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Pipelining",
+    "en": "A branch predictor starts with a two-bit counter at 1. States 2 and 3 predict taken. Taken increments and not taken decrements, saturating at 3 and 0. Outcomes for one branch are T,T,N,N,N,T,T,T,N. How many wrong predictions occur?",
+    "options": [],
+    "key": "6",
+    "explanation": "Before the nine outcomes the counter values are 1,2,3,2,1,0,1,2,3. Predictions fail at positions 1,3,4,6,7,9. The predictor uses the old counter before updating.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS04-45",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "C arrays",
+    "en": "An array initially stores 2,0,4,1,3 at indices 0 through 4. In ascending index order execute a[i]=a[a[i]] once for each i. Which is the resulting array?",
+    "options": [
+      "4,2,3,0,1",
+      "4,4,3,4,4",
+      "4,4,3,0,1",
+      "4,2,3,4,4"
+    ],
+    "key": "B",
+    "explanation": "The first update places 4 at index 0. The second reads that new value. The third reads a[4]=3. The last two read the updated entries a[1] and a[3], both equal to four.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS04-46",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Programming",
+    "en": "For nonnegative n, function h(n) returns 0 for n=0. Otherwise it returns 10 times h(floor(n/2)) plus n mod 2. Assume sufficient integer range. Which statements hold?",
+    "options": [
+      "h(12)=1100 in decimal notation",
+      "The last decimal digit equals the parity bit of n",
+      "h(n) has exactly n decimal digits for positive n",
+      "The recursion depth is logarithmic for large n"
+    ],
+    "key": "ABD",
+    "explanation": "The recurrence appends the low binary bit to the representation of the quotient. The decimal digits spell the binary representation, and each call halves its argument.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS04-47",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Trees",
+    "en": "A binary tree contains 8 leaves. Exactly five nodes have only one child. Every other internal node has two children. How many null child pointers are there if every node stores two child pointers?",
+    "options": [],
+    "key": "21",
+    "explanation": "Eight leaves imply seven two-child nodes by edge counting. With five unary nodes there are twenty nodes in total. Of forty pointers, nineteen are edges. The remaining twenty-one are null.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS04-48",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Dynamic programming",
+    "en": "A string of digits is decoded using 1 through 26 for the letters A through Z. A code cannot begin with 0. How many decodings are there for 121021?",
+    "options": [],
+    "key": "4",
+    "explanation": "The 0 forces 10, leaving the prefix 12 and suffix 21, each with two choices. Their product is four.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS04-49",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Greedy algorithms",
+    "en": "Activities use half-open intervals [0,3), [1,4), [3,5), [4,7), [5,8), [7,9), [8,10). Which claims hold?",
+    "options": [
+      "At most four can be scheduled without overlap on one machine",
+      "Three machines are necessary to run all activities",
+      "Earliest finishing time first can select four",
+      "An optimal four-activity schedule can include [1,4)"
+    ],
+    "key": "AC",
+    "explanation": "The earliest-finish rule selects [0,3), [3,5), [5,8), [8,10) and is optimal by exchanging the first chosen finish. Starting at [1,4) allows only two more. The intervals never have more than two simultaneous occupants.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS04-50",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Algorithms",
+    "en": "An array of n distinct elements, n a power of two at least eight, is processed by a balanced knockout tournament to find the minimum. Which expression gives the number of additional comparisons sufficient to find the second smallest by comparing only the direct losers to the winner, with no redundant comparisons?",
+    "options": [
+      "n−2",
+      "log₂ n",
+      "log₂ n−1",
+      "n/2"
+    ],
+    "key": "C",
+    "explanation": "The winner defeats log₂ n opponents directly. Only these can be second smallest. A linear minimum search over the losers costs one fewer comparison than their number.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS04-51",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Graph algorithms",
+    "en": "A directed graph has weighted arcs s→a(1), s→b(2), a→c(3), b→c(2), a→b(1), c→t(2), b→t(4). How many distinct shortest paths lead from s to t?",
+    "options": [],
+    "key": "5",
+    "explanation": "There are two shortest ways to b of cost two. Vertex c has three shortest ways of cost four, one via a directly and two via b. Both c and b can reach t at total cost six, so the counts add to five.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS04-52",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Regular languages",
+    "en": "Let L contain binary strings having no two consecutive 1s. Which statements hold?",
+    "options": [
+      "The number of length-five strings in L is 13",
+      "L is closed under concatenation",
+      "Its complement is recognized by a three-state complete DFA",
+      "Every substring of a word in L also lies in L"
+    ],
+    "key": "ACD",
+    "explanation": "Valid counts start at 1,2 and follow the Fibonacci recurrence, giving 13 for length five. Joining 1 to 1 fails. A machine tracks a safe ending, a trailing 1 or a previously seen 11. Taking a substring cannot create adjacency.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS04-53",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Pushdown automata",
+    "en": "Consider the languages over {a,b,c} given below. Which are context-free? Exponents m and n range independently over nonnegative integers.",
+    "options": [
+      "aⁿbⁿcᵐ",
+      "aⁿbᵐcⁿ",
+      "aⁿbⁿcⁿ",
+      "aᵐbⁿcⁿ"
+    ],
+    "key": "ABD",
+    "explanation": "A stack can match any chosen pair of blocks while ignoring the third block. Matching all three is impossible for a context-free language. In the pumping lemma witness with three equal long blocks the pumped region reaches at most two blocks.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS04-54",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Compiler design",
+    "en": "For the grammar S → A a or b A c or d c or b d a, A → d, which claims hold?",
+    "options": [
+      "FOLLOW(A) contains both a and c",
+      "SLR parsing encounters a shift-reduce conflict after d at the start",
+      "The grammar is ambiguous because d is a prefix of dc",
+      "An LR(1) item can distinguish reduction on a from shifting c after the initial d"
+    ],
+    "key": "ABD",
+    "explanation": "FOLLOW(A) contains a and c from its two uses. After an initial d, SLR permits reduction on c as well as shifting it. The precise reduction lookahead is only a. The four generated words da, bdc, dc and bda each have one derivation.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS04-55",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Data flow",
+    "en": "A block performs p=a+b, q=p*c, r=a+b, a=q+1, s=a+b, t=r+s. Assume ordinary integer operations, distinct variables and no aliases. Only t is needed after the block. Which optimizations preserve the result for all inputs without overflow?",
+    "options": [
+      "Replace r=a+b with r=p",
+      "Replace s=a+b with s=p",
+      "Delete q=p*c without any replacement",
+      "After replacing r by p throughout its uses, remove the assignment to r"
+    ],
+    "key": "AD",
+    "explanation": "The first sum is still available at r. Redefining a kills that fact before s. The computation of q feeds a and remains necessary. Reusing p eliminates the temporary r.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS04-56",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Operating systems",
+    "en": "A single processor runs a repeating sequence of 5 ms CPU work and 15 ms I/O per process. I/O requests can overlap without limit. Identical processes begin ready and use nonpreemptive CPU bursts with no dispatch overhead. How many processes are necessary and sufficient for continuous CPU use in a periodic schedule?",
+    "options": [],
+    "key": "4",
+    "explanation": "Each process can occupy the CPU at most one quarter of the time. Four processes scheduled in rotation exactly fill the twenty milliseconds between successive starts of one process.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS04-57",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Deadlock",
+    "en": "There are five identical reusable resource units. Each process may hold up to three units and requests one unit at a time. A process releases its units after obtaining its maximum and finishing. What is the largest number of such processes for which resource deadlock is impossible under any request sequence?",
+    "options": [],
+    "key": "2",
+    "explanation": "Two processes can hold at most four units while both still need more, leaving one for completion. With three processes an allocation of 2,2,1 exhausts the units and all three can wait.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS04-58",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Page replacement",
+    "en": "An initially empty four-frame working set is managed by LRU. The reference stream is 2,3,2,1,5,2,4,5,3,2,5. Which pages occupy the most and least recently used positions at the end, respectively?",
+    "options": [
+      "5 and 4",
+      "5 and 1",
+      "2 and 4",
+      "5 and 3"
+    ],
+    "key": "A",
+    "explanation": "Reading backward from the end, the first four distinct pages are 5,2,3,4. The first is most recent and the fourth least recent.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS04-59",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "File systems",
+    "en": "A filesystem stores 16 GiB of disk space in 4 KiB blocks. A bitmap records one allocation bit per block. How many 4 KiB blocks does that bitmap require?",
+    "options": [],
+    "key": "128",
+    "explanation": "There are 2²² blocks. The same number of bits occupies 2¹⁹ bytes. Dividing by 2¹² bytes per block gives 128 bitmap blocks.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS04-60",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Database recovery",
+    "en": "A deferred-update database keeps an initial value X=10 on disk. T1 commits setting X=25, T2 subsequently commits setting X=18, and T3 logs X=7 but does not commit. A crash occurs before any data page is written. What value should X have after recovery?",
+    "options": [
+      "18",
+      "10",
+      "25",
+      "7"
+    ],
+    "key": "A",
+    "explanation": "Redo committed updates in log order. The first writes 25 and the second replaces it with 18. Deferred updates leave no uncommitted data page to undo.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS04-61",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Database theory",
+    "en": "Let R(A,B,C,D) have A→B, B→C and AC→D. Which assertions hold for this dependency set?",
+    "options": [
+      "A alone determines every attribute",
+      "C is extraneous on the left of AC→D",
+      "B is a candidate key",
+      "Replacing AC→D by A→D gives an equivalent set"
+    ],
+    "key": "ABD",
+    "explanation": "Starting with A one obtains B, then C and finally D. Thus A already suffices for D. The shortened dependency implies the original by augmentation. Starting with B cannot produce A.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS04-62",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Indexing",
+    "en": "A sorted file has 100000 fixed-size records, 20 per data block. A sparse primary index has one entry per data block and fits 50 entries per index block. Build further sparse levels until a single root block remains. How many index blocks in total are required?",
+    "options": [],
+    "key": "103",
+    "explanation": "There are 5000 data blocks. The bottom index uses 100 blocks, the next uses two, and the root uses one. Exclude the original data blocks.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS04-63",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Routing",
+    "en": "Router X has neighbours A, B and C at respective link costs 2,5,1. Their advertised distances to destination D are 6,2,9. Later only B changes its advertised distance to 11. What is the increase in X's minimum distance to D after recomputing its distance vector?",
+    "options": [],
+    "key": "1",
+    "explanation": "Initial candidate costs are 8,7,10. After the change they are 8,16,10. The best cost rises from seven to eight as the preferred next hop changes to A.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS04-64",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "CIDR",
+    "en": "Which single CIDR block is the smallest that contains all addresses from 192.168.14.0 through 192.168.17.255 inclusive?",
+    "options": [
+      "192.168.14.0/22",
+      "192.168.0.0/19",
+      "192.168.16.0/20",
+      "192.168.0.0/18"
+    ],
+    "key": "B",
+    "explanation": "Third octets 14 and 17 are 00001110 and 00010001. They share only three leading bits, giving a prefix of 16+3=19. The /18 also covers the interval but is larger.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS04-65",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Network performance",
+    "en": "A browser starts without a TCP connection but already knows the server address. A small HTML response identifies four small objects on the same server. Using one persistent HTTP/1.1 connection without pipelining, ignoring TLS, processing and transmission times, how many round trips are needed from the start of connection setup through receipt of all four objects?",
+    "options": [],
+    "key": "6",
+    "explanation": "One round trip establishes TCP. A second obtains the HTML. Four sequential object requests require four more round trips, for a total of six.",
+    "type": "NAT",
+    "tolerance": 0
+  }
+]

@@ -6,7 +6,7 @@
 
 if (window.pdfjsLib) {
   pdfjsLib.GlobalWorkerOptions.workerSrc =
-    'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+    '/vendor/pdf.worker.min.js';
 }
 
 const PDFSuite = {
@@ -23,6 +23,16 @@ const PDFSuite = {
 
   init() {
     this.renderUI();
+
+    const tool = location.hash.slice(1);
+    if (tool && document.getElementById('tool-btn-'+tool) && tool !== this.activeTool) this.setTool(tool);
+    else document.querySelectorAll('.pdf-tool-card').forEach(b => {
+      b.setAttribute('aria-pressed', String(b.id === 'tool-btn-'+this.activeTool));
+    });
+    window.addEventListener('hashchange', () => {
+      const next = location.hash.slice(1);
+      if (document.getElementById('tool-btn-'+next) && this.activeTool !== next) this.setTool(next);
+    });
   },
 
   revokeLastUrl() {
@@ -63,7 +73,7 @@ const PDFSuite = {
     const btn = document.getElementById('pdf-process-btn');
     if (btn && this.activeTool === 'compress') {
       btn.disabled = this.uploadedFiles.length === 0;
-      btn.innerHTML = `<i data-lucide="sparkles" class="w-4 h-4"></i><span>Optimize PDF for Maximum Size</span>`;
+      btn.innerHTML = `<i data-lucide="sparkles" class="w-4 h-4"></i><span>Compress PDF</span>`;
       if (window.lucide) lucide.createIcons();
     }
   },
@@ -107,45 +117,45 @@ const PDFSuite = {
           <div>
             <h2 class="font-heading font-bold text-lg sm:text-xl text-white flex items-center">
               <i data-lucide="file-cog" class="w-5 h-5 text-amber-400 mr-2 shrink-0"></i>
-              PDF Fast Studio (100% In-Browser Privacy)
+              Choose a PDF tool
             </h2>
-            <p class="text-xs text-slate-400">Zero Server Uploads: Fast &amp; Safe Certificate Formatter</p>
+            <p class="text-xs text-slate-400">Files stay on your device.</p>
           </div>
           <button type="button" onclick="switchZone('resizer-zone')" class="text-xs text-slate-300 hover:text-amber-300 flex items-center space-x-1 cursor-pointer shrink-0">
             <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i>
-            <span>Back to Resizer</span>
+            <span>Photo &amp; signature</span>
           </button>
         </div>
 
         <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-2.5 sm:gap-3 mt-5">
           <button type="button" onclick="PDFSuite.setTool('compress')" id="tool-btn-compress" class="pdf-tool-card p-3 rounded-xl border border-amber-400 bg-amber-500/20 text-center transition cursor-pointer">
             <i data-lucide="minimize-2" class="w-5 h-5 text-amber-300 mx-auto mb-1"></i>
-            <h4 class="font-bold text-xs text-white">Compress</h4>
-            <p class="text-[10px] text-amber-200">Maximum 100/200/300 KB</p>
+            <h4 class="font-bold text-xs text-white">Compress PDF</h4>
+            <p class="text-[10px] text-amber-200">Set a size limit</p>
           </button>
 
           <button type="button" onclick="PDFSuite.setTool('merge')" id="tool-btn-merge" class="pdf-tool-card p-3 rounded-xl border border-white/10 bg-white/5 text-center hover:bg-white/10 transition cursor-pointer">
             <i data-lucide="git-merge" class="w-5 h-5 text-slate-300 mx-auto mb-1"></i>
-            <h4 class="font-bold text-xs text-white">Merge PDF</h4>
-            <p class="text-[10px] text-slate-400">Combine Memos</p>
+            <h4 class="font-bold text-xs text-white">Merge PDFs</h4>
+            <p class="text-[10px] text-slate-400">Combine files</p>
           </button>
 
           <button type="button" onclick="PDFSuite.setTool('img2pdf')" id="tool-btn-img2pdf" class="pdf-tool-card p-3 rounded-xl border border-white/10 bg-white/5 text-center hover:bg-white/10 transition cursor-pointer">
             <i data-lucide="images" class="w-5 h-5 text-slate-300 mx-auto mb-1"></i>
-            <h4 class="font-bold text-xs text-white">Image to PDF</h4>
-            <p class="text-[10px] text-slate-400">Clean A4 Scan</p>
+            <h4 class="font-bold text-xs text-white">Images to PDF</h4>
+            <p class="text-[10px] text-slate-400">Create A4 pages</p>
           </button>
 
           <button type="button" onclick="PDFSuite.setTool('pdf2img')" id="tool-btn-pdf2img" class="pdf-tool-card p-3 rounded-xl border border-white/10 bg-white/5 text-center hover:bg-white/10 transition cursor-pointer">
             <i data-lucide="file-image" class="w-5 h-5 text-slate-300 mx-auto mb-1"></i>
             <h4 class="font-bold text-xs text-white">PDF to JPG</h4>
-            <p class="text-[10px] text-slate-400">Extract Page JPG</p>
+            <p class="text-[10px] text-slate-400">Save one page</p>
           </button>
 
           <button type="button" onclick="PDFSuite.setTool('split')" id="tool-btn-split" class="pdf-tool-card p-3 rounded-xl border border-white/10 bg-white/5 text-center hover:bg-white/10 transition cursor-pointer">
             <i data-lucide="scissors" class="w-5 h-5 text-slate-300 mx-auto mb-1"></i>
-            <h4 class="font-bold text-xs text-white">Split Pages</h4>
-            <p class="text-[10px] text-slate-400">Extract Range</p>
+            <h4 class="font-bold text-xs text-white">Extract pages</h4>
+            <p class="text-[10px] text-slate-400">Choose a range</p>
           </button>
         </div>
 
@@ -166,11 +176,14 @@ const PDFSuite = {
   },
 
   setTool(tool) {
+    if (this.activeTool === tool && document.querySelector('#pdf-workspace input')) return;
     this.invalidateCompression();
     this.activeTool = tool;
+    if (typeof location !== 'undefined') history.replaceState(null, '', '#'+tool);
     this.uploadedFiles = [];
 
     document.querySelectorAll('.pdf-tool-card').forEach(b => {
+      b.setAttribute('aria-pressed', String(b.id === 'tool-btn-'+tool));
       b.classList.remove('border-amber-400', 'bg-amber-500/20');
       b.classList.add('border-white/10', 'bg-white/5');
     });
@@ -199,15 +212,15 @@ const PDFSuite = {
               `).join('')}
             </div>
           </div>
-          <div id="pdf-drop-box" onclick="document.getElementById('pdfFileInput').click()" class="border-2 border-dashed border-amber-400/40 hover:border-amber-300 rounded-xl p-6 sm:p-8 text-center cursor-pointer bg-white/[0.02] transition">
+          <div id="pdf-drop-box" tabindex="0" role="button" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click()}" onclick="document.getElementById('pdfFileInput').click()" class="border-2 border-dashed border-amber-400/40 hover:border-amber-300 rounded-xl p-6 sm:p-8 text-center cursor-pointer bg-white/[0.02] transition">
             <i data-lucide="minimize-2" class="w-9 h-9 text-amber-300 mx-auto mb-2"></i>
-            <p class="text-sm font-semibold text-white break-all" id="pdf-file-label">Click to Select Certificate PDF</p>
+            <p class="text-sm font-semibold text-white break-all" id="pdf-file-label">Choose a PDF</p>
             <p class="text-[11px] text-slate-400 mt-1">Lossless cleanup first, then adaptive image compression. Selectable text and vectors stay intact; image-heavy files are processed locally in a cancellable worker.</p>
             <input type="file" id="pdfFileInput" class="hidden" accept="application/pdf,.pdf" onchange="PDFSuite.handleFileSelect(event)">
           </div>
           <button type="button" id="pdf-process-btn" onclick="PDFSuite.processCompress()" disabled class="w-full py-3.5 rounded-xl bg-slate-800 text-slate-400 font-extrabold text-xs cursor-not-allowed transition flex items-center justify-center space-x-2">
             <i data-lucide="sparkles" class="w-4 h-4"></i>
-            <span>Compress PDF to Selected Maximum</span>
+            <span>Compress PDF</span>
           </button>
           <button type="button" id="pdf-compression-cancel-btn" onclick="PDFSuite.cancelCompression()" hidden class="w-full py-2.5 rounded-xl border border-rose-400/40 text-rose-200 text-xs font-bold hover:bg-rose-500/10">
             Cancel Compression
@@ -217,41 +230,41 @@ const PDFSuite = {
     } else if (this.activeTool === 'merge') {
       ws.innerHTML = `
         <div class="space-y-4">
-          <div id="pdf-drop-box" onclick="document.getElementById('mergePdfInput').click()" class="border-2 border-dashed border-amber-400/40 hover:border-amber-300 rounded-xl p-6 sm:p-8 text-center cursor-pointer bg-white/[0.02] transition">
+          <div id="pdf-drop-box" tabindex="0" role="button" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click()}" onclick="document.getElementById('mergePdfInput').click()" class="border-2 border-dashed border-amber-400/40 hover:border-amber-300 rounded-xl p-6 sm:p-8 text-center cursor-pointer bg-white/[0.02] transition">
             <i data-lucide="git-merge" class="w-9 h-9 text-amber-300 mx-auto mb-2"></i>
-            <p class="text-sm font-semibold text-white break-all" id="pdf-file-label">Click to Select 2 or More PDF Files</p>
+            <p class="text-sm font-semibold text-white break-all" id="pdf-file-label">Choose two or more PDFs</p>
             <p class="text-[11px] text-slate-400 mt-1">Combine marksheets or certificates in selected order</p>
             <input type="file" id="mergePdfInput" class="hidden" accept="application/pdf,.pdf" multiple onchange="PDFSuite.handleFileSelect(event)">
           </div>
           <div id="pdf-file-list" class="text-[11px] text-slate-300 space-y-1"></div>
           <button type="button" id="pdf-process-btn" onclick="PDFSuite.processMergePdfs()" disabled class="w-full py-3.5 rounded-xl bg-slate-800 text-slate-400 font-extrabold text-xs cursor-not-allowed transition flex items-center justify-center space-x-2">
             <i data-lucide="layers" class="w-4 h-4"></i>
-            <span>Merge PDFs into Single File</span>
+            <span>Merge PDFs</span>
           </button>
         </div>
       `;
     } else if (this.activeTool === 'img2pdf') {
       ws.innerHTML = `
         <div class="space-y-4">
-          <div id="pdf-drop-box" onclick="document.getElementById('img2pdfInput').click()" class="border-2 border-dashed border-amber-400/40 hover:border-amber-300 rounded-xl p-6 sm:p-8 text-center cursor-pointer bg-white/[0.02] transition">
+          <div id="pdf-drop-box" tabindex="0" role="button" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click()}" onclick="document.getElementById('img2pdfInput').click()" class="border-2 border-dashed border-amber-400/40 hover:border-amber-300 rounded-xl p-6 sm:p-8 text-center cursor-pointer bg-white/[0.02] transition">
             <i data-lucide="images" class="w-9 h-9 text-amber-300 mx-auto mb-2"></i>
-            <p class="text-sm font-semibold text-white break-all" id="pdf-file-label">Click to Select Certificate Images</p>
+            <p class="text-sm font-semibold text-white break-all" id="pdf-file-label">Choose images</p>
             <p class="text-[11px] text-slate-400 mt-1">Convert JPG, PNG, or WebP scans into clean A4 PDF</p>
             <input type="file" id="img2pdfInput" class="hidden" accept="image/*,.jpg,.jpeg,.png,.webp" multiple onchange="PDFSuite.handleFileSelect(event)">
           </div>
           <div id="pdf-file-list" class="text-[11px] text-slate-300 space-y-1"></div>
           <button type="button" id="pdf-process-btn" onclick="PDFSuite.processImagesToPdf()" disabled class="w-full py-3.5 rounded-xl bg-slate-800 text-slate-400 font-extrabold text-xs cursor-not-allowed transition flex items-center justify-center space-x-2">
             <i data-lucide="file-check" class="w-4 h-4"></i>
-            <span>Convert Images into A4 PDF</span>
+            <span>Create A4 PDF</span>
           </button>
         </div>
       `;
     } else if (this.activeTool === 'pdf2img') {
       ws.innerHTML = `
         <div class="space-y-4">
-          <div id="pdf-drop-box" onclick="document.getElementById('pdf2imgInput').click()" class="border-2 border-dashed border-amber-400/40 hover:border-amber-300 rounded-xl p-6 sm:p-8 text-center cursor-pointer bg-white/[0.02] transition">
+          <div id="pdf-drop-box" tabindex="0" role="button" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click()}" onclick="document.getElementById('pdf2imgInput').click()" class="border-2 border-dashed border-amber-400/40 hover:border-amber-300 rounded-xl p-6 sm:p-8 text-center cursor-pointer bg-white/[0.02] transition">
             <i data-lucide="file-image" class="w-9 h-9 text-amber-300 mx-auto mb-2"></i>
-            <p class="text-sm font-semibold text-white break-all" id="pdf-file-label">Select PDF to Extract Page as JPG</p>
+            <p class="text-sm font-semibold text-white break-all" id="pdf-file-label">Select a PDF to save a page as JPG</p>
             <p class="text-[11px] text-slate-400 mt-1">Renders selected page into a crisp high-res JPG</p>
             <input type="file" id="pdf2imgInput" class="hidden" accept="application/pdf,.pdf" onchange="PDFSuite.handleFileSelect(event)">
           </div>
@@ -261,16 +274,16 @@ const PDFSuite = {
           </div>
           <button type="button" id="pdf-process-btn" onclick="PDFSuite.processPdfToImg()" disabled class="w-full py-3.5 rounded-xl bg-slate-800 text-slate-400 font-extrabold text-xs cursor-not-allowed transition flex items-center justify-center space-x-2">
             <i data-lucide="download" class="w-4 h-4"></i>
-            <span>Extract Selected Page as JPG</span>
+            <span>Save page as JPG</span>
           </button>
         </div>
       `;
     } else if (this.activeTool === 'split') {
       ws.innerHTML = `
         <div class="space-y-4">
-          <div id="pdf-drop-box" onclick="document.getElementById('splitPdfInput').click()" class="border-2 border-dashed border-amber-400/40 hover:border-amber-300 rounded-xl p-6 sm:p-8 text-center cursor-pointer bg-white/[0.02] transition">
+          <div id="pdf-drop-box" tabindex="0" role="button" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click()}" onclick="document.getElementById('splitPdfInput').click()" class="border-2 border-dashed border-amber-400/40 hover:border-amber-300 rounded-xl p-6 sm:p-8 text-center cursor-pointer bg-white/[0.02] transition">
             <i data-lucide="scissors" class="w-9 h-9 text-amber-300 mx-auto mb-2"></i>
-            <p class="text-sm font-semibold text-white break-all" id="pdf-file-label">Select PDF to Split / Extract Pages</p>
+            <p class="text-sm font-semibold text-white break-all" id="pdf-file-label">Select a PDF to extract pages</p>
             <p class="text-[11px] text-slate-400 mt-1">Extract specific pages (e.g., 1, 1-2, or 1,3-4) from a PDF</p>
             <input type="file" id="splitPdfInput" class="hidden" accept="application/pdf,.pdf" onchange="PDFSuite.handleFileSelect(event)">
           </div>
@@ -280,7 +293,7 @@ const PDFSuite = {
           </div>
           <button type="button" id="pdf-process-btn" onclick="PDFSuite.processSplitPdf()" disabled class="w-full py-3.5 rounded-xl bg-slate-800 text-slate-400 font-extrabold text-xs cursor-not-allowed transition flex items-center justify-center space-x-2">
             <i data-lucide="file-minus" class="w-4 h-4"></i>
-            <span>Extract Selected Pages</span>
+            <span>Extract pages</span>
           </button>
         </div>
       `;
@@ -333,9 +346,13 @@ const PDFSuite = {
 
     const listEl = document.getElementById('pdf-file-list');
     if (listEl) {
-      listEl.innerHTML = files.length > 1
-        ? files.map((f, i) => `<div class="truncate">${i + 1}. ${f.name} (${(f.size / 1024).toFixed(1)} KB)</div>`).join('')
-        : '';
+      listEl.replaceChildren();
+      if (files.length > 1) files.forEach((file, index) => {
+        const row = document.createElement('div');
+        row.className = 'truncate';
+        row.textContent = `${index + 1}. ${file.name} (${(file.size / 1024).toFixed(1)} KB)`;
+        listEl.append(row);
+      });
     }
 
     const procBtn = document.getElementById('pdf-process-btn');
@@ -416,7 +433,7 @@ const PDFSuite = {
   },
 
   async extractPdfTextPages(bytes) {
-    const pdf = await pdfjsLib.getDocument({ data: new Uint8Array(bytes) }).promise;
+    const pdf = await pdfjsLib.getDocument({ isEvalSupported:false, data: new Uint8Array(bytes) }).promise;
     const pageCount = pdf.numPages;
     const textPages = [];
     const pageMetrics = [];
@@ -481,7 +498,7 @@ const PDFSuite = {
       downloadBtn.classList.add('hidden');
     }
     outputCard.classList.remove('hidden');
-    outputCard.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    outputCard.scrollIntoView({ behavior: window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block: 'nearest' });
   },
 
   runCompressionWorker(inputBuffer, targetBytes, requestId, onProgress) {
@@ -703,7 +720,7 @@ const PDFSuite = {
         this.compressionCancel = null;
         if (cancelBtn) cancelBtn.hidden = true;
         btn.disabled = false;
-        btn.innerText = 'Compress PDF to Selected Maximum';
+        btn.innerText = 'Compress PDF';
         if (window.lucide) lucide.createIcons();
       }
     }
@@ -753,7 +770,7 @@ const PDFSuite = {
       alert('Error merging PDFs. Check that files are valid unlocked PDFs.');
     } finally {
       btn.disabled = false;
-      btn.innerHTML = `<i data-lucide="layers" class="w-4 h-4"></i><span>Merge PDFs into Single File</span>`;
+      btn.innerHTML = `<i data-lucide="layers" class="w-4 h-4"></i><span>Merge PDFs</span>`;
       if (window.lucide) lucide.createIcons();
     }
   },
@@ -790,7 +807,7 @@ const PDFSuite = {
       alert('Error creating PDF from images.');
     } finally {
       btn.disabled = false;
-      btn.innerHTML = `<i data-lucide="file-check" class="w-4 h-4"></i><span>Convert Images into A4 PDF</span>`;
+      btn.innerHTML = `<i data-lucide="file-check" class="w-4 h-4"></i><span>Create A4 PDF</span>`;
       if (window.lucide) lucide.createIcons();
     }
   },
@@ -806,7 +823,7 @@ const PDFSuite = {
     try {
       const file = this.uploadedFiles[0];
       const arrayBuffer = await file.arrayBuffer();
-      const pdf = await pdfjsLib.getDocument({ data: new Uint8Array(arrayBuffer) }).promise;
+      const pdf = await pdfjsLib.getDocument({ isEvalSupported:false, data: new Uint8Array(arrayBuffer) }).promise;
       const totalPages = pdf.numPages || 1;
       const targetPage = Number.isInteger(requestedPage) && requestedPage >= 1 && requestedPage <= totalPages
         ? requestedPage
@@ -837,7 +854,7 @@ const PDFSuite = {
       alert('Could not render PDF to JPG.');
     } finally {
       btn.disabled = false;
-      btn.innerHTML = `<i data-lucide="download" class="w-4 h-4"></i><span>Extract Selected Page as JPG</span>`;
+      btn.innerHTML = `<i data-lucide="download" class="w-4 h-4"></i><span>Save page as JPG</span>`;
       if (window.lucide) lucide.createIcons();
     }
   },
@@ -878,7 +895,7 @@ const PDFSuite = {
       alert('Error splitting PDF.');
     } finally {
       btn.disabled = false;
-      btn.innerHTML = `<i data-lucide="file-minus" class="w-4 h-4"></i><span>Extract Selected Pages</span>`;
+      btn.innerHTML = `<i data-lucide="file-minus" class="w-4 h-4"></i><span>Extract pages</span>`;
       if (window.lucide) lucide.createIcons();
     }
   },
@@ -901,7 +918,7 @@ const PDFSuite = {
       if (downloadText) downloadText.innerText = downloadLabel || `Download ${filename}`;
 
       outputCard.classList.remove('hidden');
-      outputCard.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      outputCard.scrollIntoView({ behavior: window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block: 'nearest' });
     }
   }
 };

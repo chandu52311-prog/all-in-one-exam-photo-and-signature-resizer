@@ -1,0 +1,1711 @@
+[
+  {
+    "id": "SSC_CGL-02-1",
+    "topic": "Letter operations",
+    "en": "In the word CABINET, replace each vowel (A, E, I, O, U) by the following letter and each consonant by the preceding letter. How many different letters occur twice in the result?",
+    "options": [
+      "2",
+      "1",
+      "4",
+      "3"
+    ],
+    "explanation": "The result is BBAJMFS. Only B occurs twice.",
+    "key": "B",
+    "marks": 2,
+    "section": "Reasoning",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-2",
+    "topic": "Number analogy",
+    "en": "The pairs (5, 33), (8, 75) and (11, 135) use one monic quadratic rule. Which output corresponds to 14?",
+    "options": [
+      "213",
+      "217",
+      "210",
+      "225"
+    ],
+    "explanation": "Subtracting the squared inputs gives 8, 11 and 14, each three above the input. Thus 14² + 14 + 3 gives 213.",
+    "key": "A",
+    "marks": 2,
+    "section": "Reasoning",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-3",
+    "topic": "Ordering",
+    "en": "Six books L, M, N, P, Q and R stand in a row. L is third from the left. M is two places to the right of L. N is immediately left of R. Q precedes P but is not at an end. Which book is last?",
+    "options": [
+      "R",
+      "M",
+      "P",
+      "Q"
+    ],
+    "explanation": "L and M occupy 3 and 5. The only adjacent free slots are 1 and 2 for N and R. This leaves Q at 4 and P at 6.",
+    "key": "C",
+    "marks": 2,
+    "section": "Reasoning",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-4",
+    "topic": "Symbol substitution",
+    "en": "If @ means division, $ means addition, # means multiplication and % means subtraction, evaluate 84 @ 7 # 3 % 5 $ 16 @ 4 using ordinary precedence.",
+    "options": [
+      "31",
+      "11",
+      "43",
+      "35"
+    ],
+    "explanation": "Replace symbols first. The expression becomes 12 × 3 − 5 + 4, which equals 35.",
+    "key": "D",
+    "marks": 2,
+    "section": "Reasoning",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-5",
+    "topic": "Syllogism",
+    "en": "All skiffs are boats. Only a few boats are ferries, meaning some but not all. No ferry is a yacht. Which conclusion must hold even if no skiff is a ferry?",
+    "options": [
+      "No boat is a yacht",
+      "Some skiffs are yachts",
+      "Some ferries are skiffs",
+      "Some boats are not yachts"
+    ],
+    "explanation": "At least one boat is a ferry and therefore outside the yacht class. No condition places the remaining boats or skiffs inside that class.",
+    "key": "D",
+    "marks": 2,
+    "section": "Reasoning",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-6",
+    "topic": "Number series",
+    "en": "The terms in odd and even positions each follow a constant multiplier followed by a fixed addition. Supply both missing terms in 4, 81, 9, 40, 19, 19.5, ?, ?.",
+    "options": [
+      "39 and 9.75",
+      "38 and 9.25",
+      "39 and 9.25",
+      "38 and 9.5"
+    ],
+    "explanation": "The odd track doubles then adds one. The even track halves then subtracts 0.5. Applying these rules gives 39 and 9.25.",
+    "key": "C",
+    "marks": 2,
+    "section": "Reasoning",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-7",
+    "topic": "Cube orientation",
+    "en": "A cube shows faces (top, front, right) as (A, B, C). A second view reads (A, D, E), where all five labels differ. What is opposite B?",
+    "options": [
+      "D",
+      "A",
+      "C",
+      "E"
+    ],
+    "explanation": "Keeping A on top, a quarter turn would retain a side label. Both labels change, so the turn is 180 degrees and D takes the position opposite B.",
+    "key": "A",
+    "marks": 2,
+    "section": "Reasoning",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-8",
+    "topic": "Analytical reasoning",
+    "en": "A witness says exactly two of the following are true. I. The key is in box X. II. The key is not in Y. III. The key is not in X. Exactly one of X, Y and Z holds it. Which locations remain possible?",
+    "options": [
+      "Y only",
+      "Z only",
+      "X or Z",
+      "X or Y"
+    ],
+    "explanation": "I and III are complements, so precisely one is true. II must supply the second truth, excluding Y but leaving X and Z.",
+    "key": "C",
+    "marks": 2,
+    "section": "Reasoning",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-9",
+    "topic": "Alphabet series",
+    "en": "Ignoring case and wrapping after Z, find the next pair in AZ, CX, FU, JQ, OL, __ if the step magnitude increases successively by one.",
+    "options": [
+      "VE",
+      "TF",
+      "UG",
+      "UF"
+    ],
+    "explanation": "The first letters advance by 2, 3, 4, 5 and then 6. The second letters retreat by the same amounts, taking O to U and L to F.",
+    "key": "D",
+    "marks": 2,
+    "section": "Reasoning",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-10",
+    "topic": "Family relations",
+    "en": "Asha’s only brother has a daughter, Ira. Ira’s paternal grandfather has exactly two children. Ravi is the son of that grandfather’s daughter. How is Ravi related to Ira?",
+    "options": [
+      "Paternal aunt’s son",
+      "Father’s brother",
+      "Brother",
+      "Maternal uncle’s son"
+    ],
+    "explanation": "Ira’s father is Asha’s brother. The only daughter of their father must be Asha. Ravi is therefore a cousin through Ira’s paternal aunt.",
+    "key": "A",
+    "marks": 2,
+    "section": "Reasoning",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-11",
+    "topic": "Direction sense",
+    "en": "From a gate, a guard walks north 16 m, turns right for 12 m, right again for 21 m, then left for 3 m. In which direction and at what distance is the gate from the guard?",
+    "options": [
+      "Northwest, 10√5 m",
+      "Southwest, 5√10 m",
+      "Southeast, 5√10 m",
+      "Northwest, 5√10 m"
+    ],
+    "explanation": "The guard finishes 15 m east and 5 m south of the gate. The return vector points northwest and has length √250.",
+    "key": "D",
+    "marks": 2,
+    "section": "Reasoning",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-12",
+    "topic": "Ranking",
+    "en": "In a single line, K is 16th from the front and J is 19th from the rear. They exchange positions and K is now 27th from the front. How many people were between them before the exchange?",
+    "options": [
+      "11",
+      "12",
+      "10",
+      "8"
+    ],
+    "explanation": "J originally held the 27th front position. Positions 17 through 26 lie strictly between 16 and 27, giving ten people.",
+    "key": "C",
+    "marks": 2,
+    "section": "Reasoning",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-13",
+    "topic": "Calendar",
+    "en": "An exhibition begins on the last Thursday of February 2024 and runs for 17 consecutive days, counting opening day. When does it close?",
+    "options": [
+      "Friday, 15 March",
+      "Saturday, 16 March",
+      "Saturday, 23 March",
+      "Sunday, 17 March"
+    ],
+    "explanation": "February 29 was a Thursday in leap year 2024. Sixteen days after that date is March 16, two weekdays ahead.",
+    "key": "B",
+    "marks": 2,
+    "section": "Reasoning",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-14",
+    "topic": "Letter coding",
+    "en": "A code reverses a word, then advances letters in positions 1, 3, 5 and so on by two, leaving the rest unchanged. What is the code for PLANET?",
+    "options": [
+      "VEPALP",
+      "VGNCLP",
+      "VEPANP",
+      "TGPANR"
+    ],
+    "explanation": "Reverse PLANET to TENALP. Advancing T, N and L by two produces V, P and N, giving VEPANP.",
+    "key": "C",
+    "marks": 2,
+    "section": "Reasoning",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-15",
+    "topic": "Visual counting",
+    "en": "A rectangle is split into four columns and three rows by full straight lines. How many subrectangles use a segment of its left boundary as one side, and are exactly two rows high?",
+    "options": [
+      "6",
+      "16",
+      "12",
+      "8"
+    ],
+    "explanation": "There are two possible pairs of consecutive rows. With the left edge fixed, the right edge may be any of four boundaries, giving eight.",
+    "key": "D",
+    "marks": 2,
+    "section": "Reasoning",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-16",
+    "topic": "Data sufficiency",
+    "en": "Is integer m odd? I. The product m(m+1) is divisible by 6. II. The remainder on dividing m² by 4 is 1.",
+    "options": [
+      "Neither together nor separately suffices",
+      "II alone suffices",
+      "Both together are necessary",
+      "I alone suffices"
+    ],
+    "explanation": "Both 2 and 3 meet I. An even square is divisible by four, whereas an odd square leaves one, so II decides the question.",
+    "key": "B",
+    "marks": 2,
+    "section": "Reasoning",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-17",
+    "topic": "Dictionary order",
+    "en": "Order the words as in an English dictionary. 1. collateral 2. collapse 3. collate 4. colleague 5. collection. Which sequence is correct?",
+    "options": [
+      "2, 3, 1, 5, 4",
+      "2, 1, 3, 4, 5",
+      "2, 3, 1, 4, 5",
+      "3, 1, 2, 5, 4"
+    ],
+    "explanation": "After coll, a precedes e. Within colla, p precedes t and collate precedes collateral. Within colle, a precedes c.",
+    "key": "C",
+    "marks": 2,
+    "section": "Reasoning",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-18",
+    "topic": "Set reasoning",
+    "en": "In a class of 64, 40 read a newspaper, 35 read a magazine and 9 read neither. A reader of exactly one is selected. How many eligible students read only the magazine?",
+    "options": [
+      "15",
+      "24",
+      "35",
+      "20"
+    ],
+    "explanation": "The union contains 55, so 40 + 35 − 55 = 20 read both. Of the 35 magazine readers, 15 read no newspaper.",
+    "key": "A",
+    "marks": 2,
+    "section": "Reasoning",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-19",
+    "topic": "Spatial reasoning",
+    "en": "An arrow on transparent film points northeast. The film is turned over about a vertical axis and then rotated clockwise through 135° in its plane. Which way does the arrow point now?",
+    "options": [
+      "East",
+      "North",
+      "South",
+      "West"
+    ],
+    "explanation": "Turning the film over changes northeast to northwest. Adding 135° clockwise to the new bearing of 315° gives 450°, equivalent to east.",
+    "key": "A",
+    "marks": 2,
+    "section": "Reasoning",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-20",
+    "topic": "Logical sequence",
+    "en": "A file passes five desks. Scrutiny follows receipt, payment follows both approval and audit, and approval follows scrutiny. Audit is immediately after receipt. Which desk is fourth?",
+    "options": [
+      "Scrutiny",
+      "Audit",
+      "Payment",
+      "Approval"
+    ],
+    "explanation": "Receipt must start because the other desks depend on it. Audit is second, scrutiny third, approval fourth and payment last.",
+    "key": "D",
+    "marks": 2,
+    "section": "Reasoning",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-21",
+    "topic": "Classification",
+    "en": "Which ordered triple differs from the others in the relation between its outer numbers and the square of its middle number?",
+    "options": [
+      "9, 15, 25",
+      "4, 6, 9",
+      "8, 12, 18",
+      "7, 9, 12"
+    ],
+    "explanation": "In three triples the outer product equals the middle square. In the exceptional triple 7 × 12 = 84 while 9² = 81.",
+    "key": "D",
+    "marks": 2,
+    "section": "Reasoning",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-22",
+    "topic": "Clock reasoning",
+    "en": "At 7:24, a clock face is rotated clockwise as a whole by 90 degrees without moving the hands relative to the dial. What is the smaller angle between its hands?",
+    "options": [
+      "66°",
+      "102°",
+      "78°",
+      "90°"
+    ],
+    "explanation": "The hour hand is at 210 + 12 = 222 degrees and the minute hand at 144. A common rotation preserves their 78-degree separation.",
+    "key": "C",
+    "marks": 2,
+    "section": "Reasoning",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-23",
+    "topic": "Circular seating",
+    "en": "Five friends sit around a circular table. Clockwise from A, the second person is C. E is immediately clockwise from C. B is immediately clockwise from A. Who is immediately anticlockwise from A?",
+    "options": [
+      "C",
+      "B",
+      "D",
+      "E"
+    ],
+    "explanation": "Fix A at slot zero. C and E take slots two and three. B takes slot one, leaving D at slot four immediately before A.",
+    "key": "C",
+    "marks": 2,
+    "section": "Reasoning",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-24",
+    "topic": "Critical inference",
+    "en": "Only candidates who submitted originals were admitted to the interview. Some candidates who submitted originals were rejected for late arrival. Which statement necessarily follows?",
+    "options": [
+      "No rejected candidate submitted originals",
+      "Submitting originals was necessary but insufficient for admission",
+      "All punctual candidates were admitted",
+      "Every interviewee arrived late"
+    ],
+    "explanation": "Admission implies submission. The rejected late applicants show that submission by itself did not guarantee admission.",
+    "key": "B",
+    "marks": 2,
+    "section": "Reasoning",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-25",
+    "topic": "Word formation",
+    "en": "Which word can be made from the letters of ADMINISTRATION without using a letter more often than it occurs?",
+    "options": [
+      "RATIONING",
+      "ANNOTATION",
+      "TRANSITION",
+      "ADMISSION"
+    ],
+    "explanation": "TRANSITION needs two Ts, two Is, two Ns and one each of R, A, S and O, all available. ANNOTATION needs three Ns, RATIONING needs G and ADMISSION needs two Ss.",
+    "key": "C",
+    "marks": 2,
+    "section": "Reasoning",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-26",
+    "topic": "Constitution",
+    "en": "A minister who is not a member of either House is appointed at the Union level. Under Article 75, what is the longest continuous period the minister can remain in office without securing membership?",
+    "options": [
+      "Until the next general election",
+      "Six consecutive months",
+      "One calendar year",
+      "Three parliamentary sessions"
+    ],
+    "explanation": "Article 75(5) sets a six-month limit. The number of sittings during that period does not control it.",
+    "key": "B",
+    "marks": 2,
+    "section": "General awareness",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-27",
+    "topic": "Parliament",
+    "en": "A question in Parliament is marked with an asterisk on the list of questions. Which procedure ordinarily follows when it is reached?",
+    "options": [
+      "Automatic referral to a joint committee",
+      "Oral answer with scope for supplementary questions",
+      "Written answer with no supplementary questions",
+      "A vote on the minister’s reply"
+    ],
+    "explanation": "The asterisk identifies a starred question. It seeks an oral answer and allows follow-up questions at the Chair’s discretion.",
+    "key": "B",
+    "marks": 2,
+    "section": "General awareness",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-28",
+    "topic": "Indian history",
+    "en": "A copper plate records the establishment of a monastery at Nalanda at the request of Balaputradeva of Suvarnadvipa. Which ruling house does its grantor Devapala represent?",
+    "options": [
+      "Gahadavala",
+      "Pratihara",
+      "Pala",
+      "Chandella"
+    ],
+    "explanation": "Devapala was a Pala ruler of eastern India. The grant reflects connections between the Buddhist centre and maritime Southeast Asia.",
+    "key": "C",
+    "marks": 2,
+    "section": "General awareness",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-29",
+    "topic": "Colonial India",
+    "en": "Which event most directly led to the creation of a separate portfolio for law and the inclusion of a law member in the Governor-General’s Council in 1833?",
+    "options": [
+      "Regulating Act",
+      "Indian Councils Act of 1861",
+      "Pitt’s India Act",
+      "Charter Act of 1833"
+    ],
+    "explanation": "The 1833 charter provided for a fourth member for legislative work. Macaulay became the first such law member.",
+    "key": "D",
+    "marks": 2,
+    "section": "General awareness",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-30",
+    "topic": "Freedom struggle",
+    "en": "Which episode prompted Rabindranath Tagore to renounce his knighthood in a letter to the Viceroy?",
+    "options": [
+      "Partition of Bengal in 1905",
+      "Jallianwala Bagh massacre",
+      "Chauri Chaura incident",
+      "Arrest of Gandhi during the Salt March"
+    ],
+    "explanation": "Tagore protested the violence at Amritsar in 1919. Chauri Chaura occurred in 1922 and the Salt March in 1930.",
+    "key": "B",
+    "marks": 2,
+    "section": "General awareness",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-31",
+    "topic": "Geography",
+    "en": "Arrange the following river confluences along the Alaknanda moving downstream. I. Devprayag II. Rudraprayag III. Karnaprayag.",
+    "options": [
+      "III, I, II",
+      "III, II, I",
+      "II, I, III",
+      "I, III, II"
+    ],
+    "explanation": "The Pindar joins at Karnaprayag, the Mandakini at Rudraprayag and the Bhagirathi at Devprayag, where the river takes the name Ganga.",
+    "key": "B",
+    "marks": 2,
+    "section": "General awareness",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-32",
+    "topic": "Climatology",
+    "en": "Which observation is characteristic of a Mediterranean climate in the Northern Hemisphere?",
+    "options": [
+      "Wet summers and severely dry winters under a summer monsoon",
+      "Daily convectional rain throughout the year",
+      "Winter drought caused by continuous polar night",
+      "Dry summers and winter rain under westerlies"
+    ],
+    "explanation": "Summer subtropical high pressure suppresses rainfall. Winter shifts the westerly storm belt towards these regions.",
+    "key": "D",
+    "marks": 2,
+    "section": "General awareness",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-33",
+    "topic": "Economic geography",
+    "en": "Which mineral belt contains the Bailadila deposits associated with high-grade haematite?",
+    "options": [
+      "Odisha–Jharkhand belt",
+      "Ballari–Chitradurga–Chikkamagaluru–Tumakuru",
+      "Durg–Bastar–Chandrapur",
+      "Maharashtra–Goa coastal belt"
+    ],
+    "explanation": "Bailadila lies in southern Chhattisgarh in the Bastar region. The mineral is iron ore, specifically high-grade haematite.",
+    "key": "C",
+    "marks": 2,
+    "section": "General awareness",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-34",
+    "topic": "Economics",
+    "en": "A consumer’s income rises by 10% while demand for a good falls by 4%, other things unchanged. How is the good classified on this evidence?",
+    "options": [
+      "Normal necessity",
+      "Perfectly price-inelastic good",
+      "Luxury good",
+      "Inferior good"
+    ],
+    "explanation": "Income elasticity is negative, approximately −0.4 using initial values. Price elasticity cannot be inferred because price did not change.",
+    "key": "D",
+    "marks": 2,
+    "section": "General awareness",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-35",
+    "topic": "Banking",
+    "en": "Which liability of the Reserve Bank of India is included in reserve money but does not form part of currency held by the public?",
+    "options": [
+      "Bankers’ deposits with the RBI",
+      "Commercial bank loans to enterprises",
+      "Household savings deposits with commercial banks",
+      "Treasury bills held by households"
+    ],
+    "explanation": "Reserve money includes banks’ balances with the central bank. They are distinct from notes and coins in public hands.",
+    "key": "A",
+    "marks": 2,
+    "section": "General awareness",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-36",
+    "topic": "Physics",
+    "en": "A small object is placed between the pole and focus of a concave mirror. Which image would be observed?",
+    "options": [
+      "Virtual, inverted and diminished",
+      "Real, erect and magnified",
+      "Virtual, erect and magnified",
+      "Real, inverted and diminished"
+    ],
+    "explanation": "Reflected rays diverge. Their backward extensions meet behind the mirror, producing an enlarged upright image.",
+    "key": "C",
+    "marks": 2,
+    "section": "General awareness",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-37",
+    "topic": "Physics",
+    "en": "A ball rises vertically in vacuum after leaving a thrower’s hand. At its highest point which quantity is non-zero in the ground frame?",
+    "options": [
+      "Translational kinetic energy",
+      "Instantaneous speed",
+      "Linear momentum",
+      "Downward acceleration"
+    ],
+    "explanation": "The velocity is instantaneously zero at reversal. Gravity continues to accelerate the ball downward throughout its flight.",
+    "key": "D",
+    "marks": 2,
+    "section": "General awareness",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-38",
+    "topic": "Chemistry",
+    "en": "Which observation distinguishes aqueous sodium carbonate from aqueous sodium chloride on adding dilute hydrochloric acid?",
+    "options": [
+      "Evolution of a gas that relights a glowing splint",
+      "Evolution of a gas that turns limewater milky",
+      "Deposition of metallic sodium",
+      "Formation of a blue precipitate"
+    ],
+    "explanation": "Acid converts carbonate into carbon dioxide and water. Carbon dioxide forms insoluble calcium carbonate in limewater.",
+    "key": "B",
+    "marks": 2,
+    "section": "General awareness",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-39",
+    "topic": "Atomic structure",
+    "en": "An atom has mass number 37 and 20 neutrons. Its ion contains 18 electrons. Which description fits the ion?",
+    "options": [
+      "Sulphide with charge −2",
+      "Potassium with charge +1",
+      "Argon with charge zero",
+      "Chloride with charge −1"
+    ],
+    "explanation": "There are 37 − 20 = 17 protons, identifying chlorine. One electron more than the proton count gives a single negative charge.",
+    "key": "D",
+    "marks": 2,
+    "section": "General awareness",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-40",
+    "topic": "Biology",
+    "en": "A plant stem is ringed by removing bark including phloem while keeping xylem intact. Why may sugars accumulate above the ring initially?",
+    "options": [
+      "Root hairs begin photosynthesis",
+      "Stomata lose their guard cells",
+      "Transport of photosynthates to lower sinks is interrupted",
+      "Water ascent stops immediately"
+    ],
+    "explanation": "Phloem carries sugars from source leaves to sinks such as roots. Intact xylem can initially continue water transport.",
+    "key": "C",
+    "marks": 2,
+    "section": "General awareness",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-41",
+    "topic": "Human physiology",
+    "en": "Which combination correctly describes the vessel carrying blood from the right ventricle and its destination?",
+    "options": [
+      "Pulmonary vein to lungs",
+      "Pulmonary artery to lungs",
+      "Vena cava to liver",
+      "Aorta to lungs"
+    ],
+    "explanation": "The right ventricle pumps oxygen-poor blood through the pulmonary artery. Pulmonary veins return oxygenated blood to the left atrium.",
+    "key": "B",
+    "marks": 2,
+    "section": "General awareness",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-42",
+    "topic": "Environment",
+    "en": "A lake receives phosphate-rich runoff. Which sequence best explains a later fish kill following a dense algal bloom?",
+    "options": [
+      "Reduced nutrients, less algal growth, lower salinity",
+      "Increased acidity, loss of all bacteria, oxygen saturation",
+      "Algal death, microbial decomposition, oxygen depletion",
+      "Increased evaporation, higher oxygen solubility, rapid cooling"
+    ],
+    "explanation": "Excess nutrients promote algal growth. Microbes consume dissolved oxygen as dead biomass decays. Severe oxygen depletion can then kill fish.",
+    "key": "C",
+    "marks": 2,
+    "section": "General awareness",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-43",
+    "topic": "Indian art",
+    "en": "Which school of painting is particularly associated with Nihal Chand and the stylised portrait popularly called Bani Thani?",
+    "options": [
+      "Basohli",
+      "Kishangarh",
+      "Malwa",
+      "Bundi"
+    ],
+    "explanation": "Nihal Chand worked at the Kishangarh court. Elongated eyes and a distinctive facial profile characterise the celebrated portrait.",
+    "key": "B",
+    "marks": 2,
+    "section": "General awareness",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-44",
+    "topic": "Music",
+    "en": "In Hindustani music, which pair names a melodic framework and a rhythmic cycle respectively?",
+    "options": [
+      "Raga and tala",
+      "Matra and alap",
+      "Laya and raga",
+      "Tala and shruti"
+    ],
+    "explanation": "A raga organises melodic movement. A tala organises recurring beats, while laya denotes tempo.",
+    "key": "A",
+    "marks": 2,
+    "section": "General awareness",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-45",
+    "topic": "Literature",
+    "en": "Which Sanskrit work presents the political strategy of Chanakya in securing Chandragupta’s position through a plot involving the minister Rakshasa?",
+    "options": [
+      "Mudrarakshasa",
+      "Mrichchhakatika",
+      "Ratnavali",
+      "Vikramorvashiyam"
+    ],
+    "explanation": "Vishakhadatta’s political drama turns on intrigue surrounding Rakshasa, the former Nanda minister. The title refers to his signet.",
+    "key": "A",
+    "marks": 2,
+    "section": "General awareness",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-46",
+    "topic": "Sports",
+    "en": "A scorer records 10, 9 and 8 for the three arrows of one archer in an individual recurve set, against 9, 9 and 9 for the opponent. How are set points awarded for this tied set before any shoot-off?",
+    "options": [
+      "None to either archer",
+      "Two to the second archer for consistency",
+      "One to each archer",
+      "Two to the first archer for more tens"
+    ],
+    "explanation": "Each archer totals 27. A tied set in individual recurve match play awards one set point to each. An individual ten does not break a tie in the set score.",
+    "key": "C",
+    "marks": 2,
+    "section": "General awareness",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-47",
+    "topic": "Public finance",
+    "en": "A ministry has spent more on a service than Parliament authorised for that year. Which grant specifically regularises the overspending after it has occurred?",
+    "options": [
+      "Vote of credit",
+      "Vote on account",
+      "Excess grant",
+      "Token grant for reappropriation"
+    ],
+    "explanation": "Article 115 distinguishes excess expenditure already incurred from a prospective need for more money. An excess grant deals with the former.",
+    "key": "C",
+    "marks": 2,
+    "section": "General awareness",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-48",
+    "topic": "Indian dance",
+    "en": "Which classical dance is closely linked with the Vaishnava monasteries founded in Assam through the tradition of Sankaradeva?",
+    "options": [
+      "Sattriya",
+      "Kathak",
+      "Mohiniyattam",
+      "Odissi"
+    ],
+    "explanation": "The satras preserved devotional performance in Assam. Sattriya derives its name from these institutions.",
+    "key": "A",
+    "marks": 2,
+    "section": "General awareness",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-49",
+    "topic": "Astronomy",
+    "en": "Why is a lunar eclipse not observed on every full moon?",
+    "options": [
+      "The Moon does not rotate",
+      "Earth casts a shadow only at the equinoxes",
+      "The lunar orbital plane is inclined to the ecliptic",
+      "The Sun passes between Earth and Moon every month"
+    ],
+    "explanation": "At most full moons the Moon passes above or below Earth’s shadow. Alignment near a node is required for an eclipse.",
+    "key": "C",
+    "marks": 2,
+    "section": "General awareness",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-50",
+    "topic": "Space science",
+    "en": "The Indian Aditya-L1 observatory uses a halo orbit near which location to obtain a largely uninterrupted view of its target?",
+    "options": [
+      "Geostationary orbit above the equator",
+      "Low polar orbit around the Moon",
+      "Sun–Earth first Lagrange point",
+      "Earth–Moon second Lagrange point"
+    ],
+    "explanation": "The first Sun–Earth Lagrange point is on the sunward side of Earth. A halo orbit there allows continuous solar observations without regular Earth eclipses.",
+    "key": "C",
+    "marks": 2,
+    "section": "General awareness",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-51",
+    "topic": "Profit and loss",
+    "en": "A shop sells two devices for the same price. The first earns 20% on cost and the second loses 10%. If total profit is ₹150, find the selling price of each device.",
+    "options": [
+      "₹3,000",
+      "₹1,800",
+      "₹2,700",
+      "₹2,250"
+    ],
+    "explanation": "For selling price x, the costs are 5x/6 and 10x/9. Profit is 2x − 35x/18 = x/18, hence x = 2,700.",
+    "key": "C",
+    "marks": 2,
+    "section": "Quantitative aptitude",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-52",
+    "topic": "Algebra",
+    "en": "The lines 3x + 2y = 17 and 2x − y = 2 meet at a point on the line kx + 4y = 1. Find k.",
+    "options": [
+      "−5",
+      "−7",
+      "5",
+      "−3"
+    ],
+    "explanation": "From the second line y = 2x − 2. Substitution gives 7x = 21, so the point is (3,4). Thus 3k + 16 = 1 and k = −5.",
+    "key": "A",
+    "marks": 2,
+    "section": "Quantitative aptitude",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-53",
+    "topic": "Work",
+    "en": "A alone takes 12 days and B alone takes 18 days. They alternate full days starting with B. What fraction of the job remains after 11 days?",
+    "options": [
+      "5/18",
+      "1/4",
+      "2/9",
+      "1/6"
+    ],
+    "explanation": "B works six days and A works five. Their output is 6/18 + 5/12 = 3/4, leaving one quarter.",
+    "key": "B",
+    "marks": 2,
+    "section": "Quantitative aptitude",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-54",
+    "topic": "Geometry",
+    "en": "In triangle ABC, AB = 13, AC = 15 and BC = 14 cm. The altitude from A meets BC at D. Find the difference between BD and DC.",
+    "options": [
+      "4 cm",
+      "6 cm",
+      "2 cm",
+      "5 cm"
+    ],
+    "explanation": "Subtract the two right-triangle equations. DC² − BD² = 225 − 169 = 56. Since DC + BD = 14, the difference is 4.",
+    "key": "A",
+    "marks": 2,
+    "section": "Quantitative aptitude",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-55",
+    "topic": "Trigonometry",
+    "en": "For acute A, 3 sin A = 4 cos A. Evaluate (5 sin A − 2 cos A)/(sin A + cos A).",
+    "options": [
+      "3",
+      "7/5",
+      "2",
+      "10/7"
+    ],
+    "explanation": "Divide numerator and denominator by cos A and substitute tan A = 4/3. The quotient is (20 − 6)/(4 + 3) = 2.",
+    "key": "C",
+    "marks": 2,
+    "section": "Quantitative aptitude",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-56",
+    "topic": "Mixtures",
+    "en": "A trader mixes two grades of tea costing ₹240 and ₹320 per kg. After adding packing charges of ₹12 per kg, the blend sells at ₹336 per kg for 12% profit on total cost. What is the ratio of cheaper to dearer tea by weight?",
+    "options": [
+      "2:3",
+      "3:2",
+      "1:3",
+      "3:5"
+    ],
+    "explanation": "Total cost is 336/1.12 = 300 per kg. Tea alone costs 288, so the ratio is (320 − 288):(288 − 240) = 32:48.",
+    "key": "A",
+    "marks": 2,
+    "section": "Quantitative aptitude",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-57",
+    "topic": "Time and distance",
+    "en": "During a 600 m race, A gives B a 60 m start. When A finishes, B is 30 m short. At the same uniform speeds what start should A give B in a 1,000 m race for a tie?",
+    "options": [
+      "90 m",
+      "150 m",
+      "180 m",
+      "100 m"
+    ],
+    "explanation": "B actually runs 600 − 60 − 30 = 510 m while A runs 600. The speed ratio is 17:20. In the time A runs 1,000 m, B covers 850 m.",
+    "key": "B",
+    "marks": 2,
+    "section": "Quantitative aptitude",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-58",
+    "topic": "Compound interest",
+    "en": "A sum of ₹23,100 is borrowed at 10% annual compound interest. Two equal payments made at the ends of years one and two clear the debt. Find each payment.",
+    "options": [
+      "₹13,860",
+      "₹12,100",
+      "₹13,310",
+      "₹12,705"
+    ],
+    "explanation": "At year two the accumulated loan is 23,100 × 1.21 = 27,951. The first payment accumulates for one year, so 2.1 times the equal payment must equal 27,951.",
+    "key": "C",
+    "marks": 2,
+    "section": "Quantitative aptitude",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-59",
+    "topic": "Number system",
+    "en": "What is the least positive integer n for which 756n is divisible by 1,000 and is also a perfect square?",
+    "options": [
+      "42,000",
+      "10,500",
+      "7,000",
+      "52,500"
+    ],
+    "explanation": "Factor 756 = 2² × 3³ × 7. Even exponents at least three for 2 and 5 require 2⁴ and 5⁴. Supply 2² × 3 × 7 × 5⁴ = 52,500.",
+    "key": "D",
+    "marks": 2,
+    "section": "Quantitative aptitude",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-60",
+    "topic": "Circle",
+    "en": "Two concentric circles have a common centre O. A chord of the larger circle is tangent to the smaller and measures 24 cm. Find the area between the circles.",
+    "options": [
+      "144π cm²",
+      "576π cm²",
+      "288π cm²",
+      "72π cm²"
+    ],
+    "explanation": "The perpendicular from O bisects the chord. The squared radii differ by 12² from the resulting right triangle. Multiply by π.",
+    "key": "A",
+    "marks": 2,
+    "section": "Quantitative aptitude",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-61",
+    "topic": "Mensuration",
+    "en": "A hemispherical cavity of radius 3 cm is scooped out of the centre of one face of a solid cube of side 8 cm. What is the total exposed surface area including the cavity?",
+    "options": [
+      "384 + 27π cm²",
+      "384 + 9π cm²",
+      "384 + 18π cm²",
+      "384 − 9π cm²"
+    ],
+    "explanation": "The original area is 6 × 64. Remove the circular patch of area 9π and add the inner hemisphere of area 18π. The net increase is 9π.",
+    "key": "B",
+    "marks": 2,
+    "section": "Quantitative aptitude",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-62",
+    "topic": "Averages",
+    "en": "A group’s average score is 52. The average of the highest five is 76, while the remaining candidates average 46. How many candidates are in the group?",
+    "options": [
+      "30",
+      "25",
+      "20",
+      "24"
+    ],
+    "explanation": "The five contribute 5 × 24 = 120 above the overall mean. Each remaining candidate contributes an average deficit of six, so there are 20 others.",
+    "key": "B",
+    "marks": 2,
+    "section": "Quantitative aptitude",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-63",
+    "topic": "Percentage",
+    "en": "A town’s electorate grows by 8%. Turnout rises from 75% to 80% and all votes are valid in both elections. If the votes cast increase by 5,700, find the original electorate.",
+    "options": [
+      "47,500",
+      "50,000",
+      "45,600",
+      "60,000"
+    ],
+    "explanation": "The increase is 0.8 × 1.08 − 0.75 = 0.114 of the old electorate. Dividing 5,700 by 0.114 gives 50,000.",
+    "key": "B",
+    "marks": 2,
+    "section": "Quantitative aptitude",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-64",
+    "topic": "Partnership",
+    "en": "P invests ₹18,000 for one year. Q joins after four months with ₹24,000. After eight months from the start P withdraws one third of the original investment. What is P’s share of ₹26,000 profit?",
+    "options": [
+      "₹15,600",
+      "₹12,000",
+      "₹14,000",
+      "₹13,000"
+    ],
+    "explanation": "P contributes 18 × 8 + 12 × 4 = 192 thousand-rupee months. Q contributes 24 × 8 = 192. Equal weighted investments split the profit equally.",
+    "key": "D",
+    "marks": 2,
+    "section": "Quantitative aptitude",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-65",
+    "topic": "Discount",
+    "en": "A shop offers successive discounts of 15% and 20%. A buyer instead uses a single discount of 30% on the same marked price and pays ₹84 more. Find the marked price.",
+    "options": [
+      "₹1,680",
+      "₹4,200",
+      "₹3,360",
+      "₹2,800"
+    ],
+    "explanation": "Successive discounts leave 0.85 × 0.80 = 0.68 of the price. The other offer leaves 0.70. Two per cent equals ₹84.",
+    "key": "B",
+    "marks": 2,
+    "section": "Quantitative aptitude",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-66",
+    "topic": "Pipes",
+    "en": "A tap fills a cistern in 10 hours. After it has run for 4 hours a leak develops and the tank takes 12 additional hours to fill. How long would that leak alone take to empty the full tank at a constant rate?",
+    "options": [
+      "30 hours",
+      "24 hours",
+      "15 hours",
+      "20 hours"
+    ],
+    "explanation": "The remaining 0.6 tank fills at 0.05 per hour. The tap contributes 0.1, so the leak removes 0.05 per hour and empties a tank in 20 hours.",
+    "key": "D",
+    "marks": 2,
+    "section": "Quantitative aptitude",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-67",
+    "topic": "Surds",
+    "en": "Simplify √(14 + 6√5) − √(14 − 6√5).",
+    "options": [
+      "3√5",
+      "6",
+      "2√3",
+      "2√5"
+    ],
+    "explanation": "The radicands are (3 + √5)² and (3 − √5)². Both bases are positive. Their difference is twice √5.",
+    "key": "D",
+    "marks": 2,
+    "section": "Quantitative aptitude",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-68",
+    "topic": "Heights and distances",
+    "en": "A 10 m vertical pole breaks above ground. Its upper portion remains attached at the break and touches level ground at an angle of 30° to the ground. How far from the foot of the pole does the tip land?",
+    "options": [
+      "5√3 m",
+      "10√3/3 m",
+      "5 m",
+      "10/3 m"
+    ],
+    "explanation": "The remaining upright height is half the sloping length since sin 30° = 1/2. The sloping portion is therefore 20/3 m. Its horizontal projection is (20/3) × √3/2 = 10√3/3 m.",
+    "key": "B",
+    "marks": 2,
+    "section": "Quantitative aptitude",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-69",
+    "topic": "Geometry",
+    "en": "In a cyclic quadrilateral ABCD, angle A exceeds angle C by 28°. The exterior angle at B is 72°. Find A + D.",
+    "options": [
+      "148°",
+      "212°",
+      "176°",
+      "184°"
+    ],
+    "explanation": "Opposite angles A and C sum to 180°, so A is 104°. The exterior angle at B equals D, giving 104° + 72°.",
+    "key": "C",
+    "marks": 2,
+    "section": "Quantitative aptitude",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-70",
+    "topic": "Simplification",
+    "en": "If a + b + c = 0 and abc = 12, evaluate (a³ + b³ + c³)/(ab + bc + ca) when a² + b² + c² = 26.",
+    "options": [
+      "−12/13",
+      "36/13",
+      "−36/13",
+      "−18/13"
+    ],
+    "explanation": "The zero sum implies a³ + b³ + c³ = 3abc and ab + bc + ca = −26/2. Divide 36 by −13.",
+    "key": "C",
+    "marks": 2,
+    "section": "Quantitative aptitude",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-71",
+    "topic": "Ratio",
+    "en": "Three containers hold liquid in the ratio 3:5:7. Moving 8 litres from the third to the first makes the first and second equal. What was the initial total volume?",
+    "options": [
+      "75 litres",
+      "45 litres",
+      "90 litres",
+      "60 litres"
+    ],
+    "explanation": "The initial gap of two ratio units equals eight litres. One unit is four litres, so all fifteen units together hold sixty litres.",
+    "key": "D",
+    "marks": 2,
+    "section": "Quantitative aptitude",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-72",
+    "topic": "Data interpretation",
+    "en": "Across depots A, B and C, dispatches were 720, 960 and 840 units. Returns were 5%, 7.5% and 10% respectively. What fraction of all returns came from C?",
+    "options": [
+      "7/16",
+      "9/20",
+      "3/8",
+      "1/3"
+    ],
+    "explanation": "Returns were 36, 72 and 84. The fraction from C is 84/192, which reduces to 7/16.",
+    "key": "A",
+    "marks": 2,
+    "section": "Quantitative aptitude",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-73",
+    "topic": "Data interpretation",
+    "en": "A pie chart assigns 108° to salaries, 72° to rent and 54° to transport. All other expenses together exceed rent by ₹45,000. What is the salary expense?",
+    "options": [
+      "₹1,05,000",
+      "₹1,20,000",
+      "₹90,000",
+      "₹75,000"
+    ],
+    "explanation": "Other expenses occupy 126°, which is 54° more than rent. Salaries occupy twice that difference, hence twice ₹45,000.",
+    "key": "C",
+    "marks": 2,
+    "section": "Quantitative aptitude",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-74",
+    "topic": "Data interpretation",
+    "en": "A factory records 1,200 good parts at a 4% rejection rate in April. In May it produces 1,400 parts including 70 rejects. By what percentage does total production increase from April to May?",
+    "options": [
+      "16⅔%",
+      "12%",
+      "10%",
+      "14%"
+    ],
+    "explanation": "April’s total is 1,200/0.96 = 1,250. May’s total already includes rejects. The increase of 150 on 1,250 equals 12%.",
+    "key": "B",
+    "marks": 2,
+    "section": "Quantitative aptitude",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-75",
+    "topic": "Data interpretation",
+    "en": "A courier’s distance–time graph runs from (0,0) to (2,90), then (2.5,90), then (4,180), with hours and kilometres as coordinates. By how much does the last moving segment’s speed exceed the average over the entire trip?",
+    "options": [
+      "10 km/h",
+      "15 km/h",
+      "12 km/h",
+      "20 km/h"
+    ],
+    "explanation": "The last 90 km takes 1.5 hours, giving 60 km/h. Including the halt, the overall speed is 180/4 = 45 km/h.",
+    "key": "B",
+    "marks": 2,
+    "section": "Quantitative aptitude",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-76",
+    "topic": "Agreement",
+    "en": "Which version maintains subject–verb agreement when the supporting notes are mentioned parenthetically?",
+    "options": [
+      "The list of exemptions, together with the supporting notes, were on the desk.",
+      "The list of exemptions, together with the supporting notes, is on the desk.",
+      "The list of exemptions, together with the supporting notes, are on the desk.",
+      "The list of exemptions, together with the supporting notes, have been on the desk."
+    ],
+    "explanation": "The head noun is singular, list. The phrase introduced by together with does not add a second subject.",
+    "key": "B",
+    "marks": 2,
+    "section": "English comprehension",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-77",
+    "topic": "Error detection",
+    "en": "Identify the part containing an error. (A) Hardly had the clerk / (B) placed the files on the shelf / (C) than the supervisor / (D) asked for them again.",
+    "options": [
+      "A",
+      "B",
+      "D",
+      "C"
+    ],
+    "explanation": "Hardly in this construction normally takes when or before. Than belongs with no sooner.",
+    "key": "D",
+    "marks": 2,
+    "section": "English comprehension",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-78",
+    "topic": "Reported speech",
+    "en": "On Monday Ritu said to Aman, “I will send you these figures tomorrow.” On Friday a reporter describes this using normal backshift. Choose the correct version.",
+    "options": [
+      "Ritu said Aman that she will send him these figures the previous day.",
+      "Ritu told Aman that she had sent him those figures the day before.",
+      "Ritu told Aman that I would send him those figures tomorrow.",
+      "Ritu told Aman that she would send him those figures the following day."
+    ],
+    "explanation": "The future becomes would, the speaker and listener become she and him, and Tuesday is the day following Monday.",
+    "key": "D",
+    "marks": 2,
+    "section": "English comprehension",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-79",
+    "topic": "Voice",
+    "en": "Select the passive equivalent of “The committee should have informed the applicants earlier.”",
+    "options": [
+      "The applicants should be informing the committee earlier.",
+      "The applicants should have been informed earlier by the committee.",
+      "The committee should have been informed earlier by the applicants.",
+      "The applicants should be informed earlier by the committee."
+    ],
+    "explanation": "The modal perfect requires should have been plus the past participle. The applicants receive the action and the past reference is retained.",
+    "key": "B",
+    "marks": 2,
+    "section": "English comprehension",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-80",
+    "topic": "Idiom",
+    "en": "The negotiators kept the proposal on the back burner while they settled the urgent dispute. What did they do with the proposal?",
+    "options": [
+      "Rejected it permanently",
+      "Made it the sole condition of settlement",
+      "Implemented it without publicity",
+      "Gave it lower priority for the time being"
+    ],
+    "explanation": "The cooking image suggests keeping something available but away from immediate attention. It does not imply abandonment.",
+    "key": "D",
+    "marks": 2,
+    "section": "English comprehension",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-81",
+    "topic": "Vocabulary",
+    "en": "Select the nearest meaning of “qualified” in “The auditor offered a qualified endorsement of the accounts.”",
+    "options": [
+      "Subject to reservations",
+      "Supported by a professional degree",
+      "Completely enthusiastic",
+      "Legally binding"
+    ],
+    "explanation": "Qualified modifies the endorsement and limits the extent of approval. It does not describe the auditor’s credentials.",
+    "key": "A",
+    "marks": 2,
+    "section": "English comprehension",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-82",
+    "topic": "Antonym",
+    "en": "The witness gave an evasive reply when asked where the goods had gone. Choose the best antonym of “evasive” in this context.",
+    "options": [
+      "Forthright",
+      "Guarded",
+      "Tentative",
+      "Oblique"
+    ],
+    "explanation": "An evasive reply avoids the point. A forthright reply addresses it directly and openly.",
+    "key": "A",
+    "marks": 2,
+    "section": "English comprehension",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-83",
+    "topic": "One-word substitution",
+    "en": "A person who takes a deliberately contrary position to test the strength of an argument is acting as a ___.",
+    "options": [
+      "silent partner",
+      "devil’s advocate",
+      "whistle-blower",
+      "hostile witness"
+    ],
+    "explanation": "A devil’s advocate raises objections to probe a position even without personally opposing it. A hostile witness is a distinct legal role.",
+    "key": "B",
+    "marks": 2,
+    "section": "English comprehension",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-84",
+    "topic": "Spelling",
+    "en": "Select the sentence in which every word is correctly spelt in standard British English.",
+    "options": [
+      "The accommodation was addequate, but the itinerary was exhausting.",
+      "The accommodation was adequate, but the itenerary was exhausting.",
+      "The accommodation was adequate, but the itinerary was exhausting.",
+      "The accomodation was adequate, but the itinerary was exhausting."
+    ],
+    "explanation": "Accommodation has two c’s and two m’s. Itinerary begins iti, and adequate has a single d.",
+    "key": "C",
+    "marks": 2,
+    "section": "English comprehension",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-85",
+    "topic": "Confusables",
+    "en": "Select the pair that completes the sentence. The plain curtains ___ the furniture, and the architect accepted the owner’s ___ with a smile.",
+    "options": [
+      "complemented, compliment",
+      "complemented, complement",
+      "complimented, complement",
+      "complimented, compliment"
+    ],
+    "explanation": "To complement something is to suit or complete it. A compliment is an expression of praise.",
+    "key": "A",
+    "marks": 2,
+    "section": "English comprehension",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-86",
+    "topic": "Prepositions",
+    "en": "Choose the correct pair. The officer was entrusted ___ the records and was accountable ___ the district judge.",
+    "options": [
+      "with, to",
+      "for, with",
+      "by, at",
+      "to, for"
+    ],
+    "explanation": "A person is entrusted with an object and accountable to an authority. Accountable for would introduce the responsibility itself.",
+    "key": "A",
+    "marks": 2,
+    "section": "English comprehension",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-87",
+    "topic": "Sentence improvement",
+    "en": "Choose the most concise standard replacement for “in spite of the fact that” without changing the meaning. The match continued in spite of the fact that it was raining.",
+    "options": [
+      "although",
+      "unless",
+      "because",
+      "despite"
+    ],
+    "explanation": "Although introduces a concessive clause. Despite would require a noun phrase or a different construction before the finite clause.",
+    "key": "A",
+    "marks": 2,
+    "section": "English comprehension",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-88",
+    "topic": "Conditionals",
+    "en": "The bridge is open today because the engineers finished the repairs last night. Choose the equivalent mixed conditional.",
+    "options": [
+      "If the engineers had finished last night, the bridge would be closed today.",
+      "If the bridge were closed yesterday, the engineers would finish last night.",
+      "If the engineers do not finish last night, the bridge will be closed today.",
+      "If the engineers had not finished the repairs last night, the bridge would be closed today."
+    ],
+    "explanation": "An unreal past condition takes the past perfect. Its present consequence uses would plus a base verb. The negative condition preserves the original causal direction.",
+    "key": "D",
+    "marks": 2,
+    "section": "English comprehension",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-89",
+    "topic": "Phrasal verbs",
+    "en": "The committee decided to “look into” the complaint before taking disciplinary action. Which verb preserves the meaning?",
+    "options": [
+      "Postpone",
+      "Investigate",
+      "Withdraw",
+      "Overlook"
+    ],
+    "explanation": "Looking into a complaint means examining the facts. Overlooking it would mean failing to notice or deliberately ignoring it.",
+    "key": "B",
+    "marks": 2,
+    "section": "English comprehension",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-90",
+    "topic": "Modifiers",
+    "en": "Which sentence clearly indicates that the photographer was standing on the balcony when she took the picture?",
+    "options": [
+      "Standing on the balcony, the photographer captured the procession below.",
+      "The photographer captured the procession standing on the balcony.",
+      "Standing on the balcony, the picture showed the procession below.",
+      "Standing on the balcony, the procession below was captured by the photographer."
+    ],
+    "explanation": "An introductory participial phrase normally modifies the subject that follows. Placing the photographer there removes the ambiguity.",
+    "key": "A",
+    "marks": 2,
+    "section": "English comprehension",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-91",
+    "topic": "Coherence",
+    "en": "Arrange the sentences into a coherent paragraph. P. This left no time to inspect each parcel by hand. Q. The centre therefore installed an automatic scanner. R. Daily deliveries had doubled within a month. S. The device flagged only suspicious parcels for inspection.",
+    "options": [
+      "R S P Q",
+      "P R S Q",
+      "Q S R P",
+      "R P Q S"
+    ],
+    "explanation": "The rise in deliveries creates the time constraint. The scanner is introduced as the response, and the device then refers back to it.",
+    "key": "D",
+    "marks": 2,
+    "section": "English comprehension",
+    "type": "MCQ",
+    "review": "Independent academic review pending."
+  },
+  {
+    "id": "SSC_CGL-02-92",
+    "topic": "Cloze",
+    "en": "In the passage, select the word for blank 1.",
+    "options": [
+      "despite",
+      "because",
+      "unless",
+      "although"
+    ],
+    "explanation": "A contrast is needed before a noun phrase. Despite can introduce the existing investment without a finite verb.",
+    "key": "A",
+    "marks": 2,
+    "section": "English comprehension",
+    "type": "MCQ",
+    "review": "Independent academic review pending.",
+    "context": "Bus use remained low (1) ___ substantial investment in new vehicles. Interviews (2) ___ that passengers had to cross a dangerous junction to reach the stop. The operator (3) ___ moved it closer to the market. Ridership grew (4) ___ adding a single bus or altering the timetable. The main improvement was in (5) ___."
+  },
+  {
+    "id": "SSC_CGL-02-93",
+    "topic": "Cloze",
+    "en": "Which word best fills blank 2 in the passage?",
+    "options": [
+      "prevented",
+      "concealed",
+      "refused",
+      "revealed"
+    ],
+    "explanation": "The interviews supplied the missing explanation. Revealed introduces the finding that the stop was difficult to reach.",
+    "key": "D",
+    "marks": 2,
+    "section": "English comprehension",
+    "type": "MCQ",
+    "review": "Independent academic review pending.",
+    "context": "Bus use remained low (1) ___ substantial investment in new vehicles. Interviews (2) ___ that passengers had to cross a dangerous junction to reach the stop. The operator (3) ___ moved it closer to the market. Ridership grew (4) ___ adding a single bus or altering the timetable. The main improvement was in (5) ___."
+  },
+  {
+    "id": "SSC_CGL-02-94",
+    "topic": "Cloze",
+    "en": "Choose the most appropriate connector for blank 3.",
+    "options": [
+      "nevertheless",
+      "otherwise",
+      "therefore",
+      "likewise"
+    ],
+    "explanation": "Relocating the stop follows logically from identifying the unsafe crossing. Therefore signals this consequence.",
+    "key": "C",
+    "marks": 2,
+    "section": "English comprehension",
+    "type": "MCQ",
+    "review": "Independent academic review pending.",
+    "context": "Bus use remained low (1) ___ substantial investment in new vehicles. Interviews (2) ___ that passengers had to cross a dangerous junction to reach the stop. The operator (3) ___ moved it closer to the market. Ridership grew (4) ___ adding a single bus or altering the timetable. The main improvement was in (5) ___."
+  },
+  {
+    "id": "SSC_CGL-02-95",
+    "topic": "Cloze",
+    "en": "Choose the preposition for blank 4 that rules out a fleet expansion.",
+    "options": [
+      "against",
+      "beyond",
+      "without",
+      "amid"
+    ],
+    "explanation": "The service used the existing fleet. Without followed by adding conveys that no extra bus was needed.",
+    "key": "C",
+    "marks": 2,
+    "section": "English comprehension",
+    "type": "MCQ",
+    "review": "Independent academic review pending.",
+    "context": "Bus use remained low (1) ___ substantial investment in new vehicles. Interviews (2) ___ that passengers had to cross a dangerous junction to reach the stop. The operator (3) ___ moved it closer to the market. Ridership grew (4) ___ adding a single bus or altering the timetable. The main improvement was in (5) ___."
+  },
+  {
+    "id": "SSC_CGL-02-96",
+    "topic": "Cloze",
+    "en": "Choose the noun that best fits blank 5.",
+    "options": [
+      "ownership",
+      "frequency",
+      "punctuality",
+      "accessibility"
+    ],
+    "explanation": "The change removed a physical barrier to reaching the stop. Neither the timetable nor the fleet changed, so the relevant quality is accessibility.",
+    "key": "D",
+    "marks": 2,
+    "section": "English comprehension",
+    "type": "MCQ",
+    "review": "Independent academic review pending.",
+    "context": "Bus use remained low (1) ___ substantial investment in new vehicles. Interviews (2) ___ that passengers had to cross a dangerous junction to reach the stop. The operator (3) ___ moved it closer to the market. Ridership grew (4) ___ adding a single bus or altering the timetable. The main improvement was in (5) ___."
+  },
+  {
+    "id": "SSC_CGL-02-97",
+    "topic": "Reading comprehension",
+    "en": "Which observation most directly challenges the claim that the library’s evening opening alone raised visits?",
+    "options": [
+      "The nearby study hall closed during the same month.",
+      "The new hours included two evenings.",
+      "The library recorded visits at its entrance.",
+      "Some visitors borrowed more than one book."
+    ],
+    "explanation": "The closure offers a competing reason for students to move to the library. Simultaneous changes make attribution difficult.",
+    "key": "A",
+    "marks": 2,
+    "section": "English comprehension",
+    "type": "MCQ",
+    "review": "Independent academic review pending.",
+    "context": "The library began staying open late on two evenings each week. In the first month, entries rose from 4,000 to 5,000, while loans were unchanged. The council credited the longer hours. Yet the nearby study hall closed that month, and the entrance counter counted every visit, including returns by the same student. We know the doors were used more often. We cannot yet say how many new readers came or why."
+  },
+  {
+    "id": "SSC_CGL-02-98",
+    "topic": "Reading comprehension",
+    "en": "What does the passage establish about the number of distinct people using the library?",
+    "options": [
+      "It remained constant because borrowing was unchanged.",
+      "It rose in precisely the same proportion as entries.",
+      "The entry totals alone cannot establish whether it rose.",
+      "It fell because students stayed longer."
+    ],
+    "explanation": "Repeated visits by one person generate multiple entries. Without distinct user counts, a rise in entries need not imply more individual users.",
+    "key": "C",
+    "marks": 2,
+    "section": "English comprehension",
+    "type": "MCQ",
+    "review": "Independent academic review pending.",
+    "context": "The library began staying open late on two evenings each week. In the first month, entries rose from 4,000 to 5,000, while loans were unchanged. The council credited the longer hours. Yet the nearby study hall closed that month, and the entrance counter counted every visit, including returns by the same student. We know the doors were used more often. We cannot yet say how many new readers came or why."
+  },
+  {
+    "id": "SSC_CGL-02-99",
+    "topic": "Reading comprehension",
+    "en": "Which additional comparison would best help isolate the effect of extended opening hours?",
+    "options": [
+      "A list of books acquired two years earlier",
+      "The total pages in the most frequently borrowed books",
+      "A comparable library affected by the same closure that retained its hours",
+      "The number of shelves at the renovated library"
+    ],
+    "explanation": "A comparison site exposed to the closure but without a schedule change helps separate the shared effect from the effect of longer hours.",
+    "key": "C",
+    "marks": 2,
+    "section": "English comprehension",
+    "type": "MCQ",
+    "review": "Independent academic review pending.",
+    "context": "The library began staying open late on two evenings each week. In the first month, entries rose from 4,000 to 5,000, while loans were unchanged. The council credited the longer hours. Yet the nearby study hall closed that month, and the entrance counter counted every visit, including returns by the same student. We know the doors were used more often. We cannot yet say how many new readers came or why."
+  },
+  {
+    "id": "SSC_CGL-02-100",
+    "topic": "Reading comprehension",
+    "en": "Which title most accurately reflects the author’s argument?",
+    "options": [
+      "Why Libraries Should Abolish Evening Hours",
+      "How to Replace Libraries with Study Halls",
+      "Borrowing Records Prove the Scheme Failed",
+      "More Entries, Several Possible Explanations"
+    ],
+    "explanation": "The author accepts the entry figures but questions a single causal explanation. No recommendation to close or replace libraries is made.",
+    "key": "D",
+    "marks": 2,
+    "section": "English comprehension",
+    "type": "MCQ",
+    "review": "Independent academic review pending.",
+    "context": "The library began staying open late on two evenings each week. In the first month, entries rose from 4,000 to 5,000, while loans were unchanged. The council credited the longer hours. Yet the nearby study hall closed that month, and the entrance counter counted every visit, including returns by the same student. We know the doors were used more often. We cannot yet say how many new readers came or why."
+  }
+]

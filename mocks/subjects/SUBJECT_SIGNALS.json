@@ -1,0 +1,98 @@
+[
+  {
+    "slug": "subject-signals-mock-01",
+    "title": "Analogue and digital signals",
+    "group": "Electronics practice",
+    "difficulty": "Applied",
+    "duration_mins": 7,
+    "questions_json": [
+      {
+        "id": "ssc_je_ec_m01_q007",
+        "number": 1,
+        "section": "Analogue and digital signals",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "An inverting op-amp has Rf=10 kΩ and Rin=2 kΩ. Find gain magnitude.",
+        "options": [
+          "10",
+          "5",
+          "2.5",
+          "7.5"
+        ],
+        "correct": 1,
+        "explanation": "The ideal inverting amplifier has signed gain −Rf/Rin = −10/2. The question asks for magnitude, which is 5."
+      },
+      {
+        "id": "ssc_je_ec_m01_q008",
+        "number": 2,
+        "section": "Analogue and digital signals",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "Find the cutoff frequency of a low-pass RC circuit with R=10 kΩ and C=10 μF.",
+        "options": [
+          "1.592 Hz",
+          "0.796 Hz",
+          "2.387 Hz",
+          "3.183 Hz"
+        ],
+        "correct": 0,
+        "explanation": "Convert the resistor and capacitor to 10000 Ω and 0.000010 F. Their time constant is 0.1 s. The pole frequency is 1/(2π × 0.1) ≈ 1.592 Hz."
+      },
+      {
+        "id": "ssc_je_ec_m01_q016",
+        "number": 3,
+        "section": "Analogue and digital signals",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "PCM samples at 8 ksample/s and encodes 8 bits/sample. Find bit rate.",
+        "options": [
+          "32 kbit/s",
+          "96 kbit/s",
+          "128 kbit/s",
+          "64 kbit/s"
+        ],
+        "correct": 3,
+        "explanation": "Multiply 8000 samples per second by 8 bits per sample. The raw payload is 64000 bit/s, or 64 kbit/s, before framing."
+      },
+      {
+        "id": "ssc_je_ec_m01_q018",
+        "number": 4,
+        "section": "Analogue and digital signals",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "How many output levels are represented by a 4-bit converter?",
+        "options": [
+          "8 levels",
+          "24 levels",
+          "16 levels",
+          "32 levels"
+        ],
+        "correct": 2,
+        "explanation": "Each bit doubles the number of distinct codes. Four bits span codes 0000 through 1111, a total of 16."
+      },
+      {
+        "id": "ssc_je_ec_m01_q028",
+        "number": 5,
+        "section": "Analogue and digital signals",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "Using Carson's rule, estimate FM bandwidth for deviation 20 kHz and highest message frequency 5 kHz.",
+        "options": [
+          "50 kHz",
+          "25 kHz",
+          "75 kHz",
+          "100 kHz"
+        ],
+        "correct": 0,
+        "explanation": "Carson’s approximation doubles the sum of peak deviation and highest modulating frequency. This gives 2 × (20+5) = 50 kHz."
+      }
+    ],
+    "total_marks": 5,
+    "question_count": 5
+  }
+]

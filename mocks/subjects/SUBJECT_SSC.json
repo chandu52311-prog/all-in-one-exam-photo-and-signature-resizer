@@ -1,0 +1,98 @@
+[
+  {
+    "slug": "subject-ssc-mock-01",
+    "title": "Commercial maths and motion",
+    "group": "SSC · CGL, CHSL, CPO, GD and MTS",
+    "difficulty": "Applied",
+    "duration_mins": 8,
+    "questions_json": [
+      {
+        "id": "banking_ibps_clerk_m02_q074",
+        "number": 1,
+        "section": "Commercial maths and motion",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "An article costing ₹1,222 is marked up by 14% and then sold at a 7% discount on its marked price. What is the profit percentage?",
+        "options": [
+          "5.92%",
+          "6.12%",
+          "6.02%",
+          "6.32%"
+        ],
+        "correct": 2,
+        "explanation": "A markup multiplies cost by 1.14 and the discount multiplies that marked value by 0.93. Their product 1.0602 leaves a 6.02% gain."
+      },
+      {
+        "id": "banking_ibps_clerk_m02_q098",
+        "number": 2,
+        "section": "Commercial maths and motion",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "Two trains 177 km apart travel towards each other at 41 km/h and 52 km/h. How long will they take to meet? Give the result in hours.",
+        "options": [
+          "1.90",
+          "2.00",
+          "2.20",
+          "1.80"
+        ],
+        "correct": 0,
+        "explanation": "The gap closes at 41+52 = 93 km/h. Dividing 177 km by this speed gives about 1.90 hours. The decimal part represents a fraction of an hour."
+      },
+      {
+        "id": "ssc_cgl_m01_q003",
+        "number": 3,
+        "section": "Commercial maths and motion",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "Pipe A can fill a tank in 29 hours and Pipe B can fill it in 40 hours. Pipe A is opened alone for 9 hours and then closed. How many hours will Pipe B take to fill the remaining part of the tank?",
+        "options": [
+          "20.00 hours",
+          "27.59 hours",
+          "12.41 hours",
+          "30.09 hours"
+        ],
+        "correct": 1,
+        "explanation": "The first pipe supplies 9/29 of the tank. The second pipe takes 40 hours for a full tank, so the remaining 20/29 takes 800/29 ≈ 27.59 hours."
+      },
+      {
+        "id": "ssc_cgl_m01_q004",
+        "number": 4,
+        "section": "Commercial maths and motion",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "A boat travels 144 km upstream at 24 km/h and returns 144 km downstream at 43 km/h. What is the total journey time?",
+        "options": [
+          "9.35 hours",
+          "8.60 hours",
+          "10.75 hours",
+          "2.65 hours"
+        ],
+        "correct": 0,
+        "explanation": "Add the times for the two legs. The first takes 144/24 = 6 hours. The other takes 144/43 ≈ 3.35 hours, giving about 9.35 hours overall."
+      },
+      {
+        "id": "gate_ee_m01_q013",
+        "number": 5,
+        "section": "Commercial maths and motion",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "Two trains 150 m and 210 m long move on parallel tracks in opposite directions at 54 km/h and 36 km/h respectively. How long do they take to cross each other completely?",
+        "options": [
+          "12.0 s",
+          "14.4 s",
+          "16.0 s",
+          "18.0 s"
+        ],
+        "correct": 1,
+        "explanation": "Both train lengths must clear, so the relative displacement is 360 m. The closing speed is 90 km/h or 25 m/s. Thus crossing takes 360/25 = 14.4 s."
+      }
+    ],
+    "total_marks": 5,
+    "question_count": 5
+  }
+]

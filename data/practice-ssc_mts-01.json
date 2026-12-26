@@ -1,0 +1,1807 @@
+[
+  {
+    "id": "SSC_MTS-01-1",
+    "section": "Numerical and Mathematical Ability",
+    "type": "MCQ",
+    "topic": "Percentage",
+    "marks": 3,
+    "penalty": 0,
+    "en": "In a two-candidate election 8% of ballots are invalid. The winner receives 55% of valid ballots and leads by 460 votes. How many ballots are invalid?",
+    "options": [
+      "400",
+      "368",
+      "460",
+      "500"
+    ],
+    "key": "A",
+    "explanation": "The lead is 10% of valid ballots, so 4600 are valid. This is 92% of 5000 ballots. The remaining 400 are invalid.",
+    "difficulty": "Hard",
+    "syllabus": "SSC MTS 2025 §14.6 · Numerical and Mathematical Ability",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-2",
+    "section": "Numerical and Mathematical Ability",
+    "type": "MCQ",
+    "topic": "Fractions",
+    "marks": 3,
+    "penalty": 0,
+    "en": "Anilkumar spends two fifths of his money on travel and one third of the remainder on food. He has ₹360 left. How much more was spent on travel than on food?",
+    "options": [
+      "₹180",
+      "₹90",
+      "₹120",
+      "₹240"
+    ],
+    "key": "A",
+    "explanation": "After both expenses two fifths remain, so the original sum was ₹900. Travel took ₹360 and food one third of ₹540, or ₹180.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · Numerical and Mathematical Ability",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-3",
+    "section": "Numerical and Mathematical Ability",
+    "type": "MCQ",
+    "topic": "LCM",
+    "marks": 3,
+    "penalty": 0,
+    "en": "Three machines finish cycles every 18, 24 and 30 minutes. Starting together at 7:20 am, how many more times do they finish together by 8:00 pm?",
+    "options": [
+      "1",
+      "4",
+      "3",
+      "2"
+    ],
+    "key": "D",
+    "explanation": "The least common multiple is 360 minutes. The later coincidences are 1:20 pm and 7:20 pm, both before closing.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · Numerical and Mathematical Ability",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-4",
+    "section": "Numerical and Mathematical Ability",
+    "type": "MCQ",
+    "topic": "HCF",
+    "marks": 3,
+    "penalty": 0,
+    "en": "A florist has 84 white, 126 red and 210 yellow flowers. She makes the maximum number of identical mixed bunches with none left. How many flowers of all colours go into each bunch?",
+    "options": [
+      "14",
+      "21",
+      "10",
+      "42"
+    ],
+    "key": "C",
+    "explanation": "The greatest common divisor is 42 bunches. Each gets 2 white, 3 red and 5 yellow flowers, making ten.",
+    "difficulty": "Hard",
+    "syllabus": "SSC MTS 2025 §14.6 · Numerical and Mathematical Ability",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-5",
+    "section": "Numerical and Mathematical Ability",
+    "type": "MCQ",
+    "topic": "Decimals",
+    "marks": 3,
+    "penalty": 0,
+    "en": "A pump transfers 0.84 litre in 0.07 minute at a steady rate. Another pipe removes 2.5 litres every 15 seconds. With both running for one minute, how many complete 0.125 litre bottles could the net gain fill?",
+    "options": [
+      "12",
+      "2",
+      "16",
+      "8"
+    ],
+    "key": "C",
+    "explanation": "The pump supplies 12 litres per minute and the outlet removes four lots of 2.5 litres. Divide the remaining two litres by 0.125 to get sixteen.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · Numerical and Mathematical Ability",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-6",
+    "section": "Numerical and Mathematical Ability",
+    "type": "MCQ",
+    "topic": "Ratio",
+    "marks": 3,
+    "penalty": 0,
+    "en": "Red and blue beads are in the ratio 4 to 7. After 18 red beads are added, the ratio is 10 to 13. How many blue beads are there?",
+    "options": [
+      "91",
+      "105",
+      "78",
+      "63"
+    ],
+    "key": "A",
+    "explanation": "Let the original counts be 4x and 7x. Then 52x + 234 = 70x, so x = 13. Blue remains 91.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · Numerical and Mathematical Ability",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-7",
+    "section": "Numerical and Mathematical Ability",
+    "type": "MCQ",
+    "topic": "Work",
+    "marks": 3,
+    "penalty": 0,
+    "en": "A and B together finish a task in 12 days. B alone needs 30 days. After they work together for four days, A completes the rest alone. How long altogether?",
+    "options": [
+      "13⅓ days",
+      "16 days",
+      "17⅓ days",
+      "20 days"
+    ],
+    "key": "C",
+    "explanation": "A alone completes 1/12 − 1/30 = 1/20 each day. After four days two thirds remains. Add 13⅓ days of solo work to the initial four.",
+    "difficulty": "Hard",
+    "syllabus": "SSC MTS 2025 §14.6 · Numerical and Mathematical Ability",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-8",
+    "section": "Numerical and Mathematical Ability",
+    "type": "MCQ",
+    "topic": "Average",
+    "marks": 3,
+    "penalty": 0,
+    "en": "The average weight of 12 packets is 750 g. A packet marked 920 g is replaced and the average falls by 15 g. What is the replacement weight?",
+    "options": [
+      "905 g",
+      "735 g",
+      "740 g",
+      "770 g"
+    ],
+    "key": "C",
+    "explanation": "The batch loses 12 × 15 = 180 g in total. Only one packet changed, so its new weight is 920 − 180 g.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · Numerical and Mathematical Ability",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-9",
+    "section": "Numerical and Mathematical Ability",
+    "type": "MCQ",
+    "topic": "Simple interest",
+    "marks": 3,
+    "penalty": 0,
+    "en": "Two equal deposits earn simple interest at 6% and 9% a year. Their combined interest over two years is ₹1350. How much was placed in the higher-rate account?",
+    "options": [
+      "₹7500",
+      "₹9000",
+      "₹3000",
+      "₹4500"
+    ],
+    "key": "D",
+    "explanation": "If each principal is P, the two years yield 0.12P + 0.18P. Divide ₹1350 by 0.30 to get the amount in either account.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · Numerical and Mathematical Ability",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-10",
+    "section": "Numerical and Mathematical Ability",
+    "type": "MCQ",
+    "topic": "Discount",
+    "marks": 3,
+    "penalty": 0,
+    "en": "Two successive reductions of 15% and 20% leave a price of ₹816. How much more would the buyer have saved with a single 35% reduction on the original price?",
+    "options": [
+      "₹36",
+      "₹42",
+      "₹24",
+      "₹60"
+    ],
+    "key": "A",
+    "explanation": "The paid fraction is 0.85 × 0.8 = 0.68, so original price is ₹1200. A 35% discount leaves ₹780, which is ₹36 lower.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · Numerical and Mathematical Ability",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-11",
+    "section": "Numerical and Mathematical Ability",
+    "type": "MCQ",
+    "topic": "Profit and loss",
+    "marks": 3,
+    "penalty": 0,
+    "en": "A fruit seller buys oranges at 8 for ₹48 and sells them at 5 for ₹40. How many must be sold at that rate to make ₹150 profit assuming every orange is sold?",
+    "options": [
+      "90",
+      "100",
+      "60",
+      "75"
+    ],
+    "key": "D",
+    "explanation": "Buying cost is ₹6 each and selling price ₹8. A gain of ₹2 per orange requires selling 75 for ₹150 profit.",
+    "difficulty": "Hard",
+    "syllabus": "SSC MTS 2025 §14.6 · Numerical and Mathematical Ability",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-12",
+    "section": "Numerical and Mathematical Ability",
+    "type": "MCQ",
+    "topic": "Mensuration",
+    "marks": 3,
+    "penalty": 0,
+    "en": "A wire bent into a square encloses 484 cm². It is straightened and made into a circle. Use π = 22/7. How much more area does the circle enclose?",
+    "options": [
+      "88 cm²",
+      "176 cm²",
+      "132 cm²",
+      "154 cm²"
+    ],
+    "key": "C",
+    "explanation": "The square has side 22 cm, giving 88 cm of wire. The circle has radius 14 cm and area 616 cm². Subtract 484.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · Numerical and Mathematical Ability",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-13",
+    "section": "Numerical and Mathematical Ability",
+    "type": "MCQ",
+    "topic": "Geometry",
+    "marks": 3,
+    "penalty": 0,
+    "en": "Adjacent angles on a straight line are in ratio 4 to 5. What is the complement of the smaller angle?",
+    "options": [
+      "10°",
+      "80°",
+      "20°",
+      "100°"
+    ],
+    "key": "A",
+    "explanation": "Nine parts total 180° so the smaller angle is 80°. A complementary angle completes 90°, leaving 10°.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · Numerical and Mathematical Ability",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-14",
+    "section": "Numerical and Mathematical Ability",
+    "type": "MCQ",
+    "topic": "Square roots",
+    "marks": 3,
+    "penalty": 0,
+    "en": "What is the smallest whole number to subtract from 2026 to make a perfect square divisible by 9?",
+    "options": [
+      "1",
+      "90",
+      "25",
+      "10"
+    ],
+    "key": "A",
+    "explanation": "The preceding square 45² is 2025. Its root is divisible by three, so the square is divisible by nine. A subtraction of one suffices.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · Numerical and Mathematical Ability",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-15",
+    "section": "Numerical and Mathematical Ability",
+    "type": "MCQ",
+    "topic": "Time and distance",
+    "marks": 3,
+    "penalty": 0,
+    "en": "A bus covers 180 km at 45 km/h including stops. While moving it averages 54 km/h. What is the average stoppage time per hour of the entire trip?",
+    "options": [
+      "10 min",
+      "8 min",
+      "12 min",
+      "15 min"
+    ],
+    "key": "A",
+    "explanation": "Total time is four hours and moving time is three hours twenty minutes. Divide forty stopped minutes by four hours.",
+    "difficulty": "Hard",
+    "syllabus": "SSC MTS 2025 §14.6 · Numerical and Mathematical Ability",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-16",
+    "section": "Numerical and Mathematical Ability",
+    "type": "MCQ",
+    "topic": "Proportion",
+    "marks": 3,
+    "penalty": 0,
+    "en": "Twelve pumps working five hours daily empty a tank in six days. Nine identical pumps must empty it in four days. How many hours daily are needed?",
+    "options": [
+      "7.5",
+      "8",
+      "12",
+      "10"
+    ],
+    "key": "D",
+    "explanation": "The job requires 12 × 5 × 6 = 360 pump-hours. Nine pumps over four days provide 36 pump-days, each requiring ten hours.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · Numerical and Mathematical Ability",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-17",
+    "section": "Numerical and Mathematical Ability",
+    "type": "MCQ",
+    "topic": "Arithmetic",
+    "marks": 3,
+    "penalty": 0,
+    "en": "The sum of three consecutive odd positive integers is 51. What is the difference between the squares of the largest and smallest?",
+    "options": [
+      "144",
+      "72",
+      "136",
+      "68"
+    ],
+    "key": "C",
+    "explanation": "The middle number is 17, so the extremes are 15 and 19. Use (19 − 15)(19 + 15) = 4 × 34.",
+    "difficulty": "Hard",
+    "syllabus": "SSC MTS 2025 §14.6 · Numerical and Mathematical Ability",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-18",
+    "section": "Numerical and Mathematical Ability",
+    "type": "MCQ",
+    "topic": "Area",
+    "marks": 3,
+    "penalty": 0,
+    "en": "A rectangular courtyard 18 m by 12 m has an internal border 1 m wide along all four sides. What fraction of its area is the border?",
+    "options": [
+      "8/27",
+      "5/27",
+      "7/27",
+      "1/4"
+    ],
+    "key": "C",
+    "explanation": "The inner rectangle measures 16 by 10 m and has area 160 m². The border takes 56 of 216 m², reducing to 7/27.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · Numerical and Mathematical Ability",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-19",
+    "section": "Numerical and Mathematical Ability",
+    "type": "MCQ",
+    "topic": "Percentage",
+    "marks": 3,
+    "penalty": 0,
+    "en": "A workshop rejects 5% of its output. Of the accepted pieces, 20% are exported. If 608 accepted pieces stay in the country, how many were originally made?",
+    "options": [
+      "820",
+      "760",
+      "800",
+      "850"
+    ],
+    "key": "C",
+    "explanation": "Domestic accepted output equals 0.8 × 0.95 = 0.76 of production. Divide 608 by 0.76.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · Numerical and Mathematical Ability",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-20",
+    "section": "Numerical and Mathematical Ability",
+    "type": "MCQ",
+    "topic": "Ratio",
+    "marks": 3,
+    "penalty": 0,
+    "en": "Two amounts are in ratio 5 to 8. Taking ₹45 from the larger and giving it to the smaller makes the ratio 7 to 6 in the same order. Find the initial larger amount.",
+    "options": [
+      "₹200",
+      "₹180",
+      "₹240",
+      "₹120"
+    ],
+    "key": "B",
+    "explanation": "Both ratios have thirteen total parts since the transfer preserves the sum. Two parts equal ₹45, so eight parts equal ₹180.",
+    "difficulty": "Hard",
+    "syllabus": "SSC MTS 2025 §14.6 · Numerical and Mathematical Ability",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-21",
+    "section": "Reasoning Ability and Problem Solving",
+    "type": "MCQ",
+    "topic": "Alphanumeric series",
+    "marks": 3,
+    "penalty": 0,
+    "en": "Find the missing pair in A3, C6, F12, J24, ?, U96. Letter jumps grow by one at each step.",
+    "options": [
+      "P36",
+      "N48",
+      "O48",
+      "O36"
+    ],
+    "key": "C",
+    "explanation": "Alphabet positions run 1,3,6,10,15,21 by adding 2 through 6. The numbers double, so O pairs with 48.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · Reasoning Ability and Problem Solving",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-22",
+    "section": "Reasoning Ability and Problem Solving",
+    "type": "MCQ",
+    "topic": "Coding",
+    "marks": 3,
+    "penalty": 0,
+    "en": "The letters of each word are grouped from the left into pairs. Each pair is reversed and any final unpaired letter is left unchanged. If PLANT becomes LPNAT, how is GARDENS written?",
+    "options": [
+      "AGDRESN",
+      "AGRDNES",
+      "AGDRNES",
+      "AGDRENS"
+    ],
+    "key": "C",
+    "explanation": "The pairs GA, RD and EN become AG, DR and NE. The last S stays in place.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · Reasoning Ability and Problem Solving",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-23",
+    "section": "Reasoning Ability and Problem Solving",
+    "type": "MCQ",
+    "topic": "Age reasoning",
+    "marks": 3,
+    "penalty": 0,
+    "en": "A grandfather is now 68. His two grandchildren are 9 and 13. After how many years will his age equal twice their combined ages?",
+    "options": [
+      "12",
+      "6",
+      "10",
+      "8"
+    ],
+    "key": "D",
+    "explanation": "In x years the ages give 68 + x = 2(22 + 2x). Each grandchild ages, making the right side grow four years per year. Solve 24 = 3x.",
+    "difficulty": "Hard",
+    "syllabus": "SSC MTS 2025 §14.6 · Reasoning Ability and Problem Solving",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-24",
+    "section": "Reasoning Ability and Problem Solving",
+    "type": "MCQ",
+    "topic": "Analogy",
+    "marks": 3,
+    "penalty": 0,
+    "en": "Which pair preserves the part-to-whole relationship of a stanza to a poem?",
+    "options": [
+      "Reader to chapter",
+      "Paint to brush",
+      "Actor to script",
+      "Scene to play"
+    ],
+    "key": "D",
+    "explanation": "A scene is a structural subdivision of a play just as a stanza is a structural subdivision of a poem.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · Reasoning Ability and Problem Solving",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-25",
+    "section": "Reasoning Ability and Problem Solving",
+    "type": "MCQ",
+    "topic": "Position",
+    "marks": 3,
+    "penalty": 0,
+    "en": "A group stands in one line. Hari is 11th from the left and Neel is 14th from the right. There are five people between them and Hari is to Neel’s right. How many people are in line?",
+    "options": [
+      "18",
+      "29",
+      "30",
+      "19"
+    ],
+    "key": "A",
+    "explanation": "Neel is six positions left of Hari, hence fifth from the left. Combine fifth from left and fourteenth from right, counting Neel once.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · Reasoning Ability and Problem Solving",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-26",
+    "section": "Reasoning Ability and Problem Solving",
+    "type": "MCQ",
+    "topic": "Calendar",
+    "marks": 3,
+    "penalty": 0,
+    "en": "A shop shuts on the first Monday of every month. If 31 August is a Monday, how many days pass before its next such closure?",
+    "options": [
+      "7",
+      "14",
+      "8",
+      "1"
+    ],
+    "key": "A",
+    "explanation": "September starts on Tuesday. The first Monday of September is the seventh, exactly a week after 31 August.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · Reasoning Ability and Problem Solving",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-27",
+    "section": "Reasoning Ability and Problem Solving",
+    "type": "MCQ",
+    "topic": "Word jumbling",
+    "marks": 3,
+    "penalty": 0,
+    "en": "Rearrange the letters in C E R I P T E to name a document acknowledging payment. What is its fifth letter?",
+    "options": [
+      "T",
+      "E",
+      "I",
+      "P"
+    ],
+    "key": "C",
+    "explanation": "The document is RECEIPT. Counting R, E, C, E, I puts I fifth.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · Reasoning Ability and Problem Solving",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-28",
+    "section": "Reasoning Ability and Problem Solving",
+    "type": "MCQ",
+    "topic": "Reasoning",
+    "marks": 3,
+    "penalty": 0,
+    "en": "A box has red, green and blue balls, at least six of each. What is the smallest number drawn blindly that guarantees four balls of one colour?",
+    "options": [
+      "10",
+      "9",
+      "7",
+      "12"
+    ],
+    "key": "A",
+    "explanation": "Nine could be split three per colour. The next draw must raise some colour to at least four.",
+    "difficulty": "Hard",
+    "syllabus": "SSC MTS 2025 §14.6 · Reasoning Ability and Problem Solving",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-29",
+    "section": "Reasoning Ability and Problem Solving",
+    "type": "MCQ",
+    "topic": "Number operations",
+    "marks": 3,
+    "penalty": 0,
+    "en": "A machine changes a number by adding six and then halving. It gives 11 after operating twice. What number entered it initially?",
+    "options": [
+      "32",
+      "26",
+      "38",
+      "16"
+    ],
+    "key": "B",
+    "explanation": "Undo the second operation by doubling 11 and subtracting six to get 16. Repeat with 16 to recover 26.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · Reasoning Ability and Problem Solving",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-30",
+    "section": "Reasoning Ability and Problem Solving",
+    "type": "MCQ",
+    "topic": "Directions",
+    "marks": 3,
+    "penalty": 0,
+    "en": "Asha walks 6 m south then turns left and walks 4 m. She turns left again and walks until level with her start. Which way must she face to walk straight back?",
+    "options": [
+      "South",
+      "West",
+      "East",
+      "North"
+    ],
+    "key": "B",
+    "explanation": "The first left turn from south is east. The second takes her north until the southward travel cancels. The remaining displacement is east.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · Reasoning Ability and Problem Solving",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-31",
+    "section": "Reasoning Ability and Problem Solving",
+    "type": "MCQ",
+    "topic": "Scheduling",
+    "marks": 3,
+    "penalty": 0,
+    "en": "A hall is booked on alternate days from the 2nd through the 20th. A second group books every third day starting on the 3rd. How many dates through the 20th clash?",
+    "options": [
+      "6",
+      "3",
+      "4",
+      "5"
+    ],
+    "key": "B",
+    "explanation": "Common dates are multiples of both two and three, hence 6, 12 and 18 before the cutoff.",
+    "difficulty": "Hard",
+    "syllabus": "SSC MTS 2025 §14.6 · Reasoning Ability and Problem Solving",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-32",
+    "section": "Reasoning Ability and Problem Solving",
+    "type": "MCQ",
+    "topic": "Classification",
+    "marks": 3,
+    "penalty": 0,
+    "en": "Which word does not belong with the others when grouped by the type of measurement?",
+    "options": [
+      "Tonne",
+      "Kilogram",
+      "Litre",
+      "Gram"
+    ],
+    "key": "C",
+    "explanation": "The litre measures volume. The gram, kilogram and tonne measure mass.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · Reasoning Ability and Problem Solving",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-33",
+    "section": "Reasoning Ability and Problem Solving",
+    "type": "MCQ",
+    "topic": "Logical inference",
+    "marks": 3,
+    "penalty": 0,
+    "en": "Every packet on shelf A has a red stamp. A parcel on shelf B has a red stamp. Nothing else is known. Which statement is justified?",
+    "options": [
+      "Every red parcel must be on A",
+      "All parcels on B are red",
+      "A red stamp alone does not identify shelf A",
+      "No red parcel can be on B"
+    ],
+    "key": "C",
+    "explanation": "The parcel on B is a counterexample to the converse. The rule for A does not impose a uniform colour on B.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · Reasoning Ability and Problem Solving",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-34",
+    "section": "Reasoning Ability and Problem Solving",
+    "type": "MCQ",
+    "topic": "Clock",
+    "marks": 3,
+    "penalty": 0,
+    "en": "A bus ticket is stamped 21:48 on Tuesday. The ride lasts 4 hours 37 minutes. Which arrival stamp is correct?",
+    "options": [
+      "Wednesday 02:25",
+      "Wednesday 01:25",
+      "Wednesday 02:15",
+      "Tuesday 23:25"
+    ],
+    "key": "A",
+    "explanation": "Midnight takes 2 hours 12 minutes. Subtract this from 4 hours 37 minutes to get 2 hours 25 minutes on Wednesday.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · Reasoning Ability and Problem Solving",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-35",
+    "section": "Reasoning Ability and Problem Solving",
+    "type": "MCQ",
+    "topic": "Sequence",
+    "marks": 3,
+    "penalty": 0,
+    "en": "Find the missing block in ABZ, CDY, EFX, ?, IJV.",
+    "options": [
+      "GHW",
+      "HIW",
+      "GWH",
+      "GHV"
+    ],
+    "key": "A",
+    "explanation": "The first pair progresses through consecutive non-overlapping alphabet pairs. The final letter retreats from Z one position at a time.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · Reasoning Ability and Problem Solving",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-36",
+    "section": "Reasoning Ability and Problem Solving",
+    "type": "MCQ",
+    "topic": "Relationships",
+    "marks": 3,
+    "penalty": 0,
+    "en": "Arun has twice as many sisters as brothers. His sister Leela has as many brothers as sisters. All are full siblings. How many children are in their family?",
+    "options": [
+      "7",
+      "6",
+      "5",
+      "8"
+    ],
+    "key": "A",
+    "explanation": "For b boys and g girls, Arun gives g = 2(b − 1). Leela gives b = g − 1. These yield three boys and four girls.",
+    "difficulty": "Hard",
+    "syllabus": "SSC MTS 2025 §14.6 · Reasoning Ability and Problem Solving",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-37",
+    "section": "Reasoning Ability and Problem Solving",
+    "type": "MCQ",
+    "topic": "Ordering",
+    "marks": 3,
+    "penalty": 0,
+    "en": "Four keys W X Y Z have different lengths. W is longer than exactly one other key. X is shorter than Y but longer than W. Which key is shortest?",
+    "options": [
+      "W",
+      "Y",
+      "X",
+      "Z"
+    ],
+    "key": "D",
+    "explanation": "Both X and Y exceed W. The only remaining key Z must be the single key shorter than W.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · Reasoning Ability and Problem Solving",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-38",
+    "section": "Reasoning Ability and Problem Solving",
+    "type": "MCQ",
+    "topic": "Coding",
+    "marks": 3,
+    "penalty": 0,
+    "en": "Under a rule that replaces each vowel by 1 and each consonant by 0, which word has the same code as OCEAN?",
+    "options": [
+      "IMAGE",
+      "IDEAL",
+      "ALERT",
+      "RADIO"
+    ],
+    "key": "B",
+    "explanation": "OCEAN has pattern vowel, consonant, vowel, vowel, consonant. IDEAL shares the complete 10110 pattern.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · Reasoning Ability and Problem Solving",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-39",
+    "section": "Reasoning Ability and Problem Solving",
+    "type": "MCQ",
+    "topic": "Problem solving",
+    "marks": 3,
+    "penalty": 0,
+    "en": "A clerk numbers 18 envelopes beginning with 94, using separate ink stamps for each digit. How many digit impressions are needed altogether?",
+    "options": [
+      "48",
+      "42",
+      "46",
+      "54"
+    ],
+    "key": "A",
+    "explanation": "Six numbers from 94 through 99 use twelve impressions. The next twelve numbers each need three, adding 36.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · Reasoning Ability and Problem Solving",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-40",
+    "section": "Reasoning Ability and Problem Solving",
+    "type": "MCQ",
+    "topic": "Logical order",
+    "marks": 3,
+    "penalty": 0,
+    "en": "A station has platforms P Q R S. Q is east of P and west of S. R lies west of P. A traveller starts at S and passes two platforms before stopping at the next one going west. Where does she stop?",
+    "options": [
+      "Q",
+      "S",
+      "R",
+      "P"
+    ],
+    "key": "C",
+    "explanation": "The west-to-east order is R P Q S. From S she passes Q then P and stops at R.",
+    "difficulty": "Hard",
+    "syllabus": "SSC MTS 2025 §14.6 · Reasoning Ability and Problem Solving",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-41",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "History",
+    "marks": 3,
+    "penalty": 1,
+    "en": "The Great Bath at Mohenjo-daro was lined with carefully fitted bricks and waterproofing material. Which material is commonly identified in its waterproofing?",
+    "options": [
+      "Bitumen",
+      "Reinforced concrete",
+      "Portland cement",
+      "Aluminium foil"
+    ],
+    "key": "A",
+    "explanation": "Bitumen helped prevent leakage in the brick structure. The modern manufactured materials listed are inconsistent with the Harappan period.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-42",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "History",
+    "marks": 3,
+    "penalty": 1,
+    "en": "Which ancient text associated with Kautilya treats taxation, administration and statecraft rather than primarily explaining grammar?",
+    "options": [
+      "Meghaduta",
+      "Arthashastra",
+      "Ashtadhyayi",
+      "Abhijnanashakuntalam"
+    ],
+    "key": "B",
+    "explanation": "The Arthashastra addresses government and economic administration. Panini’s Ashtadhyayi is a grammatical work.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-43",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Indian history",
+    "marks": 3,
+    "penalty": 1,
+    "en": "The historical port of Surat grew as a major centre of Mughal overseas trade on the banks of which river?",
+    "options": [
+      "Mahanadi",
+      "Damodar",
+      "Krishna",
+      "Tapi"
+    ],
+    "key": "D",
+    "explanation": "Surat lies on the Tapi near the Arabian Sea. The location connected overland trade with western sea routes.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-44",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Freedom struggle",
+    "marks": 3,
+    "penalty": 1,
+    "en": "The salt march of 1930 ended at Dandi. What government restriction did making salt there directly challenge?",
+    "options": [
+      "A ban on village councils",
+      "Compulsory cultivation of indigo",
+      "Colonial control over salt production",
+      "Prohibition of Indian-owned newspapers"
+    ],
+    "key": "C",
+    "explanation": "Making salt from seawater broke the colonial salt laws. That act marked a public challenge to the monopoly and tax.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-45",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Culture",
+    "marks": 3,
+    "penalty": 1,
+    "en": "Which material is traditionally used for the fine inlay work called pietra dura seen in Mughal monuments such as the Taj Mahal?",
+    "options": [
+      "Clay pressed into wooden blocks",
+      "Coloured stones fitted into stone surfaces",
+      "Cotton threads sewn into cloth",
+      "Bamboo strips woven into mats"
+    ],
+    "key": "B",
+    "explanation": "Craftspeople shape decorative stones to fit recesses in a contrasting stone background, creating floral and geometric patterns.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-46",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Culture",
+    "marks": 3,
+    "penalty": 1,
+    "en": "The Bihu celebrations of Assam are closely associated with which cycle of activities?",
+    "options": [
+      "Agricultural seasons",
+      "Ship launching on the west coast",
+      "Winter migration of desert traders",
+      "Annual monastic examinations"
+    ],
+    "key": "A",
+    "explanation": "The three Bihus are linked to phases of cultivation and harvest. Their timing reflects the Assamese farming calendar.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-47",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Geography",
+    "marks": 3,
+    "penalty": 1,
+    "en": "Which Indian state shares international land boundaries with Nepal, Bhutan and Bangladesh?",
+    "options": [
+      "Sikkim",
+      "Tripura",
+      "Assam",
+      "West Bengal"
+    ],
+    "key": "D",
+    "explanation": "West Bengal touches Nepal and Bhutan in the north and borders Bangladesh to the east. Sikkim does not touch Bangladesh.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-48",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Agriculture",
+    "marks": 3,
+    "penalty": 1,
+    "en": "Which crop is a common example of cultivation in the short zaid season between the main rabi harvest and kharif sowing in northern India?",
+    "options": [
+      "Monsoon transplanted paddy",
+      "Winter mustard",
+      "Winter wheat",
+      "Watermelon"
+    ],
+    "key": "D",
+    "explanation": "Zaid crops grow in the warm interval before monsoon sowing, often with irrigation. Watermelon is a familiar example.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-49",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Geography",
+    "marks": 3,
+    "penalty": 1,
+    "en": "Which landform develops where river sediment accumulates at a mouth faster than waves and tides can remove it, often leading to distributaries?",
+    "options": [
+      "Waterfall",
+      "Cirque",
+      "Delta",
+      "Gorge"
+    ],
+    "key": "C",
+    "explanation": "Deposition builds new land and can cause the river to divide around sediment deposits. A gorge is an erosional valley upstream.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-50",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Geography",
+    "marks": 3,
+    "penalty": 1,
+    "en": "What is the main reason for the large annual temperature range of inland Delhi compared with coastal Mumbai?",
+    "options": [
+      "Delhi lies on the equator",
+      "Weaker moderating influence of the sea",
+      "Sea water changes temperature faster than land",
+      "Mumbai is permanently snow covered"
+    ],
+    "key": "B",
+    "explanation": "Water heats and cools more slowly than land. Nearby sea and maritime air moderate coastal extremes, while inland temperatures vary more.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-51",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Civics",
+    "marks": 3,
+    "penalty": 1,
+    "en": "A municipal area grows into a large urban centre. Which type of local body is provided for a larger urban area under Article 243Q in the ordinary case?",
+    "options": [
+      "Nagar Panchayat",
+      "Zila Parishad",
+      "Municipal Corporation",
+      "Gram Sabha"
+    ],
+    "key": "C",
+    "explanation": "A Nagar Panchayat covers a transitional area. A Municipal Council serves a smaller urban area and a Municipal Corporation a larger one.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-52",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Civics",
+    "marks": 3,
+    "penalty": 1,
+    "en": "A voter asks which constitutional institution supervises elections to Parliament and state legislatures. Which is correct?",
+    "options": [
+      "State Public Service Commission",
+      "Union Cabinet Secretariat",
+      "Election Commission of India",
+      "Finance Commission"
+    ],
+    "key": "C",
+    "explanation": "Article 324 places superintendence of these elections with the Election Commission of India. Local government elections have separate state commissions.",
+    "difficulty": "Hard",
+    "syllabus": "SSC MTS 2025 §14.6 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-53",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Civics",
+    "marks": 3,
+    "penalty": 1,
+    "en": "Which feature most directly allows citizens to replace their elected representatives at regular intervals?",
+    "options": [
+      "Hereditary office",
+      "Periodic elections",
+      "Life tenure for legislators",
+      "Appointment without voting"
+    ],
+    "key": "B",
+    "explanation": "A limited electoral term returns the choice of representatives to voters. Re-election therefore depends on renewed public support.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-54",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Economics",
+    "marks": 3,
+    "penalty": 1,
+    "en": "A dairy cooperative collects milk, processes it into cheese and sells the cheese. Which step belongs to the secondary sector?",
+    "options": [
+      "Processing milk into cheese",
+      "Delivering packaged cheese",
+      "Rearing cattle",
+      "Providing credit to farmers"
+    ],
+    "key": "A",
+    "explanation": "Secondary activities transform raw materials into products. Animal husbandry is primary, while delivery and finance are services.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-55",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Economics",
+    "marks": 3,
+    "penalty": 1,
+    "en": "A household puts ₹5000 into a bank savings account and later receives interest. In the bank’s accounts, how is the deposit classified?",
+    "options": [
+      "A tax paid to the bank",
+      "A liability owed to the depositor",
+      "A permanent addition to share capital",
+      "A loan asset owed by the household"
+    ],
+    "key": "B",
+    "explanation": "The bank must repay the deposited balance under the account terms. The same deposit is an asset from the customer’s perspective.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-56",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Physics",
+    "marks": 3,
+    "penalty": 1,
+    "en": "A ray travels from water into air at an angle below the critical angle and away from normal incidence. How does its direction change?",
+    "options": [
+      "It bends away from the normal",
+      "It travels along the boundary at every angle",
+      "It bends toward the normal",
+      "It always retraces its path"
+    ],
+    "key": "A",
+    "explanation": "Air is optically less dense than water. The refracted angle is larger than the incident angle until the critical condition is reached.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-57",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Physics",
+    "marks": 3,
+    "penalty": 1,
+    "en": "A person pushes a stationary wall with a constant horizontal force for ten seconds. How much mechanical work does that force do on the wall if it does not move?",
+    "options": [
+      "Force times the height of the wall",
+      "Zero",
+      "Force divided by ten",
+      "Force times ten"
+    ],
+    "key": "B",
+    "explanation": "Work requires displacement along the force. The wall has none, even though the person expends energy internally.",
+    "difficulty": "Hard",
+    "syllabus": "SSC MTS 2025 §14.6 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-58",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Chemistry",
+    "marks": 3,
+    "penalty": 1,
+    "en": "A bottle label gives NaHCO₃. Which familiar substance is in the bottle?",
+    "options": [
+      "Quicklime",
+      "Washing soda crystals",
+      "Common salt",
+      "Baking soda"
+    ],
+    "key": "D",
+    "explanation": "NaHCO₃ is sodium hydrogen carbonate. Washing soda is hydrated sodium carbonate and quicklime is calcium oxide.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-59",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Chemistry",
+    "marks": 3,
+    "penalty": 1,
+    "en": "A student heats a mixture of sand and iodine crystals gently under a cool inverted funnel. Which property permits iodine to collect on the funnel separately from sand?",
+    "options": [
+      "Iodine is attracted by a magnet",
+      "Sand boils before iodine",
+      "Both solids melt at the same temperature",
+      "Iodine forms vapour that deposits as solid on cooling"
+    ],
+    "key": "D",
+    "explanation": "Iodine sublimes on warming and deposits on a cool surface. Sand remains in the original container.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-60",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Biology",
+    "marks": 3,
+    "penalty": 1,
+    "en": "Which digestive secretion contains no digestive enzyme but breaks large fat globules into smaller droplets?",
+    "options": [
+      "Gastric juice",
+      "Saliva",
+      "Pancreatic juice",
+      "Bile"
+    ],
+    "key": "D",
+    "explanation": "Bile salts emulsify fats. The enlarged surface lets lipase act efficiently without bile itself acting as a fat-digesting enzyme.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-61",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Biology",
+    "marks": 3,
+    "penalty": 1,
+    "en": "Which plant tissue is mainly responsible for carrying water upward from roots through specialised vessels and tracheids?",
+    "options": [
+      "Xylem",
+      "Cork",
+      "Phloem",
+      "Epidermis"
+    ],
+    "key": "A",
+    "explanation": "Vessels and tracheids form conductive pathways in xylem. Phloem distributes organic products such as sugars.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-62",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Biology",
+    "marks": 3,
+    "penalty": 1,
+    "en": "An onion peel cell is placed in concentrated salt solution and its living contents shrink away from the cell wall. What has occurred?",
+    "options": [
+      "Cell division",
+      "Plasmolysis",
+      "Germination",
+      "Pollination"
+    ],
+    "key": "B",
+    "explanation": "Water moves out by osmosis into the concentrated solution. The protoplast shrinks while the rigid wall retains its outline.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-63",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Environment",
+    "marks": 3,
+    "penalty": 1,
+    "en": "Which ecological group converts complex remains of dead organisms into simpler substances that can return to nutrient cycles?",
+    "options": [
+      "Primary consumers only",
+      "Flowering plants alone",
+      "Top carnivores only",
+      "Decomposers"
+    ],
+    "key": "D",
+    "explanation": "Fungi and bacteria break down organic remains and release simpler compounds, making nutrients available again.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-64",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Environment",
+    "marks": 3,
+    "penalty": 1,
+    "en": "A household wants to reduce the amount of biodegradable kitchen waste sent to landfill. Which pair is suitable for a basic aerobic compost heap?",
+    "options": [
+      "Metal lids and batteries",
+      "Foil and ceramic pieces",
+      "Vegetable peels and dry leaves",
+      "Broken glass and plastic film"
+    ],
+    "key": "C",
+    "explanation": "Peels supply moist nitrogen-rich material while dry leaves contribute carbon and structure. Both can be broken down by compost organisms.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-65",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Science",
+    "marks": 3,
+    "penalty": 1,
+    "en": "A dry cell powers a small lamp in a closed circuit. Which sequence best describes the main energy conversions from cell to glowing filament?",
+    "options": [
+      "Light to chemical to mechanical",
+      "Chemical to electrical to light and heat",
+      "Electrical to chemical to nuclear",
+      "Mechanical to sound to electrical"
+    ],
+    "key": "B",
+    "explanation": "Chemical reactions maintain the voltage driving current. The filament heats and emits light as electrical energy is transferred to it.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-66",
+    "section": "English Language and Comprehension",
+    "type": "MCQ",
+    "topic": "Agreement",
+    "marks": 3,
+    "penalty": 1,
+    "en": "Choose the verb that completes the sentence. Neither the supervisor nor the two assistants ___ willing to sign the incomplete form.",
+    "options": [
+      "was",
+      "has",
+      "is",
+      "were"
+    ],
+    "key": "D",
+    "explanation": "With subjects joined by neither and nor, the nearer plural subject assistants calls for a plural verb. Were also fits the following adjective.",
+    "difficulty": "Hard",
+    "syllabus": "SSC MTS 2025 §14.6 · English Language and Comprehension",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-67",
+    "section": "English Language and Comprehension",
+    "type": "MCQ",
+    "topic": "Tense",
+    "marks": 3,
+    "penalty": 1,
+    "en": "By the time the gate opened, the visitors ___ for almost an hour.",
+    "options": [
+      "had been waiting",
+      "are waiting",
+      "have waited",
+      "will wait"
+    ],
+    "key": "A",
+    "explanation": "The wait extended up to a later event in the past. The past perfect continuous expresses this duration before the gate opened.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · English Language and Comprehension",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-68",
+    "section": "English Language and Comprehension",
+    "type": "MCQ",
+    "topic": "Prepositions",
+    "marks": 3,
+    "penalty": 1,
+    "en": "Choose the natural completion. The clerk divided the forms ___ the four counters so that each received an equal share.",
+    "options": [
+      "within",
+      "upon",
+      "beside",
+      "among"
+    ],
+    "key": "D",
+    "explanation": "Among conveys distribution to the members of a group. The other words describe location rather than allocation.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · English Language and Comprehension",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-69",
+    "section": "English Language and Comprehension",
+    "type": "MCQ",
+    "topic": "Articles",
+    "marks": 3,
+    "penalty": 1,
+    "en": "Choose the correct articles. We waited for ___ hour outside ___ university library mentioned in the letter.",
+    "options": [
+      "a, an",
+      "an, the",
+      "an, an",
+      "the, a"
+    ],
+    "key": "B",
+    "explanation": "Hour begins with a vowel sound because the h is silent. The letter identifies a particular library, so the definite article is needed.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · English Language and Comprehension",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-70",
+    "section": "English Language and Comprehension",
+    "type": "MCQ",
+    "topic": "Voice",
+    "marks": 3,
+    "penalty": 1,
+    "en": "Choose the correct passive form of “The team will have repaired the bridge by Friday.”",
+    "options": [
+      "The bridge will repair the team by Friday.",
+      "The bridge has repaired by the team by Friday.",
+      "The bridge will have been repaired by the team by Friday.",
+      "The bridge was being repaired by Friday."
+    ],
+    "key": "C",
+    "explanation": "Future perfect passive requires will have been followed by the past participle. The bridge becomes the subject.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · English Language and Comprehension",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-71",
+    "section": "English Language and Comprehension",
+    "type": "MCQ",
+    "topic": "Reported speech",
+    "marks": 3,
+    "penalty": 1,
+    "en": "Choose the correct indirect form of the request “Please keep this gate closed,” the guard said to us.",
+    "options": [
+      "The guard asked us to keep that gate closed.",
+      "The guard said us keep that gate closed.",
+      "The guard asked us keeping that gate closed.",
+      "The guard told that we kept this gate closed."
+    ],
+    "key": "A",
+    "explanation": "A polite request is reported with asked followed by the object us and the infinitive to keep. That can refer back to the gate.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · English Language and Comprehension",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-72",
+    "section": "English Language and Comprehension",
+    "type": "MCQ",
+    "topic": "Vocabulary",
+    "marks": 3,
+    "penalty": 1,
+    "en": "The committee decided to defer the inspection until the roof was repaired. Which word most nearly replaces defer?",
+    "options": [
+      "Refuse",
+      "Postpone",
+      "Observe",
+      "Complete"
+    ],
+    "key": "B",
+    "explanation": "Until signals a later time for the inspection. Postpone preserves that meaning, while refuse suggests it will not take place.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · English Language and Comprehension",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-73",
+    "section": "English Language and Comprehension",
+    "type": "MCQ",
+    "topic": "Antonyms",
+    "marks": 3,
+    "penalty": 1,
+    "en": "The instructions were concise yet complete. Which word most directly contrasts with concise?",
+    "options": [
+      "Accurate",
+      "Brief",
+      "Clear",
+      "Wordy"
+    ],
+    "key": "D",
+    "explanation": "Concise writing uses few words. Wordy writing uses more than necessary, whereas brief is close in meaning to concise.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · English Language and Comprehension",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-74",
+    "section": "English Language and Comprehension",
+    "type": "MCQ",
+    "topic": "Spelling",
+    "marks": 3,
+    "penalty": 1,
+    "en": "Which word is correctly spelt?",
+    "options": [
+      "Acomodation",
+      "Acommodation",
+      "Accommodation",
+      "Accomodation"
+    ],
+    "key": "C",
+    "explanation": "Accommodation has a double c and a double m. All three distractors omit at least one of those doubled letters.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · English Language and Comprehension",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-75",
+    "section": "English Language and Comprehension",
+    "type": "MCQ",
+    "topic": "Idioms",
+    "marks": 3,
+    "penalty": 1,
+    "en": "When a second volunteer joined the crowded counter, the clerk said, “Many hands make light work.” What did the clerk mean?",
+    "options": [
+      "The room needs brighter lamps",
+      "Sharing a task can make it easier",
+      "Only experienced people can help",
+      "Someone must count all hands"
+    ],
+    "key": "B",
+    "explanation": "The proverb compares the burden on each person when several people cooperate with the burden on one worker.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · English Language and Comprehension",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-76",
+    "section": "English Language and Comprehension",
+    "type": "MCQ",
+    "topic": "One-word substitution",
+    "marks": 3,
+    "penalty": 1,
+    "en": "Choose the noun for a printed list of errors and corrections issued with a book.",
+    "options": [
+      "Glossary",
+      "Errata",
+      "Preface",
+      "Index"
+    ],
+    "key": "B",
+    "explanation": "Errata lists corrections to printing or textual errors. An index locates topics and a glossary explains terms.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · English Language and Comprehension",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-77",
+    "section": "English Language and Comprehension",
+    "type": "MCQ",
+    "topic": "Usage",
+    "marks": 3,
+    "penalty": 1,
+    "en": "Select the sentence that uses stationery correctly.",
+    "options": [
+      "The clock hands were stationery at noon.",
+      "The train stood stationery outside the station.",
+      "The parked van remained stationery.",
+      "The office ordered stationery for the new term."
+    ],
+    "key": "D",
+    "explanation": "Stationery means writing and office supplies. The adjective for something that does not move is stationary.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · English Language and Comprehension",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-78",
+    "section": "English Language and Comprehension",
+    "type": "MCQ",
+    "topic": "Grammar",
+    "marks": 3,
+    "penalty": 1,
+    "en": "Choose the grammatically correct revision of “Each of the parcels have a label.”",
+    "options": [
+      "Each of the parcels having a label.",
+      "Each of the parcels has a label.",
+      "Each of the parcels have labels yesterday.",
+      "Each of the parcels are having a label."
+    ],
+    "key": "B",
+    "explanation": "Each is the singular subject. The plural noun inside the phrase of the parcels does not change the required verb has.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · English Language and Comprehension",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-79",
+    "section": "English Language and Comprehension",
+    "type": "MCQ",
+    "topic": "Connectors",
+    "marks": 3,
+    "penalty": 1,
+    "en": "Choose the connector. ___ the path was narrow, the group managed to carry the equipment through.",
+    "options": [
+      "As soon as",
+      "Unless",
+      "So that",
+      "Although"
+    ],
+    "key": "D",
+    "explanation": "The second clause reports success despite a difficulty. Although introduces that contrast without needing a second connector.",
+    "difficulty": "Hard",
+    "syllabus": "SSC MTS 2025 §14.6 · English Language and Comprehension",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-80",
+    "section": "English Language and Comprehension",
+    "type": "MCQ",
+    "topic": "Sentence order",
+    "marks": 3,
+    "penalty": 1,
+    "en": "Arrange these parts into a coherent sequence. P: she placed it in the tray. Q: After checking the address, R: The clerk picked up an envelope. S: It was then collected by the courier.",
+    "options": [
+      "S P Q R",
+      "Q S P R",
+      "P R S Q",
+      "R Q P S"
+    ],
+    "key": "D",
+    "explanation": "R introduces the clerk and envelope. Q supplies the introductory phrase for P, and S describes what happened next.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · English Language and Comprehension",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-81",
+    "section": "English Language and Comprehension",
+    "type": "MCQ",
+    "topic": "Vocabulary",
+    "marks": 3,
+    "penalty": 1,
+    "en": "In “The contractor gave a rough estimate before measuring the site,” what does rough mean?",
+    "options": [
+      "Unkind",
+      "Approximate",
+      "Violent",
+      "Uneven to the touch"
+    ],
+    "key": "B",
+    "explanation": "A figure supplied before measurement is provisional. The context concerns numerical precision rather than surface texture or behaviour.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · English Language and Comprehension",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-82",
+    "section": "English Language and Comprehension",
+    "type": "MCQ",
+    "topic": "Phrasal verbs",
+    "marks": 3,
+    "penalty": 1,
+    "en": "A bus broke down on the way to the depot. What happened to it?",
+    "options": [
+      "It stopped working",
+      "It increased its speed",
+      "It overtook another vehicle",
+      "It reached its destination early"
+    ],
+    "key": "A",
+    "explanation": "When the subject is a vehicle, break down means to cease functioning because of a fault.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · English Language and Comprehension",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-83",
+    "section": "English Language and Comprehension",
+    "type": "MCQ",
+    "topic": "Pronouns",
+    "marks": 3,
+    "penalty": 1,
+    "en": "Choose the correct word. The customer ___ bag was left behind returned to the shop.",
+    "options": [
+      "which",
+      "whom",
+      "whose",
+      "who"
+    ],
+    "key": "C",
+    "explanation": "The gap marks ownership of the bag. Whose is the possessive relative form and connects the two clauses.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · English Language and Comprehension",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-84",
+    "section": "English Language and Comprehension",
+    "type": "MCQ",
+    "topic": "Comparison",
+    "marks": 3,
+    "penalty": 1,
+    "en": "Select the correct completion. This route is considerably ___ than the one along the river.",
+    "options": [
+      "more shorter",
+      "shortest",
+      "shorter",
+      "most short"
+    ],
+    "key": "C",
+    "explanation": "Than introduces a comparison of two routes. Shorter is already comparative, so adding more would mark the comparison twice.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · English Language and Comprehension",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-85",
+    "section": "English Language and Comprehension",
+    "type": "MCQ",
+    "topic": "Punctuation",
+    "marks": 3,
+    "penalty": 1,
+    "en": "Which sentence correctly shows that the tools belong to several workers?",
+    "options": [
+      "The worker’s tools were labelled.",
+      "The workers tools’ were labelled.",
+      "The workers’ tools were labelled.",
+      "The worker tools were labelled."
+    ],
+    "key": "C",
+    "explanation": "The plural workers already ends in s. Add an apostrophe after that s to indicate possession by several people.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · English Language and Comprehension",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_MTS-01-86",
+    "section": "English Language and Comprehension",
+    "type": "MCQ",
+    "topic": "Reading comprehension",
+    "marks": 3,
+    "penalty": 1,
+    "en": "Why did the library first introduce collection slips?",
+    "options": [
+      "To charge a new borrowing fee",
+      "To replace all printed books",
+      "To reduce the time spent searching while readers waited",
+      "To keep schoolchildren out"
+    ],
+    "key": "C",
+    "explanation": "The opening sentence identifies a queue caused by searching shelves. The slips let staff locate requested books before collection.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · English Language and Comprehension",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate.",
+    "context": "At the town library, a queue often formed while staff searched the shelves for each visitor. The librarian introduced collection slips. Readers who knew the title could leave a request before noon and collect the book that afternoon. Books requested after noon were set aside for the next working morning. The queue grew shorter, but several visitors still arrived without a title in mind. The library therefore kept a walk-in desk where readers could browse a selection and ask for advice."
+  },
+  {
+    "id": "SSC_MTS-01-87",
+    "section": "English Language and Comprehension",
+    "type": "MCQ",
+    "topic": "Reading comprehension",
+    "marks": 3,
+    "penalty": 1,
+    "en": "When were requests made after noon prepared for collection?",
+    "options": [
+      "Before 10 that same morning",
+      "The next working morning",
+      "Only on the last day of the month",
+      "Immediately at noon"
+    ],
+    "key": "B",
+    "explanation": "The later requests are explicitly assigned to the next working morning. The same-day rule applies only before noon.",
+    "difficulty": "Hard",
+    "syllabus": "SSC MTS 2025 §14.6 · English Language and Comprehension",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate.",
+    "context": "At the town library, a queue often formed while staff searched the shelves for each visitor. The librarian introduced collection slips. Readers who knew the title could leave a request before noon and collect the book that afternoon. Books requested after noon were set aside for the next working morning. The queue grew shorter, but several visitors still arrived without a title in mind. The library therefore kept a walk-in desk where readers could browse a selection and ask for advice."
+  },
+  {
+    "id": "SSC_MTS-01-88",
+    "section": "English Language and Comprehension",
+    "type": "MCQ",
+    "topic": "Reading comprehension",
+    "marks": 3,
+    "penalty": 1,
+    "en": "Which observation best explains why the library retained a walk-in desk?",
+    "options": [
+      "Some visitors arrived without knowing a title",
+      "Nobody used collection slips",
+      "The staff stopped helping readers",
+      "The shelves had been removed"
+    ],
+    "key": "A",
+    "explanation": "The desk allowed readers to browse and ask for guidance. A slip alone would not serve people who had not selected a book.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · English Language and Comprehension",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate.",
+    "context": "At the town library, a queue often formed while staff searched the shelves for each visitor. The librarian introduced collection slips. Readers who knew the title could leave a request before noon and collect the book that afternoon. Books requested after noon were set aside for the next working morning. The queue grew shorter, but several visitors still arrived without a title in mind. The library therefore kept a walk-in desk where readers could browse a selection and ask for advice."
+  },
+  {
+    "id": "SSC_MTS-01-89",
+    "section": "English Language and Comprehension",
+    "type": "MCQ",
+    "topic": "Reading comprehension",
+    "marks": 3,
+    "penalty": 1,
+    "en": "In the passage, what does “set aside” mean?",
+    "options": [
+      "Reserved for collection",
+      "Discarded as damaged",
+      "Sold to another library",
+      "Hidden permanently"
+    ],
+    "key": "A",
+    "explanation": "The requested books remained available to the people who asked for them. Set aside therefore means kept ready rather than thrown away.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · English Language and Comprehension",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate.",
+    "context": "At the town library, a queue often formed while staff searched the shelves for each visitor. The librarian introduced collection slips. Readers who knew the title could leave a request before noon and collect the book that afternoon. Books requested after noon were set aside for the next working morning. The queue grew shorter, but several visitors still arrived without a title in mind. The library therefore kept a walk-in desk where readers could browse a selection and ask for advice."
+  },
+  {
+    "id": "SSC_MTS-01-90",
+    "section": "English Language and Comprehension",
+    "type": "MCQ",
+    "topic": "Reading comprehension",
+    "marks": 3,
+    "penalty": 1,
+    "en": "Which title best captures the passage as a whole?",
+    "options": [
+      "Why the Library Ended All Lending",
+      "A New Fee for Late Returns",
+      "Replacing Readers with Machines",
+      "Shorter Queues Without Losing Personal Help"
+    ],
+    "key": "D",
+    "explanation": "The account describes an advance request system alongside continued help at a desk. Only the title about queues and personal help includes both points.",
+    "difficulty": "Standard",
+    "syllabus": "SSC MTS 2025 §14.6 · English Language and Comprehension",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate.",
+    "context": "At the town library, a queue often formed while staff searched the shelves for each visitor. The librarian introduced collection slips. Readers who knew the title could leave a request before noon and collect the book that afternoon. Books requested after noon were set aside for the next working morning. The queue grew shorter, but several visitors still arrived without a title in mind. The library therefore kept a walk-in desk where readers could browse a selection and ask for advice."
+  }
+]

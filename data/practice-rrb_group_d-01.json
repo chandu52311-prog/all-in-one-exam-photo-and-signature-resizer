@@ -1,0 +1,1902 @@
+[
+  {
+    "id": "RRB_GROUP_D-01-1",
+    "section": "General Science",
+    "type": "MCQ",
+    "topic": "Optics",
+    "marks": 1,
+    "en": "A convex lens projects an image twice the height of a slide onto a screen. Lens to screen distance is 60 cm. Find the focal length.",
+    "options": [
+      "30 cm",
+      "15 cm",
+      "20 cm",
+      "40 cm"
+    ],
+    "key": "C",
+    "explanation": "The object distance is 60/2=30 cm. For a real image, 1/f=1/30+1/60=1/20.",
+    "difficulty": "Advanced",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Science",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-2",
+    "section": "General Science",
+    "type": "MCQ",
+    "topic": "Refraction",
+    "marks": 1,
+    "en": "A ray enters a rectangular glass slab obliquely from air and emerges into air through the opposite parallel face. What changes overall?",
+    "options": [
+      "The ray is displaced sideways but parallel to its initial direction.",
+      "The ray continues along the original line without displacement.",
+      "The emergent angle is always zero.",
+      "The frequency is reduced."
+    ],
+    "key": "A",
+    "explanation": "The two refractions undo the angular change because the normals are parallel. The path inside the slab produces a lateral shift.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Science",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-3",
+    "section": "General Science",
+    "type": "MCQ",
+    "topic": "Vision",
+    "marks": 1,
+    "en": "A student sees a blackboard clearly but cannot focus on print closer than 50 cm. Which lens power lets print at 25 cm appear at that near point?",
+    "options": [
+      "−2 D",
+      "−6 D",
+      "+2 D",
+      "+6 D"
+    ],
+    "key": "C",
+    "explanation": "A virtual image is needed at −0.50 m for an object at −0.25 m. Power is −2−(−4)=+2 dioptres.",
+    "difficulty": "Advanced",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Science",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-4",
+    "section": "General Science",
+    "type": "MCQ",
+    "topic": "Electricity",
+    "marks": 1,
+    "en": "A uniform resistance wire of resistance R is cut into three equal lengths. Two are connected in parallel and the third in series with that pair. What is the equivalent resistance?",
+    "options": [
+      "R/9",
+      "3R/2",
+      "R/2",
+      "2R/3"
+    ],
+    "key": "C",
+    "explanation": "Each third has resistance R/3. The parallel pair gives R/6, so the sum is R/2.",
+    "difficulty": "Advanced",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Science",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-5",
+    "section": "General Science",
+    "type": "MCQ",
+    "topic": "Energy billing",
+    "marks": 1,
+    "en": "A 1.5 kW kettle replaces a 1 kW kettle. Daily use falls from 18 minutes to 10 minutes. At ₹8 per kWh, what is the change over 30 days?",
+    "options": [
+      "₹24 decrease",
+      "₹36 increase",
+      "₹12 increase",
+      "₹12 decrease"
+    ],
+    "key": "D",
+    "explanation": "Daily energy falls from 0.30 to 0.25 kWh. The saving is 0.05×30×8=₹12.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Science",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-6",
+    "section": "General Science",
+    "type": "MCQ",
+    "topic": "Magnetism",
+    "marks": 1,
+    "en": "Looking straight at one end of a current-carrying solenoid, the conventional current appears anticlockwise. What happens at this end on reversing the supply?",
+    "options": [
+      "Both ends become south.",
+      "South becomes north.",
+      "It remains north.",
+      "North becomes south."
+    ],
+    "key": "D",
+    "explanation": "Curl the right fingers with the current. The thumb initially points towards the observer, indicating north. Reversal flips both poles.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Science",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-7",
+    "section": "General Science",
+    "type": "MCQ",
+    "topic": "Motion",
+    "marks": 1,
+    "en": "A cart starts at 4 m/s, accelerates uniformly to 10 m/s in 3 s and then travels at 10 m/s for 2 s. What is the total distance?",
+    "options": [
+      "35 m",
+      "50 m",
+      "41 m",
+      "44 m"
+    ],
+    "key": "C",
+    "explanation": "The area under the speed graph is (4+10)×3/2 plus 10×2, or 41 m.",
+    "difficulty": "Standard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Science",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-8",
+    "section": "General Science",
+    "type": "MCQ",
+    "topic": "Sound",
+    "marks": 1,
+    "en": "At a fixed location, a pulse returns from a cliff in 1.8 s. After walking towards it, the delay is 1.3 s. Speed of sound is 340 m/s. How far did the observer walk?",
+    "options": [
+      "170 m",
+      "85 m",
+      "221 m",
+      "306 m"
+    ],
+    "key": "B",
+    "explanation": "The round trip shrank by 340×0.5=170 m. Only half is the one-way change.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Science",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-9",
+    "section": "General Science",
+    "type": "MCQ",
+    "topic": "Buoyancy",
+    "marks": 1,
+    "en": "A sealed block floats with 80% of its volume submerged in water of density 1000 kg/m³. What fraction is submerged in a liquid of density 1250 kg/m³?",
+    "options": [
+      "60%",
+      "100%",
+      "64%",
+      "80%"
+    ],
+    "key": "C",
+    "explanation": "The block density is 800 kg/m³ by flotation. In the second liquid the displaced fraction is 800/1250.",
+    "difficulty": "Standard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Science",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-10",
+    "section": "General Science",
+    "type": "MCQ",
+    "topic": "Redox",
+    "marks": 1,
+    "en": "In CuO + H₂ → Cu + H₂O, which statement correctly identifies the oxidising agent and its change?",
+    "options": [
+      "Copper metal gains oxygen.",
+      "CuO loses oxygen.",
+      "Hydrogen loses oxygen.",
+      "Water loses hydrogen."
+    ],
+    "key": "B",
+    "explanation": "Hydrogen gains oxygen from copper oxide. CuO oxidises hydrogen and is itself reduced to copper.",
+    "difficulty": "Standard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Science",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-11",
+    "section": "General Science",
+    "type": "MCQ",
+    "topic": "Salts",
+    "marks": 1,
+    "en": "Two white powders are sodium carbonate and sodium hydrogen carbonate. Which test distinguishes them without first dissolving them?",
+    "options": [
+      "Compare the colour of their sodium flame.",
+      "Heat separately and pass the evolved gas into limewater.",
+      "Add excess dilute hydrochloric acid and look only for fizzing.",
+      "Check whether each conducts as a dry solid."
+    ],
+    "key": "B",
+    "explanation": "On heating, two NaHCO₃ give Na₂CO₃, water and CO₂, which clouds limewater. Sodium carbonate is stable under this gentle heating.",
+    "difficulty": "Advanced",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Science",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-12",
+    "section": "General Science",
+    "type": "MCQ",
+    "topic": "Ionic reactions",
+    "marks": 1,
+    "en": "Equal amounts in moles of aqueous BaCl₂ and Na₂SO₄ are mixed. After complete precipitation, which ions remain in appreciable concentration in the filtrate?",
+    "options": [
+      "Na⁺ and Cl⁻",
+      "Ba²⁺ and SO₄²⁻",
+      "Ba²⁺ and Cl⁻",
+      "Na⁺ and SO₄²⁻"
+    ],
+    "key": "A",
+    "explanation": "Barium and sulfate combine 1:1 as insoluble BaSO₄. The spectator ions are sodium and chloride.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Science",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-13",
+    "section": "General Science",
+    "type": "MCQ",
+    "topic": "Metals",
+    "marks": 1,
+    "en": "A metal X displaces copper from copper sulfate but cannot displace iron from iron sulfate. Which order of decreasing reactivity fits if all three have different reactivities?",
+    "options": [
+      "X, Fe, Cu",
+      "Fe, Cu, X",
+      "Fe, X, Cu",
+      "Cu, Fe, X"
+    ],
+    "key": "C",
+    "explanation": "X must be above copper and below iron in the reactivity series.",
+    "difficulty": "Standard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Science",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-14",
+    "section": "General Science",
+    "type": "MCQ",
+    "topic": "Carbon compounds",
+    "marks": 1,
+    "en": "A compound with formula C₂H₆O releases hydrogen with sodium and forms a fruity-smelling compound on warming with ethanoic acid and an acid catalyst. Which functional group explains both tests?",
+    "options": [
+      "Ketone",
+      "Alcoholic hydroxyl",
+      "Carboxyl",
+      "Aldehyde"
+    ],
+    "key": "B",
+    "explanation": "Ethanol contains an OH group. Sodium replaces its hydroxyl hydrogen and esterification gives ethyl ethanoate.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Science",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-15",
+    "section": "General Science",
+    "type": "MCQ",
+    "topic": "Acids and bases",
+    "marks": 1,
+    "en": "Two solutions have pH 3 and pH 5 at the same temperature. A student claims the first has twice the hydrogen ion concentration. What is the correct factor?",
+    "options": [
+      "2",
+      "100",
+      "1000",
+      "10"
+    ],
+    "key": "B",
+    "explanation": "The pH scale is logarithmic. The ratio is 10⁻³ divided by 10⁻⁵, or 100.",
+    "difficulty": "Standard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Science",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-16",
+    "section": "General Science",
+    "type": "MCQ",
+    "topic": "Chemical equations",
+    "marks": 1,
+    "en": "In the smallest whole-number balance of Fe + H₂O (steam) → Fe₃O₄ + H₂, what is the sum of all coefficients including ones?",
+    "options": [
+      "9",
+      "14",
+      "12",
+      "10"
+    ],
+    "key": "C",
+    "explanation": "Three Fe and four water molecules provide three iron and four oxygen atoms. Eight hydrogen atoms give four H₂. Sum 3+4+1+4=12.",
+    "difficulty": "Standard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Science",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-17",
+    "section": "General Science",
+    "type": "MCQ",
+    "topic": "Cleansing",
+    "marks": 1,
+    "en": "Soap lathers poorly in a sample but well after dissolved calcium ions are removed. What became of some soap in the untreated sample?",
+    "options": [
+      "It yielded soluble calcium metal.",
+      "It formed insoluble calcium salts of fatty acids.",
+      "It was converted into glycerol by oxygen.",
+      "It evaporated with the calcium."
+    ],
+    "key": "B",
+    "explanation": "Calcium ions combine with soap anions as insoluble scum, reducing the amount available to form micelles.",
+    "difficulty": "Standard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Science",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-18",
+    "section": "General Science",
+    "type": "MCQ",
+    "topic": "Plant physiology",
+    "marks": 1,
+    "en": "Two similar leafy shoots stand in separate water-filled tubes. Oil covers the water surfaces. One shoot has both leaf surfaces coated with petroleum jelly. Why should its tube lose less mass over two hours under the same light?",
+    "options": [
+      "The coating converts water into stored starch directly.",
+      "It removes the oil film from the tube.",
+      "The coating reduces water vapour loss through stomata.",
+      "The coating increases evaporation from the water surface."
+    ],
+    "key": "C",
+    "explanation": "The oil limits direct evaporation in both tubes. Sealing stomatal openings restricts transpiration and therefore reduces loss of water to the air.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Science",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-19",
+    "section": "General Science",
+    "type": "MCQ",
+    "topic": "Respiration",
+    "marks": 1,
+    "en": "A glucose molecule has already split into two three-carbon molecules. In yeast deprived of oxygen, which products account for all six carbon atoms?",
+    "options": [
+      "One ethanol and one carbon dioxide molecule",
+      "Two ethanol and two carbon dioxide molecules",
+      "Three ethanol and three carbon dioxide molecules",
+      "Two lactic acid and two carbon dioxide molecules"
+    ],
+    "key": "B",
+    "explanation": "Each pyruvate gives one two-carbon ethanol and one CO₂. Two such conversions conserve all six carbons.",
+    "difficulty": "Advanced",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Science",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-20",
+    "section": "General Science",
+    "type": "MCQ",
+    "topic": "Excretion",
+    "marks": 1,
+    "en": "Glucose is present in the initial kidney filtrate of a healthy person but normally absent from the final urine. What best explains this difference?",
+    "options": [
+      "Destruction by the urinary bladder",
+      "Exclusion from the glomerular filtrate",
+      "Conversion into urea by the ureter",
+      "Selective reabsorption along the nephron"
+    ],
+    "key": "D",
+    "explanation": "Filtered glucose is normally recovered into the blood by tubular reabsorption. Exclusion at filtration contradicts the stated observation.",
+    "difficulty": "Standard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Science",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-21",
+    "section": "General Science",
+    "type": "MCQ",
+    "topic": "Heredity",
+    "marks": 1,
+    "en": "A tall pea plant crossed with a dwarf produces 49 tall and 51 dwarf offspring. Tall is dominant. What fraction of the tall offspring is expected to be heterozygous?",
+    "options": [
+      "All",
+      "None",
+      "One quarter",
+      "One half"
+    ],
+    "key": "A",
+    "explanation": "The dwarf contributes t to every offspring. Each tall offspring must therefore be Tt, regardless of the observed split.",
+    "difficulty": "Advanced",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Science",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-22",
+    "section": "General Science",
+    "type": "MCQ",
+    "topic": "Ecology",
+    "marks": 1,
+    "en": "Grass stores 80,000 J. Assume 10% transfer per feeding step. If a bird eats grasshoppers directly instead of eating frogs that eat grasshoppers, how much additional energy reaches the bird level?",
+    "options": [
+      "7920 J",
+      "72 J",
+      "720 J",
+      "800 J"
+    ],
+    "key": "C",
+    "explanation": "Grasshoppers receive 8000 J. Direct feeding yields 800 J while feeding through frogs yields 80 J. Difference 720 J.",
+    "difficulty": "Advanced",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Science",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-23",
+    "section": "General Science",
+    "type": "MCQ",
+    "topic": "Coordination",
+    "marks": 1,
+    "en": "A sensory neuron in a spinal reflex arc is interrupted while the motor neuron and muscle remain intact. Which observation best isolates the sensory defect?",
+    "options": [
+      "The skin signal reaches the spinal cord normally through the severed neuron.",
+      "Skin stimulation fails to trigger withdrawal but direct motor stimulation contracts the muscle.",
+      "The muscle cannot contract under any stimulus.",
+      "Motor stimulation produces only a skin sensation."
+    ],
+    "key": "B",
+    "explanation": "The incoming signal is interrupted. Direct activation of the intact outgoing path bypasses that interruption.",
+    "difficulty": "Standard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Science",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-24",
+    "section": "General Science",
+    "type": "MCQ",
+    "topic": "Digestion",
+    "marks": 1,
+    "en": "Pancreatic juice reaches the intestine but bile does not. Which immediate process is most directly impaired?",
+    "options": [
+      "Splitting starch by salivary amylase",
+      "Breaking large fat globules into smaller droplets",
+      "Absorption of water in the large intestine",
+      "Protein digestion by pepsin in the stomach"
+    ],
+    "key": "B",
+    "explanation": "Bile emulsifies fats and increases the area available to lipase. It does not itself hydrolyse the fat.",
+    "difficulty": "Standard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Science",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-25",
+    "section": "General Science",
+    "type": "MCQ",
+    "topic": "Plant reproduction",
+    "marks": 1,
+    "en": "A flower is pollinated and fertilisation succeeds. Which pair correctly traces the later fate of the ovule and the ovary wall respectively?",
+    "options": [
+      "Seed coat and root",
+      "Fruit and pollen grain",
+      "Seed and fruit wall",
+      "Embryo and seed coat"
+    ],
+    "key": "C",
+    "explanation": "The ovule develops into a seed. The enclosing ovary becomes the fruit and its wall forms the pericarp.",
+    "difficulty": "Standard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Science",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-26",
+    "section": "Mathematics",
+    "type": "MCQ",
+    "topic": "Divisibility",
+    "marks": 1,
+    "en": "A store packs identical units in trays of 12, 15 or 18. Each arrangement leaves five units over. How many possible stock totals are between 400 and 950?",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "5"
+    ],
+    "key": "A",
+    "explanation": "Subtract five to obtain a multiple of LCM 180. The totals are 545, 725 and 905.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-27",
+    "section": "Mathematics",
+    "type": "MCQ",
+    "topic": "Fractions",
+    "marks": 1,
+    "en": "A tank is one third full. Removing 12 litres and then filling half the remaining empty space makes it five eighths full. Find its capacity.",
+    "options": [
+      "144 L",
+      "96 L",
+      "72 L",
+      "192 L"
+    ],
+    "key": "A",
+    "explanation": "Before the refill the empty fraction was twice 3/8, leaving 1/4 full. Thus 12 litres represent 1/3−1/4=1/12.",
+    "difficulty": "Advanced",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-28",
+    "section": "Mathematics",
+    "type": "MCQ",
+    "topic": "Profit and loss",
+    "marks": 1,
+    "en": "A damaged consignment costs ₹3600 for 120 identical pieces. Twenty cannot be sold. Half the remaining pieces sell at ₹48 each. What price per piece on the rest gives a 25% overall profit?",
+    "options": [
+      "₹36",
+      "₹45",
+      "₹54",
+      "₹42"
+    ],
+    "key": "D",
+    "explanation": "Revenue must be 4500. The first fifty bring 2400, leaving 2100 for fifty more, or ₹42 each.",
+    "difficulty": "Standard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-29",
+    "section": "Mathematics",
+    "type": "MCQ",
+    "topic": "Work rates",
+    "marks": 1,
+    "en": "A crew must pave 900 m in 12 days. After four days it has paved 240 m. By what percentage must its average daily output rise over the achieved rate to finish on time?",
+    "options": [
+      "25%",
+      "30%",
+      "45%",
+      "37.5%"
+    ],
+    "key": "D",
+    "explanation": "The crew achieved 60 m per day. The remaining 660 m require 82.5 m daily over eight days. The increase is 22.5/60.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-30",
+    "section": "Mathematics",
+    "type": "MCQ",
+    "topic": "Travel",
+    "marks": 1,
+    "en": "A train passes a stationary marker in 9 s. It passes a cyclist riding at 6 m/s in the same direction in 12 s. Find the train length.",
+    "options": [
+      "288 m",
+      "216 m",
+      "180 m",
+      "162 m"
+    ],
+    "key": "B",
+    "explanation": "If speed is v, length is both 9v and 12(v−6). This gives v=24 and length 216 m.",
+    "difficulty": "Advanced",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-31",
+    "section": "Mathematics",
+    "type": "MCQ",
+    "topic": "Interest",
+    "marks": 1,
+    "en": "A loan of ₹10,000 earns 10% compound interest annually. ₹4,000 is repaid immediately after the first year's interest. What clears it one year later?",
+    "options": [
+      "₹7,260",
+      "₹7,600",
+      "₹8,100",
+      "₹7,700"
+    ],
+    "key": "D",
+    "explanation": "The balance falls from 11,000 to 7,000 after repayment. The next year adds 700.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-32",
+    "section": "Mathematics",
+    "type": "MCQ",
+    "topic": "Geometry",
+    "marks": 1,
+    "en": "In triangle ABC, the bisector of angle A meets BC at D. AB=10 cm, AC=15 cm and BC=20 cm. How much larger is the area of ADC than ABD, as a percentage of the whole triangle?",
+    "options": [
+      "25%",
+      "20%",
+      "40%",
+      "50%"
+    ],
+    "key": "B",
+    "explanation": "The angle bisector divides BC in ratio 2:3. Equal altitudes give the same area ratio. The difference is one of five parts.",
+    "difficulty": "Advanced",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-33",
+    "section": "Mathematics",
+    "type": "MCQ",
+    "topic": "Trigonometry",
+    "marks": 1,
+    "en": "If sin θ + cos θ = 7/5, what is the absolute difference between sin θ and cos θ?",
+    "options": [
+      "3/5",
+      "1/5",
+      "4/5",
+      "2/5"
+    ],
+    "key": "B",
+    "explanation": "The squares of the sum and difference add to 2. Subtract 49/25 to get 1/25 and take the positive root.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-34",
+    "section": "Mathematics",
+    "type": "MCQ",
+    "topic": "Mensuration",
+    "marks": 1,
+    "en": "A rectangular sheet 44 cm by 22 cm is rolled into an open cylinder in two ways without overlap. What is the larger volume divided by the smaller?",
+    "options": [
+      "2",
+      "8",
+      "4",
+      "1"
+    ],
+    "key": "A",
+    "explanation": "Doubling the circumference doubles the radius and quadruples base area. The height halves, leaving twice the volume.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-35",
+    "section": "Mathematics",
+    "type": "MCQ",
+    "topic": "Averages",
+    "marks": 1,
+    "en": "Two classes average 64 and 76. Their combined average is 71. If the larger class has 14 more pupils, how many pupils are there in total?",
+    "options": [
+      "112",
+      "70",
+      "98",
+      "84"
+    ],
+    "key": "D",
+    "explanation": "Balancing deviations gives a size ratio of 5:7. Two parts equal 14 so twelve parts equal 84.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-36",
+    "section": "Mathematics",
+    "type": "MCQ",
+    "topic": "Calendar",
+    "marks": 1,
+    "en": "A non-leap year starts on Friday. How many months in that year have a Friday the 13th?",
+    "options": [
+      "3",
+      "1",
+      "4",
+      "2"
+    ],
+    "key": "B",
+    "explanation": "The first must be Sunday. Month starts are Fri, Mon, Mon, Thu, Sat, Tue, Thu, Sun, Wed, Fri, Mon, Wed. Only August qualifies.",
+    "difficulty": "Advanced",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-37",
+    "section": "Mathematics",
+    "type": "MCQ",
+    "topic": "Clocks",
+    "marks": 1,
+    "en": "A clock face is reflected in a vertical mirror. The reflected time reads 8:35. How many minutes must pass before the actual clock next reads 4:00?",
+    "options": [
+      "35",
+      "25",
+      "45",
+      "55"
+    ],
+    "key": "A",
+    "explanation": "Mirror times sum to 12:00 modulo twelve hours. The actual time is 3:25, leaving 35 minutes.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-38",
+    "section": "Mathematics",
+    "type": "MCQ",
+    "topic": "Proportion",
+    "marks": 1,
+    "en": "A 6 cm line on a map represents 9 km. A rectangular lake covers 8 cm² on this map. What area does it represent?",
+    "options": [
+      "12 km²",
+      "27 km²",
+      "18 km²",
+      "36 km²"
+    ],
+    "key": "C",
+    "explanation": "The length scale is 1.5 km per cm. Areas scale as its square, hence 8×2.25=18 km².",
+    "difficulty": "Hard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-39",
+    "section": "Mathematics",
+    "type": "MCQ",
+    "topic": "Algebra",
+    "marks": 1,
+    "en": "For how many integer values of k does the equation (k−3)x=12 have a positive integer solution x?",
+    "options": [
+      "4",
+      "6",
+      "5",
+      "12"
+    ],
+    "key": "B",
+    "explanation": "The factor k−3 must be a positive divisor of 12. The possibilities are 1,2,3,4,6,12, each giving one k.",
+    "difficulty": "Standard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-40",
+    "section": "Mathematics",
+    "type": "MCQ",
+    "topic": "Pipes",
+    "marks": 1,
+    "en": "An inlet fills a tank in 6 hours and a drain empties it in 9 hours. Starting empty, open the inlet alone for 1 hour, then the drain alone for 1 hour, repeatedly. When does the tank first fill?",
+    "options": [
+      "31 hours",
+      "35 hours",
+      "32 hours",
+      "36 hours"
+    ],
+    "key": "A",
+    "explanation": "Each complete cycle adds 1/18. After 15 cycles the tank is 5/6 full and the next inlet hour completes it before another drain hour.",
+    "difficulty": "Advanced",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-41",
+    "section": "Mathematics",
+    "type": "MCQ",
+    "topic": "Percentage",
+    "marks": 1,
+    "en": "A town's population rises by 20% while its literate share rises from 60% to 70%. How does the number of illiterate residents change?",
+    "options": [
+      "Falls 30%",
+      "Rises 10%",
+      "Falls 4%",
+      "Falls 10%"
+    ],
+    "key": "D",
+    "explanation": "Start with 100 residents and 40 illiterate. The new count is 30% of 120 or 36. A fall of four on forty is 10%.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-42",
+    "section": "Mathematics",
+    "type": "MCQ",
+    "topic": "Square roots",
+    "marks": 1,
+    "en": "The pages of a book are numbered from 1 to 500. How many page numbers are perfect squares ending in 6?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "key": "A",
+    "explanation": "The square root cannot exceed 22. Roots ending in 4 or 6 qualify, namely 4,6,14,16. There are four.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-43",
+    "section": "Mathematics",
+    "type": "MCQ",
+    "topic": "Statistics",
+    "marks": 1,
+    "en": "Nine distinct integers have median 20. Each of the four smallest increases by 3 and each of the four largest decreases by 3. Which statistic is guaranteed unchanged?",
+    "options": [
+      "Largest value",
+      "Range",
+      "Median",
+      "Mean"
+    ],
+    "key": "D",
+    "explanation": "The total change is zero. Values can cross 20, for example 16,17,18,19,20,30,31,32,33 gives new median 21. The extremes move inward.",
+    "difficulty": "Advanced",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-44",
+    "section": "Mathematics",
+    "type": "MCQ",
+    "topic": "Simple interest",
+    "marks": 1,
+    "en": "A fund lends ₹20,000 in two portions at 8% and 11% simple annual interest. It earns ₹3,920 over two years. How much was lent at 11%?",
+    "options": [
+      "₹8,000",
+      "₹10,000",
+      "₹12,000",
+      "₹14,000"
+    ],
+    "key": "C",
+    "explanation": "Annual interest is 1960. Lending all at 8% would produce 1600. The extra 360 comes from a 3% spread on ₹12,000.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-45",
+    "section": "Mathematics",
+    "type": "MCQ",
+    "topic": "Time and distance",
+    "marks": 1,
+    "en": "Two buses leave opposite terminals together and meet after 2 hours. The first reaches its destination 1 hour after meeting. When does the second arrive, measured from departure? Assume constant speeds.",
+    "options": [
+      "5 hours",
+      "4 hours",
+      "3 hours",
+      "6 hours"
+    ],
+    "key": "D",
+    "explanation": "The first completes the second bus's initial two-hour distance in one hour, so it is twice as fast. The second takes four additional hours.",
+    "difficulty": "Advanced",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-46",
+    "section": "Mathematics",
+    "type": "MCQ",
+    "topic": "Square roots",
+    "marks": 1,
+    "en": "Find √(0.0081 ÷ 0.0009) + √0.0049.",
+    "options": [
+      "3.07",
+      "9.07",
+      "0.37",
+      "3.7"
+    ],
+    "key": "A",
+    "explanation": "The quotient is 9 and its square root is 3. The second root is 0.07.",
+    "difficulty": "Standard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-47",
+    "section": "Mathematics",
+    "type": "MCQ",
+    "topic": "Geometry",
+    "marks": 1,
+    "en": "The exterior angles of a regular polygon sum to four times one interior angle. How many diagonals does it have?",
+    "options": [
+      "0",
+      "2",
+      "5",
+      "9"
+    ],
+    "key": "B",
+    "explanation": "One interior angle is 360°/4=90°. The regular polygon is a square, with two diagonals.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-48",
+    "section": "Mathematics",
+    "type": "MCQ",
+    "topic": "Ages",
+    "marks": 1,
+    "en": "When a mother was as old as her daughter is now, the daughter was 6. Their current ages total 66. How old is the daughter?",
+    "options": [
+      "26",
+      "24",
+      "30",
+      "21"
+    ],
+    "key": "B",
+    "explanation": "If the daughter is d the age gap is d−6. Thus d+(2d−6)=66, giving d=24.",
+    "difficulty": "Advanced",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-49",
+    "section": "Mathematics",
+    "type": "MCQ",
+    "topic": "HCF",
+    "marks": 1,
+    "en": "A strip 225 cm long already has two marks, at 60 cm and 150 cm from its left end. It must be divided into the fewest equal whole-centimetre lengths with both marks used as cuts. How many additional cut locations are needed?",
+    "options": [
+      "13",
+      "14",
+      "15",
+      "12"
+    ],
+    "key": "D",
+    "explanation": "The existing intervals are 60, 90 and 75 cm. Their HCF is 15 cm, giving fifteen pieces and fourteen cuts. Two cuts are already marked, so twelve new cut locations are needed.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-50",
+    "section": "Mathematics",
+    "type": "MCQ",
+    "topic": "Order of operations",
+    "marks": 1,
+    "en": "Evaluate 48 ÷ [6 − 2 × (1 + 1/2)] + 3².",
+    "options": [
+      "33",
+      "21",
+      "25",
+      "17"
+    ],
+    "key": "C",
+    "explanation": "The product inside brackets is 3 so the divisor is 3. Add 9 to 16.",
+    "difficulty": "Standard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-51",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Ordering",
+    "marks": 1,
+    "en": "Five files J,K,L,M,N are shelved left to right. K is immediately before N. Exactly two files are between J and M, with J earlier. L is not at an end. Which conclusion about the ends is correct?",
+    "options": [
+      "No arrangement is possible",
+      "J and N",
+      "K and M",
+      "J and M"
+    ],
+    "key": "A",
+    "explanation": "If J,M are at 1,4 then K,N occupy 2,3 leaving L at 5. At 2,5 the pair occupies 3,4 leaving L at 1. Both violate the condition.",
+    "difficulty": "Advanced",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-52",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Series",
+    "marks": 1,
+    "en": "In the sequence 6, 11, 21, 38, 64, … the increments are consecutive squares plus one. What follows?",
+    "options": [
+      "99",
+      "103",
+      "101",
+      "97"
+    ],
+    "key": "C",
+    "explanation": "The gaps are 2²+1 through 5²+1. The next gap is 37.",
+    "difficulty": "Standard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-53",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Coding",
+    "marks": 1,
+    "en": "A word is reversed, then letters in odd positions of the result advance one place cyclically. How is TRACK encoded?",
+    "options": [
+      "LDBSU",
+      "LCBRU",
+      "LCART",
+      "KDBRT"
+    ],
+    "key": "B",
+    "explanation": "Reverse to KCART. Advance K,A,T to L,B,U, leaving C and R unchanged.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-54",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Syllogism",
+    "marks": 1,
+    "en": "All archivists are readers. No reader is a pilot. Some musicians are archivists. What must follow?",
+    "options": [
+      "Some musicians are not pilots.",
+      "All musicians are readers.",
+      "Some pilots are archivists.",
+      "No pilot is a musician."
+    ],
+    "key": "A",
+    "explanation": "The musician witnesses who are archivists are readers and therefore cannot be pilots. Other musicians are unrestricted.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-55",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Family relations",
+    "marks": 1,
+    "en": "P is the only daughter of Q. R is Q's son. S is the daughter of P. T is R's son. How is T related to S?",
+    "options": [
+      "Nephew",
+      "Maternal uncle",
+      "Brother",
+      "Cousin"
+    ],
+    "key": "D",
+    "explanation": "P and R are siblings. Their children S and T are first cousins.",
+    "difficulty": "Standard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-56",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Decision making",
+    "marks": 1,
+    "en": "A grant requires either score ≥80 with attendance ≥70%, or score ≥75 with attendance ≥90%. Disciplinary suspension overrides both. Which unsuspended applicant fails?",
+    "options": [
+      "79 and 89%",
+      "82 and 71%",
+      "80 and 70%",
+      "75 and 91%"
+    ],
+    "key": "A",
+    "explanation": "The first score misses 80 and its attendance misses 90%. Each remaining pair meets at least one entire route.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-57",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Venn diagrams",
+    "marks": 1,
+    "en": "Of 80 commuters, 48 use rail, 35 use buses and 12 use neither. How many use exactly one of the two?",
+    "options": [
+      "38",
+      "15",
+      "53",
+      "68"
+    ],
+    "key": "C",
+    "explanation": "The union is 68. The overlap is 48+35−68=15. Remove the overlap once from the union.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-58",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Alphabet series",
+    "marks": 1,
+    "en": "Consider ZA, XC, UF, QJ. With the two letters moving in opposite directions by successive steps of 2,3,4,… what comes next?",
+    "options": [
+      "LN",
+      "LO",
+      "KP",
+      "MO"
+    ],
+    "key": "B",
+    "explanation": "Move Q back five places to L and J forward five to O.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-59",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Data sufficiency",
+    "marks": 1,
+    "en": "For positive integer n, is n divisible by 6? I. n² is even. II. The digits of n sum to 12. Which evidence suffices?",
+    "options": [
+      "I alone only",
+      "Even both together fail",
+      "Both together only",
+      "II alone only"
+    ],
+    "key": "C",
+    "explanation": "I establishes the factor 2, but 2 itself fails. II gives a factor 3 but permits 39. Together they guarantee 6.",
+    "difficulty": "Advanced",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-60",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Directions",
+    "marks": 1,
+    "en": "A compass needle points 15° clockwise from true north. A surveyor measures the direction of a path as 75° clockwise from that needle. What is the true direction of the return path?",
+    "options": [
+      "East",
+      "North-west",
+      "West",
+      "South-west"
+    ],
+    "key": "C",
+    "explanation": "The outward bearing is 15°+75°=90° or east. Reverse by 180° to get west.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-61",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Analogy",
+    "marks": 1,
+    "en": "In a code each pair (a,b) maps to the difference between its product and its sum, product first. Which pair maps to 23?",
+    "options": [
+      "6 and 6",
+      "3 and 12",
+      "4 and 8",
+      "5 and 7"
+    ],
+    "key": "D",
+    "explanation": "Write ab−a−b as (a−1)(b−1)−1. Only 4×6 gives 24 among the shifted pairs.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-62",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Arrangement",
+    "marks": 1,
+    "en": "A circular table has six numbered seats in clockwise order. R sits opposite P. Q is two seats clockwise from P. S is one seat anticlockwise from R. What follows?",
+    "options": [
+      "Q and S have been assigned the same seat.",
+      "S is immediately clockwise from P.",
+      "Q is opposite R.",
+      "Q sits opposite S."
+    ],
+    "key": "A",
+    "explanation": "Take P as seat 1. R is at 4 and both Q and S at 3, revealing a conflict.",
+    "difficulty": "Advanced",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-63",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Ranking",
+    "marks": 1,
+    "en": "M is fifth from the front of a queue and N is ninth from the back. They exchange places and M is now seventeenth from the front. How many people were originally behind M?",
+    "options": [
+      "20",
+      "12",
+      "19",
+      "21"
+    ],
+    "key": "A",
+    "explanation": "N occupied position 17 with eight people behind, making 25 in all. Initially M had 25−5=20 behind.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-64",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Statement logic",
+    "marks": 1,
+    "en": "A library says every reserved book that is returned before noon is shelved the same day. A reserved book was not shelved that day. What can be inferred if the rule holds?",
+    "options": [
+      "It is permanently lost.",
+      "It was not reserved.",
+      "It was not returned before noon that day.",
+      "It was returned exactly at noon."
+    ],
+    "key": "C",
+    "explanation": "A before-noon return would imply same-day shelving. Its absence rules out that return but leaves later or no return possible.",
+    "difficulty": "Standard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-65",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Data interpretation",
+    "marks": 1,
+    "en": "Batches P,Q,R have respectively 120, 150 and 200 items with 6, 9 and 8 faults. Which ranking puts the highest fault rate first?",
+    "options": [
+      "Q,P,R",
+      "Q,R,P",
+      "P,R,Q",
+      "R,Q,P"
+    ],
+    "key": "A",
+    "explanation": "The rates are 5%, 6% and 4%. Rank proportions, not the raw fault totals.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-66",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Coding",
+    "marks": 1,
+    "en": "A machine encodes a word by recording the lengths of consecutive runs of equal letters, retaining each letter before its count. Which input produces A2B1A1B3?",
+    "options": [
+      "AABBABB",
+      "AABABBB",
+      "AABBBAB",
+      "ABAABBB"
+    ],
+    "key": "B",
+    "explanation": "Expand each run separately as AA, B, A and BBB. The separated A groups cannot be merged.",
+    "difficulty": "Standard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-67",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Classification",
+    "marks": 1,
+    "en": "Exactly one pair lacks the property that its two numbers have the same set of prime divisors. Identify it.",
+    "options": [
+      "20 and 50",
+      "18 and 45",
+      "12 and 54",
+      "28 and 98"
+    ],
+    "key": "B",
+    "explanation": "18 has primes 2 and 3 while 45 has 3 and 5. Other pairs share respectively {2,3}, {2,5} and {2,7}.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-68",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Operations",
+    "marks": 1,
+    "en": "In an expression each + sign means division and each − sign means multiplication. Apply ordinary precedence after substitution. What is 48 + 6 − 3 + 4?",
+    "options": [
+      "24",
+      "8",
+      "6",
+      "2"
+    ],
+    "key": "C",
+    "explanation": "It becomes 48÷6×3÷4. Equal-precedence operations run left to right.",
+    "difficulty": "Standard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-69",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Jumbling",
+    "marks": 1,
+    "en": "Arrange these actions in the only order consistent with the rules. Proofreading P follows writing W. Approval A follows P. Indexing I follows W but precedes P. Printing T follows A. Which action is third?",
+    "options": [
+      "W",
+      "I",
+      "A",
+      "P"
+    ],
+    "key": "D",
+    "explanation": "Combining the precedence constraints gives W,I,P,A,T.",
+    "difficulty": "Standard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-70",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Assumptions",
+    "marks": 1,
+    "en": "A town expects more commuters to use its buses solely by extending the last departure by one hour. Which assumption is essential to the predicted increase?",
+    "options": [
+      "Some potential riders are constrained by the present closing time.",
+      "All present riders travel after midnight.",
+      "Every commuter owns a car.",
+      "The morning buses are empty."
+    ],
+    "key": "A",
+    "explanation": "A change in closing time must address a barrier for at least some additional riders. The other claims are unnecessary.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-71",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Number series",
+    "marks": 1,
+    "en": "Terms in alternate positions follow separate arithmetic progressions. In 31, 4, 26, 11, 21, 18, … at what position does 32 first occur?",
+    "options": [
+      "8th",
+      "10th",
+      "12th",
+      "9th"
+    ],
+    "key": "B",
+    "explanation": "Odd terms decrease from 31. Even terms are 4,11,18,25,32 so the fifth even position is tenth.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-72",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Logic puzzle",
+    "marks": 1,
+    "en": "One of A,B,C won a prize. A says B won. B says C did not win. C says B did not win. Exactly one statement is true. Who won?",
+    "options": [
+      "B",
+      "A",
+      "C",
+      "Cannot be determined"
+    ],
+    "key": "C",
+    "explanation": "A and C make complementary claims, so exactly one of them is true. B must be false, which makes C the winner.",
+    "difficulty": "Advanced",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-73",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Dictionary order",
+    "marks": 1,
+    "en": "Arrange PANEL, PANIC, PANSY, PAPER and PANE in dictionary order. How many words lie strictly between PANE and PAPER?",
+    "options": [
+      "1",
+      "0",
+      "2",
+      "3"
+    ],
+    "key": "D",
+    "explanation": "PANE comes before its extension PANEL, then PANIC and PANSY follow. All PAN words precede PAPER.",
+    "difficulty": "Standard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-74",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Data sufficiency",
+    "marks": 1,
+    "en": "Is a rectangular card a square? I. Its perimeter is 36 cm. II. Its area is 81 cm². Which evidence decides the issue?",
+    "options": [
+      "I alone only",
+      "II alone only",
+      "Both together only",
+      "Neither suffices together"
+    ],
+    "key": "C",
+    "explanation": "Either alone permits a square or a non-square. Together the side sum is 18 and product 81. Their squared difference is 324−324=0.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-75",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Analytical reasoning",
+    "marks": 1,
+    "en": "A four-digit lock uses 1,2,3,4 once each. The first two digits sum to 5, the last digit is twice the first, and the third exceeds the first. What is the code?",
+    "options": [
+      "2314",
+      "4123",
+      "1432",
+      "3214"
+    ],
+    "key": "C",
+    "explanation": "With first digit 1, the second is 4 and last is 2, leaving 3. With first digit 2, the second is 3 and last 4, leaving 1, which is less than 2 and fails the last condition.",
+    "difficulty": "Advanced",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-76",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Grouping",
+    "marks": 1,
+    "en": "Six workers form three pairs. X cannot pair with Y or Z. P and Q must pair together. Who must pair with X if the sixth worker is R?",
+    "options": [
+      "Z",
+      "Y",
+      "P",
+      "R"
+    ],
+    "key": "D",
+    "explanation": "P and Q are occupied, and both Y and Z are excluded. Only R remains for X.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-77",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Directions",
+    "marks": 1,
+    "en": "A map is rotated until geographical east points to the bottom of the page. A road runs from the page's bottom left to top right. Which geographical direction does this represent?",
+    "options": [
+      "South-west",
+      "North-west",
+      "South-east",
+      "North-east"
+    ],
+    "key": "B",
+    "explanation": "Page down is east and page right is north. Moving up and right combines west with north.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-78",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Arguments",
+    "marks": 1,
+    "en": "A pilot project claims shorter queues because the mean wait fell. Which finding most directly challenges the conclusion that typical users benefited?",
+    "options": [
+      "The median wait rose while a few extremely long waits disappeared.",
+      "The tickets changed colour.",
+      "The mean was reported in seconds instead of minutes.",
+      "The entrance was repainted."
+    ],
+    "key": "A",
+    "explanation": "Removing extreme waits can lower the mean despite an increase at the middle of the distribution. The median concerns a typical observation.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-79",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Pattern reasoning",
+    "marks": 1,
+    "en": "The first row of a grid is 3,5,16 and the second is 4,7,33. The third entry is the square of the second minus the square of the first. Which row obeys the same rule?",
+    "options": [
+      "7,8,17",
+      "5,8,41",
+      "8,10,34",
+      "6,9,45"
+    ],
+    "key": "D",
+    "explanation": "For 6 and 9 the difference is 81−36=45. The other differences would be 15,39 and 36.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-80",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Scheduling",
+    "marks": 1,
+    "en": "Three machines A,B,C must run once each in three consecutive slots on each of two days. A runs first on day one and B last. No machine may repeat a slot on day two. If C runs first on day two, what is the day-two order?",
+    "options": [
+      "A,B,C",
+      "C,B,A",
+      "B,C,A",
+      "C,A,B"
+    ],
+    "key": "B",
+    "explanation": "Day one is A,C,B. With C first next day, B cannot be last again. B takes the middle and A the last.",
+    "difficulty": "Advanced",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-81",
+    "section": "General Awareness and Current Affairs",
+    "type": "MCQ",
+    "topic": "Space science",
+    "marks": 1,
+    "en": "The NASA–ISRO mission NISAR combines two microwave radar bands. Which pair does it use to observe changes at Earth's surface?",
+    "options": [
+      "L and S",
+      "Ka and Ku",
+      "X and Ku",
+      "C and X"
+    ],
+    "key": "A",
+    "explanation": "NISAR combines NASA's L-band radar with ISRO's S-band radar. Radar imaging permits observations through clouds.",
+    "difficulty": "Standard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Awareness and Current Affairs",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-82",
+    "section": "General Awareness and Current Affairs",
+    "type": "MCQ",
+    "topic": "Sports",
+    "marks": 1,
+    "en": "Who received the Player of the Match award in the 2025 ICC Women's Cricket World Cup final, as distinct from the tournament award?",
+    "options": [
+      "Smriti Mandhana",
+      "Laura Wolvaardt",
+      "Deepti Sharma",
+      "Shafali Verma"
+    ],
+    "key": "D",
+    "explanation": "Verma contributed with bat and ball in the final against South Africa. The match award recognised that individual game.",
+    "difficulty": "Standard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Awareness and Current Affairs",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-83",
+    "section": "General Awareness and Current Affairs",
+    "type": "MCQ",
+    "topic": "Heritage",
+    "marks": 1,
+    "en": "The Maratha Military Landscapes inscription on the World Heritage List includes forts in Maharashtra and one other Indian state. Which state?",
+    "options": [
+      "Goa",
+      "Madhya Pradesh",
+      "Tamil Nadu",
+      "Karnataka"
+    ],
+    "key": "C",
+    "explanation": "The serial property includes eleven forts in Maharashtra and one in Tamil Nadu. The historic network extends beyond today's Maharashtra boundary.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Awareness and Current Affairs",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-84",
+    "section": "General Awareness and Current Affairs",
+    "type": "MCQ",
+    "topic": "Scientific awards",
+    "marks": 1,
+    "en": "Which development recognised by the 2025 Nobel Prize in Chemistry allows metal ions and organic linkers to form porous structures with large internal surfaces?",
+    "options": [
+      "Asymmetric organocatalysis",
+      "Metal–organic frameworks",
+      "Lithium-ion batteries",
+      "Quantum dots"
+    ],
+    "key": "B",
+    "explanation": "Metal nodes joined by organic molecules create networks with cavities. The 2025 prize recognised the development of these frameworks.",
+    "difficulty": "Standard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Awareness and Current Affairs",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-85",
+    "section": "General Awareness and Current Affairs",
+    "type": "MCQ",
+    "topic": "Economics",
+    "marks": 1,
+    "en": "A central bank sells government securities to banks in the open market. With no offsetting transactions, what is the immediate effect on bank reserves?",
+    "options": [
+      "They rise by the amount paid.",
+      "They fall as banks pay for securities.",
+      "They become part of tax revenue.",
+      "They cannot change because the securities are government issued."
+    ],
+    "key": "B",
+    "explanation": "The purchasing banks exchange reserve balances for securities. The sale therefore absorbs liquidity.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Awareness and Current Affairs",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-86",
+    "section": "General Awareness and Current Affairs",
+    "type": "MCQ",
+    "topic": "Public finance",
+    "marks": 1,
+    "en": "A government borrows solely to cover the interest on past borrowing. Its fiscal deficit equals its interest payments. What is its primary deficit?",
+    "options": [
+      "Zero",
+      "Equal to interest payments",
+      "Twice its fiscal deficit",
+      "Equal to the revenue deficit in every case"
+    ],
+    "key": "A",
+    "explanation": "The primary deficit removes interest payments from the fiscal deficit. Equal amounts cancel.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Awareness and Current Affairs",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-87",
+    "section": "General Awareness and Current Affairs",
+    "type": "MCQ",
+    "topic": "National accounts",
+    "marks": 1,
+    "en": "A domestic flour mill sells flour worth ₹60 to a bakery that sells the resulting bread for ₹100 to households. Assuming no other inputs or imports, what does this chain contribute to GDP?",
+    "options": [
+      "₹160",
+      "₹60",
+      "₹40",
+      "₹100"
+    ],
+    "key": "D",
+    "explanation": "The mill adds 60 and the bakery adds 40. Counting both gross sales would count the flour twice.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Awareness and Current Affairs",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-88",
+    "section": "General Awareness and Current Affairs",
+    "type": "MCQ",
+    "topic": "Constitution",
+    "marks": 1,
+    "en": "A proposed constitutional amendment changes how states are represented in Parliament. After special majorities in both Houses, what further federal step is required before presidential assent?",
+    "options": [
+      "Unanimous approval of all governors",
+      "A joint sitting of Parliament",
+      "A national referendum",
+      "Ratification by at least half the state legislatures"
+    ],
+    "key": "D",
+    "explanation": "The proviso to Article 368 requires state ratification for specified federal changes, including representation of states in Parliament.",
+    "difficulty": "Advanced",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Awareness and Current Affairs",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-89",
+    "section": "General Awareness and Current Affairs",
+    "type": "MCQ",
+    "topic": "Governance",
+    "marks": 1,
+    "en": "A municipal election is being organised in an Indian state. Which authority has constitutional responsibility for supervising its electoral rolls and conduct?",
+    "options": [
+      "State Finance Commission",
+      "Election Commission of India",
+      "State Election Commission",
+      "District Planning Committee"
+    ],
+    "key": "C",
+    "explanation": "Article 243ZA assigns municipal elections to the State Election Commission established under Article 243K.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Awareness and Current Affairs",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-90",
+    "section": "General Awareness and Current Affairs",
+    "type": "MCQ",
+    "topic": "Parliament",
+    "marks": 1,
+    "en": "A resolution to remove the Vice-President of India must originate in which body?",
+    "options": [
+      "Lok Sabha",
+      "A joint sitting",
+      "Rajya Sabha",
+      "An assembly of state legislators"
+    ],
+    "key": "C",
+    "explanation": "Article 67 places initiation in the Council of States. The House of the People must agree to the resolution.",
+    "difficulty": "Advanced",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Awareness and Current Affairs",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-91",
+    "section": "General Awareness and Current Affairs",
+    "type": "MCQ",
+    "topic": "Environment",
+    "marks": 1,
+    "en": "A conservation project seeks the natural habitat of the endangered sangai deer on floating vegetation. Which protected area should it examine?",
+    "options": [
+      "Keibul Lamjao",
+      "Desert National Park",
+      "Silent Valley",
+      "Dachigam"
+    ],
+    "key": "A",
+    "explanation": "Keibul Lamjao in Manipur contains floating phumdis that support the sangai. Dachigam is instead associated with the hangul.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Awareness and Current Affairs",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-92",
+    "section": "General Awareness and Current Affairs",
+    "type": "MCQ",
+    "topic": "Geography",
+    "marks": 1,
+    "en": "A boat moves downstream on the river that passes through the Dhuandhar Falls near Jabalpur. Which body of water does it eventually enter?",
+    "options": [
+      "Gulf of Mannar",
+      "Gulf of Khambhat",
+      "Palk Strait",
+      "Chilika Lake"
+    ],
+    "key": "B",
+    "explanation": "Dhuandhar lies on the Narmada. It runs west across central India into the Gulf of Khambhat.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Awareness and Current Affairs",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-93",
+    "section": "General Awareness and Current Affairs",
+    "type": "MCQ",
+    "topic": "Monsoon",
+    "marks": 1,
+    "en": "Why does coastal Tamil Nadu receive substantial rain during the retreating monsoon despite winds generally blowing from land towards sea over India?",
+    "options": [
+      "Northeasterlies acquire moisture over the Bay of Bengal.",
+      "The coast lies north of the Tropic of Cancer.",
+      "The Arabian Sea branch crosses the Western Ghats without moisture loss.",
+      "The Himalayas shift south in winter."
+    ],
+    "key": "A",
+    "explanation": "Air reaching this coast travels over the Bay of Bengal and can take up moisture. Depressions over the bay further enhance rainfall.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Awareness and Current Affairs",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-94",
+    "section": "General Awareness and Current Affairs",
+    "type": "MCQ",
+    "topic": "Culture",
+    "marks": 1,
+    "en": "A classical dance presentation uses a repertoire of the Vaishnavite monasteries founded in Assam under the influence of Sankaradeva. Which tradition is represented?",
+    "options": [
+      "Mohiniyattam",
+      "Kuchipudi",
+      "Odissi",
+      "Sattriya"
+    ],
+    "key": "D",
+    "explanation": "The Assamese sattra institutions nurtured Sattriya. The others developed in Kerala, Andhra Pradesh and Odisha respectively.",
+    "difficulty": "Standard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Awareness and Current Affairs",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-95",
+    "section": "General Awareness and Current Affairs",
+    "type": "MCQ",
+    "topic": "History",
+    "marks": 1,
+    "en": "Which publication did B. R. Ambedkar launch in 1920 to give marginalised communities a public voice?",
+    "options": [
+      "Harijan",
+      "Al-Hilal",
+      "Kesari",
+      "Mooknayak"
+    ],
+    "key": "D",
+    "explanation": "Mooknayak began in 1920 under Ambedkar's initiative. Harijan was associated with Gandhi and Al-Hilal with Abul Kalam Azad.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Awareness and Current Affairs",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-96",
+    "section": "General Awareness and Current Affairs",
+    "type": "MCQ",
+    "topic": "Modern India",
+    "marks": 1,
+    "en": "An exhibition labels the Cabinet Mission Plan, the Quit India resolution and the transfer of power under the Indian Independence Act. What is their chronological order?",
+    "options": [
+      "Quit India, Cabinet Mission, transfer of power",
+      "Quit India, transfer of power, Cabinet Mission",
+      "Transfer of power, Cabinet Mission, Quit India",
+      "Cabinet Mission, Quit India, transfer of power"
+    ],
+    "key": "A",
+    "explanation": "The Quit India resolution dates to 1942, the Cabinet Mission to 1946 and the transfer of power to 1947.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Awareness and Current Affairs",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-97",
+    "section": "General Awareness and Current Affairs",
+    "type": "MCQ",
+    "topic": "Agriculture",
+    "marks": 1,
+    "en": "Why is a pulse crop often included in rotation with cereals to improve soil fertility?",
+    "options": [
+      "Its roots manufacture phosphorus atoms.",
+      "It eliminates all mineral uptake by the cereal.",
+      "Symbiotic root bacteria fix atmospheric nitrogen.",
+      "It makes the soil permanently waterlogged."
+    ],
+    "key": "C",
+    "explanation": "Rhizobium in legume root nodules converts atmospheric nitrogen into usable compounds. Crop residues can return part of it to the soil.",
+    "difficulty": "Standard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Awareness and Current Affairs",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-98",
+    "section": "General Awareness and Current Affairs",
+    "type": "MCQ",
+    "topic": "International institutions",
+    "marks": 1,
+    "en": "A country seeks temporary financial support for an external payments crisis. Which institution was established at Bretton Woods with this monetary role?",
+    "options": [
+      "Asian Development Bank",
+      "World Trade Organization",
+      "International Monetary Fund",
+      "International Labour Organization"
+    ],
+    "key": "C",
+    "explanation": "IMF financing helps members address balance-of-payments problems. The WTO administers trade rules and the ADB focuses on regional development.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Awareness and Current Affairs",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-99",
+    "section": "General Awareness and Current Affairs",
+    "type": "MCQ",
+    "topic": "Sport",
+    "marks": 1,
+    "en": "In a standard athletics decathlon, which event concludes the second day and the entire competition?",
+    "options": [
+      "400 metres",
+      "110 metres hurdles",
+      "Pole vault",
+      "1500 metres"
+    ],
+    "key": "D",
+    "explanation": "The second day proceeds through hurdles, discus, pole vault and javelin before the 1500 m run. The 400 m ends day one.",
+    "difficulty": "Hard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Awareness and Current Affairs",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_GROUP_D-01-100",
+    "section": "General Awareness and Current Affairs",
+    "type": "MCQ",
+    "topic": "Technology",
+    "marks": 1,
+    "en": "A phone reads a QR code on a paper invoice in airplane mode and displays its text. Why is local reading possible?",
+    "options": [
+      "A satellite decodes the printed marks.",
+      "The pattern itself can encode the text.",
+      "Each black square broadcasts a radio signal.",
+      "The code must contain a rechargeable chip."
+    ],
+    "key": "B",
+    "explanation": "A camera and decoder recover data stored in the pattern. Opening an online destination encoded as a URL is a separate operation.",
+    "difficulty": "Standard",
+    "syllabus": "RRB Level 1 / Group D · CEN 09/2025 CBT · General Awareness and Current Affairs",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  }
+]

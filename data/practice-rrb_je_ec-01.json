@@ -1,0 +1,2852 @@
+[
+  {
+    "id": "RRB_JE_EC-01-1",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Indian geography",
+    "marks": 1,
+    "en": "A journey through the Palghat Gap crosses the Western Ghats between which two hill systems?",
+    "options": [
+      "Garo and Khasi",
+      "Patkai and Naga",
+      "Nilgiri and Anaimalai",
+      "Aravalli and Vindhya"
+    ],
+    "key": "C",
+    "explanation": "The Nilgiris lie north of the gap and the Anaimalai hills south. The low pass connects the Palakkad and Coimbatore regions.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-2",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "River systems",
+    "marks": 1,
+    "en": "A hydrologist follows the Chambal downstream until it joins a larger river near Etawah. Which river receives its flow directly?",
+    "options": [
+      "Yamuna",
+      "Betwa",
+      "Ganga",
+      "Son"
+    ],
+    "key": "A",
+    "explanation": "The Chambal meets the Yamuna in Uttar Pradesh. Its water reaches the Ganga later, through the Yamuna.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-3",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Indian climate",
+    "marks": 1,
+    "en": "The Tamil Nadu coast receives substantial rain in October and November even after the southwest monsoon retreats. What supplies much of this moisture?",
+    "options": [
+      "Dry continental winds crossing Rajasthan",
+      "Northeasterly winds crossing the Bay of Bengal",
+      "Westerly disturbances confined to the Himalayas",
+      "Arabian Sea winds blocked west of the Ghats"
+    ],
+    "key": "B",
+    "explanation": "The retreating monsoon circulation carries air over the Bay before it reaches the southeast coast. The maritime passage supplies water vapour.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-4",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Modern India",
+    "marks": 1,
+    "en": "A history exhibit pairs a 1916 political agreement between the Congress and the Muslim League with the city where it was concluded. Which city belongs on its label?",
+    "options": [
+      "Calcutta",
+      "Lahore",
+      "Lucknow",
+      "Karachi"
+    ],
+    "key": "C",
+    "explanation": "The Lucknow Pact brought the two organisations together on constitutional proposals in 1916. The name records the meeting place.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-5",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Freedom movement",
+    "marks": 1,
+    "en": "Which publication did Bal Gangadhar Tilak issue in Marathi alongside the English-language Mahratta?",
+    "options": [
+      "Kesari",
+      "Harijan",
+      "Al-Hilal",
+      "Young India"
+    ],
+    "key": "A",
+    "explanation": "Tilak used Kesari for Marathi readers. The companion English paper was the Mahratta, while Al-Hilal was associated with Abul Kalam Azad.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-6",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Indian art",
+    "marks": 1,
+    "en": "The sun temple at Konark is represented as a monumental chariot. Which dynasty commissioned this Odisha monument under Narasimhadeva I?",
+    "options": [
+      "Kakatiya",
+      "Rashtrakuta",
+      "Eastern Ganga",
+      "Western Chalukya"
+    ],
+    "key": "C",
+    "explanation": "The thirteenth-century ruler Narasimhadeva I belonged to the Eastern Ganga dynasty. The carved wheels form part of the solar chariot design.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-7",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Parliament",
+    "marks": 1,
+    "en": "The two Houses disagree over a proposed constitutional amendment under Article 368. Can a joint sitting settle this disagreement?",
+    "options": [
+      "Yes, if the Lok Sabha passes it twice",
+      "Yes, a simple majority of the joint sitting suffices",
+      "No, because only state legislatures may initiate it",
+      "No, each House must independently pass the required majority"
+    ],
+    "key": "D",
+    "explanation": "Article 368 requires the prescribed majority separately in each House. The ordinary bill deadlock mechanism cannot replace that requirement.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 §13.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-8",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Constitution",
+    "marks": 1,
+    "en": "Which writ is especially directed at a person whose legal authority to occupy a substantive public office is disputed?",
+    "options": [
+      "Prohibition",
+      "Quo warranto",
+      "Habeas corpus",
+      "Certiorari"
+    ],
+    "key": "B",
+    "explanation": "Quo warranto calls on the holder to establish authority for occupying the office. Habeas corpus addresses unlawful detention.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-9",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Parliament",
+    "marks": 1,
+    "en": "A minister is appointed without being a member of either House of Parliament. Under Article 75(5), for how long can that person continuously remain a non-member before ceasing to be a minister?",
+    "options": [
+      "Until the next general election",
+      "One year",
+      "Six months",
+      "Three months"
+    ],
+    "key": "C",
+    "explanation": "The Constitution allows a six-month period for a Union minister to become a member of either House. Remaining a non-member throughout that period ends the appointment.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-10",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "National accounts",
+    "marks": 1,
+    "en": "Net domestic product at market prices is ₹940 crore. Consumption of fixed capital is ₹60 crore and net primary income from abroad is −₹20 crore. Find gross national income at market prices.",
+    "options": [
+      "₹1,020 crore",
+      "₹980 crore",
+      "₹920 crore",
+      "₹1,000 crore"
+    ],
+    "key": "B",
+    "explanation": "Restore consumption of fixed capital to obtain GDP of 1000 crore. Adding the negative net income from abroad reduces the national figure to 980 crore.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 §13.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-11",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Indian economy",
+    "marks": 1,
+    "en": "A factory’s output index moves from 125 to 140 with the same base year. By what percentage has output risen relative to the earlier period?",
+    "options": [
+      "10.71%",
+      "12%",
+      "20%",
+      "15%"
+    ],
+    "key": "B",
+    "explanation": "The difference is fifteen index points. Use the earlier level of 125 as the denominator, giving 15/125 times one hundred.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-12",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Sports",
+    "marks": 1,
+    "en": "Who captained India to the 2025 ICC Champions Trophy title in the final against New Zealand?",
+    "options": [
+      "Jasprit Bumrah",
+      "Rohit Sharma",
+      "Hardik Pandya",
+      "Shubman Gill"
+    ],
+    "key": "B",
+    "explanation": "Rohit Sharma led India in the Dubai final and opened the batting. Captaining the winning side is distinct from leading the bowling attack.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-13",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Space science",
+    "marks": 1,
+    "en": "What measurement makes the NISAR mission launched in 2025 particularly useful for detecting slow ground deformation?",
+    "options": [
+      "Phase differences between repeated radar observations",
+      "Counts of cosmic rays above the poles",
+      "Visible colour of individual soil grains",
+      "Direct sampling of deep groundwater"
+    ],
+    "key": "A",
+    "explanation": "Repeated synthetic aperture radar observations permit interferometry. Phase changes can reveal displacement along the radar line of sight.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-14",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "International affairs",
+    "marks": 1,
+    "en": "The 2025 G20 Leaders’ Summit in Johannesburg was hosted under which country’s presidency?",
+    "options": [
+      "Brazil",
+      "India",
+      "Indonesia",
+      "South Africa"
+    ],
+    "key": "D",
+    "explanation": "South Africa held the G20 presidency after Brazil and hosted the leaders in Johannesburg. Brazil hosted the preceding summit in Rio de Janeiro.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-15",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Indian technology",
+    "marks": 1,
+    "en": "In January 2025 ISRO’s GSLV-F15 launched NVS-02. Which Indian service was this satellite designed to support?",
+    "options": [
+      "Lunar surface navigation",
+      "Cyclone imaging alone",
+      "NavIC positioning and timing",
+      "Direct television broadcasting alone"
+    ],
+    "key": "C",
+    "explanation": "NVS-02 belongs to the second generation of India’s regional navigation system. Navigation signals support position and precise timing.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-16",
+    "section": "Physics and Chemistry",
+    "type": "MCQ",
+    "topic": "Reflection",
+    "marks": 1,
+    "en": "A coin lies 12 cm in front of a plane mirror. The mirror translates 4 cm directly away from the stationary coin. How far does the image move relative to the coin?",
+    "options": [
+      "16 cm",
+      "4 cm",
+      "8 cm",
+      "24 cm"
+    ],
+    "key": "C",
+    "explanation": "Initial object–image separation is 24 cm. The new mirror distance is 16 cm, so separation becomes 32 cm and the displacement is 8 cm.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · Physics and Chemistry",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-17",
+    "section": "Physics and Chemistry",
+    "type": "MCQ",
+    "topic": "Optical power",
+    "marks": 1,
+    "en": "Two thin lenses of powers +5 D and −2.5 D are placed in contact. Where will parallel incident rays meet after passing through the combination?",
+    "options": [
+      "20 cm beyond it",
+      "13.3 cm beyond it",
+      "40 cm before it",
+      "40 cm beyond it"
+    ],
+    "key": "D",
+    "explanation": "Powers in contact add to +2.5 D. The positive focal length is 1/2.5 metre, so the emerging rays converge 40 cm away.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 §13.2 · Physics and Chemistry",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-18",
+    "section": "Physics and Chemistry",
+    "type": "MCQ",
+    "topic": "Human eye",
+    "marks": 1,
+    "en": "A student alternates between a distant sign and a nearby book. During normal accommodation for the book, what happens to the eye lens?",
+    "options": [
+      "It becomes more curved and its focal length falls",
+      "It moves the retina towards the cornea",
+      "It flattens and its power increases",
+      "Its focal length increases at unchanged power"
+    ],
+    "key": "A",
+    "explanation": "Ciliary muscle contraction allows the lens to become thicker. Greater converging power focuses diverging rays from a nearby page on the retina.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · Physics and Chemistry",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-19",
+    "section": "Physics and Chemistry",
+    "type": "MCQ",
+    "topic": "Optics",
+    "marks": 1,
+    "en": "A light ray follows a radius towards the curved face of a semicircular glass block from air. Why is its direction unchanged at this first interface?",
+    "options": [
+      "The refractive indices are equal",
+      "The glass absorbs the incident ray",
+      "Its speed stays constant across the boundary",
+      "The radius is the local normal"
+    ],
+    "key": "D",
+    "explanation": "The incidence angle measured from the normal is zero. Refraction then changes speed and wavelength without bending the ray.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · Physics and Chemistry",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-20",
+    "section": "Physics and Chemistry",
+    "type": "MCQ",
+    "topic": "Electricity",
+    "marks": 1,
+    "en": "A portable device transfers 540 C through a potential difference of 12 V in 3 minutes. What is its average power?",
+    "options": [
+      "36 W",
+      "180 W",
+      "2,160 W",
+      "3 W"
+    ],
+    "key": "A",
+    "explanation": "Electrical work is 540 × 12 = 6480 J. Dividing by the elapsed 180 seconds gives an average of 36 watts.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · Physics and Chemistry",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-21",
+    "section": "Physics and Chemistry",
+    "type": "MCQ",
+    "topic": "Electricity",
+    "marks": 1,
+    "en": "A resistor rated 0.5 W has resistance 200 Ω. Which is the largest listed steady voltage across it that does not exceed the stated power rating?",
+    "options": [
+      "10 V",
+      "8 V",
+      "14 V",
+      "12 V"
+    ],
+    "key": "A",
+    "explanation": "The limiting voltage is the square root of PR, or √100 = 10 V. A lower choice is permissible but not the largest.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 §13.2 · Physics and Chemistry",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-22",
+    "section": "Physics and Chemistry",
+    "type": "MCQ",
+    "topic": "Electromagnetism",
+    "marks": 1,
+    "en": "A bar magnet is held stationary inside a coil connected to a sensitive galvanometer. The coil and magnet are then moved together rigidly in a uniform environment. Why is there no sustained deflection?",
+    "options": [
+      "Linked magnetic flux remains constant",
+      "A moving magnet always loses magnetism",
+      "The coil cannot contain magnetic flux",
+      "The galvanometer supplies a cancelling current"
+    ],
+    "key": "A",
+    "explanation": "Induced emf depends on the rate of change of flux linkage. Rigid translation with unchanged relative geometry leaves that linkage unchanged.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · Physics and Chemistry",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-23",
+    "section": "Physics and Chemistry",
+    "type": "MCQ",
+    "topic": "Chemical reactions",
+    "marks": 1,
+    "en": "A strip of magnesium is burnt in oxygen. If 6 g of magnesium reacts completely and the only product is MgO, what mass of oxygen combines? Use Mg = 24 and O = 16.",
+    "options": [
+      "8 g",
+      "4 g",
+      "3 g",
+      "10 g"
+    ],
+    "key": "B",
+    "explanation": "One formula unit has one atom of each element, so 24 g magnesium combines with 16 g oxygen. A quarter of this magnesium needs 4 g oxygen.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 §13.2 · Physics and Chemistry",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-24",
+    "section": "Physics and Chemistry",
+    "type": "MCQ",
+    "topic": "Metallurgy",
+    "marks": 1,
+    "en": "A zinc ore releases carbon dioxide when strongly heated in limited air and leaves zinc oxide. Which ore and process fit the observation?",
+    "options": [
+      "Zinc chloride and distillation",
+      "Zinc sulphide and roasting",
+      "Zinc oxide and electrolysis",
+      "Zinc carbonate and calcination"
+    ],
+    "key": "D",
+    "explanation": "Heating ZnCO₃ drives off CO₂ and leaves ZnO. Roasting a sulphide in oxygen would typically release sulphur dioxide.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · Physics and Chemistry",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-25",
+    "section": "Physics and Chemistry",
+    "type": "MCQ",
+    "topic": "Carbon compounds",
+    "marks": 1,
+    "en": "One molecule of an open-chain hydrocarbon C₄H₈ adds hydrogen to give C₄H₁₀. What feature of the starting molecule permits this reaction?",
+    "options": [
+      "One carbon–carbon double bond",
+      "Two carbon–carbon triple bonds",
+      "A carboxyl group",
+      "Only single bonds in an acyclic skeleton"
+    ],
+    "key": "A",
+    "explanation": "The open chain lacks two hydrogens relative to the saturated alkane. One double bond accepts one molecule of hydrogen during addition.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · Physics and Chemistry",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-26",
+    "section": "Physics and Chemistry",
+    "type": "MCQ",
+    "topic": "Chemical bonding",
+    "marks": 1,
+    "en": "Why does solid graphite conduct along its layers although diamond generally does not conduct electricity?",
+    "options": [
+      "Diamond has no covalent bonds",
+      "Graphite contains free hydrogen ions",
+      "Diamond has mobile carbon ions",
+      "Graphite has delocalised electrons within its sheets"
+    ],
+    "key": "D",
+    "explanation": "Each carbon in graphite forms three in-plane bonds, leaving electrons available for delocalisation. Diamond uses all four valence electrons in localised bonds.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · Physics and Chemistry",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-27",
+    "section": "Physics and Chemistry",
+    "type": "MCQ",
+    "topic": "Acids and bases",
+    "marks": 1,
+    "en": "A sample of ammonium chloride is dissolved in pure water. Which explanation accounts for the resulting acidic solution?",
+    "options": [
+      "Chloride ions release hydroxide in large amounts",
+      "Every dissolved salt produces a neutral solution",
+      "Ammonium chloride contains free sulphuric acid",
+      "Ammonium ions transfer protons to water"
+    ],
+    "key": "D",
+    "explanation": "The ammonium ion is the conjugate acid of a weak base. Its reaction with water forms some hydronium, while chloride has little effect on pH.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 §13.2 · Physics and Chemistry",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-28",
+    "section": "Physics and Chemistry",
+    "type": "MCQ",
+    "topic": "Salts",
+    "marks": 1,
+    "en": "Which change distinguishes the manufacture of washing soda crystals from the intermediate step of obtaining anhydrous sodium carbonate?",
+    "options": [
+      "Formation of sodium chloride from its elements",
+      "Replacement of sodium by calcium",
+      "Removal of carbon dioxide from calcium carbonate",
+      "Crystallisation with ten waters per formula unit"
+    ],
+    "key": "D",
+    "explanation": "Washing soda is Na₂CO₃·10H₂O. Dissolving sodium carbonate and crystallising it under suitable conditions incorporates the water of crystallisation.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · Physics and Chemistry",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-29",
+    "section": "Physics and Chemistry",
+    "type": "MCQ",
+    "topic": "Oxidation",
+    "marks": 1,
+    "en": "In the reaction MnO₂ + 4HCl → MnCl₂ + 2H₂O + Cl₂, which species undergoes oxidation?",
+    "options": [
+      "Chloride forming chlorine",
+      "Oxygen forming water",
+      "Manganese in manganese dioxide",
+      "Hydrogen forming water"
+    ],
+    "key": "A",
+    "explanation": "The chloride ions that form Cl₂ change from oxidation number −1 to zero. Manganese instead falls from +4 to +2 and is reduced.",
+    "difficulty": "Advanced",
+    "syllabus": "CEN 05/2025 §13.2 · Physics and Chemistry",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-30",
+    "section": "Physics and Chemistry",
+    "type": "MCQ",
+    "topic": "Homologous series",
+    "marks": 1,
+    "en": "An organic acid has formula C₂H₄O₂. What is the molecular mass of the next higher straight-chain saturated monocarboxylic acid? Use C = 12, H = 1 and O = 16.",
+    "options": [
+      "76 u",
+      "88 u",
+      "72 u",
+      "74 u"
+    ],
+    "key": "D",
+    "explanation": "The next member adds CH₂ to form C₃H₆O₂. Its molecular mass is 36 + 6 + 32 = 74 atomic mass units.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · Physics and Chemistry",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-31",
+    "section": "Basics of Computers and Applications",
+    "type": "MCQ",
+    "topic": "Computer architecture",
+    "marks": 1,
+    "en": "A memory chip exposes 13 address inputs and stores one byte at every distinct address. What is its capacity if all address combinations are used?",
+    "options": [
+      "8 KiB",
+      "64 KiB",
+      "16 KiB",
+      "13 KiB"
+    ],
+    "key": "A",
+    "explanation": "Thirteen binary input lines select 8192 addresses. Each holds one byte and 1024 bytes make a KiB.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · Basics of Computers and Applications",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-32",
+    "section": "Basics of Computers and Applications",
+    "type": "MCQ",
+    "topic": "Operating systems",
+    "marks": 1,
+    "en": "A Linux user runs pwd in a terminal. Which information does the command normally display?",
+    "options": [
+      "The account password",
+      "All running processes",
+      "The current working directory path",
+      "The free space on every disk"
+    ],
+    "key": "C",
+    "explanation": "The shell maintains a working directory for relative paths. The command pwd prints that location.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · Basics of Computers and Applications",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-33",
+    "section": "Basics of Computers and Applications",
+    "type": "MCQ",
+    "topic": "Spreadsheets",
+    "marks": 1,
+    "en": "A worksheet contains the formula =ROUND(17/4,1)+INT(17/4). What numeric result does Excel return?",
+    "options": [
+      "9.3",
+      "8.3",
+      "8.2",
+      "8.5"
+    ],
+    "key": "B",
+    "explanation": "The quotient is 4.25. ROUND to one decimal gives 4.3, while INT rounds down to four. Their sum is 8.3.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 §13.2 · Basics of Computers and Applications",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-34",
+    "section": "Basics of Computers and Applications",
+    "type": "MCQ",
+    "topic": "Office applications",
+    "marks": 1,
+    "en": "In a presentation, the same emblem must appear at a fixed position across all slides using a particular layout. Which edit is most maintainable?",
+    "options": [
+      "Add it to the presenter notes only",
+      "Paste a separate copy onto every slide",
+      "Store it as an animation trigger",
+      "Place it on the corresponding master layout"
+    ],
+    "key": "D",
+    "explanation": "Slides inherit visual elements from their layout. A single layout edit keeps the position consistent and permits a central update.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · Basics of Computers and Applications",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-35",
+    "section": "Basics of Computers and Applications",
+    "type": "MCQ",
+    "topic": "Storage",
+    "marks": 1,
+    "en": "A data logger records one 16-bit sample every 2 ms for one minute. Ignoring headers, how many bytes does it record?",
+    "options": [
+      "120,000",
+      "60,000",
+      "30,000",
+      "480,000"
+    ],
+    "key": "B",
+    "explanation": "There are 500 samples per second and 30000 in a minute. Two bytes per sample give 60000 bytes.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 §13.2 · Basics of Computers and Applications",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-36",
+    "section": "Basics of Computers and Applications",
+    "type": "MCQ",
+    "topic": "Email",
+    "marks": 1,
+    "en": "A subscriber wants read flags and mail folders kept consistent across a laptop and phone through a server mailbox. Which protocol is primarily designed for that access pattern?",
+    "options": [
+      "SNMP",
+      "IMAP",
+      "NTP",
+      "SMTP"
+    ],
+    "key": "B",
+    "explanation": "IMAP manages server-side folders and message state. SMTP handles submission and transfer, while NTP distributes time.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · Basics of Computers and Applications",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-37",
+    "section": "Basics of Computers and Applications",
+    "type": "MCQ",
+    "topic": "Computer hardware",
+    "marks": 1,
+    "en": "Why can a computer retain its firmware after the main power supply and backup battery are both disconnected?",
+    "options": [
+      "Firmware is stored in nonvolatile memory",
+      "The CPU keeps executing without power",
+      "Dynamic RAM retains charge indefinitely",
+      "A monitor stores the boot program"
+    ],
+    "key": "A",
+    "explanation": "Flash memory retains programmed data without continuous external power. A clock battery serves a separate purpose.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · Basics of Computers and Applications",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-38",
+    "section": "Basics of Computers and Applications",
+    "type": "MCQ",
+    "topic": "Output devices",
+    "marks": 1,
+    "en": "Which characteristic best explains the continued use of impact printers for simultaneous multipart paper forms?",
+    "options": [
+      "They need no paper movement",
+      "They print all colours without a ribbon",
+      "They direct laser light through every sheet",
+      "Mechanical strikes can transfer an impression through multiple layers"
+    ],
+    "key": "D",
+    "explanation": "Impact pins or type press the top sheet and transmit force to underlying pressure-sensitive or carbon layers. Non-impact printing lacks this mechanical action.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · Basics of Computers and Applications",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-39",
+    "section": "Basics of Computers and Applications",
+    "type": "MCQ",
+    "topic": "Browser features",
+    "marks": 1,
+    "en": "A frequently used site loads its unchanged images much faster on the second visit. Which browser feature most directly avoids downloading fresh copies while the stored responses remain valid?",
+    "options": [
+      "Bookmark folder",
+      "Address autocomplete",
+      "Browsing history alone",
+      "HTTP cache"
+    ],
+    "key": "D",
+    "explanation": "A valid cached response can supply the resource locally. A bookmark stores the address but does not itself retain image data.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · Basics of Computers and Applications",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-40",
+    "section": "Basics of Computers and Applications",
+    "type": "MCQ",
+    "topic": "File management",
+    "marks": 1,
+    "en": "A directory contains 12 GiB of unique files. Compression reduces the total size by 25%, and the archive is split into 700 MiB parts. What minimum number of parts is required?",
+    "options": [
+      "14",
+      "16",
+      "18",
+      "13"
+    ],
+    "key": "A",
+    "explanation": "The archive occupies 9 GiB or 9216 MiB. Thirteen parts hold only 9100 MiB, so a fourteenth is necessary.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 §13.2 · Basics of Computers and Applications",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-41",
+    "section": "Basics of Environment and Pollution Control",
+    "type": "MCQ",
+    "topic": "Air quality",
+    "marks": 1,
+    "en": "Hourly concentrations in a chamber are constant at 40 μg/m³ for two hours, 100 μg/m³ for one hour and 20 μg/m³ for five hours. Find the eight-hour mean.",
+    "options": [
+      "45 μg/m³",
+      "40 μg/m³",
+      "35 μg/m³",
+      "53.3 μg/m³"
+    ],
+    "key": "C",
+    "explanation": "The time integral is 80 + 100 + 100 = 280 concentration-hours. Divide by the full eight-hour duration.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 §13.2 · Basics of Environment and Pollution Control",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-42",
+    "section": "Basics of Environment and Pollution Control",
+    "type": "MCQ",
+    "topic": "Emission control",
+    "marks": 1,
+    "en": "Two particle collectors operate in series. The first removes 80% of inlet dust and the second removes 75% of what reaches it. What proportion of the original dust escapes?",
+    "options": [
+      "25%",
+      "20%",
+      "5%",
+      "15%"
+    ],
+    "key": "C",
+    "explanation": "Only one fifth reaches the second unit. One quarter of that remainder escapes, giving 0.20 × 0.25 of the original dust.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 §13.2 · Basics of Environment and Pollution Control",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-43",
+    "section": "Basics of Environment and Pollution Control",
+    "type": "MCQ",
+    "topic": "Air pollution",
+    "marks": 1,
+    "en": "Why can ground-level ozone peak in a sunny area downwind of busy roads even without direct ozone emissions there?",
+    "options": [
+      "Sunlight converts atmospheric nitrogen directly to solid carbon",
+      "Ozone is released only by evaporation of rainwater",
+      "Road dust spontaneously turns into oxygen at night",
+      "Photochemical reactions involve nitrogen oxides and volatile organic compounds"
+    ],
+    "key": "D",
+    "explanation": "Traffic supplies precursors. Sunlight and atmospheric chemistry can form secondary ozone as the air mass moves away from its sources.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 §13.2 · Basics of Environment and Pollution Control",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-44",
+    "section": "Basics of Environment and Pollution Control",
+    "type": "MCQ",
+    "topic": "Water treatment",
+    "marks": 1,
+    "en": "A plant receives 2 million litres daily containing 250 mg/L of suspended solids. The outlet contains 40 mg/L at unchanged flow. What mass of suspended solids is removed daily?",
+    "options": [
+      "210 kg",
+      "420 kg",
+      "80 kg",
+      "500 kg"
+    ],
+    "key": "B",
+    "explanation": "Each litre loses 210 mg. Multiplication by two million litres gives 420 million mg or 420 kg.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · Basics of Environment and Pollution Control",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-45",
+    "section": "Basics of Environment and Pollution Control",
+    "type": "MCQ",
+    "topic": "Water quality",
+    "marks": 1,
+    "en": "A monitoring station records high faecal indicator bacteria but low dissolved mineral content. Which inference is justified?",
+    "options": [
+      "Low mineral content alone does not establish microbiological quality",
+      "Low dissolved solids rule out sewage contamination",
+      "The bacterial count proves high salinity",
+      "Both measurements necessarily indicate identical pollutants"
+    ],
+    "key": "A",
+    "explanation": "Mineral concentration and microbial contamination describe different properties. A low dissolved-solids result cannot cancel evidence of faecal input.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · Basics of Environment and Pollution Control",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-46",
+    "section": "Basics of Environment and Pollution Control",
+    "type": "MCQ",
+    "topic": "Noise",
+    "marks": 1,
+    "en": "An enclosure reduces sound intensity transmitted to a receiver to one hundredth of its previous value. By how much does the sound intensity level fall?",
+    "options": [
+      "40 dB",
+      "100 dB",
+      "10 dB",
+      "20 dB"
+    ],
+    "key": "D",
+    "explanation": "For intensities use ten times the base-ten logarithm of the initial to final ratio. A ratio of 100 therefore gives 20 dB.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 §13.2 · Basics of Environment and Pollution Control",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-47",
+    "section": "Basics of Environment and Pollution Control",
+    "type": "MCQ",
+    "topic": "Waste streams",
+    "marks": 1,
+    "en": "A factory sends used printed circuit boards to a specialist facility. Which feature most strongly justifies treatment separate from ordinary biodegradable waste?",
+    "options": [
+      "A mixture of recoverable metals and potentially hazardous constituents",
+      "Complete decomposition into compost in a few days",
+      "Absence of any material of economic value",
+      "Uniform composition of pure cellulose"
+    ],
+    "key": "A",
+    "explanation": "Circuit assemblies combine metals, polymers and various additives. Dedicated processing can recover useful fractions and contain hazardous ones.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · Basics of Environment and Pollution Control",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-48",
+    "section": "Basics of Environment and Pollution Control",
+    "type": "MCQ",
+    "topic": "Climate",
+    "marks": 1,
+    "en": "Melting sea ice exposes darker ocean water that absorbs more solar radiation. How is this effect classified in climate systems?",
+    "options": [
+      "Positive feedback through reduced albedo",
+      "A direct increase in stratospheric ozone",
+      "A decrease in absorbed sunlight",
+      "Negative feedback through increased reflection"
+    ],
+    "key": "A",
+    "explanation": "Replacing reflective ice with darker water increases absorption and can promote further warming and melting. The initial change is reinforced.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · Basics of Environment and Pollution Control",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-49",
+    "section": "Basics of Environment and Pollution Control",
+    "type": "MCQ",
+    "topic": "Acidification",
+    "marks": 1,
+    "en": "Two lakes receive equal acid deposition. The one draining limestone terrain undergoes a smaller pH change. Which property explains this difference?",
+    "options": [
+      "Complete absence of dissolved carbon dioxide",
+      "Higher alkalinity from carbonate minerals",
+      "Higher acidity supplied by calcium carbonate",
+      "Lower neutralising capacity"
+    ],
+    "key": "B",
+    "explanation": "Carbonate and bicarbonate species consume added acid. Greater buffering capacity allows a lake to resist changes in pH.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · Basics of Environment and Pollution Control",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-50",
+    "section": "Basics of Environment and Pollution Control",
+    "type": "MCQ",
+    "topic": "Pollution prevention",
+    "marks": 1,
+    "en": "A plating unit reuses final rinse water as the first rinse for the next batch. What is the immediate resource benefit of this cascade?",
+    "options": [
+      "Destruction of every dissolved metal ion",
+      "Lower freshwater demand for the same rinse sequence",
+      "Conversion of wastewater into fuel",
+      "Elimination of all residual waste"
+    ],
+    "key": "B",
+    "explanation": "Relatively clean final rinse water replaces part of the fresh input to a less demanding step. Contaminants still require management.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · Basics of Environment and Pollution Control",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-51",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Electronic materials",
+    "marks": 1,
+    "en": "A resistor used for temperature compensation should change resistance very little near room temperature. Which material is traditionally selected for precision resistance standards for this reason?",
+    "options": [
+      "Pure aluminium",
+      "Pure copper",
+      "Tungsten",
+      "Manganin"
+    ],
+    "key": "D",
+    "explanation": "Manganin has a small temperature coefficient around ordinary working temperatures. Pure metallic conductors such as copper show a much larger fractional change.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-52",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Semiconductors",
+    "marks": 1,
+    "en": "At a fixed temperature a semiconductor has intrinsic concentration 10¹⁰ cm⁻³ and equilibrium electron concentration 5 × 10¹⁵ cm⁻³. Under the nondegenerate mass-action law, what is its hole concentration?",
+    "options": [
+      "2 × 10⁴ cm⁻³",
+      "5 × 10¹⁵ cm⁻³",
+      "2 × 10⁵ cm⁻³",
+      "5 × 10⁵ cm⁻³"
+    ],
+    "key": "A",
+    "explanation": "Equilibrium requires np equal to the square of intrinsic concentration. Dividing 10²⁰ by 5 × 10¹⁵ gives 20000 holes per cubic centimetre.",
+    "difficulty": "Advanced",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-53",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Insulating materials",
+    "marks": 1,
+    "en": "Two otherwise identical capacitors have loss tangents of 0.002 and 0.008 at the same test frequency. Under equal sinusoidal RMS voltages, how do their dielectric losses compare?",
+    "options": [
+      "Their losses are equal",
+      "The second dissipates four times as much",
+      "The first dissipates four times as much",
+      "The second dissipates twice as much"
+    ],
+    "key": "B",
+    "explanation": "Dielectric loss is proportional to angular frequency, capacitance, squared RMS voltage and loss tangent. Only the last factor differs here.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-54",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Magnetic materials",
+    "marks": 1,
+    "en": "Why is a soft ferrite core often selected instead of solid iron for a high-frequency pulse transformer?",
+    "options": [
+      "It eliminates leakage flux completely",
+      "It retains permanent magnetisation after every pulse",
+      "Its permeability is necessarily unity",
+      "Its high electrical resistivity limits circulating eddy currents"
+    ],
+    "key": "D",
+    "explanation": "A changing flux induces electric fields within the core. High bulk resistivity reduces the resulting currents and their heating at elevated frequency.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-55",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Cable joints",
+    "marks": 1,
+    "en": "A four-wire resistance test on a copper splice gives 12 mV at 8 A. An equal length of intact conductor gives 4 mV at that current. What additional resistance is attributable to the splice?",
+    "options": [
+      "1.5 mΩ",
+      "1 mΩ",
+      "0.5 mΩ",
+      "2 mΩ"
+    ],
+    "key": "B",
+    "explanation": "Subtract the intact conductor drop before dividing by test current. The extra 8 mV at 8 A corresponds to 0.001 Ω.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-56",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Optical connections",
+    "marks": 1,
+    "en": "A newly mated optical connector shows high insertion loss that changes each time it is remated. Inspection reveals particles on the ferrule face. Which maintenance action addresses this cause directly?",
+    "options": [
+      "Use a compatible lint-free connector cleaner and reinspect the end face",
+      "Apply copper soldering flux to the glass",
+      "Increase the fibre bend at the connector",
+      "Coat the ferrule face in grease"
+    ],
+    "key": "A",
+    "explanation": "End-face contamination obstructs the optical path and can change position during mating. Fibre-specific cleaning removes particles without leaving conductive or abrasive residue.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-57",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Cells",
+    "marks": 1,
+    "en": "Twelve identical rechargeable cells each rated 1.2 V and 2 Ah form a pack with a nominal output of 7.2 V. Assuming identical series strings in parallel, what capacity results?",
+    "options": [
+      "2 Ah",
+      "4 Ah",
+      "24 Ah",
+      "12 Ah"
+    ],
+    "key": "B",
+    "explanation": "Each series string needs six cells to reach 7.2 V and retains 2 Ah. Two such strings in parallel double the capacity.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-58",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Relays",
+    "marks": 1,
+    "en": "A relay has a 24 V DC coil rated at 1.2 W. At rated voltage which steady current must its driver supply, excluding other loads?",
+    "options": [
+      "100 mA",
+      "200 mA",
+      "20 mA",
+      "50 mA"
+    ],
+    "key": "D",
+    "explanation": "The coil consumes electrical power VI. Dividing 1.2 W by 24 V yields 0.05 A, or 50 mA.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-59",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Switches",
+    "marks": 1,
+    "en": "Which contact arrangement lets one mechanical actuator exchange both conductors of a signal pair between two alternative destinations?",
+    "options": [
+      "SPDT",
+      "DPST",
+      "DPDT",
+      "SPST"
+    ],
+    "key": "C",
+    "explanation": "Two poles handle the two separate conductors. Two throws on each pole provide a choice between two destinations.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-60",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Protection",
+    "marks": 1,
+    "en": "A thermal-magnetic miniature circuit breaker trips after a delay on a modest sustained overload but almost instantly on a large short circuit. Which mechanisms account for the two responses in order?",
+    "options": [
+      "Electrostatic attraction followed by capacitor charging",
+      "Fuse melting followed by manual switching",
+      "Bimetal heating and magnetic release, respectively",
+      "Magnetic release for both with fixed delay"
+    ],
+    "key": "C",
+    "explanation": "Moderate excess current gradually heats a bimetal element. A sufficiently high fault current directly actuates the electromagnetic trip.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-61",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Diode circuits",
+    "marks": 1,
+    "en": "An ideal diode OR circuit has its two anodes driven by ideal sources of 2 V and 5 V. The common cathode has a resistor to ground. What reverse voltage appears across the lower-input diode?",
+    "options": [
+      "2 V",
+      "7 V",
+      "3 V",
+      "5 V"
+    ],
+    "key": "C",
+    "explanation": "The higher source conducts through its ideal diode and holds the cathode node at 5 V. The other anode is at 2 V, giving 3 V reverse bias.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-62",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Rectifiers",
+    "marks": 1,
+    "en": "A centre-tapped full-wave rectifier uses ideal diodes. Each half of the secondary provides 12 V RMS relative to the centre tap. Estimate the peak inverse voltage on a nonconducting diode without a reservoir capacitor.",
+    "options": [
+      "17.0 V",
+      "48.0 V",
+      "33.9 V",
+      "24.0 V"
+    ],
+    "key": "C",
+    "explanation": "One anode reaches +12√2 V while the other reaches −12√2 V. The common cathode follows the positive peak, so the reverse stress is twice that peak.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-63",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Power supplies",
+    "marks": 1,
+    "en": "A full-wave supply produces charging peaks 10 ms apart. A 1,000 μF reservoir capacitor supplies an approximately constant 80 mA load between peaks. Estimate the peak-to-peak ripple ignoring conduction time.",
+    "options": [
+      "0.4 V",
+      "1.6 V",
+      "0.8 V",
+      "8 V"
+    ],
+    "key": "C",
+    "explanation": "The capacitor loses charge IΔt = 0.0008 C between peaks. Dividing by 0.001 F gives a drop of 0.8 V.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-64",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Thyristors",
+    "marks": 1,
+    "en": "An SCR has latching current 40 mA and holding current 15 mA. After a successful gate pulse, anode current rises to 60 mA, falls to 25 mA and finally settles at 10 mA. At which step is conduction lost with no further gate drive?",
+    "options": [
+      "As soon as the pulse ends at 60 mA",
+      "When current falls to 10 mA",
+      "It stays latched indefinitely at 10 mA",
+      "At 25 mA because it is below latching current"
+    ],
+    "key": "B",
+    "explanation": "The initial 60 mA secures latching. The later threshold is the 15 mA holding current, so 25 mA sustains conduction but 10 mA cannot.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-65",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Triodes",
+    "marks": 1,
+    "en": "A small-signal vacuum triode has amplification factor 24 and plate resistance 12 kΩ. Find its transconductance at this operating point.",
+    "options": [
+      "0.5 mS",
+      "20 mS",
+      "2 mS",
+      "288 mS"
+    ],
+    "key": "C",
+    "explanation": "The amplification factor equals transconductance times plate resistance. Dividing 24 by 12000 gives 0.002 siemens.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-66",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Transistor bias",
+    "marks": 1,
+    "en": "An NPN stage has a 2 V stiff base bias, a 1 kΩ emitter resistor to ground and a 4 kΩ collector resistor to +12 V. Use VBE = 0.7 V and IC approximately equal to IE. Estimate VCE.",
+    "options": [
+      "5.5 V",
+      "6.8 V",
+      "4.8 V",
+      "10.7 V"
+    ],
+    "key": "A",
+    "explanation": "Emitter voltage is 1.3 V, so current is about 1.3 mA. The collector sits at 12 − 5.2 = 6.8 V. Subtract emitter voltage for VCE.",
+    "difficulty": "Advanced",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-67",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Amplifier loading",
+    "marks": 1,
+    "en": "An amplifier with open-circuit voltage gain −60 has output resistance 3 kΩ. A 6 kΩ load is connected. What is the loaded voltage gain with input unchanged?",
+    "options": [
+      "−20",
+      "+40",
+      "−90",
+      "−40"
+    ],
+    "key": "D",
+    "explanation": "The output divider passes 6/(3 + 6) of the open-circuit voltage. Multiply −60 by two thirds, preserving inversion.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-68",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Frequency response",
+    "marks": 1,
+    "en": "A voltage amplifier delivers 8 V RMS in its midband for a fixed input. What RMS output corresponds to a half-power cutoff into the same resistive load?",
+    "options": [
+      "7.07 V",
+      "5.66 V",
+      "2.83 V",
+      "4 V"
+    ],
+    "key": "B",
+    "explanation": "At fixed load, power varies with squared voltage. Halving power reduces 8 V by a factor of √2.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-69",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Feedback",
+    "marks": 1,
+    "en": "An amplifier with a single dominant pole has a low-frequency gain of 1,000 and an upper cutoff of 2 kHz. Negative feedback reduces the low-frequency gain to 50. Under the constant gain-bandwidth approximation, what is the new upper cutoff?",
+    "options": [
+      "20 kHz",
+      "100 kHz",
+      "40 kHz",
+      "100 Hz"
+    ],
+    "key": "C",
+    "explanation": "The original gain-bandwidth product is 2 MHz. Dividing it by the new closed-loop gain of 50 gives 40 kHz.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-70",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Oscillators",
+    "marks": 1,
+    "en": "A Colpitts oscillator uses a 200 μH inductance and a capacitive divider of 3 nF and 6 nF. With negligible stray capacitance and loading, estimate the tank resonance.",
+    "options": [
+      "118.6 kHz",
+      "205.5 kHz",
+      "251.6 kHz",
+      "145.3 kHz"
+    ],
+    "key": "C",
+    "explanation": "The two capacitors are in series across the inductor, so their effective capacitance is 3 × 6/(3 + 6) = 2 nF. Evaluating 1/(2π√(LC)) with 200 μH and 2 nF gives about 251.6 kHz.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-71",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Oscillator stability",
+    "marks": 1,
+    "en": "A feedback oscillator starts correctly but clips heavily as its output builds. Which change best preserves a sinusoidal output while allowing startup?",
+    "options": [
+      "Keep loop gain far above unity at all amplitudes",
+      "Reduce effective loop gain towards unity as amplitude rises",
+      "Disconnect the feedback path after startup",
+      "Make total loop phase 180° at the desired frequency"
+    ],
+    "key": "B",
+    "explanation": "Startup needs growing oscillations. A controlled reduction of gain as amplitude rises maintains a steady amplitude before hard clipping becomes the limiting mechanism.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-72",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Multivibrators",
+    "marks": 1,
+    "en": "A trigger must change an output temporarily, after which the circuit returns automatically to its single stable state. Which circuit fits?",
+    "options": [
+      "Bistable latch",
+      "Monostable multivibrator",
+      "Free-running astable",
+      "Binary ripple divider"
+    ],
+    "key": "B",
+    "explanation": "A monostable leaves its stable state for a timed interval after a trigger. A bistable requires another switching event and an astable runs continuously.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-73",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Inverters",
+    "marks": 1,
+    "en": "An ideal full bridge applies +48 V across a load for half a period and −48 V for the rest. What are the average voltage and RMS voltage over a whole period?",
+    "options": [
+      "0 V and 48 V",
+      "48 V and 48 V",
+      "24 V and 48 V",
+      "0 V and 33.94 V"
+    ],
+    "key": "A",
+    "explanation": "The two polarities cancel in the signed average. Squaring makes both half-cycles 2304 V², so the RMS magnitude remains 48 V.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-74",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "UPS systems",
+    "marks": 1,
+    "en": "An online double-conversion UPS supplies a continuous 360 W load. Battery energy available at the DC input to the inverter is 600 Wh and conversion efficiency is 90%. Estimate backup time.",
+    "options": [
+      "90 minutes",
+      "111 minutes",
+      "100 minutes",
+      "81 minutes"
+    ],
+    "key": "A",
+    "explanation": "The inverter delivers 540 Wh to the load. Divide by 360 W to obtain 1.5 hours or 90 minutes.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-75",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Binary codes",
+    "marks": 1,
+    "en": "A position encoder outputs reflected Gray code 1101. What is the corresponding unsigned binary number?",
+    "options": [
+      "1001",
+      "1011",
+      "1110",
+      "1101"
+    ],
+    "key": "A",
+    "explanation": "Keep the leading one. Each subsequent binary bit is the previous binary bit XOR the next Gray bit, producing 1, 0, 0, 1.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-76",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "BCD arithmetic",
+    "marks": 1,
+    "en": "A BCD adder combines decimal digits 8 and 7 with no incoming carry. What correction is needed after the first four-bit binary addition?",
+    "options": [
+      "Subtract 0110 from 1111",
+      "Add 0011 to 1111",
+      "Add 0110 to 1111",
+      "Accept 1111 as a valid digit"
+    ],
+    "key": "C",
+    "explanation": "The initial sum is fifteen, outside the permitted BCD digit range. Adding six produces carry one and low nibble 0101, encoding decimal 15.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-77",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Boolean algebra",
+    "marks": 1,
+    "en": "For Boolean variables A and B, which expression is equivalent to (A + B)(A + B′)?",
+    "options": [
+      "B",
+      "A′",
+      "A",
+      "AB"
+    ],
+    "key": "C",
+    "explanation": "Distribute using (X + Y)(X + Z) = X + YZ. The complementary pair BB′ vanishes, leaving A.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-78",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Logic gates",
+    "marks": 1,
+    "en": "A two-input NAND gate has one terminal held at logic 1 and the other driven by a square wave. What appears at the output, ignoring delay?",
+    "options": [
+      "The inverted square wave",
+      "Constant logic 1",
+      "The unchanged square wave",
+      "Constant logic 0"
+    ],
+    "key": "A",
+    "explanation": "The AND product with one is the varying input. The final inversion of NAND complements every input level.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-79",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Combinational logic",
+    "marks": 1,
+    "en": "A priority encoder assigns highest priority to input D7 and lowest to D0. Inputs D2, D4 and D5 alone are asserted. If D5 then becomes inactive, what transition occurs in the three-bit binary output?",
+    "options": [
+      "111 to 110",
+      "010 to 100",
+      "101 to 010",
+      "101 to 100"
+    ],
+    "key": "D",
+    "explanation": "The highest active index initially is five. Removing it leaves four as the highest, so the code changes from binary five to binary four.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-80",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Adders",
+    "marks": 1,
+    "en": "In a three-bit ripple adder, 101 and 011 are added with carry-in 1. Which pair gives the three sum bits and the final carry?",
+    "options": [
+      "001 and 1",
+      "010 and 1",
+      "000 and 1",
+      "111 and 0"
+    ],
+    "key": "A",
+    "explanation": "The operands represent five and three. Adding the incoming one gives nine, binary 1001. The top bit is the carry.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-81",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Flip-flops",
+    "marks": 1,
+    "en": "A positive-edge JK flip-flop starts at Q = 0. The input pairs (J,K) at three successive rising edges are (1,0), (1,1) and (0,0). What is the sequence of Q just after these edges?",
+    "options": [
+      "1, 0, 0",
+      "1, 0, 1",
+      "0, 1, 1",
+      "1, 1, 0"
+    ],
+    "key": "A",
+    "explanation": "The first pair sets Q. Both inputs high then toggle it back to zero. Both low on the final edge preserve that state.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-82",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Registers",
+    "marks": 1,
+    "en": "A four-bit register initially contains 1011. It shifts right twice with a new 1 entering the most significant position on the first shift and 0 on the second. What is the final word?",
+    "options": [
+      "1010",
+      "0010",
+      "0110",
+      "1101"
+    ],
+    "key": "C",
+    "explanation": "The first shift produces 1101 after dropping the original rightmost one. Inserting zero on the next shift gives 0110.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-83",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Counters",
+    "marks": 1,
+    "en": "A synchronous up-counter repeatedly visits states 3 through 11 inclusive and then returns to 3. If the input clock is 18 kHz, how often does the return transition occur?",
+    "options": [
+      "6,000 times/s",
+      "2,250 times/s",
+      "1,500 times/s",
+      "2,000 times/s"
+    ],
+    "key": "D",
+    "explanation": "There are nine states including both endpoints. The return occurs once per nine clocks, or 18000/9 times per second.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-84",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Digital memory",
+    "marks": 1,
+    "en": "A byte-addressable memory decoder selects a chip whenever the four most significant bits of a 16-bit address are 1011. All remaining address bits go to the chip. Which hexadecimal interval belongs to that chip?",
+    "options": [
+      "0B00H through 0BFFH",
+      "A000H through AFFFH",
+      "B000H through BFFFH",
+      "B000H through C000H inclusive"
+    ],
+    "key": "C",
+    "explanation": "The leading binary nibble 1011 equals hexadecimal B. The twelve lower bits range freely from 000H to FFFH, covering 4096 locations.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-85",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Converters",
+    "marks": 1,
+    "en": "An ideal successive-approximation ADC performs one comparison per bit. A conversion also requires two extra clock periods for acquisition and reset together. What maximum conversion rate does a 10-bit unit support with a 3 MHz clock?",
+    "options": [
+      "300 ksample/s",
+      "30 ksample/s",
+      "250 ksample/s",
+      "150 ksample/s"
+    ],
+    "key": "C",
+    "explanation": "Ten decisions and two overhead cycles require twelve clock periods per conversion. Dividing three million clocks per second by twelve gives 250000 conversions per second.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-86",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Converters",
+    "marks": 1,
+    "en": "A DAC has an ideal step size of 4 mV. At one adjacent code transition its output rises from 1.200 V to 1.206 V. Find the differential nonlinearity at this transition in LSB units.",
+    "options": [
+      "−0.5 LSB",
+      "+2 LSB",
+      "+0.5 LSB",
+      "+1.5 LSB"
+    ],
+    "key": "C",
+    "explanation": "The observed step is 6 mV. Its excess over the ideal step is 2 mV, equal to half of one ideal LSB. The positive sign indicates a larger step.",
+    "difficulty": "Advanced",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-87",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Parity",
+    "marks": 1,
+    "en": "A seven-bit payload 1101011 receives an even-parity bit. What bit is appended and what happens if exactly two payload bits later invert?",
+    "options": [
+      "1, the parity test misses the error",
+      "0, the parity test detects the error",
+      "1, the parity test detects the error",
+      "0, the parity test misses the error"
+    ],
+    "key": "A",
+    "explanation": "Five payload bits are ones, so a one makes the total even. Two inversions preserve parity whether they change the count by two or by zero.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-88",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Digital timing",
+    "marks": 1,
+    "en": "A receiving flip-flop needs its input stable for 4 ns after the active clock edge. The launching flip-flop can change its output after just 1 ns and the shortest logic path adds 2 ns. With zero clock skew, what minimum additional path delay is needed to meet hold time?",
+    "options": [
+      "7 ns",
+      "4 ns",
+      "1 ns",
+      "3 ns"
+    ],
+    "key": "C",
+    "explanation": "New data may arrive 1 + 2 = 3 ns after the edge. The receiver requires the old value until 4 ns, leaving a 1 ns shortfall. Increasing clock period alone does not repair this hold violation.",
+    "difficulty": "Advanced",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-89",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Op-amp circuits",
+    "marks": 1,
+    "en": "An ideal transimpedance amplifier holds its inverting input at virtual ground and uses a 200 kΩ feedback resistor. A photodiode injects 15 μA into that node. What output change results when the injected current falls to 5 μA?",
+    "options": [
+      "A rise of 1 V",
+      "A rise of 2 V",
+      "A fall of 2 V",
+      "A fall of 3 V"
+    ],
+    "key": "B",
+    "explanation": "The output equals the negative of the injected current times the feedback resistance. It moves from −3 V to −1 V, a positive change of 2 V.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-90",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Op-amp circuits",
+    "marks": 1,
+    "en": "An ideal noninverting stage has 18 kΩ feedback resistance and 2 kΩ from its inverting input to a +1 V reference. The signal terminal is at +1.2 V. Find the output in linear operation.",
+    "options": [
+      "+2 V",
+      "+3 V",
+      "+12 V",
+      "−0.8 V"
+    ],
+    "key": "B",
+    "explanation": "The inverting node also sits at 1.2 V. A 0.2 V drop across 2 kΩ requires 0.1 mA through the feedback resistor, placing the output 1.8 V above the node.",
+    "difficulty": "Advanced",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-91",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Op-amp limits",
+    "marks": 1,
+    "en": "A sine output of 10 V peak is needed from an amplifier with slew rate 0.5 V/μs. Estimate the highest frequency before slew limiting, assuming sufficient bandwidth.",
+    "options": [
+      "3.98 kHz",
+      "50 kHz",
+      "7.96 kHz",
+      "15.92 kHz"
+    ],
+    "key": "C",
+    "explanation": "The maximum slope of a sinusoid is 2πf times its peak amplitude. Equate that to 500000 V/s and divide by 20π.",
+    "difficulty": "Advanced",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-92",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Integrators",
+    "marks": 1,
+    "en": "An ideal inverting integrator has R = 100 kΩ and C = 0.1 μF. Its output starts at +2 V. A constant +0.5 V input lasts 30 ms. What is the final output if saturation is avoided?",
+    "options": [
+      "−0.5 V",
+      "+0.5 V",
+      "+3.5 V",
+      "−1.5 V"
+    ],
+    "key": "B",
+    "explanation": "RC is 10 ms. The output change is −0.5 times 30/10, or −1.5 V. Adding the initial voltage gives +0.5 V.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-93",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Comparators",
+    "marks": 1,
+    "en": "An inverting Schmitt trigger switches at +2 V on a rising input and −2 V on a falling input. Starting at −3 V, the input rises to +3 V and then falls to 0 V. What is the final output state?",
+    "options": [
+      "Low",
+      "Exactly zero volts by linear action",
+      "High",
+      "Alternating continuously"
+    ],
+    "key": "A",
+    "explanation": "Crossing the upper threshold drives the inverting comparator low. On the return to zero the lower threshold has not been crossed, so the low state persists.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-94",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Regulators",
+    "marks": 1,
+    "en": "A linear regulator supplies 5 V at 0.4 A from 12 V and draws 5 mA of ground current. Estimate the heat dissipated inside it.",
+    "options": [
+      "2.06 W",
+      "4.86 W",
+      "2.86 W",
+      "2.80 W"
+    ],
+    "key": "C",
+    "explanation": "The input current includes the ground current, giving 12 × 0.405 = 4.86 W. Subtract the 2 W delivered to the load.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-95",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Regulation",
+    "marks": 1,
+    "en": "A supply gives 10.4 V at no load and 10.0 V at full load. Using full-load voltage as the denominator, what is its load regulation?",
+    "options": [
+      "4%",
+      "3.85%",
+      "0.4%",
+      "10.4%"
+    ],
+    "key": "A",
+    "explanation": "The voltage change is 0.4 V. Division by 10.0 V followed by multiplication by one hundred yields 4%.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-96",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Timers",
+    "marks": 1,
+    "en": "A 555 monostable starts with its timing capacitor discharged. With R = 47 kΩ and C = 2 μF, how long does it take to charge through R to two thirds of the supply?",
+    "options": [
+      "188 ms",
+      "31 ms",
+      "103 ms",
+      "65 ms"
+    ],
+    "key": "C",
+    "explanation": "At the threshold the remaining voltage gap is one third of the initial gap. The time is RC ln 3 = 94 ms times 1.099.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-97",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Phase-locked loops",
+    "marks": 1,
+    "en": "In a locked integer-N PLL, the oscillator output is divided by 64 before phase comparison with a 125 kHz reference. What happens to output frequency if the divisor becomes 80 and lock is reacquired?",
+    "options": [
+      "It rises by 16 MHz",
+      "It falls by 2 MHz",
+      "It stays at 8 MHz",
+      "It rises by 2 MHz"
+    ],
+    "key": "D",
+    "explanation": "Under lock the divided output equals the reference. The two oscillator frequencies are 8 and 10 MHz, hence the increase is 2 MHz.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-98",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Common-mode rejection",
+    "marks": 1,
+    "en": "A measurement amplifier has a CMRR of 80 dB. For 2 V common-mode interference, what input-referred differential error would produce the same output magnitude?",
+    "options": [
+      "20 mV",
+      "200 μV",
+      "20 μV",
+      "2 mV"
+    ],
+    "key": "B",
+    "explanation": "The voltage gain ratio is ten raised to 80/20, or 10000. Dividing the common-mode input by this ratio gives 0.0002 V of equivalent differential input.",
+    "difficulty": "Advanced",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-99",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "8085 architecture",
+    "marks": 1,
+    "en": "During an 8085 memory read, why is an external latch commonly connected to AD0–AD7 and controlled by ALE?",
+    "options": [
+      "To store the high address byte from A8–A15 permanently",
+      "To convert serial data to parallel data",
+      "To generate a new instruction opcode",
+      "To retain the low address byte while those pins transfer data"
+    ],
+    "key": "D",
+    "explanation": "The low address and data share pins at different times. ALE allows a latch to preserve the address before those pins change function.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-100",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "8085 instructions",
+    "marks": 1,
+    "en": "In the 8085, H = 24H and L = 10H. Memory locations 2410H and 1024H contain 3CH and A5H respectively. What value enters A after MOV A,M?",
+    "options": [
+      "A5H",
+      "24H",
+      "3CH",
+      "10H"
+    ],
+    "key": "C",
+    "explanation": "M denotes memory addressed by HL, with H as the high byte. Address 2410H therefore supplies 3CH without exchanging the register bytes.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-101",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "8085 flags",
+    "marks": 1,
+    "en": "The 8085 accumulator contains FFH and the carry flag is clear. After INR A, which pair gives the zero and carry flags respectively?",
+    "options": [
+      "0 and 1",
+      "0 and 0",
+      "1 and 0",
+      "1 and 1"
+    ],
+    "key": "C",
+    "explanation": "Incrementing FFH wraps the eight-bit result to zero. INR updates the zero flag but leaves carry unchanged, unlike an addition instruction.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-102",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "8085 arithmetic",
+    "marks": 1,
+    "en": "An 8085 executes MVI A,35H followed by ANI 0FH and ORI 80H. What is the final accumulator value?",
+    "options": [
+      "8FH",
+      "B5H",
+      "85H",
+      "05H"
+    ],
+    "key": "C",
+    "explanation": "The mask retains only the low nibble 5. OR with 80H sets the top bit while preserving that nibble.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-103",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "8085 stack",
+    "marks": 1,
+    "en": "An 8085 has SP = 3000H, B = 12H and C = 34H. Immediately after PUSH B, which value is stored at the new stack pointer?",
+    "options": [
+      "12H at 2FFCH",
+      "34H at 2FFEH",
+      "34H at 3002H",
+      "12H at 2FFEH"
+    ],
+    "key": "B",
+    "explanation": "The descending stack stores the high byte at 2FFFH and the low byte at 2FFEH. The final pointer references the low byte.",
+    "difficulty": "Advanced",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-104",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "8085 interrupts",
+    "marks": 1,
+    "en": "RST 5.5, RST 6.5 and RST 7.5 are all pending, enabled and unmasked on an 8085. No other interrupt is active. Which vector address is serviced first?",
+    "options": [
+      "0024H",
+      "002CH",
+      "003CH",
+      "0034H"
+    ],
+    "key": "C",
+    "explanation": "RST 7.5 outranks the other two maskable restart inputs. Its fixed vector is 7.5 times eight bytes, or 60 decimal and 3CH in hexadecimal.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-105",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "8085 timing",
+    "marks": 1,
+    "en": "An 8085 loop contains DCR B taking 4 T-states and JNZ back to DCR taking 10 when taken or 7 otherwise. If B begins at 03H, how many T-states elapse before fall-through?",
+    "options": [
+      "35",
+      "33",
+      "42",
+      "39"
+    ],
+    "key": "D",
+    "explanation": "Three decrements consume 12 states. The branch is taken twice and falls through once, adding 20 + 7 states for a total of 39.",
+    "difficulty": "Advanced",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-106",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Peripheral interfaces",
+    "marks": 1,
+    "en": "An 8255 is configured in mode 0. Port A and the upper half of port C are inputs. Port B and lower C are outputs. How many of its 24 port lines are inputs?",
+    "options": [
+      "20",
+      "8",
+      "12",
+      "16"
+    ],
+    "key": "C",
+    "explanation": "Port A contributes eight lines and upper C contributes four. In mode 0 no handshake assignment consumes these port lines.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-107",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Microcontrollers",
+    "marks": 1,
+    "en": "A 16-bit up-timer increments once per microsecond. What hexadecimal preload produces its first overflow after exactly 1,000 increments?",
+    "options": [
+      "FC18H",
+      "03E8H",
+      "F618H",
+      "FC17H"
+    ],
+    "key": "A",
+    "explanation": "Overflow occurs on reaching 65536. Subtract 1000 to get 64536, or FC18H. Loading 03E8H would start the count at 1000.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-108",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Microcontrollers",
+    "marks": 1,
+    "en": "A device dedicates separate buses to program memory and data memory so an instruction fetch and data access can overlap. Which architecture does this describe?",
+    "options": [
+      "Daisy-chain interrupt",
+      "Single-bus von Neumann",
+      "Harvard",
+      "Serial shift register"
+    ],
+    "key": "C",
+    "explanation": "Harvard organisation separates instruction and data paths. Independent transfers can therefore occur in the same interval, subject to implementation.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-109",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Measurement errors",
+    "marks": 1,
+    "en": "An instrument indicates 0.2 V at a true zero and 10.4 V at a true 10 V. Its response is linear. Which true voltage corresponds to an indication of 7.34 V?",
+    "options": [
+      "7.14 V",
+      "7.2 V",
+      "7.0 V",
+      "7.54 V"
+    ],
+    "key": "C",
+    "explanation": "The slope is (10.4 − 0.2)/10 = 1.02. Remove the 0.2 V offset before dividing by the slope to obtain 7.0 V.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-110",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Range extension",
+    "marks": 1,
+    "en": "A multirange voltmeter has sensitivity 20 kΩ per volt. On its 10 V range it reads a source with open-circuit voltage 9 V and internal resistance 100 kΩ. On switching to the 50 V range, by approximately how much does the indicated voltage rise?",
+    "options": [
+      "2.18 V",
+      "1.50 V",
+      "0.82 V",
+      "3.00 V"
+    ],
+    "key": "A",
+    "explanation": "The input resistance changes from 200 kΩ to 1000 kΩ. Voltage division gives 6 V initially and 9 × 1000/1100 = 8.18 V on the higher range.",
+    "difficulty": "Advanced",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-111",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Instrument calibration",
+    "marks": 1,
+    "en": "A pressure gauge indicates 61 kPa on an increasing-pressure run and 59 kPa on a decreasing-pressure run at the same reference pressure of 60 kPa. What is the separation of the two calibration curves as a percentage of a 200 kPa span?",
+    "options": [
+      "2%",
+      "1%",
+      "0.5%",
+      "3.33%"
+    ],
+    "key": "B",
+    "explanation": "The two indications differ by 2 kPa at the same input. This hysteresis separation divided by the full 200 kPa span is 0.01, or one percent.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-112",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Oscilloscope",
+    "marks": 1,
+    "en": "A 10× passive probe feeds a scope displaying the actual input at its connector without probe compensation in the readout. A sine wave spans six vertical divisions peak to peak at 0.2 V/div. Estimate the original signal RMS voltage.",
+    "options": [
+      "6.00 V",
+      "0.424 V",
+      "8.49 V",
+      "4.24 V"
+    ],
+    "key": "D",
+    "explanation": "The connector sees 1.2 V peak to peak, so the original signal spans 12 V. Its peak is 6 V and division by √2 gives the RMS value.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-113",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Transducers",
+    "marks": 1,
+    "en": "Two matched strain gauges on opposite faces of a bending beam occupy adjacent arms of a Wheatstone bridge. One experiences tension and the other equal compression. What advantage does this have over one active gauge when both warm equally?",
+    "options": [
+      "The bending signals add while common thermal changes largely cancel",
+      "Gauge resistance remains exactly constant under bending",
+      "The excitation supply becomes unnecessary",
+      "Both strain signals cancel and thermal changes add"
+    ],
+    "key": "A",
+    "explanation": "Adjacent bridge arms affect balance in opposite directions. Opposite mechanical resistance changes reinforce the imbalance, while equal fractional changes due to temperature tend to preserve the ratio.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-114",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Transducers",
+    "marks": 1,
+    "en": "An LVDT core moves from one side of electrical null to an equal distance on the opposite side within its linear range. What happens to the differential AC output relative to its original value?",
+    "options": [
+      "Nearly equal magnitude with a 180° phase reversal",
+      "Twice the magnitude at unchanged phase",
+      "Zero output at both positions",
+      "Half the frequency"
+    ],
+    "key": "A",
+    "explanation": "The secondary windings oppose each other. Crossing null interchanges which induced voltage is larger, reversing the sign of their difference.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-115",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Display systems",
+    "marks": 1,
+    "en": "Seven LEDs in a common-anode display have their shared terminal tied to the positive supply. Which driver action lights an individual segment through its current-limiting resistor?",
+    "options": [
+      "Reverse-bias its junction",
+      "Sink current at that segment’s cathode",
+      "Raise its cathode to the same positive supply",
+      "Disconnect its cathode from the driver"
+    ],
+    "key": "B",
+    "explanation": "An LED segment needs forward current from the common anode through its cathode. Pulling the cathode low through the drive circuit provides that path.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-116",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Measurement resolution",
+    "marks": 1,
+    "en": "A digital panel meter displays up to 1999 counts. On its 19.99 V range, which pair of inputs differs by exactly one least significant count?",
+    "options": [
+      "8 V and 9 V",
+      "8.41 V and 8.42 V",
+      "8.410 V and 8.411 V",
+      "8.4 V and 8.5 V"
+    ],
+    "key": "B",
+    "explanation": "The rightmost digit on this range represents hundredths of a volt. Adjacent displayed counts are separated by 0.01 V.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-117",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Amplitude modulation",
+    "marks": 1,
+    "en": "A conventional AM envelope reaches 9 V at its maximum and 3 V at its minimum. What percentage of the total transmitted power lies in both sidebands for single-tone modulation?",
+    "options": [
+      "11.11%",
+      "25%",
+      "33.33%",
+      "12.5%"
+    ],
+    "key": "A",
+    "explanation": "Modulation depth is (9 − 3)/(9 + 3) = 0.5. Sidebands take 0.5²/2 = 0.125 of carrier power, which is 0.125/1.125 of total power.",
+    "difficulty": "Advanced",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-118",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Frequency modulation",
+    "marks": 1,
+    "en": "An FM transmitter has a deviation sensitivity of 4 kHz/V. A sinusoid of 3 V peak and frequency 2 kHz drives it. What modulation index results?",
+    "options": [
+      "12",
+      "6",
+      "24",
+      "1.5"
+    ],
+    "key": "B",
+    "explanation": "Peak deviation is 4 × 3 = 12 kHz. The modulation index is deviation divided by modulating frequency, giving six.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-119",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Multiplexing",
+    "marks": 1,
+    "en": "Four voice channels each require 3.4 kHz of allocated bandwidth. Adjacent channels need 0.6 kHz guard bands, with no outer guard bands. What total bandwidth is needed for frequency division multiplexing?",
+    "options": [
+      "16.0 kHz",
+      "15.4 kHz",
+      "13.6 kHz",
+      "14.8 kHz"
+    ],
+    "key": "B",
+    "explanation": "The four occupied bands require 13.6 kHz. Only three internal gaps occur, adding 1.8 kHz.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-120",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Digital telephony",
+    "marks": 1,
+    "en": "A synchronous frame carries one eight-bit sample from each of 24 channels plus one framing bit. At 8,000 frames per second, find the line bit rate.",
+    "options": [
+      "1.600 Mbit/s",
+      "0.192 Mbit/s",
+      "1.544 Mbit/s",
+      "1.536 Mbit/s"
+    ],
+    "key": "C",
+    "explanation": "Each frame contains 24 × 8 + 1 = 193 bits. At 8000 frames per second this produces 1544000 bits per second.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-121",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Wave propagation",
+    "marks": 1,
+    "en": "A receiving site lies beyond the direct radio horizon. Which propagation mechanism can return an HF broadcast to Earth over such a distance through a region of ionised gas?",
+    "options": [
+      "Conduction through the antenna feeder",
+      "Optical line of sight",
+      "Direct space wave alone",
+      "Ionospheric sky wave"
+    ],
+    "key": "D",
+    "explanation": "At suitable frequencies the electron density profile of the ionosphere refracts the wave back towards Earth, extending communication beyond the geometric horizon.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-122",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Transmission lines",
+    "marks": 1,
+    "en": "A 50 Ω lossless line ends in a purely resistive 150 Ω load. What fraction of incident power is reflected at the load?",
+    "options": [
+      "11.11%",
+      "50%",
+      "75%",
+      "25%"
+    ],
+    "key": "D",
+    "explanation": "Voltage reflection coefficient is (150 − 50)/(150 + 50) = 0.5. Reflected power fraction is its squared magnitude, 0.25.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-123",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Transmission lines",
+    "marks": 1,
+    "en": "A lossless cable has propagation velocity 2 × 10⁸ m/s. A reflected test pulse returns 1.6 μs after launch. How far from the launch point is the discontinuity?",
+    "options": [
+      "320 m",
+      "160 m",
+      "80 m",
+      "640 m"
+    ],
+    "key": "B",
+    "explanation": "The round trip covers 320 m. The pulse travels the launch-to-fault distance twice, so the one-way distance is 160 m.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-124",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Fibre optics",
+    "marks": 1,
+    "en": "An optical span is 18 km long with 0.35 dB/km loss. Four splices lose 0.1 dB each and two connectors lose 0.5 dB each. With launch power −3 dBm and receiver sensitivity −15 dBm, find the remaining link margin.",
+    "options": [
+      "1.3 dB",
+      "7.7 dB",
+      "4.3 dB",
+      "5.7 dB"
+    ],
+    "key": "C",
+    "explanation": "Available loss budget is 12 dB. Fibre, splices and connectors consume 6.3 + 0.4 + 1.0 = 7.7 dB, leaving 4.3 dB.",
+    "difficulty": "Advanced",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-125",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Fibre optics",
+    "marks": 1,
+    "en": "Two optical pulses enter a multimode fibre simultaneously at different launch angles and arrive at different times despite sharing the same wavelength. Which effect is a graded-index profile designed to reduce here?",
+    "options": [
+      "Intermodal dispersion",
+      "Fresnel reflection at a connector",
+      "Polarisation loss in a filter",
+      "Material absorption"
+    ],
+    "key": "A",
+    "explanation": "Different propagation modes have different transit times. A lower index away from the axis lets longer-path rays travel faster, reducing the spread in arrival times.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-126",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Public address systems",
+    "marks": 1,
+    "en": "A 100 V constant-voltage speaker line feeds eight transformers tapped at 5 W and six tapped at 10 W. Allow 25% power headroom above the combined taps. What minimum amplifier rating results?",
+    "options": [
+      "175 W",
+      "100 W",
+      "140 W",
+      "125 W"
+    ],
+    "key": "D",
+    "explanation": "The taps demand 8 × 5 + 6 × 10 = 100 W. Multiplying the combined load by 1.25 provides the specified reserve.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-127",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Radar",
+    "marks": 1,
+    "en": "A pulse radar has a pulse repetition frequency of 2.5 kHz. Taking wave speed as 3 × 10⁸ m/s, find its maximum unambiguous range for a single fixed repetition interval.",
+    "options": [
+      "75 km",
+      "120 km",
+      "60 km",
+      "30 km"
+    ],
+    "key": "C",
+    "explanation": "The interval is 400 microseconds. An echo must complete its round trip in that interval, giving c times the interval divided by two.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-128",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Cellular systems",
+    "marks": 1,
+    "en": "In an ideal hexagonal cellular layout the shift parameters for co-channel cells are i = 2 and j = 1. With 420 traffic channels equally divided among the cells of one reuse cluster, how many channels does each receive?",
+    "options": [
+      "105",
+      "60",
+      "70",
+      "84"
+    ],
+    "key": "B",
+    "explanation": "Cluster size is i² + ij + j² = 4 + 2 + 1 = 7. Divide 420 channels among seven cells.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-129",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Satellite links",
+    "marks": 1,
+    "en": "A bent-pipe satellite path has a 36,000 km uplink and a 39,000 km downlink. Ignore processing delay. Estimate the propagation time from one ground station to the other for a single transmission.",
+    "options": [
+      "250 ms",
+      "130 ms",
+      "500 ms",
+      "125 ms"
+    ],
+    "key": "A",
+    "explanation": "The signal travels a total of 75000 km in one direction between ground stations. At 300000 km/s the time is one quarter second.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-130",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Electronic exchanges",
+    "marks": 1,
+    "en": "A telephone exchange carries 240 completed calls per hour averaging three minutes each. What is the mean carried traffic in erlangs?",
+    "options": [
+      "720",
+      "4",
+      "12",
+      "80"
+    ],
+    "key": "C",
+    "explanation": "The calls occupy 720 circuit-minutes in a 60-minute observation period. Dividing busy time by observation time gives twelve erlangs.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-131",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Serial interfaces",
+    "marks": 1,
+    "en": "An asynchronous link uses one start bit, seven data bits, one parity bit and two stop bits per character. At 9,900 bit/s, how many complete characters can it send per second without gaps?",
+    "options": [
+      "1100",
+      "900",
+      "990",
+      "1414"
+    ],
+    "key": "B",
+    "explanation": "Each character occupies eleven transmitted bits, even though only seven carry data. Divide 9900 by eleven.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-132",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Data communication",
+    "marks": 1,
+    "en": "A noiseless baseband channel is limited to 3 kHz and uses eight distinguishable signal levels. What maximum bit rate follows from the Nyquist signalling limit?",
+    "options": [
+      "18 kbit/s",
+      "24 kbit/s",
+      "6 kbit/s",
+      "48 kbit/s"
+    ],
+    "key": "A",
+    "explanation": "The ideal symbol limit is twice bandwidth, giving 6000 symbols per second. Eight levels encode three bits per symbol.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-133",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Network devices",
+    "marks": 1,
+    "en": "Two devices on the same Ethernet switch port segment exchange frames. After address learning, a switch receives a unicast frame for the second device on that same port. What does a conventional learning bridge do?",
+    "options": [
+      "Flood every port except the incoming one",
+      "Route it to the default gateway",
+      "Forward it only to an unrelated VLAN",
+      "Filter it without forwarding to other ports"
+    ],
+    "key": "D",
+    "explanation": "The forwarding table indicates that the destination already shares the incoming segment. Sending the frame to other segments would serve no destination there.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-134",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "IP addressing",
+    "marks": 1,
+    "en": "A host uses IPv4 address 192.0.2.174 with mask 255.255.255.224. Which listed address is a different usable host on the same subnet?",
+    "options": [
+      "192.0.2.190",
+      "192.0.2.192",
+      "192.0.2.191",
+      "192.0.2.159"
+    ],
+    "key": "A",
+    "explanation": "The mask defines blocks of 32. This block runs from network address 160 through broadcast 191 in the last octet. Host 190 is inside the usable range.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-135",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Network performance",
+    "marks": 1,
+    "en": "A store-and-forward path contains three equal-rate links of 2 Mbit/s and two intermediate switches. Ignoring propagation and processing, how long does the last bit of a single 1,000-byte frame take to reach the destination from the start of transmission?",
+    "options": [
+      "24 ms",
+      "8 ms",
+      "4 ms",
+      "12 ms"
+    ],
+    "key": "D",
+    "explanation": "The 8000-bit frame occupies 4 ms on each link. Each switch waits for the complete frame, so all three transmission times add.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-136",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Network topologies",
+    "marks": 1,
+    "en": "Six sites require a full mesh of direct bidirectional point-to-point links. A seventh site joins and the mesh must remain complete. How many additional links are required?",
+    "options": [
+      "7",
+      "6",
+      "15",
+      "21"
+    ],
+    "key": "B",
+    "explanation": "All old pairs are already connected. The new site requires one link to each of the six existing sites, bringing the total from 15 to 21.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-137",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Network architecture",
+    "marks": 1,
+    "en": "A router forwards an IPv4 packet across two ordinary Ethernet networks without NAT. Which pair is normally replaced for the outgoing hop?",
+    "options": [
+      "Source and destination application port numbers",
+      "Source and destination MAC addresses",
+      "The entire application message",
+      "Source and destination IP addresses"
+    ],
+    "key": "B",
+    "explanation": "The router removes the incoming link-layer envelope and constructs one for the outgoing hop. IP endpoints remain unchanged in this scenario.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-138",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Data representation",
+    "marks": 1,
+    "en": "An interface sends an unsigned 16-bit field 0x1234 in big-endian order. Which sequence is placed on the byte stream?",
+    "options": [
+      "0x43 then 0x21",
+      "0x34 then 0x12",
+      "0x21 then 0x43",
+      "0x12 then 0x34"
+    ],
+    "key": "D",
+    "explanation": "Big-endian transmission sends the most significant byte first. It does not reverse the order of hexadecimal digits within a byte.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-139",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "C programming",
+    "marks": 1,
+    "en": "In C, int a[] = {2, 5, 9, 14}; int *p = a + 1; What is the value of p[2] - p[0]?",
+    "options": [
+      "12",
+      "4",
+      "7",
+      "9"
+    ],
+    "key": "D",
+    "explanation": "The pointer begins at a[1], so its subscript two accesses a[3]. Subtracting a[1] gives 14 − 5 = 9.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-140",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "C expressions",
+    "marks": 1,
+    "en": "In C, int n = 7; double x = n / 2 + 0.5; What value is assigned to x?",
+    "options": [
+      "4.5",
+      "3.0",
+      "3.5",
+      "4.0"
+    ],
+    "key": "C",
+    "explanation": "Both operands of the division are integers, so 7/2 produces three. Addition of 0.5 promotes the result to a floating value of 3.5.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-141",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "C control flow",
+    "marks": 1,
+    "en": "In C, what is s after int s=0; for(int i=1;i<=5;i++){ if(i==3) continue; s+=i; } executes?",
+    "options": [
+      "15",
+      "12",
+      "9",
+      "3"
+    ],
+    "key": "B",
+    "explanation": "The continue statement skips the addition for i equal to three but still advances the loop counter. The sum is 1 + 2 + 4 + 5.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-142",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "C strings",
+    "marks": 1,
+    "en": "For the C declaration char text[8] = \"RAIL\"; what are sizeof text and strlen(text) respectively, assuming the standard string header is included?",
+    "options": [
+      "5 and 4",
+      "4 and 8",
+      "8 and 5",
+      "8 and 4"
+    ],
+    "key": "D",
+    "explanation": "The array occupies eight characters including unused zero-filled space. The string function stops at the first null character and counts the four preceding letters.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-143",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "C++ functions",
+    "marks": 1,
+    "en": "A C++ function is defined as void shift(int &x, int y){ x += y; y = 0; }. After int a=4, b=6; shift(a,b); what are a and b?",
+    "options": [
+      "10 and 6",
+      "4 and 0",
+      "4 and 6",
+      "10 and 0"
+    ],
+    "key": "A",
+    "explanation": "The reference x changes the caller’s a directly. Parameter y is a copy of b, so resetting y cannot change b.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-144",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Data structures",
+    "marks": 1,
+    "en": "A queue initially holds A, B and C from front to rear. The front item is removed and immediately inserted at the rear twice. Which sequence is now present from front to rear?",
+    "options": [
+      "B, C, A",
+      "C, B, A",
+      "A, C, B",
+      "C, A, B"
+    ],
+    "key": "D",
+    "explanation": "The first rotation produces B, C, A. The second removes B and appends it after A, leaving C first.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-145",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Databases",
+    "marks": 1,
+    "en": "In a table of course registrations, a student may take many courses and each course has many students. If each pair may appear only once, which minimal key enforces that rule without restricting either side alone?",
+    "options": [
+      "A new unique row number alone",
+      "Student ID alone",
+      "Course ID alone",
+      "The combination of student ID and course ID"
+    ],
+    "key": "D",
+    "explanation": "Both identifiers together distinguish one registration. A row number alone could permit duplicate pairs, while either individual identifier would rule out valid registrations.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-146",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "DC circuits",
+    "marks": 1,
+    "en": "A 10 V supply with 1 Ω internal resistance feeds a variable resistive load. Its terminal voltage is required to stay at or above 8 V. What is the largest load power that can be drawn under that restriction?",
+    "options": [
+      "16 W",
+      "20 W",
+      "8 W",
+      "25 W"
+    ],
+    "key": "A",
+    "explanation": "The internal voltage drop cannot exceed 2 V, limiting current to 2 A. Load power I(10 − I) increases throughout this permitted interval, reaching 2 × 8 W at the boundary.",
+    "difficulty": "Advanced",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-147",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "AC fundamentals",
+    "marks": 1,
+    "en": "A coil drawing 2 A RMS from a 100 V sinusoidal supply absorbs 120 W. Model it as a series resistance and inductive reactance. Find the reactance.",
+    "options": [
+      "40 Ω",
+      "50 Ω",
+      "30 Ω",
+      "20 Ω"
+    ],
+    "key": "A",
+    "explanation": "Impedance magnitude is 100/2 = 50 Ω. The real resistance is 120/4 = 30 Ω, so reactance is √(50² − 30²) Ω.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-148",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Magnetic effects",
+    "marks": 1,
+    "en": "A long air-core solenoid has 1,200 turns over 0.6 m. With current 0.25 A, what magnetising field strength H exists well away from its ends?",
+    "options": [
+      "500 A/m",
+      "800 A/m",
+      "180 A/m",
+      "300 A/m"
+    ],
+    "key": "A",
+    "explanation": "Field strength inside an ideal long solenoid is ampere-turns per unit length. The winding provides 300 ampere-turns over 0.6 m.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-149",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Chemical effects",
+    "marks": 1,
+    "en": "Two electrolytic cells in series deposit silver and copper with electrochemical equivalents of 1.118 and 0.329 mg/C respectively. If 2.236 g of silver is deposited, how much copper is deposited at equal current efficiency?",
+    "options": [
+      "0.658 g",
+      "1.316 g",
+      "7.598 g",
+      "0.329 g"
+    ],
+    "key": "A",
+    "explanation": "Series cells carry equal charge. The silver deposit represents 2000 effective coulombs. Multiplying by 0.329 mg/C gives 658 mg of copper.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_EC-01-150",
+    "section": "Electronics and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Earthing measurements",
+    "marks": 1,
+    "en": "In a three-terminal fall-of-potential earth resistance measurement, the indicated resistance changes substantially as the potential probe is moved slightly along the test line. What concern does this raise?",
+    "options": [
+      "The probe spacing has no effect on validity",
+      "The reading may lie outside a stable potential region",
+      "The measured resistance must be exactly zero",
+      "The test electrode is necessarily a perfect conductor"
+    ],
+    "key": "B",
+    "explanation": "A reliable test needs a representative potential measurement. Strong dependence on probe position can indicate overlapping resistance zones and warrants checking the measurement geometry.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-C · Electronics and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  }
+]

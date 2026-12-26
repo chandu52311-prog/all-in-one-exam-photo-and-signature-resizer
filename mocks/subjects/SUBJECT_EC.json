@@ -1,0 +1,97 @@
+[
+  {
+    "slug": "subject-ec-mock-01",
+    "title": "Electronics and communication",
+    "group": "GATE EC",
+    "difficulty": "Applied",
+    "duration_mins": 8,
+    "questions_json": [
+      {
+        "id": "gate_ec_m01_q026",
+        "number": 1,
+        "section": "Electronics and communication",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "A standard double-sideband full-carrier AM signal has carrier 111 kHz modulated by a 6 kHz tone. What is its transmission bandwidth?",
+        "options": [
+          "24 kHz",
+          "12 kHz",
+          "6 kHz",
+          "117 kHz"
+        ],
+        "correct": 1,
+        "explanation": "The sidebands are 111−6 and 111+6 kHz. Their separation is 117−105 = 12 kHz. The carrier moves the centre without changing the width."
+      },
+      {
+        "id": "gate_ec_m01_q027",
+        "number": 2,
+        "section": "Electronics and communication",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "An AWGN channel of bandwidth 22 kHz operates at linear SNR = 15. Find its Shannon channel capacity C.",
+        "options": [
+          "88.00 kbps",
+          "330.00 kbps",
+          "44.00 kbps",
+          "22.00 kbps"
+        ],
+        "correct": 0,
+        "explanation": "Shannon capacity is B log₂(1+SNR). Here 1+15 = 16, so each hertz contributes four bits per second. Multiply 22000 by 4 to get 88000 bit/s."
+      },
+      {
+        "id": "gate_ec_m01_q028",
+        "number": 3,
+        "section": "Electronics and communication",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "An NPN BJT in active mode has current gain β = 63 and base current I_B = 23 μA. Find collector current I_C.",
+        "options": [
+          "0.023 mA",
+          "2.898 mA",
+          "1.449 mA"
+        ],
+        "correct": 2,
+        "explanation": "In the stated active region, collector current equals β times base current. Multiplying 63 by 23 μA gives 1449 μA, or 1.449 mA."
+      },
+      {
+        "id": "gate_ec_m01_q029",
+        "number": 4,
+        "section": "Electronics and communication",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "A full-scale sinusoidal signal is uniformly quantized using a 10-bit PCM encoder. Find peak SQNR in dB.",
+        "options": [
+          "30.98 dB",
+          "67.98 dB",
+          "61.96 dB",
+          "60.20 dB"
+        ],
+        "correct": 2,
+        "explanation": "For an ideal full-scale sinusoid, quantisation SQNR is approximately 6.02N + 1.76 dB. Substituting 10 bits gives 61.96 dB."
+      },
+      {
+        "id": "gate_ec_m01_q030",
+        "number": 5,
+        "section": "Electronics and communication",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "A lossless non-magnetic dielectric has ε_r = 9. Find its intrinsic wave impedance η (taking η_0 = 377 Ω).",
+        "options": [
+          "377.00 Ω",
+          "125.67 Ω",
+          "1131.00 Ω",
+          "41.89 Ω"
+        ],
+        "correct": 1,
+        "explanation": "Intrinsic impedance is η₀√(μᵣ/εᵣ). A non-magnetic medium has μᵣ = 1. Divide 377 Ω by √9 to get 125.67 Ω."
+      }
+    ],
+    "total_marks": 5,
+    "question_count": 5
+  }
+]

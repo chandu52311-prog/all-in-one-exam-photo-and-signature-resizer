@@ -1,0 +1,952 @@
+[
+  {
+    "id": "SUBJECT_ENGLISH-02-1",
+    "type": "MCQ",
+    "section": "English",
+    "en": "A report says a new timetable alleviated overcrowding. What is the strongest claim the verb itself supports?",
+    "topic": "Lexical precision",
+    "options": [
+      "Every train now has empty seats.",
+      "The timetable eliminated all delays.",
+      "Overcrowding became less severe.",
+      "The number of passengers fell."
+    ],
+    "key": "C",
+    "marks": 1,
+    "explanation": "Alleviate means make a problem less severe. It does not specify how the change occurred or guarantee that the problem disappeared.",
+    "difficulty": "Standard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Usage"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-02-2",
+    "type": "MCQ",
+    "section": "English",
+    "en": "An invitation requests a reply by 6 May. In ordinary use, when is the last acceptable date for a reply?",
+    "topic": "Everyday usage",
+    "options": [
+      "7 May",
+      "5 May",
+      "6 May",
+      "Any date in May"
+    ],
+    "key": "C",
+    "marks": 1,
+    "explanation": "By sets an inclusive deadline. A reply on 6 May meets it, while a reply on 7 May comes after it.",
+    "difficulty": "Standard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Usage"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-02-3",
+    "type": "MCQ",
+    "section": "English",
+    "en": "Complete the sentence with a noun referring to the person who receives a grant. Each ___ must sign a receipt.",
+    "topic": "Word formation",
+    "options": [
+      "recipient",
+      "receive",
+      "reception",
+      "receipt"
+    ],
+    "key": "A",
+    "marks": 1,
+    "explanation": "A recipient is a person who receives something. A receipt records the transfer, reception names an act or event, and receive is a verb.",
+    "difficulty": "Standard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Usage"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-02-4",
+    "type": "MCQ",
+    "section": "English",
+    "en": "A volunteer offered to show the new archivist the ropes. What did the volunteer offer to do?",
+    "topic": "Idiomatic language",
+    "options": [
+      "Give a formal examination",
+      "Hand over a resignation",
+      "Tie up a bundle of files",
+      "Explain how the work is done"
+    ],
+    "key": "D",
+    "marks": 1,
+    "explanation": "The idiom refers to teaching someone the practical routines of a new activity. The archival setting gives no reason to infer literal ropes.",
+    "difficulty": "Standard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Usage"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-02-5",
+    "type": "MCQ",
+    "section": "English",
+    "en": "Which word names the paper and writing materials bought for an office?",
+    "topic": "Spelling and meaning",
+    "options": [
+      "Stationary",
+      "Stationing",
+      "Stationery",
+      "Stationed"
+    ],
+    "key": "C",
+    "marks": 1,
+    "explanation": "Stationery names writing supplies. Stationary describes something that is not moving. The other two are forms of a verb.",
+    "difficulty": "Standard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Usage"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-02-6",
+    "type": "MCQ",
+    "section": "English",
+    "en": "Which completion describes an activity that the speaker recalls performing earlier? I remember ___ the envelope myself.",
+    "topic": "Verb patterns",
+    "options": [
+      "to sealing",
+      "sealing",
+      "having seal",
+      "seal"
+    ],
+    "key": "B",
+    "marks": 1,
+    "explanation": "Remember followed by a gerund refers to a past experience. Remember to seal would instead refer to recalling a task that needs doing.",
+    "difficulty": "Standard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Usage"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-02-7",
+    "type": "MCQ",
+    "section": "English",
+    "en": "In “The printer rejected the sheet because it was too thick,” what does “it” most naturally refer to?",
+    "topic": "Reference",
+    "options": [
+      "The printing schedule",
+      "The sheet",
+      "The operator",
+      "The printer"
+    ],
+    "key": "B",
+    "marks": 1,
+    "explanation": "Thickness explains why a material would fail to pass through the printer. The sheet is the object being fed into it.",
+    "difficulty": "Standard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Usage"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-02-8",
+    "type": "MCQ",
+    "section": "English",
+    "en": "The organisers called off the workshop after the hall flooded. What did they announce?",
+    "topic": "Phrasal verbs",
+    "options": [
+      "A change of speaker",
+      "An invitation to speak",
+      "A longer session",
+      "A cancellation"
+    ],
+    "key": "D",
+    "marks": 1,
+    "explanation": "To call off a scheduled event is to cancel it. The sentence provides no replacement date or alternative venue.",
+    "difficulty": "Standard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Usage"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-02-9",
+    "type": "MCQ",
+    "section": "English",
+    "en": "Which request is most suitable for a polite reminder to a colleague who may have missed a message?",
+    "topic": "Tone",
+    "options": [
+      "Reply this instant.",
+      "Could you confirm whether you received my earlier note?",
+      "Your silence proves you disagree.",
+      "Why do you ignore everything I send?"
+    ],
+    "key": "B",
+    "marks": 1,
+    "explanation": "The question checks receipt without presuming intent. The other choices accuse the reader or demand immediate action.",
+    "difficulty": "Standard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Usage"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-02-10",
+    "type": "MCQ",
+    "section": "English",
+    "en": "Complete the comparison. Of the two proposed routes, the canal path is the ___ one.",
+    "topic": "Comparatives",
+    "options": [
+      "shorter",
+      "most short",
+      "more shorter",
+      "shortest ever"
+    ],
+    "key": "A",
+    "marks": 1,
+    "explanation": "Use the comparative shorter for the pair. More shorter marks comparison twice, and the superlative expands the comparison beyond the given pair.",
+    "difficulty": "Standard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Usage"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-02-11",
+    "type": "MCQ",
+    "section": "English",
+    "en": "A librarian writes, “Not all borrowed maps were returned.” Which paraphrase follows even if the number of borrowed maps is unknown?",
+    "topic": "Scope of negation",
+    "options": [
+      "Most maps were returned.",
+      "None of the borrowed maps came back.",
+      "At least one borrowed map was not returned.",
+      "Exactly one map is missing."
+    ],
+    "key": "C",
+    "marks": 1,
+    "explanation": "Negating all requires a counterexample. The sentence does not specify how many other maps were or were not returned.",
+    "difficulty": "Hard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Sentence editing"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-02-12",
+    "type": "MCQ",
+    "section": "English",
+    "en": "The sentence “My two cousins, who live in Kochi, visited us” treats the location as extra information. Which reading fits the punctuation?",
+    "topic": "Relative clauses",
+    "options": [
+      "Neither cousin lives in Kochi.",
+      "Only one of the two lives in Kochi.",
+      "Both named cousins live in Kochi.",
+      "The speaker is asking where they live."
+    ],
+    "key": "C",
+    "marks": 1,
+    "explanation": "The commas set off a supplementary relative clause. It describes the entire noun phrase my two cousins instead of selecting a subset.",
+    "difficulty": "Hard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Sentence editing"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-02-13",
+    "type": "MCQ",
+    "section": "English",
+    "en": "The register says the pump began running at noon and was still running at four. Which form emphasizes duration up to that past point? By four it ___ for four hours.",
+    "topic": "Verb aspect",
+    "options": [
+      "would start running",
+      "will have run",
+      "had been running",
+      "has been running"
+    ],
+    "key": "C",
+    "marks": 1,
+    "explanation": "The reference point is in the past and the action extends up to it. The past perfect continuous expresses both features.",
+    "difficulty": "Hard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Sentence editing"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-02-14",
+    "type": "MCQ",
+    "section": "English",
+    "en": "A supervisor said to Ravi, “Please do not move these boxes.” Which report preserves the request?",
+    "topic": "Reported requests",
+    "options": [
+      "Ravi refused to move the boxes.",
+      "The supervisor asked whether Ravi had moved the boxes.",
+      "The supervisor asked Ravi not to move the boxes.",
+      "The supervisor denied moving the boxes."
+    ],
+    "key": "C",
+    "marks": 1,
+    "explanation": "A negative request becomes asked plus the listener and not to with the verb. It gives no evidence about Ravi's subsequent actions.",
+    "difficulty": "Hard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Sentence editing"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-02-15",
+    "type": "MCQ",
+    "section": "English",
+    "en": "Which revision makes the researcher the person examining the ledger? “Examining the ledger, a missing page became obvious.”",
+    "topic": "Modifiers",
+    "options": [
+      "A missing page, examining the ledger, became obvious.",
+      "Examining the ledger, the page was clearly missing.",
+      "Examining the ledger, the researcher noticed a missing page.",
+      "The ledger noticed a missing page during examination."
+    ],
+    "key": "C",
+    "marks": 1,
+    "explanation": "The implied subject of the introductory participle must be able to examine the ledger. Only the researcher can perform that action here.",
+    "difficulty": "Hard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Sentence editing"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-02-16",
+    "type": "MCQ",
+    "section": "English",
+    "en": "Choose the completion that preserves the grammatical pattern. The role requires patience, accuracy and ___.",
+    "topic": "Parallel structure",
+    "options": [
+      "working discreetly",
+      "to be discreet",
+      "discreet",
+      "discretion"
+    ],
+    "key": "D",
+    "marks": 1,
+    "explanation": "Patience and accuracy are nouns naming qualities. Discretion is a matching noun, while discreet is an adjective and the other choices introduce different constructions.",
+    "difficulty": "Hard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Sentence editing"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-02-17",
+    "type": "MCQ",
+    "section": "English",
+    "en": "Which connector signals an unexpected result? The books were stored above floor level. ___, several were damaged by water from the roof.",
+    "topic": "Cohesion",
+    "options": [
+      "Consequently",
+      "Nevertheless",
+      "In other words",
+      "For instance"
+    ],
+    "key": "B",
+    "marks": 1,
+    "explanation": "The precaution might lead readers to expect dry books. Nevertheless marks the reversal, while a leak from above explains it.",
+    "difficulty": "Hard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Sentence editing"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-02-18",
+    "type": "MCQ",
+    "section": "English",
+    "en": "Which replacement for “a lot of money went missing” is precise and neutral when an audit finds a ₹2,000 gap but has not identified a cause?",
+    "topic": "Register",
+    "options": [
+      "An employee stole ₹2,000.",
+      "The account was ruined.",
+      "The audit found an unexplained shortfall of ₹2,000.",
+      "Someone obviously misplaced the cash."
+    ],
+    "key": "C",
+    "marks": 1,
+    "explanation": "Shortfall describes the measured gap and unexplained states the limit of the evidence. Theft or misplacement would assign a cause without proof.",
+    "difficulty": "Hard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Sentence editing"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-02-19",
+    "type": "MCQ",
+    "section": "English",
+    "en": "The curator asked a conservator to ___ the damaged manuscript, while a photographer would ___ its condition. Which pair fits?",
+    "topic": "Word choice",
+    "options": [
+      "recruit, deliver",
+      "resume, dictate",
+      "reserve, decline",
+      "restore, document"
+    ],
+    "key": "D",
+    "marks": 1,
+    "explanation": "Restore describes repairing the manuscript. Document describes producing a record, which a photograph can provide.",
+    "difficulty": "Hard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Sentence editing"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-02-20",
+    "type": "MCQ",
+    "section": "English",
+    "en": "“Unless the river rises, the ferry will operate.” Which paraphrase preserves the promise without adding a converse?",
+    "topic": "Conditional meaning",
+    "options": [
+      "The ferry will operate in every circumstance.",
+      "If the river does not rise, the ferry will operate.",
+      "A rise guarantees cancellation.",
+      "The ferry operates only if the river rises."
+    ],
+    "key": "B",
+    "marks": 1,
+    "explanation": "Unless introduces the exception. The statement commits to service in the absence of a rise and leaves the outcome during a rise unspecified.",
+    "difficulty": "Hard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Sentence editing"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-02-21",
+    "type": "MCQ",
+    "section": "English",
+    "en": "Nila addressed Tara after receiving the award herself. Which sentence makes it explicit that Nila received the award?",
+    "topic": "Pronoun clarity",
+    "options": [
+      "After Nila received the award, she addressed Tara.",
+      "Nila addressed Tara, who had received the award.",
+      "Nila addressed Tara after she received the award.",
+      "Tara received the award before Nila spoke."
+    ],
+    "key": "A",
+    "marks": 1,
+    "explanation": "Naming Nila in the time clause identifies the recipient directly. An unqualified she after both names could refer to either person.",
+    "difficulty": "Hard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Sentence editing"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-02-22",
+    "type": "MCQ",
+    "section": "English",
+    "en": "A guide mentions an unnamed engineer for the first time and then refers to the same person. Which sequence is natural? “___ engineer inspected the hall. ___ engineer recommended repairs.”",
+    "topic": "Article choice",
+    "options": [
+      "An, the",
+      "An, a",
+      "A, an",
+      "The, an"
+    ],
+    "key": "A",
+    "marks": 1,
+    "explanation": "The vowel sound in engineer requires an for the first indefinite mention. The second reference identifies the same individual and takes the.",
+    "difficulty": "Hard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Sentence editing"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-02-23",
+    "type": "MCQ",
+    "section": "English",
+    "en": "Which sentence most clearly means that Mira proofread the introduction and no other section?",
+    "topic": "Adverb placement",
+    "options": [
+      "Mira alone proofread the introduction.",
+      "Only Mira proofread the introduction.",
+      "Mira proofread only the introduction.",
+      "Mira proofread the introduction only yesterday."
+    ],
+    "key": "C",
+    "marks": 1,
+    "explanation": "Placing only immediately before the object limits the sections read. Before Mira it limits the people involved, and before yesterday it limits time.",
+    "difficulty": "Hard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Sentence editing"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-02-24",
+    "type": "MCQ",
+    "section": "English",
+    "en": "Arrange the sentences into a coherent account. P: That noise woke the caretaker. Q: A loose shutter slammed at midnight. R: She fastened the shutter. S: The room then fell silent.",
+    "topic": "Sentence order",
+    "options": [
+      "P Q S R",
+      "Q S R P",
+      "Q P R S",
+      "R S P Q"
+    ],
+    "key": "C",
+    "marks": 1,
+    "explanation": "The slam explains that noise. The caretaker must be introduced before she acts, and fastening the shutter explains the subsequent silence.",
+    "difficulty": "Hard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Sentence editing"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-02-25",
+    "type": "MCQ",
+    "section": "English",
+    "en": "Which sentence uses a colon to introduce an explanation after a complete independent clause?",
+    "topic": "Punctuation",
+    "options": [
+      "We need: two more hours.",
+      "We postponed: the launch because the test failed.",
+      "We postponed the launch: the final test failed.",
+      "The reason for: the delay was rain."
+    ],
+    "key": "C",
+    "marks": 1,
+    "explanation": "The words before the colon must stand as a complete clause in this use. The other choices split a verb from its object or a preposition from its complement.",
+    "difficulty": "Hard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Sentence editing"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-02-26",
+    "type": "MCQ",
+    "section": "English",
+    "en": "A headline reads “Local schools help flood victims with boats.” Why is the headline potentially ambiguous?",
+    "topic": "Ambiguity",
+    "options": [
+      "Local must refer to a foreign country.",
+      "The verb has no subject.",
+      "The boat phrase could describe the means of helping or the victims.",
+      "The sentence contains two different past tenses."
+    ],
+    "key": "C",
+    "marks": 1,
+    "explanation": "With boats can attach to help or to flood victims. The two readings differ in whether boats are used by helpers or possessed by victims.",
+    "difficulty": "Hard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Sentence editing"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-02-27",
+    "type": "MCQ",
+    "section": "English",
+    "en": "Which rewrite preserves the contrast in “Despite a smaller budget, the team extended its opening hours”?",
+    "topic": "Concession",
+    "options": [
+      "The budget grew when the hours increased.",
+      "Although the budget was smaller, the team extended its opening hours.",
+      "The team shortened its hours to reduce spending.",
+      "The team extended its hours because the budget was smaller."
+    ],
+    "key": "B",
+    "marks": 1,
+    "explanation": "Although introduces a clause that concedes the smaller budget. It preserves the unexpected extension without asserting that the cut caused it.",
+    "difficulty": "Hard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Sentence editing"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-02-28",
+    "type": "MCQ",
+    "section": "English",
+    "en": "The proposal was economical but the summary was excessively terse. Which reading preserves the differing evaluations?",
+    "topic": "Lexical nuance",
+    "options": [
+      "The summary was longer than necessary.",
+      "Both the proposal and summary were praised for brevity.",
+      "The proposal was expensive and the summary detailed.",
+      "The proposal used resources efficiently, but the summary was too brief."
+    ],
+    "key": "D",
+    "marks": 1,
+    "explanation": "Economical signals efficient use in this context. Excessively makes the brevity of terse a criticism, so the evaluations differ.",
+    "difficulty": "Hard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Sentence editing"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-02-29",
+    "type": "MCQ",
+    "section": "English",
+    "en": "Choose the standard form. “The quality of the samples, together with the clarity of the labels, ___ improved.”",
+    "topic": "Subject agreement",
+    "options": [
+      "are",
+      "has",
+      "have",
+      "were being"
+    ],
+    "key": "B",
+    "marks": 1,
+    "explanation": "The subject head quality is singular. The phrase introduced by together with adds information without making the grammatical subject plural.",
+    "difficulty": "Hard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Sentence editing"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-02-30",
+    "type": "MCQ",
+    "section": "English",
+    "en": "Which sentence makes the user's purpose in visiting the archive explicit?",
+    "topic": "Infinitives",
+    "options": [
+      "I visited the archive where a quotation was displayed.",
+      "I visited the archive to verify a quotation.",
+      "I visited the archive despite a disputed quotation.",
+      "I visited the archive after verifying a quotation."
+    ],
+    "key": "B",
+    "marks": 1,
+    "explanation": "The infinitive to verify answers why the visit took place. The other phrases give timing, contrast or a description of the place.",
+    "difficulty": "Hard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Sentence editing"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-02-31",
+    "type": "MCQ",
+    "section": "English",
+    "en": "A court decides that an earlier ruling should no longer stand. Which phrase expresses that formal action?",
+    "topic": "Collocation",
+    "options": [
+      "Overlook a ruling",
+      "Overhear a ruling",
+      "Overtake a ruling",
+      "Overturn a ruling"
+    ],
+    "key": "D",
+    "marks": 1,
+    "explanation": "Overturn in this legal collocation means reverse an earlier decision. Overlook means fail to notice, which leaves the ruling's formal status unspecified.",
+    "difficulty": "Hard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Sentence editing"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-02-32",
+    "type": "MCQ",
+    "section": "English",
+    "en": "“By the time the inspector arrived, the crew had already resealed the hatch.” Which event is explicitly earlier?",
+    "topic": "Sequence of events",
+    "options": [
+      "The inspector's departure",
+      "The resealing",
+      "Both were simultaneous.",
+      "The arrival"
+    ],
+    "key": "B",
+    "marks": 1,
+    "explanation": "The past perfect had resealed locates the completed task before the simple-past arrival. Departure is never mentioned.",
+    "difficulty": "Hard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Sentence editing"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-02-33",
+    "type": "MCQ",
+    "section": "English",
+    "en": "Which phrase can replace “people who are waiting for interviews” without changing who is described?",
+    "topic": "Sentence reduction",
+    "options": [
+      "people waiting for interviews",
+      "people who conducted interviews",
+      "people who had already been interviewed",
+      "people awaiting interviewers yesterday only"
+    ],
+    "key": "A",
+    "marks": 1,
+    "explanation": "Dropping the relative pronoun and the auxiliary are retains the ongoing participle waiting. The remaining alternatives change the role or time.",
+    "difficulty": "Hard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Sentence editing"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-02-34",
+    "type": "MCQ",
+    "section": "English",
+    "en": "A sign reads “As the path is flooded, please use the bridge.” Which function does as serve here?",
+    "topic": "Reason and result",
+    "options": [
+      "It states an exception to the rule.",
+      "It introduces the reason for the instruction.",
+      "It compares the widths of two paths.",
+      "It names a future deadline."
+    ],
+    "key": "B",
+    "marks": 1,
+    "explanation": "Flooding motivates the alternative route. Replacing as with because preserves this relationship, while a comparison would require two comparable properties.",
+    "difficulty": "Hard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Sentence editing"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-02-35",
+    "type": "MCQ",
+    "section": "English",
+    "en": "A train was delayed by nearly two hours. Which restatement is justified by nearly in its ordinary numerical sense?",
+    "topic": "Precision",
+    "options": [
+      "The delay lasted exactly 120 minutes.",
+      "The delay exceeded two hours.",
+      "The train arrived nearly two hours early.",
+      "The delay approached two hours from below."
+    ],
+    "key": "D",
+    "marks": 1,
+    "explanation": "Nearly marks an approximation that falls short of the stated amount. It does not specify the exact number of minutes.",
+    "difficulty": "Hard",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Sentence editing"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-02-36",
+    "type": "MCQ",
+    "section": "English",
+    "en": "A town opened a reading room on Sundays. Sunday attendance was high, but weekly visits barely changed because many regular readers shifted from Saturday. Which inference is best supported?",
+    "topic": "Passage inference",
+    "options": [
+      "Almost every Sunday reader was a new member.",
+      "Weekly visits doubled.",
+      "The new hours changed when many people visited.",
+      "The room was empty on weekdays."
+    ],
+    "key": "C",
+    "marks": 1,
+    "explanation": "The passage distinguishes a popular time slot from an increase in total visits. Movement from Saturday explains how Sunday can be busy without much weekly growth.",
+    "difficulty": "Advanced",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Critical reading"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-02-37",
+    "type": "MCQ",
+    "section": "English",
+    "en": "A historian writes, “The letter establishes that the plan was discussed. Whether anyone intended to carry it out is another matter.” Which use of the letter would the historian question?",
+    "topic": "Author's qualification",
+    "options": [
+      "Quoting the writer's description of the plan",
+      "Treating it as conclusive evidence of commitment",
+      "Dating the discussion if the letter is dated",
+      "Showing that the plan was mentioned"
+    ],
+    "key": "B",
+    "marks": 1,
+    "explanation": "The writer separates discussing a proposal from intending to implement it. Only the first use requires the stronger claim expressly left unresolved.",
+    "difficulty": "Advanced",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Critical reading"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-02-38",
+    "type": "MCQ",
+    "section": "English",
+    "en": "“Had the curator known the box contained glass, she would have packed it differently.” What does the sentence normally imply about the original packing decision?",
+    "topic": "Counterfactual inference",
+    "options": [
+      "The curator deliberately broke the glass.",
+      "It was made without knowledge of the glass.",
+      "The curator changed the packing before dispatch.",
+      "The box contained only paper."
+    ],
+    "key": "B",
+    "marks": 1,
+    "explanation": "The inverted past perfect presents the knowledge as a counterfactual condition. The imagined change does not establish damage or a later correction.",
+    "difficulty": "Advanced",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Critical reading"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-02-39",
+    "type": "MCQ",
+    "section": "English",
+    "en": "A report claims that a checklist reduced errors because the number of corrected entries rose. Which question most directly tests an alternative explanation?",
+    "topic": "Evaluating evidence",
+    "options": [
+      "Was the report printed on recycled paper?",
+      "What colour was the checklist?",
+      "Did staff begin finding a larger share of existing errors?",
+      "Did the office change its street address?"
+    ],
+    "key": "C",
+    "marks": 1,
+    "explanation": "Recorded corrections reflect both errors made and errors detected. Better detection can raise corrections without establishing that fewer errors occurred.",
+    "difficulty": "Advanced",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Critical reading"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-02-40",
+    "type": "MCQ",
+    "section": "English",
+    "en": "“The canal was deep enough for the vessel. Its bends, however, were too tight.” Which conclusion keeps both the scope and contrast of the original?",
+    "topic": "Logical connectors",
+    "options": [
+      "Both the depth and width were inadequate.",
+      "The vessel crossed the canal safely.",
+      "Depth was adequate, yet the vessel faced a separate obstacle.",
+      "The bends were tight because the canal was deep."
+    ],
+    "key": "C",
+    "marks": 1,
+    "explanation": "However signals contrast between a favourable depth assessment and a different constraint. No causal link or successful crossing is reported.",
+    "difficulty": "Advanced",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Critical reading"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-02-41",
+    "type": "MCQ",
+    "section": "English",
+    "en": "A notice says that a claim will be paid only if it was filed within thirty days. Which finding would directly contradict the notice?",
+    "topic": "Necessary conditions",
+    "options": [
+      "A claim filed on day five was paid.",
+      "A claim filed on day forty was refused.",
+      "A claim filed on day forty was paid.",
+      "A claim filed on day ten was refused."
+    ],
+    "key": "C",
+    "marks": 1,
+    "explanation": "Timely filing is necessary for payment. A payment outside the window violates that implication. A timely filing can still fail another requirement.",
+    "difficulty": "Advanced",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Critical reading"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-02-42",
+    "type": "MCQ",
+    "section": "English",
+    "en": "“We cannot rule out a leak” and “We have established that there is a leak” differ in what respect?",
+    "topic": "Paired statements",
+    "options": [
+      "The second claims certainty where the first allows a possibility.",
+      "The first is stronger evidence than the second.",
+      "Both report successful repairs.",
+      "Both deny the existence of a leak."
+    ],
+    "key": "A",
+    "marks": 1,
+    "explanation": "Failing to exclude a possibility leaves alternatives open. Establishing the event asserts that the evidential question has been resolved.",
+    "difficulty": "Advanced",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Critical reading"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-02-43",
+    "type": "MCQ",
+    "section": "English",
+    "en": "“The footnote was a hinge on which the entire argument turned.” Which discovery would most sharply illustrate that metaphor?",
+    "topic": "Metaphor in context",
+    "options": [
+      "The footnote occupies a full page.",
+      "Correcting the footnote removes the argument's main support.",
+      "The footnote uses a smaller typeface.",
+      "The argument contains a picture of a door."
+    ],
+    "key": "B",
+    "marks": 1,
+    "explanation": "A hinge is the pivot in the image. The intended comparison concerns the argument's dependence on a detail, which is demonstrated by the effect of correcting it.",
+    "difficulty": "Advanced",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Critical reading"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-02-44",
+    "type": "MCQ",
+    "section": "English",
+    "en": "A museum reports more visitors this year, while its ticket office reports fewer tickets sold. Admission is free on Fridays. Which additional fact best reconciles both reports?",
+    "topic": "Reconciling claims",
+    "options": [
+      "Free Friday visits rose by more than paid visits declined.",
+      "Paid visits increased on every day.",
+      "All visitors bought the same number of tickets as before and none came free.",
+      "The museum stopped counting free visits."
+    ],
+    "key": "A",
+    "marks": 1,
+    "explanation": "The two counts measure different groups. A sufficiently large increase in free attendance offsets a reduction in paid admissions and raises total visits.",
+    "difficulty": "Advanced",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Critical reading"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-02-45",
+    "type": "MCQ",
+    "section": "English",
+    "en": "The witness reported hearing a crash. The investigator inferred that a shelf had fallen. Which sentence keeps the sources of the two claims separate?",
+    "topic": "Editing for attribution",
+    "options": [
+      "The witness heard a crash, which the investigator attributed to a falling shelf.",
+      "Both observers confirmed that a shelf fell.",
+      "The investigator heard a crash and the witness identified its cause.",
+      "The witness saw the shelf fall and heard it crash."
+    ],
+    "key": "A",
+    "marks": 1,
+    "explanation": "The relative clause attributes the proposed cause to the investigator. The witness supplies auditory evidence only, so adding visual confirmation would overstate the record.",
+    "difficulty": "Advanced",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Critical reading"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-02-46",
+    "type": "MCQ",
+    "section": "English",
+    "en": "“After the alarm sounded, the hall emptied. The drill had ended a minute earlier.” Which sequence best fits the statement if earlier refers to the alarm?",
+    "topic": "Causal order",
+    "options": [
+      "Hall emptied, alarm sounded, drill ended.",
+      "Alarm sounded, drill ended, hall emptied.",
+      "Drill ended, hall emptied, alarm sounded.",
+      "Drill ended, alarm sounded, hall emptied."
+    ],
+    "key": "D",
+    "marks": 1,
+    "explanation": "The explicit reference places the end of the drill before the alarm. After puts the emptying later than the alarm. Combining the constraints yields a unique order.",
+    "difficulty": "Advanced",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Critical reading"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-02-47",
+    "type": "MCQ",
+    "section": "English",
+    "en": "A reviewer calls a translation “faithful in detail yet misleading in emphasis.” Which example best illustrates the criticism?",
+    "topic": "Distinguishing claims",
+    "options": [
+      "The translation omits all exceptions.",
+      "The translation gives every part equal space and preserves the original emphasis.",
+      "Several important figures are invented.",
+      "Every fact is preserved, but a minor exception occupies most of the summary."
+    ],
+    "key": "D",
+    "marks": 1,
+    "explanation": "The criticism requires local accuracy alongside a distortion of relative importance. Disproportionate attention to an exception can do this without changing a single fact.",
+    "difficulty": "Advanced",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Critical reading"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-02-48",
+    "type": "MCQ",
+    "section": "English",
+    "en": "A survey concludes, “For every district, at least one village had a functioning library.” Which additional claim is compatible with the conclusion but does not follow from it?",
+    "topic": "Quantifier scope",
+    "options": [
+      "Every district had at least one such village.",
+      "Some districts had two such villages.",
+      "No district had a functioning village library.",
+      "One district had no village with a functioning library."
+    ],
+    "key": "B",
+    "marks": 1,
+    "explanation": "The lower bound permits two or more in a district, but exactly one in every district would also satisfy it. The second choice repeats the conclusion and the last two contradict it.",
+    "difficulty": "Advanced",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Critical reading"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-02-49",
+    "type": "MCQ",
+    "section": "English",
+    "en": "A writer wants to preserve the uncertainty in “The faded inscription may date from the ninth century.” Which revision achieves that aim?",
+    "topic": "Editorial judgment",
+    "options": [
+      "A ninth-century date is possible for the faded inscription.",
+      "The inscription must have been restored in the ninth century.",
+      "The inscription certainly dates from the ninth century.",
+      "The inscription cannot be older than the ninth century."
+    ],
+    "key": "A",
+    "marks": 1,
+    "explanation": "May date expresses possibility. A definite date, a firm chronological boundary or an assertion about restoration would each introduce an unsupported claim.",
+    "difficulty": "Advanced",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Critical reading"
+  },
+  {
+    "id": "SUBJECT_ENGLISH-02-50",
+    "type": "MCQ",
+    "section": "English",
+    "en": "A shopkeeper says longer opening hours were profitable because evening receipts exceeded the additional wages. Which omitted consideration most directly challenges the inference about profit?",
+    "topic": "Reading an argument",
+    "options": [
+      "Some evening purchases might otherwise have occurred in daytime.",
+      "The evening staff wore uniforms.",
+      "Customers could pay with coins.",
+      "The shop used a different receipt printer."
+    ],
+    "key": "A",
+    "marks": 1,
+    "explanation": "The argument assumes evening sales were additional. Moving a daytime purchase to the evening raises evening receipts without increasing total revenue, while the extra wage cost remains.",
+    "difficulty": "Advanced",
+    "review": "Editorial exercise. Independent review pending.",
+    "syllabus": "Independent English practice · Critical reading"
+  }
+]

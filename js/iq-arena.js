@@ -17,38 +17,38 @@ const LEVEL_RULES = [
 ];
 
 const MASTER_ENGLISH_BANK = [
-  { q: '[PYQ / SSC] Synonym of "PERSPICACIOUS":', o: ['Dull-witted', 'Astute & insightful', 'Hesitant', 'Verbose'], a: 1 },
-  { q: '[PYQ / Bank] Antonym of "EPHEMERAL":', o: ['Transient', 'Fleeting', 'Perpetual', 'Momentary'], a: 2 },
-  { q: '[PYQ / SSC] Choose the CORRECTLY spelt word:', o: ['Surveillance', 'Surveilance', 'Surveillence', 'Survaillance'], a: 0 },
-  { q: '[PYQ / PSC] Synonym of "OBSEQUIOUS":', o: ['Defiant', 'Servile & sycophantic', 'Candid', 'Indifferent'], a: 1 },
-  { q: '[PYQ / Bank] Antonym of "PRODIGAL":', o: ['Extravagant', 'Lavish', 'Parsimonious', 'Generous'], a: 2 },
-  { q: '[PYQ / SSC] Choose the CORRECTLY spelt word:', o: ['Conscientious', 'Consciencious', 'Conscientous', 'Consceintious'], a: 0 },
-  { q: '[PYQ / PSC] Synonym of "RECALCITRANT":', o: ['Compliant', 'Obstinately defiant', 'Docile', 'Submissive'], a: 1 },
-  { q: '[PYQ / Bank] Antonym of "PUSILLANIMOUS":', o: ['Timid', 'Cowardly', 'Magnanimous', 'Fearful'], a: 2 },
-  { q: '[PYQ / SSC] Choose the CORRECTLY spelt word:', o: ['Mellifluous', 'Melifluous', 'Mellifluus', 'Mellifluos'], a: 0 },
-  { q: '[PYQ / PSC] Synonym of "INTRANSIGENT":', o: ['Flexible', 'Uncompromising', 'Amiable', 'Pliant'], a: 1 },
-  { q: '[PYQ / Bank] Antonym of "IGNOMINIOUS":', o: ['Disgraceful', 'Shameful', 'Glorious', 'Inglorious'], a: 2 },
-  { q: '[PYQ / SSC] Choose the CORRECTLY spelt word:', o: ['Supersede', 'Supercede', 'Superseed', 'Supersceed'], a: 0 },
-  { q: '[PYQ / PSC] Synonym of "PEJORATIVE":', o: ['Complimentary', 'Derogatory', 'Laudatory', 'Benign'], a: 1 },
-  { q: '[PYQ / Bank] Antonym of "LOQUACIOUS":', o: ['Talkative', 'Garrulous', 'Taciturn', 'Voluble'], a: 2 },
-  { q: '[PYQ / SSC] Choose the CORRECTLY spelt word:', o: ['Camaraderie', 'Camaradarie', 'Camraderie', 'Camaradery'], a: 0 },
-  { q: '[PYQ / PSC] Synonym of "ESOTERIC":', o: ['Commonplace', 'Obscure & specialized', 'Overt', 'Public'], a: 1 },
-  { q: '[PYQ / Bank] Antonym of "PERFIDIOUS":', o: ['Treacherous', 'Disloyal', 'Steadfast & loyal', 'Deceitful'], a: 2 },
-  { q: '[PYQ / SSC] Choose the CORRECTLY spelt word:', o: ['Sesquipedalian', 'Sesquipidelian', 'Sesquipedallian', 'Sesquepedalian'], a: 0 },
-  { q: '[PYQ / PSC] Synonym of "SYCOPHANT":', o: ['Critic', 'Obsequious flatterer', 'Rival', 'Stoic'], a: 1 },
-  { q: '[PYQ / Bank] Antonym of "INVETERATE":', o: ['Habitual', 'Chronic', 'Occasional / novice', 'Entrenched'], a: 2 },
-  { q: '[PYQ / SSC] Choose the CORRECTLY spelt word:', o: ['Pharaoh', 'Pharoah', 'Pharao', 'Pharraoh'], a: 0 },
-  { q: '[PYQ / PSC] Synonym of "CONTUMACIOUS":', o: ['Obedient', 'Rebellious & stubborn', 'Meek', 'Biddable'], a: 1 },
-  { q: '[PYQ / Bank] Antonym of "PELLUCID":', o: ['Limped', 'Lucid', 'Turbid & opaque', 'Transparent'], a: 2 },
-  { q: '[PYQ / SSC] Choose the CORRECTLY spelt word:', o: ['Onomatopoeia', 'Onomatopeia', 'Onomatepoeia', 'Onomatopoesia'], a: 0 },
-  { q: '[PYQ / PSC] Synonym of "VERISIMILITUDE":', o: ['Fabrication', 'Appearance of truth', 'Absurdity', 'Fallacy'], a: 1 },
-  { q: '[PYQ / Bank] Antonym of "ACRIMONIOUS":', o: ['Bitter', 'Caustic', 'Cordial & conciliatory', 'Acerbic'], a: 2 },
-  { q: '[PYQ / SSC] Choose the CORRECTLY spelt word:', o: ['Bivouac', 'Bivouack', 'Bivouaq', 'Bivoauc'], a: 0 },
-  { q: '[PYQ / PSC] Synonym of "PROPITIOUS":', o: ['Ominous', 'Auspicious & favorable', 'Sinister', 'Dire'], a: 1 },
-  { q: '[PYQ / Bank] Antonym of "INIMICAL":', o: ['Adverse', 'Hostile', 'Conducive & friendly', 'Antagonistic'], a: 2 },
-  { q: '[PYQ / SSC] Choose the CORRECTLY spelt word:', o: ['Effervescent', 'Efervescent', 'Effervesent', 'Efforvescent'], a: 0 },
-  { q: '[PYQ / PSC] Synonym of "IMPECUNIOUS":', o: ['Affluent', 'Penniless / destitute', 'Opulent', 'Flush'], a: 1 },
-  { q: '[PYQ / Bank] Antonym of "NEFARIOUS":', o: ['Vile', 'Atrocious', 'Virtuous & honorable', 'Heinous'], a: 2 }
+  { q: 'Synonym of "PERSPICACIOUS":', o: ['Dull-witted', 'Astute & insightful', 'Hesitant', 'Verbose'], a: 1 },
+  { q: 'Antonym of "EPHEMERAL":', o: ['Transient', 'Fleeting', 'Perpetual', 'Momentary'], a: 2 },
+  { q: 'Choose the CORRECTLY spelt word:', o: ['Surveillance', 'Surveilance', 'Surveillence', 'Survaillance'], a: 0 },
+  { q: 'Synonym of "OBSEQUIOUS":', o: ['Defiant', 'Servile & sycophantic', 'Candid', 'Indifferent'], a: 1 },
+  { q: 'Antonym of "PRODIGAL":', o: ['Extravagant', 'Lavish', 'Parsimonious', 'Generous'], a: 2 },
+  { q: 'Choose the CORRECTLY spelt word:', o: ['Conscientious', 'Consciencious', 'Conscientous', 'Consceintious'], a: 0 },
+  { q: 'Synonym of "RECALCITRANT":', o: ['Compliant', 'Obstinately defiant', 'Docile', 'Submissive'], a: 1 },
+  { q: 'Antonym of "PUSILLANIMOUS":', o: ['Timid', 'Cowardly', 'Courageous', 'Fearful'], a: 2 },
+  { q: 'Choose the CORRECTLY spelt word:', o: ['Mellifluous', 'Melifluous', 'Mellifluus', 'Mellifluos'], a: 0 },
+  { q: 'Synonym of "INTRANSIGENT":', o: ['Flexible', 'Uncompromising', 'Amiable', 'Pliant'], a: 1 },
+  { q: 'Antonym of "IGNOMINIOUS":', o: ['Disgraceful', 'Shameful', 'Glorious', 'Inglorious'], a: 2 },
+  { q: 'Choose the CORRECTLY spelt word:', o: ['Supersede', 'Supercede', 'Superseed', 'Supersceed'], a: 0 },
+  { q: 'Synonym of "PEJORATIVE":', o: ['Complimentary', 'Derogatory', 'Laudatory', 'Benign'], a: 1 },
+  { q: 'Antonym of "LOQUACIOUS":', o: ['Talkative', 'Garrulous', 'Taciturn', 'Voluble'], a: 2 },
+  { q: 'Choose the CORRECTLY spelt word:', o: ['Camaraderie', 'Camaradarie', 'Camraderie', 'Camaradery'], a: 0 },
+  { q: 'Synonym of "ESOTERIC":', o: ['Commonplace', 'Obscure & specialized', 'Overt', 'Public'], a: 1 },
+  { q: 'Antonym of "PERFIDIOUS":', o: ['Treacherous', 'Disloyal', 'Steadfast & loyal', 'Deceitful'], a: 2 },
+  { q: 'Choose the CORRECTLY spelt word:', o: ['Sesquipedalian', 'Sesquipidelian', 'Sesquipedallian', 'Sesquepedalian'], a: 0 },
+  { q: 'Synonym of "SYCOPHANT":', o: ['Critic', 'Obsequious flatterer', 'Rival', 'Stoic'], a: 1 },
+  { q: 'Antonym of "INVETERATE":', o: ['Habitual', 'Chronic', 'Occasional', 'Entrenched'], a: 2 },
+  { q: 'Choose the CORRECTLY spelt word:', o: ['Pharaoh', 'Pharoah', 'Pharao', 'Pharraoh'], a: 0 },
+  { q: 'Synonym of "CONTUMACIOUS":', o: ['Obedient', 'Rebellious & stubborn', 'Meek', 'Biddable'], a: 1 },
+  { q: 'Antonym of "PELLUCID":', o: ['Limpid', 'Lucid', 'Turbid & opaque', 'Transparent'], a: 2 },
+  { q: 'Choose the CORRECTLY spelt word:', o: ['Onomatopoeia', 'Onomatopeia', 'Onomatepoeia', 'Onomatopoesia'], a: 0 },
+  { q: 'Synonym of "VERISIMILITUDE":', o: ['Fabrication', 'Appearance of truth', 'Absurdity', 'Fallacy'], a: 1 },
+  { q: 'Antonym of "ACRIMONIOUS":', o: ['Bitter', 'Caustic', 'Cordial & conciliatory', 'Acerbic'], a: 2 },
+  { q: 'Choose the CORRECTLY spelt word:', o: ['Bivouac', 'Bivouack', 'Bivouaq', 'Bivoauc'], a: 0 },
+  { q: 'Synonym of "PROPITIOUS":', o: ['Ominous', 'Auspicious & favorable', 'Sinister', 'Dire'], a: 1 },
+  { q: 'Antonym of "INIMICAL":', o: ['Adverse', 'Hostile', 'Conducive & friendly', 'Antagonistic'], a: 2 },
+  { q: 'Choose the CORRECTLY spelt word:', o: ['Effervescent', 'Efervescent', 'Effervesent', 'Efforvescent'], a: 0 },
+  { q: 'Synonym of "IMPECUNIOUS":', o: ['Affluent', 'Penniless / destitute', 'Opulent', 'Flush'], a: 1 },
+  { q: 'Antonym of "NEFARIOUS":', o: ['Vile', 'Atrocious', 'Virtuous & honorable', 'Heinous'], a: 2 }
 ];
 
 // Curated tough exam/PYQ-style simplification & quantitative problems
@@ -371,7 +371,7 @@ window.returnToIQHub = function () {
     iqZone.classList.add('block');
   }
 
-  window.scrollTo({ top: 0, behavior: 'smooth' });
+  window.scrollTo({ top: 0, behavior: window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
 };
 
 window.startIQGame = function (gameId, title, levelIdx = 0, forceFreshStart = false) {
@@ -421,7 +421,7 @@ window.startIQGame = function (gameId, title, levelIdx = 0, forceFreshStart = fa
   startTimer();
   renderQuestion();
   setupScrollWheel();
-  window.scrollTo({ top: 0, behavior: 'smooth' });
+  window.scrollTo({ top: 0, behavior: window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
 };
 
 function startTimer() {
@@ -437,7 +437,10 @@ function startTimer() {
   }, 1000);
 }
 
+let feedbackDelay, focusDelay;
 function stopTimer() {
+  clearTimeout(feedbackDelay);
+  clearTimeout(focusDelay);
   if (window.arenaSession.timerInterval) {
     clearInterval(window.arenaSession.timerInterval);
     window.arenaSession.timerInterval = null;
@@ -513,7 +516,7 @@ function renderQuestion() {
       input.value = '';
       input.oninput = null;
       input.onkeydown = null;
-      setTimeout(() => input.focus(), 30);
+      focusDelay = setTimeout(() => input.focus(), 30);
 
       input.oninput = (e) => {
         if (e.target.value.trim() === q.answer) {
@@ -562,6 +565,7 @@ function submitAnswer(isCorrect) {
   const input = document.getElementById('arena-math-input');
   const currentQ = window.arenaSession.levelQuestions[window.arenaSession.qIndex];
 
+  recordDaily(1, Number(isCorrect));
   if (isCorrect) {
     window.arenaSession.correct++;
     window.arenaSession.streak++;
@@ -597,7 +601,7 @@ function submitAnswer(isCorrect) {
     if (input) input.classList.add('border-rose-500', 'bg-rose-500/10');
   }
 
-  setTimeout(() => {
+  feedbackDelay = setTimeout(() => {
     if (input) {
       input.classList.remove('border-emerald-500', 'border-rose-500', 'bg-emerald-500/10', 'bg-rose-500/10');
     }
@@ -686,13 +690,13 @@ function finishLevel(completedQuestions) {
         Start New (Lv.1)
       </button>
       <button type="button" onclick="window.returnToIQHub()" class="py-3 px-4 rounded-xl bg-white/5 border border-white/10 hover:bg-white/10 text-white font-bold text-xs transition">
-        ← 6 Game Cards
+        ← All games
       </button>
     `;
   } else {
     const resumeLevelNum = Math.max(1, progress.highestCompletedLevel + 1);
     if (badge) {
-      badge.innerText = `💀 FAILED (${window.arenaSession.correct}/${totalQ}; Need ${rule.passScore}/${totalQ}). RETRY LEVEL ${rule.level}!`;
+      badge.innerText = `Try again (${window.arenaSession.correct}/${totalQ}; Need ${rule.passScore}/${totalQ}). Retry level ${rule.level}!`;
       badge.className =
         'inline-block px-4 py-1.5 rounded-full bg-rose-500/20 text-rose-400 border border-rose-500/40 text-xs font-black animate-pulse';
     }
@@ -704,8 +708,31 @@ function finishLevel(completedQuestions) {
         Start New (Lv.1 • From Lv.${resumeLevelNum} saved)
       </button>
       <button type="button" onclick="window.returnToIQHub()" class="py-3 px-4 rounded-xl bg-white/5 border border-white/10 hover:bg-white/10 text-white font-bold text-xs transition">
-        ← 6 Game Cards
+        ← All games
       </button>
     `;
   }
 }
+
+// Count submitted responses on the user's local calendar day.
+let todayProgress;
+function recordDaily(count=0,correct=0,reset=false) {
+  const day = new Date().toDateString();
+  if (!todayProgress) {
+    try { todayProgress=JSON.parse(localStorage.getItem('er.daily')); } catch {}
+  }
+  if (reset || todayProgress?.day!==day) todayProgress={day,count:0,correct:0};
+  todayProgress.count+=count;
+  todayProgress.correct+=correct;
+  if (count || reset) {
+    try { localStorage.setItem('er.daily',JSON.stringify(todayProgress)); } catch {}
+  }
+  document.getElementById('dailyCount').textContent=day+' · '+todayProgress.correct+' correct from '+todayProgress.count+' attempts';
+}
+const dailyOptions=document.querySelectorAll('#iq-hub-screen [role=button]');
+const suggested=dailyOptions[Math.floor(Date.UTC(new Date().getFullYear(), new Date().getMonth(), new Date().getDate())/86400000)%dailyOptions.length];
+const dailyStart=document.getElementById('dailyStart');
+dailyStart.textContent='Practise '+suggested.querySelector('h3').textContent;
+dailyStart.onclick=()=>suggested.click();
+document.getElementById('dailyClear').onclick=()=>recordDaily(0,0,true);
+recordDaily();

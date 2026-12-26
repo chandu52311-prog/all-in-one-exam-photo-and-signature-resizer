@@ -1,220 +1,25 @@
-// ====================================================================
-// EXAMRESIZER.ME - OFFICIAL CBT EXAMINATION TERMINAL ENGINE
-// Module: js/mock-test.js (Deep-Checked Storage Loader + All 35 Exams & 5 Subjects)
-// ====================================================================
 (function () {
   'use strict';
-
-  const SUPABASE_URL = "https://znkwwzasysqkvtclmktd.supabase.co";
-  const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_2BqA77mr-KyhwkqRcYMh0g_tQbM_zE9";
-  const STORAGE_BUCKET = "exam-papers";
-  const BUNDLE_JSON_URL = `${SUPABASE_URL}/storage/v1/object/public/${STORAGE_BUCKET}/supabase_mocks_ready.json`;
   const GUEST_PROGRESS_KEY = "er_guest_progress";
 
-  const GOLD_ACTIVE_BTN =
-    "px-3.5 py-2 rounded-xl text-xs font-extrabold transition border border-amber-400 bg-gradient-to-r from-amber-500/30 to-yellow-500/20 text-amber-300 shadow-[0_0_18px_rgba(245,158,11,0.25)] cursor-pointer";
-  const IDLE_NAV_BTN =
-    "px-3.5 py-2 rounded-xl text-xs font-semibold transition border border-amber-400/15 bg-slate-900/80 text-slate-300 hover:text-amber-200 hover:border-amber-400/50 cursor-pointer";
 
-  const MOCK_CONFIG = {
-    EXAM: {
-      SSC: {
-        title: "EXAMRESIZER.ME • SSC All Exams & JE Series",
-        zone: "SSC",
-        branches: {
-          "CGL": "SSC CGL (100 Qs • 60m)",
-          "CHSL": "SSC CHSL (100 Qs • 60m)",
-          "GD": "SSC GD (80 Qs • 60m)",
-          "MTS": "SSC MTS (90 Qs • 90m)",
-          "CPO": "SSC CPO (200 Qs • 120m)",
-          "JE_ME": "SSC JE Mechanical (200 Qs • 120m)",
-          "JE_EC": "SSC JE Electronics (200 Qs • 120m)",
-          "JE_EE": "SSC JE Electrical (200 Qs • 120m)",
-          "JE_CE": "SSC JE Civil (200 Qs • 120m)"
-        },
-        branchSpecs: {
-          "CGL": { qCount: 100, timeSec: 3600, posMark: 2.00, negMark: 0.50 },
-          "CHSL": { qCount: 100, timeSec: 3600, posMark: 2.00, negMark: 0.50 },
-          "GD": { qCount: 80, timeSec: 3600, posMark: 2.00, negMark: 0.50 },
-          "MTS": { qCount: 90, timeSec: 5400, posMark: 2.00, negMark: 0.50 },
-          "CPO": { qCount: 200, timeSec: 7200, posMark: 2.00, negMark: 0.50 },
-          "JE_ME": { qCount: 200, timeSec: 7200, posMark: 1.00, negMark: 0.25 },
-          "JE_EC": { qCount: 200, timeSec: 7200, posMark: 1.00, negMark: 0.25 },
-          "JE_EE": { qCount: 200, timeSec: 7200, posMark: 1.00, negMark: 0.25 },
-          "JE_CE": { qCount: 200, timeSec: 7200, posMark: 1.00, negMark: 0.25 }
-        },
-        qCount: 100,
-        timeSec: 3600,
-        posMark: 2.00,
-        negMark: 0.50,
-        stages: 20
-      },
-      RRB: {
-        title: "EXAMRESIZER.ME • RRB All Exams & JE Series",
-        zone: "RRB",
-        branches: {
-          "NTPC": "RRB NTPC (100 Qs • 90m)",
-          "ALP": "RRB ALP (75 Qs • 60m)",
-          "GROUP_D": "RRB Group D (100 Qs • 90m)",
-          "TECHNICIAN": "RRB Technician (100 Qs • 90m)",
-          "RPF_SI": "RRB RPF SI (120 Qs • 90m)",
-          "RPF_CONSTABLE": "RRB RPF Constable (120 Qs • 90m)",
-          "JE_ME": "RRB JE Mechanical (150 Qs • 120m)",
-          "JE_EC": "RRB JE Electronics (150 Qs • 120m)",
-          "JE_EE": "RRB JE Electrical (150 Qs • 120m)",
-          "JE_CE": "RRB JE Civil (150 Qs • 120m)"
-        },
-        branchSpecs: {
-          "NTPC": { qCount: 100, timeSec: 5400, posMark: 1.00, negMark: 0.33 },
-          "ALP": { qCount: 75, timeSec: 3600, posMark: 1.00, negMark: 0.33 },
-          "GROUP_D": { qCount: 100, timeSec: 5400, posMark: 1.00, negMark: 0.33 },
-          "TECHNICIAN": { qCount: 100, timeSec: 5400, posMark: 1.00, negMark: 0.33 },
-          "RPF_SI": { qCount: 120, timeSec: 5400, posMark: 1.00, negMark: 0.33 },
-          "RPF_CONSTABLE": { qCount: 120, timeSec: 5400, posMark: 1.00, negMark: 0.33 },
-          "JE_ME": { qCount: 150, timeSec: 7200, posMark: 1.00, negMark: 0.33 },
-          "JE_EC": { qCount: 150, timeSec: 7200, posMark: 1.00, negMark: 0.33 },
-          "JE_EE": { qCount: 150, timeSec: 7200, posMark: 1.00, negMark: 0.33 },
-          "JE_CE": { qCount: 150, timeSec: 7200, posMark: 1.00, negMark: 0.33 }
-        },
-        qCount: 100,
-        timeSec: 5400,
-        posMark: 1.00,
-        negMark: 0.33,
-        stages: 20
-      },
-      BANKING: {
-        title: "EXAMRESIZER.ME • Banking All Exams Series",
-        zone: "BANKING",
-        branches: {
-          "IBPS_PO": "IBPS PO (100 Qs • 60m)",
-          "IBPS_CLERK": "IBPS Clerk (100 Qs • 60m)",
-          "SBI_PO": "SBI PO (100 Qs • 60m)",
-          "SBI_CLERK": "SBI Clerk (100 Qs • 60m)",
-          "IBPS_RRB_PO": "IBPS RRB PO (80 Qs • 45m)"
-        },
-        branchSpecs: {
-          "IBPS_PO": { qCount: 100, timeSec: 3600, posMark: 1.00, negMark: 0.25 },
-          "IBPS_CLERK": { qCount: 100, timeSec: 3600, posMark: 1.00, negMark: 0.25 },
-          "SBI_PO": { qCount: 100, timeSec: 3600, posMark: 1.00, negMark: 0.25 },
-          "SBI_CLERK": { qCount: 100, timeSec: 3600, posMark: 1.00, negMark: 0.25 },
-          "IBPS_RRB_PO": { qCount: 80, timeSec: 2700, posMark: 1.00, negMark: 0.25 }
-        },
-        qCount: 100,
-        timeSec: 3600,
-        posMark: 1.00,
-        negMark: 0.25,
-        stages: 20
-      },
-      APPSC: {
-        title: "EXAMRESIZER.ME • APPSC Group 1 & Group 2",
-        zone: "APPSC",
-        branches: {
-          "GROUP_1": "APPSC Group 1 (150 Qs • 150m)",
-          "GROUP_2": "APPSC Group 2 (150 Qs • 150m)"
-        },
-        branchSpecs: {
-          "GROUP_1": { qCount: 150, timeSec: 9000, posMark: 1.00, negMark: 0.33 },
-          "GROUP_2": { qCount: 150, timeSec: 9000, posMark: 1.00, negMark: 0.33 }
-        },
-        qCount: 150,
-        timeSec: 9000,
-        posMark: 1.00,
-        negMark: 0.33,
-        stages: 20
-      },
-      TGPSC: {
-        title: "EXAMRESIZER.ME • TGPSC Group-1 & State Cadre",
-        zone: "TGPSC",
-        branches: {
-          "GROUP_1": "TGPSC Group-1 (150 Qs • 150m)"
-        },
-        branchSpecs: {
-          "GROUP_1": { qCount: 150, timeSec: 9000, posMark: 1.00, negMark: 0.33 }
-        },
-        qCount: 150,
-        timeSec: 9000,
-        posMark: 1.00,
-        negMark: 0.33,
-        stages: 20
-      },
-      POWER_PSU: {
-        title: "EXAMRESIZER.ME • Power Utilities & PSUs (PGCIL / GENCO / TRANSCO)",
-        zone: "POWER_PSU",
-        branches: {
-          "EE": "PSU Electrical & Power Cadre (100 Qs • 120m)"
-        },
-        branchSpecs: {
-          "EE": { qCount: 100, timeSec: 7200, posMark: 1.00, negMark: 0.25 }
-        },
-        qCount: 100,
-        timeSec: 7200,
-        posMark: 1.00,
-        negMark: 0.25,
-        stages: 20
-      },
-      GATE: {
-        title: "EXAMRESIZER.ME • GATE All Branches",
-        zone: "GATE",
-        branches: {
-          "ME": "GATE Mechanical (65 Qs • 180m)",
-          "EC": "GATE Electronics (65 Qs • 180m)",
-          "EE": "GATE Electrical (65 Qs • 180m)",
-          "CE": "GATE Civil (65 Qs • 180m)",
-          "CS": "GATE CS (65 Qs • 180m)",
-          "CH": "GATE Chemical (65 Qs • 180m)",
-          "IN": "GATE Instrumentation (65 Qs • 180m)"
-        },
-        branchSpecs: {
-          "ME": { qCount: 65, timeSec: 10800, posMark: 1.00, negMark: 0.33 },
-          "EC": { qCount: 65, timeSec: 10800, posMark: 1.00, negMark: 0.33 },
-          "EE": { qCount: 65, timeSec: 10800, posMark: 1.00, negMark: 0.33 },
-          "CE": { qCount: 65, timeSec: 10800, posMark: 1.00, negMark: 0.33 },
-          "CS": { qCount: 65, timeSec: 10800, posMark: 1.00, negMark: 0.33 },
-          "CH": { qCount: 65, timeSec: 10800, posMark: 1.00, negMark: 0.33 },
-          "IN": { qCount: 65, timeSec: 10800, posMark: 1.00, negMark: 0.33 }
-        },
-        qCount: 65,
-        timeSec: 10800,
-        posMark: 1.00,
-        negMark: 0.33,
-        variableMarks: true,
-        stages: 20
-      }
-    },
-    SUBJECT: {
-      APTITUDE: { title: "EXAMRESIZER.ME • Aptitude Mastery", prefix: "aptitude", qCount: 50, timeSec: 2700, posMark: 1.00, negMark: 0.25, stages: 20 },
-      REASONING: { title: "EXAMRESIZER.ME • Reasoning Mastery", prefix: "reasoning", qCount: 50, timeSec: 2700, posMark: 1.00, negMark: 0.25, stages: 20 },
-      GK: { title: "EXAMRESIZER.ME • GK & GS Mastery", prefix: "gk", qCount: 50, timeSec: 2100, posMark: 1.00, negMark: 0.25, stages: 20 },
-      MATHS: { title: "EXAMRESIZER.ME • Maths Mastery", prefix: "maths", qCount: 50, timeSec: 3600, posMark: 2.00, negMark: 0.50, stages: 20 },
-      ENGLISH: { title: "EXAMRESIZER.ME • English Mastery", prefix: "english", qCount: 50, timeSec: 2400, posMark: 1.00, negMark: 0.25, stages: 20 }
+  const subjects = Object.fromEntries(Array.from(document.querySelectorAll('a[data-subject]'), link => {
+    const {subject,count,minutes} = link.dataset;
+    return [subject,{title:link.querySelector('strong').textContent,prefix:subject.toLowerCase(),
+      qCount:Number(count),timeSec:Number(minutes)*60,posMark:1,negMark:0.25,stages:1}];
+  }));
+  const search = document.getElementById('testSearch');
+  search.oninput = () => {
+    const sections = document.querySelectorAll('#chooseTest nav section');
+    for (const section of sections) {
+      const links = Array.from(section.querySelectorAll('a'));
+      for (const link of links) link.hidden = !Array.from(link.children,el=>el.textContent).join(' ').toLowerCase().includes(search.value.trim().toLowerCase());
+      section.hidden = links.every(a=>a.hidden);
     }
+    document.getElementById('testEmpty').hidden = Array.from(sections).some(s=>!s.hidden);
   };
-
-  const DOMAIN_ALIAS = {
-    "GATE": "GATE",
-    "SSC": "SSC",
-    "RRB": "RRB",
-    "RAILWAY": "RRB",
-    "RAILWAY (RRB)": "RRB",
-    "BANKING": "BANKING",
-    "BANK": "BANKING",
-    "APPSC": "APPSC",
-    "TGPSC": "TGPSC",
-    "TSPSC": "TGPSC",
-    "POWER_PSU": "POWER_PSU",
-    "POWER PSU": "POWER_PSU",
-    "POWER PSUS": "POWER_PSU",
-    "PSU": "POWER_PSU"
-  };
-
-  let currentMockMode = 'EXAM';
-  let currentAuthorityKey = 'SSC';
-  let currentBranchKey = 'CGL';
-  let currentSubjectKey = 'APTITUDE';
+  let currentSubjectKey = 'MIXED';
   let currentTestStage = 1;
-
-  const perFileCache = new Map();
-  let bundleCache = null;
   let CBT_SESSION_CONFIG = null;
   let CBT_SESSION_STAGE = 1;
   let CBT_ACTIVE_QUESTIONS = [];
@@ -225,6 +30,57 @@
   let cbtTotalSeconds = 3600;
   let cbtTimerSeconds = 3600;
   let cbtEndTime = 0;
+  let attemptKey, spent = [], since = 0, tracking = -1;
+  function accountTime() {
+    const now = Math.min(Date.now(), cbtEndTime);
+    if (tracking >= 0) spent[tracking] = (spent[tracking] || 0) + Math.max(0, now - since);
+    tracking = cbtIndex;
+    since = now;
+  }
+  function checkpoint() {
+    if (!attemptKey || cbtSubmitted) return;
+    accountTime();
+    try {
+      sessionStorage.setItem(attemptKey, JSON.stringify({
+        end:cbtEndTime, answers:cbtAnswers, index:cbtIndex, review:[...cbtReview],
+        visited:[...cbtVisited], spent
+      }));
+    } catch {}
+  }
+  addEventListener('pagehide', checkpoint);
+  function recoverAttempt() {
+    attemptKey = 'er.practice.v2.' + CBT_ACTIVE_QUESTIONS.map(q => q.id || q.question).join('|');
+    spent = [];
+    tracking = -1;
+    try {
+      const data = JSON.parse(sessionStorage.getItem(attemptKey));
+      if (data && Number.isFinite(data.end) && data.end <= cbtEndTime &&
+          CBT_ACTIVE_QUESTIONS[data.index] && Array.isArray(data.spent)) {
+        cbtEndTime = data.end;
+        cbtIndex = data.index;
+        cbtAnswers = data.answers;
+        cbtVisited = new Set(data.visited);
+        cbtReview = new Set(data.review);
+        spent = data.spent.map(t => Number.isFinite(t) ? t : 0);
+      }
+    } catch {}
+  }
+  function timeReport() {
+    const groups = new Map();
+    CBT_ACTIVE_QUESTIONS.forEach((q,i) => {
+      const name = q.section || 'Practice';
+      const g = groups.get(name) || {correct:0,count:0,time:0,miss:[]};
+      g.count++;
+      g.time += spent[i] || 0;
+      if (cbtAnswers[i] === q.correct) g.correct++;
+      else g.miss.push(i+1);
+      groups.set(name,g);
+    });
+    return '<h3>Review by section</h3>' + [...groups].map(([name,g]) =>
+      '<p>'+escapeHTML(name)+' · '+g.correct+'/'+g.count+' correct · '+Math.round(g.time/1000)+' s. '+
+      (g.miss.length ? 'Rework questions '+g.miss.join(', ')+' before reading the solutions.' : 'All correct.')+'</p>'
+    ).join('') + '<p>Seconds per question while open, including idle time · '+CBT_ACTIVE_QUESTIONS.map((_,i)=>'Q'+(i+1)+' '+Math.round((spent[i]||0)/1000)).join(' · ')+'</p>';
+  }
   let cbtTimerInterval = null;
   let cbtSubmitted = false;
   let cbtLoadToken = 0;
@@ -604,21 +460,8 @@
     return `Correct +${Number(cfg.posMark).toFixed(2)} marks; incorrect -${Number(cfg.negMark).toFixed(2)} marks. Unattempted questions score zero.`;
   }
 
-  function getActiveConfig() {
-    if (currentMockMode === 'EXAM') {
-      const auth = MOCK_CONFIG.EXAM[currentAuthorityKey] || MOCK_CONFIG.EXAM.SSC;
-      const spec = (auth.branchSpecs && auth.branchSpecs[currentBranchKey]) || {};
-      return {
-        ...auth,
-        qCount: spec.qCount || auth.qCount,
-        timeSec: spec.timeSec || auth.timeSec,
-        posMark: spec.posMark !== undefined ? spec.posMark : auth.posMark,
-        negMark: spec.negMark !== undefined ? spec.negMark : auth.negMark
-      };
-    }
-    return MOCK_CONFIG.SUBJECT[currentSubjectKey] || MOCK_CONFIG.SUBJECT.APTITUDE;
-  }
 
+  function getActiveConfig() {return subjects[currentSubjectKey];}
   function getStorageKeyForName(name) {
     return 'er_progress_' + encodeURIComponent(name.trim().normalize('NFC').toLowerCase());
   }
@@ -727,120 +570,23 @@
     }
   }
 
-  function ensureBankingButtonVisible() {
-    const examBlock = document.getElementById('examDomainNavBlock');
-    if (!examBlock || document.getElementById('domain-btn-BANKING')) return;
-    const anchor = document.getElementById('domain-btn-APPSC') || examBlock.querySelector('button');
-    const btn = document.createElement('button');
-    btn.type = 'button';
-    btn.id = 'domain-btn-BANKING';
-    btn.textContent = 'Banking';
-    btn.onclick = () => selectMockDomain('BANKING');
-    if (anchor && anchor.parentNode) {
-      anchor.parentNode.insertBefore(btn, anchor.nextSibling);
-    } else {
-      examBlock.appendChild(btn);
+
+  function selectSubjectDomain(key) {
+    currentSubjectKey = Object.hasOwn(subjects,key) ? key : 'MIXED';
+    const cfg = getActiveConfig();
+    document.getElementById('activeMockDomainTitle').textContent = cfg.title;
+    for(const link of document.querySelectorAll('[data-subject]')){
+      link.setAttribute('aria-current',String(link.dataset.subject===currentSubjectKey));
     }
-  }
-
-  function paintActiveButtons() {
-    const examModeBtn = document.getElementById('mode-btn-EXAM');
-    const subjModeBtn = document.getElementById('mode-btn-SUBJECT');
-    if (examModeBtn) examModeBtn.className = currentMockMode === 'EXAM' ? GOLD_ACTIVE_BTN : IDLE_NAV_BTN;
-    if (subjModeBtn) subjModeBtn.className = currentMockMode === 'SUBJECT' ? GOLD_ACTIVE_BTN : IDLE_NAV_BTN;
-
-    if (currentMockMode === 'EXAM') {
-      Object.keys(MOCK_CONFIG.EXAM).forEach(k => {
-        const btn = document.getElementById('domain-btn-' + k);
-        if (btn) btn.className = (k === currentAuthorityKey) ? GOLD_ACTIVE_BTN : IDLE_NAV_BTN;
-      });
-    } else {
-      Object.keys(MOCK_CONFIG.SUBJECT).forEach(k => {
-        const btn = document.getElementById('domain-btn-' + k);
-        if (btn) btn.className = (k === currentSubjectKey) ? GOLD_ACTIVE_BTN : IDLE_NAV_BTN;
-      });
-    }
-  }
-
-  function switchMockMode(mode) {
-    currentMockMode = (mode === 'SUBJECT') ? 'SUBJECT' : 'EXAM';
-    const examBlock = document.getElementById('examDomainNavBlock');
-    const subjBlock = document.getElementById('subjectDomainNavBlock');
-    const branchContainer = document.getElementById('mockBranchNavContainer');
-
-    if (currentMockMode === 'EXAM') {
-      ensureBankingButtonVisible();
-      if (examBlock) examBlock.classList.remove('hidden');
-      if (subjBlock) subjBlock.classList.add('hidden');
-      if (branchContainer) branchContainer.classList.remove('hidden');
-      selectMockDomain(currentAuthorityKey);
-    } else {
-      if (examBlock) examBlock.classList.add('hidden');
-      if (subjBlock) subjBlock.classList.remove('hidden');
-      if (branchContainer) branchContainer.classList.add('hidden');
-      selectSubjectDomain(currentSubjectKey);
-    }
-    paintActiveButtons();
-  }
-  window.switchMockMode = switchMockMode;
-
-  function selectMockDomain(rawKey) {
-    currentMockMode = 'EXAM';
-    const norm = DOMAIN_ALIAS[String(rawKey || '').trim().toUpperCase()] || 'SSC';
-    currentAuthorityKey = MOCK_CONFIG.EXAM[norm] ? norm : 'SSC';
-    const authData = MOCK_CONFIG.EXAM[currentAuthorityKey];
-    const branchKeys = Object.keys(authData.branches);
-    currentBranchKey = branchKeys[0];
-
-    const titleEl = document.getElementById('activeMockDomainTitle');
-    if (titleEl) titleEl.innerText = authData.title;
-    renderBranchSubButtons();
-    paintActiveButtons();
-  }
-  window.selectMockDomain = selectMockDomain;
-
-  function renderBranchSubButtons() {
-    const authData = MOCK_CONFIG.EXAM[currentAuthorityKey];
-    const container = document.getElementById('branchSubButtonsRow');
-    if (!authData || !container) return;
-    const keys = Object.keys(authData.branches);
-    if (!keys.includes(currentBranchKey)) currentBranchKey = keys[0];
-
-    container.innerHTML = keys.map(bk => {
-      const active = bk === currentBranchKey;
-      return `<button type="button" id="mock-branch-btn-${bk}" onclick="switchBranch('${bk}')" class="${active ? GOLD_ACTIVE_BTN : IDLE_NAV_BTN}">${escapeHTML(authData.branches[bk])}</button>`;
-    }).join('');
     renderStageCards();
   }
-
-  function switchBranch(branchKey) {
-    const authData = MOCK_CONFIG.EXAM[currentAuthorityKey];
-    if (!authData || !authData.branches[branchKey]) return;
-    currentBranchKey = branchKey;
-    renderBranchSubButtons();
-  }
-  window.switchBranch = switchBranch;
-
-  function selectSubjectDomain(subjKey) {
-    currentMockMode = 'SUBJECT';
-    const key = String(subjKey || 'APTITUDE').trim().toUpperCase();
-    currentSubjectKey = MOCK_CONFIG.SUBJECT[key] ? key : 'APTITUDE';
-    const subjData = MOCK_CONFIG.SUBJECT[currentSubjectKey];
-    const titleEl = document.getElementById('activeMockDomainTitle');
-    if (titleEl) titleEl.innerText = `${subjData.title} (${subjData.qCount} Qs • ${Math.round(subjData.timeSec / 60)} Mins)`;
-    renderStageCards();
-    paintActiveButtons();
-  }
-  window.selectSubjectDomain = selectSubjectDomain;
-
   function renderStageCards() {
     const container = document.getElementById('mockTestsGridContainer');
     if (!container) return;
 
-    const isExam = currentMockMode === 'EXAM';
     const cfg = getActiveConfig();
-    const activeKey = isExam ? currentBranchKey : cfg.prefix;
-    const activeTitle = isExam ? cfg.branches[currentBranchKey] : cfg.title;
+    const activeKey = cfg.prefix;
+    const activeTitle = cfg.title;
     const maxStages = cfg.stages;
     const unlockedStage = getUserProgress(activeKey);
 
@@ -853,36 +599,19 @@
           <div>
             <div class="flex items-center justify-between text-[10px] font-black uppercase text-amber-300 mb-1">
               <span>EXAMRESIZER.ME</span>
-              <span>Mock #${stage}</span>
+              <span>Mini test #${stage}</span>
             </div>
-            <h4 class="font-bold text-white text-sm">${escapeHTML(activeTitle)} • Mock ${stage}</h4>
+            <h4 class="font-bold text-white text-sm">${escapeHTML(activeTitle)} • Mini test ${stage}</h4>
             <p class="text-[11px] text-slate-300 mt-0.5">${cfg.qCount} Questions • ${Math.round(cfg.timeSec / 60)} Mins</p>
           </div>
           <div>
             ${isUnlocked
-              ? `<button type="button" onclick="prepareTestStage(${stage})" class="w-full py-2.5 rounded-xl luxury-action-btn font-extrabold text-xs cursor-pointer">${stage < unlockedStage ? 'Retake Mock' : 'Start Mock Test'}</button>`
+              ? `<button type="button" onclick="prepareTestStage(${stage})" class="w-full py-2.5 rounded-xl luxury-action-btn font-extrabold text-xs cursor-pointer">${stage < unlockedStage ? 'Retake mini test' : 'Start mini test'}</button>`
               : `<button type="button" disabled class="w-full py-2.5 rounded-xl bg-slate-900/90 text-slate-400 border border-white/10 font-bold text-xs cursor-not-allowed">🔒 Clear Mock ${stage - 1} First</button>`}
           </div>
         </div>
       `;
     }
-
-    const upcomingStage = maxStages + 1;
-    html += `
-      <div class="p-4 rounded-xl glass-card border border-amber-400/40 flex flex-col justify-between space-y-3 opacity-95">
-        <div>
-          <div class="flex items-center justify-between text-[10px] font-black uppercase text-amber-400 mb-1">
-            <span>EXAMRESIZER.ME</span>
-            <span>Mock #${upcomingStage}</span>
-          </div>
-          <h4 class="font-bold text-white text-sm">${escapeHTML(activeTitle)} • Mock ${upcomingStage}</h4>
-          <p class="text-[11px] text-slate-300 mt-0.5">Coming Soon • Verified Set</p>
-        </div>
-        <div>
-          <button type="button" disabled class="w-full py-2.5 rounded-xl bg-slate-900 text-amber-300 border border-amber-400/35 font-extrabold text-xs cursor-not-allowed">Coming Soon</button>
-        </div>
-      </div>
-    `;
 
     container.innerHTML = html;
   }
@@ -891,11 +620,10 @@
   function prepareTestStage(stage) {
     const cfg = getActiveConfig();
     if (!Number.isInteger(stage) || stage < 1 || stage > cfg.stages) {
-      alert("This stage is Coming Soon.");
+      alert("Choose a listed test.");
       return;
     }
-    const isExam = currentMockMode === 'EXAM';
-    const activeKey = isExam ? currentBranchKey : cfg.prefix;
+    const activeKey = cfg.prefix;
     if (stage > getUserProgress(activeKey)) {
       alert("Clear the previous mock first (minimum 35% required to unlock next mock).");
       return;
@@ -907,7 +635,7 @@
     cbtSubmitted = false;
     currentTestStage = stage;
 
-    const activeTitle = isExam ? cfg.branches[currentBranchKey] : cfg.title;
+    const activeTitle = cfg.title;
     const dash = document.getElementById('mock-hub-dashboard');
     const live = document.getElementById('mock-live-screen');
     const res = document.getElementById('mock-result-screen');
@@ -918,7 +646,7 @@
     if (gate) gate.classList.remove('hidden');
 
     const titleEl = document.getElementById('gatekeeperTestTitle');
-    if (titleEl) titleEl.innerText = `EXAMRESIZER.ME • ${activeTitle} • Mock #${stage}`;
+    if (titleEl) titleEl.innerText = `EXAMRESIZER.ME • ${activeTitle} • Mini test #${stage}`;
     const scoringRule = document.getElementById('gatekeeperScoringRule');
     if (scoringRule) {
       scoringRule.innerHTML = `2. <strong>Scoring System:</strong> ${escapeHTML(getMarkingDescription(cfg))}`;
@@ -926,7 +654,7 @@
 
     const chk = document.getElementById('policyAgreementCheckbox');
     if (chk) { chk.checked = false; toggleCBTReady(chk); }
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    window.scrollTo({ top: 0, behavior: window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
   }
   window.prepareTestStage = prepareTestStage;
 
@@ -958,8 +686,8 @@
     if (res) res.classList.add('hidden');
     if (dash) dash.classList.remove('hidden');
     renderStageCards();
-    paintActiveButtons();
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+
+    window.scrollTo({ top: 0, behavior: window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
   }
   window.returnToMockHub = returnToMockHub;
 
@@ -974,84 +702,14 @@
   }
   window.toggleCBTReady = toggleCBTReady;
 
-  function buildSlug(isExam, cfg, activeKey, stageNum) {
-    const pad = String(stageNum).padStart(2, '0');
-    if (!isExam) return `subject-${cfg.prefix.toLowerCase()}-mock-${pad}`;
-    return `exam-${cfg.zone.toLowerCase()}-${activeKey.toLowerCase()}-mock-${pad}`;
+
+  async function resolveMockRow(cfg, stage, signal) {
+    const slug = 'subject-' + cfg.prefix + '-mock-' + String(stage).padStart(2,'0');
+    const response = await fetch('/mocks/subjects/SUBJECT_'+cfg.prefix.toUpperCase()+'.json', {signal,cache:'no-store'});
+    if (!response.ok) throw Error('Unavailable');
+    return (await response.json()).find(t => t.slug === slug && t.question_count === cfg.qCount &&
+      t.questions_json.length === cfg.qCount && t.duration_mins*60 === cfg.timeSec);
   }
-
-  function buildCandidateJsonUrls(isExam, cfg, activeKey) {
-    const fileName = !isExam
-      ? `SUBJECT_${String(cfg.prefix).toUpperCase()}.json`
-      : `${String(cfg.zone).toUpperCase()}_${String(activeKey).toUpperCase()}.json`;
-    const folder = !isExam ? 'mocks/subjects' : 'mocks/exams';
-    const cb = `v=${Date.now()}`;
-    return [
-      `./${folder}/${fileName}?${cb}`,
-      `/${folder}/${fileName}?${cb}`,
-      `${SUPABASE_URL}/storage/v1/object/public/${STORAGE_BUCKET}/${folder}/${fileName}?${cb}`,
-      `${SUPABASE_URL}/storage/v1/object/public/${STORAGE_BUCKET}/${STORAGE_BUCKET}/${folder}/${fileName}?${cb}`,
-      `${SUPABASE_URL}/storage/v1/object/public/${STORAGE_BUCKET}/${fileName}?${cb}`
-    ];
-  }
-
-  async function fetchJsonSafe(url, signal) {
-    const res = await fetch(url, { signal, cache: 'no-store' });
-    if (!res.ok) return null;
-    const txt = await res.text();
-    const data = JSON.parse(txt);
-    return Array.isArray(data) && data.length > 0 ? data : null;
-  }
-
-  async function resolveMockRow(isExam, cfg, activeKey, stageNum, targetSlug, signal) {
-    const cacheKey = !isExam
-      ? `subj:${String(cfg.prefix).toUpperCase()}`
-      : `exam:${String(cfg.zone).toUpperCase()}_${String(activeKey).toUpperCase()}`;
-
-    let rows = perFileCache.get(cacheKey);
-    if (!Array.isArray(rows) || rows.length === 0) {
-      const urls = buildCandidateJsonUrls(isExam, cfg, activeKey);
-      for (const u of urls) {
-        try {
-          const parsed = await fetchJsonSafe(u, signal);
-          if (parsed) {
-            rows = parsed;
-            perFileCache.set(cacheKey, rows);
-            break;
-          }
-        } catch (_) {}
-      }
-    }
-
-    if (Array.isArray(rows)) {
-      const match = rows.find(r => r && String(r.slug || '').trim() === targetSlug && (!r.status || r.status === 'ACTIVE'));
-      if (match) return match;
-    }
-
-    if (!Array.isArray(bundleCache) || bundleCache.length === 0) {
-      const cb = `v=${Date.now()}`;
-      for (const bUrl of [
-        `${BUNDLE_JSON_URL}?${cb}`,
-        `${SUPABASE_URL}/storage/v1/object/public/${STORAGE_BUCKET}/${STORAGE_BUCKET}/supabase_mocks_ready.json?${cb}`
-      ]) {
-        try {
-          const parsedBundle = await fetchJsonSafe(bUrl, signal);
-          if (parsedBundle) {
-            bundleCache = parsedBundle;
-            break;
-          }
-        } catch (_) {}
-      }
-    }
-
-    if (Array.isArray(bundleCache)) {
-      const bMatch = bundleCache.find(r => r && String(r.slug || '').trim() === targetSlug && (!r.status || r.status === 'ACTIVE'));
-      if (bMatch) return bMatch;
-    }
-
-    return null;
-  }
-
   function formatSecondsForClock(totalSec) {
     const safeSec = Math.max(0, Math.ceil(totalSec));
     const h = Math.floor(safeSec / 3600);
@@ -1093,7 +751,7 @@
   function buildResultAnalysisMarkup(activeTitle, stageNum, rawNetScore, netScore, maxMarks, pct, verifiedPct, correctCount, wrongCount, pendingKeyCount, passed, nextStageNum, maxStages) {
     const itemsHtml = CBT_ACTIVE_QUESTIONS.map((q, idx) => {
       const picked = cbtAnswers[idx];
-      const hasKey = q.answer_verified && Number.isInteger(q.correct) && q.correct >= 0 && q.correct < q.options.length;
+      const hasKey = Number.isInteger(q.correct) && q.correct >= 0 && q.correct < q.options.length;
       const isRight = hasKey && picked === q.correct;
       const userStr = picked !== undefined ? `(${String.fromCharCode(65 + picked)}) ${escapeHTML(q.options[picked])}` : "Not Attempted";
       const ansStr = hasKey ? `(${String.fromCharCode(65 + q.correct)}) ${escapeHTML(q.options[q.correct])}` : "Pending Authentic Key Verification";
@@ -1114,7 +772,7 @@
       <div class="max-w-6xl mx-auto p-3 sm:p-5 w-full box-border">
         <div class="glass-card rounded-2xl p-4 sm:p-5 mb-4 border border-amber-400/40">
           <div class="flex flex-wrap justify-between items-center gap-2 mb-3.5">
-            <h2 class="text-base sm:text-lg font-black text-white">EXAMRESIZER.ME • ${escapeHTML(activeTitle)} • Mock #${stageNum} Score Card</h2>
+            <h2 class="text-base sm:text-lg font-black text-white">EXAMRESIZER.ME • ${escapeHTML(activeTitle)} • Mini test #${stageNum} Score Card</h2>
             <span class="px-3 py-1 rounded-full text-[11px] font-black ${passed ? 'bg-emerald-500/20 text-emerald-300 border border-emerald-400/40' : 'bg-rose-500/20 text-rose-300 border border-rose-400/40'}">
               ${passed ? 'QUALIFIED (≥ 35%) • NEXT UNLOCKED' : 'BELOW 35% CUTOFF • REATTEMPT REQUIRED'}
             </span>
@@ -1128,7 +786,7 @@
             <div class="bg-white/5 border border-amber-400/25 rounded-xl p-3">
               <div class="text-xs text-slate-400">Percentage</div>
               <div class="text-base sm:text-lg font-black text-emerald-400 mt-1">${pct.toFixed(1)}%</div>
-              <div class="text-[10px] text-slate-400 mt-0.5">Key-Verified Basis: ${verifiedPct.toFixed(1)}%</div>
+              <div class="text-[10px] text-slate-400 mt-0.5">Scored answers: ${verifiedPct.toFixed(1)}%</div>
             </div>
             <div class="bg-white/5 border border-amber-400/25 rounded-xl p-3">
               <div class="text-xs text-slate-400">Correct Responses</div>
@@ -1144,9 +802,9 @@
         <div class="glass-card rounded-2xl p-4 border border-amber-400/35 flex flex-wrap gap-3 items-center justify-between">
           <div class="flex flex-wrap gap-2.5">
             ${canGoNext
-              ? `<button type="button" id="cbtNextMockBtn" onclick="window.__launchMockStageFromResult(${nextStageNum})" class="px-4 py-2.5 rounded-xl luxury-action-btn font-black text-xs cursor-pointer">Proceed to Mock #${nextStageNum} ➔</button>`
-              : `<span class="text-amber-300 font-extrabold text-xs py-2">${stageNum >= maxStages ? 'All 20 Mock Tests Completed' : 'Minimum 35% Required to Unlock Next Mock'}</span>`}
-            <button type="button" id="cbtRetrySameBtn" onclick="window.__launchMockStageFromResult(${stageNum})" class="px-4 py-2.5 rounded-xl bg-slate-800 text-amber-200 border border-amber-400/45 font-extrabold text-xs cursor-pointer">Reattempt Mock #${stageNum} 🔁</button>
+              ? `<button type="button" id="cbtNextMockBtn" onclick="window.__launchMockStageFromResult(${nextStageNum})" class="px-4 py-2.5 rounded-xl luxury-action-btn font-black text-xs cursor-pointer">Proceed to Mini test #${nextStageNum} ➔</button>`
+              : `<span class="text-amber-300 font-extrabold text-xs py-2">${stageNum >= maxStages ? 'Practice test complete' : 'Minimum 35% Required to Unlock Next Mock'}</span>`}
+            <button type="button" id="cbtRetrySameBtn" onclick="window.__launchMockStageFromResult(${stageNum})" class="px-4 py-2.5 rounded-xl bg-slate-800 text-amber-200 border border-amber-400/45 font-extrabold text-xs cursor-pointer">Reattempt Mini test #${stageNum} 🔁</button>
           </div>
           <button type="button" id="cbtBackToHubBtn" onclick="window.returnToMockHub()" class="px-4 py-2.5 rounded-xl bg-white/5 text-slate-100 border border-white/15 font-extrabold text-xs cursor-pointer">Return to Examination Hub</button>
         </div>
@@ -1266,20 +924,18 @@
       startBtn.disabled = true;
     }
 
-    const isExam = currentMockMode === 'EXAM';
     const cfg = getActiveConfig();
-    const activeKey = isExam ? currentBranchKey : cfg.prefix;
+    const activeKey = cfg.prefix;
     const stageAtStart = currentTestStage;
-    const activeTitleAtStart = isExam ? cfg.branches[currentBranchKey] : cfg.title;
-    const targetSlug = buildSlug(isExam, cfg, activeKey, stageAtStart);
+    const activeTitleAtStart = cfg.title;
 
     const controller = new AbortController();
     const timer = setTimeout(() => controller.abort(), 15000);
 
     try {
-      const row = await resolveMockRow(isExam, cfg, activeKey, stageAtStart, targetSlug, controller.signal);
+      const row = await resolveMockRow(cfg, stageAtStart, controller.signal);
       if (!row || !Array.isArray(row.questions_json) || row.questions_json.length === 0) {
-        throw new Error(`Mock not found at expected path for ${targetSlug}`);
+        throw new Error(`Mock not found at expected path for ${cfg.title}`);
       }
 
       const gateScreen = document.getElementById('mock-gatekeeper-screen');
@@ -1293,7 +949,6 @@
         en: String(q.en || q.question || "").replace(/[\u0000-\u0008\u000B-\u001F\u007F-\u009F\uFFFD]/g, ' ').trim(),
         options: Array.isArray(q.options) ? q.options.map(opt => String(opt).replace(/[\u0000-\u0008\u000B-\u001F\u007F-\u009F\uFFFD]/g, ' ').trim()) : [],
         correct: Number.isInteger(q.correct) ? q.correct : (Number.isInteger(q.answer_index) ? q.answer_index : null),
-        answer_verified: Boolean(q.answer_verified) && (Number.isInteger(q.correct) || Number.isInteger(q.answer_index)),
         marks: getSafeNum(q.marks, cfg.posMark),
         negativeMarks: getSafeNum(q.negativeMarks, cfg.negMark),
         circuit_svg: sanitizeSvg(q.circuit_svg || ''),
@@ -1308,7 +963,7 @@
       gateScreen.classList.add('hidden');
       setExamLiveScreenMode(true);
 
-      const examHeaderLabel = `EXAMRESIZER.ME • ${activeTitleAtStart} • Mock #${stageAtStart}`;
+      const examHeaderLabel = `EXAMRESIZER.ME • ${activeTitleAtStart} • Mini test #${stageAtStart}`;
       const liveScreen = document.getElementById('mock-live-screen');
       if (liveScreen) {
         liveScreen.classList.remove('hidden');
@@ -1323,22 +978,23 @@
       cbtVisited = new Set([0]);
       cbtReview = new Set();
 
-      renderCbtQuestion();
-      renderCbtPalette();
-
       const configMins = Math.round(cfg.timeSec / 60);
       const durMins = getSafeNum(row.duration_mins, configMins);
       cbtTotalSeconds = Math.max(60, Math.round(durMins * 60));
 
       cbtEndTime = Date.now() + cbtTotalSeconds * 1000;
-      tickCbtTimer();
+      recoverAttempt();
+      renderCbtQuestion();
+      renderCbtPalette();
       clearInterval(cbtTimerInterval);
+      tickCbtTimer();
+      if (cbtSubmitted) return;
       cbtTimerInterval = setInterval(tickCbtTimer, 1000);
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+      window.scrollTo({ top: 0, behavior: window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
     } catch (err) {
       if (token === cbtLoadToken) {
         console.error(err);
-        alert(`Could not load ${targetSlug}. Check public URL in exam-papers bucket (${STORAGE_BUCKET}/mocks/exams/...).`);
+        alert("Test unavailable. Check your connection and retry.");
       }
     } finally {
       clearTimeout(timer);
@@ -1370,6 +1026,21 @@
     cbtVisited.add(cbtIndex);
 
     const numEl = document.getElementById('cbtQuestionNum');
+    const sections = [...new Set(CBT_ACTIVE_QUESTIONS.map(item => item.section))];
+    const sectionTag = document.getElementById('cbtSectionTag');
+    if (sections.length > 1 && sectionTag) {
+      let menu = document.getElementById('practiceSection');
+      if (!menu) {
+        menu = document.createElement('select');
+        menu.id = 'practiceSection';
+        menu.setAttribute('aria-label','Go to practice section');
+        menu.style.cssText='background:#090d16;color:#ffc143;max-width:100%;padding:6px';
+        menu.onchange = () => jumpCbt(CBT_ACTIVE_QUESTIONS.findIndex(item=>item.section===menu.value));
+        sectionTag.after(menu);
+      }
+      menu.replaceChildren(...sections.map(name=>new Option(name,name)));
+      menu.value = q.section;
+    } else document.getElementById('practiceSection')?.remove();
     const secEl = document.getElementById('cbtSectionTag');
     const txtEl = document.getElementById('cbtQuestionText');
     if (numEl) numEl.innerText = `Question No. ${cbtIndex + 1} of ${CBT_ACTIVE_QUESTIONS.length}`;
@@ -1405,6 +1076,7 @@
   }
 
   function renderCbtPalette() {
+    checkpoint();
     const grid = document.getElementById('cbtPaletteGrid');
     let answered = 0;
     const buttonsHtml = CBT_ACTIVE_QUESTIONS.map((_, idx) => {
@@ -1438,6 +1110,7 @@
 
   function cbtSelectOpt(idx) {
     if (cbtSubmitted) return;
+    if (Date.now() >= cbtEndTime) return submitCBT(true);
     cbtAnswers[cbtIndex] = idx;
     syncOptionVisuals();
     renderCbtPalette();
@@ -1446,6 +1119,7 @@
 
   function cbtToggleReview() {
     if (cbtSubmitted) return;
+    if (Date.now() >= cbtEndTime) return submitCBT(true);
     if (cbtReview.has(cbtIndex)) cbtReview.delete(cbtIndex); else cbtReview.add(cbtIndex);
     renderCbtPalette();
     cbtSaveAndNext();
@@ -1454,12 +1128,14 @@
 
   function cbtSaveAndNext() {
     if (cbtSubmitted) return;
+    if (Date.now() >= cbtEndTime) return submitCBT(true);
     if (cbtIndex < CBT_ACTIVE_QUESTIONS.length - 1) { cbtIndex++; renderCbtQuestion(); renderCbtPalette(); }
   }
   window.cbtSaveAndNext = cbtSaveAndNext;
 
   function cbtClearResponse() {
     if (cbtSubmitted) return;
+    if (Date.now() >= cbtEndTime) return submitCBT(true);
     delete cbtAnswers[cbtIndex];
     syncOptionVisuals();
     renderCbtPalette();
@@ -1468,6 +1144,7 @@
 
   function jumpCbt(idx) {
     if (cbtSubmitted) return;
+    if (Date.now() >= cbtEndTime) return submitCBT(true);
     if (idx >= 0 && idx < CBT_ACTIVE_QUESTIONS.length) { cbtIndex = idx; renderCbtQuestion(); renderCbtPalette(); }
   }
   window.jumpCbt = jumpCbt;
@@ -1494,19 +1171,22 @@
       if (!confirm(summaryMsg)) return;
     }
 
+    accountTime();
+    try { sessionStorage.removeItem(attemptKey); } catch {}
+    attemptKey = null;
     cbtSubmitted = true;
     clearInterval(cbtTimerInterval);
     setExamLiveScreenMode(false);
 
     const cfg = CBT_SESSION_CONFIG || getActiveConfig();
     const stageNum = CBT_SESSION_STAGE || currentTestStage;
-    const activeKey = cfg.activeKey || (currentMockMode === 'EXAM' ? currentBranchKey : cfg.prefix);
-    const activeTitle = cfg.activeTitle || (currentMockMode === 'EXAM' ? cfg.branches[currentBranchKey] : cfg.title);
+    const activeKey = cfg.activeKey || cfg.prefix;
+    const activeTitle = cfg.activeTitle || cfg.title;
 
     let correctCount = 0, wrongCount = 0, pendingKeyCount = 0, rawScore = 0, maxMarks = 0, verifiedMaxMarks = 0;
     CBT_ACTIVE_QUESTIONS.forEach((q, idx) => {
       maxMarks += q.marks;
-      const hasKey = q.answer_verified && Number.isInteger(q.correct) && q.correct >= 0 && q.correct < q.options.length;
+      const hasKey = Number.isInteger(q.correct) && q.correct >= 0 && q.correct < q.options.length;
       if (hasKey) verifiedMaxMarks += q.marks;
       if (cbtAnswers[idx] !== undefined) {
         if (!hasKey) pendingKeyCount++;
@@ -1522,6 +1202,10 @@
     const passed = maxMarks > 0 && pct >= 35.0;
     if (passed && stageNum < cfg.stages) saveUserProgress(activeKey, stageNum + 1, cfg.stages);
 
+    const missed=CBT_ACTIVE_QUESTIONS.filter((q,i)=>cbtAnswers[i]!==q.correct);
+    const loss=CBT_ACTIVE_QUESTIONS.reduce((v,q,i)=>v+(cbtAnswers[i]!==undefined && cbtAnswers[i]!==q.correct?q.negativeMarks:0),0);
+    const stats=window.recordResult(activeTitle,rawNetScore,maxMarks,correctCount,wrongCount,CBT_ACTIVE_QUESTIONS.length,
+      loss,[...new Set(missed.map(q=>q.topic || q.section))]);
     const nextStageNum = Math.min(stageNum + 1, cfg.stages);
     const analysisHtml = buildResultAnalysisMarkup(
       activeTitle,
@@ -1545,20 +1229,22 @@
     if (resScreen) {
       resScreen.classList.remove('hidden');
       resScreen.innerHTML = `
-        ${analysisHtml}
+        <p class="panel">${stats}</p>${timeReport()}${analysisHtml}
         <div class="max-w-6xl mx-auto px-3 sm:px-5 pb-6">
           <button type="button" onclick="returnToMockHub()" class="px-5 py-2.5 rounded-xl luxury-action-btn font-extrabold text-xs cursor-pointer">Return to Examination Hub</button>
         </div>
       `;
     }
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    window.scrollTo({ top: 0, behavior: window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
   }
   window.submitCBT = submitCBT;
 
   document.addEventListener('DOMContentLoaded', () => {
     ensureBaseStyles();
-    ensureBankingButtonVisible();
+
     checkExistingStudentSession();
-    selectMockDomain('SSC');
+    const choice = new URLSearchParams(location.search).get('subject');
+    selectSubjectDomain(choice);
+    document.getElementById('chooseTest').open = !Object.hasOwn(subjects,choice);
   });
 })();

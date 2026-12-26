@@ -1,0 +1,1522 @@
+[
+  {
+    "id": "SSC_GD-01-1",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Letter pairs",
+    "marks": 2,
+    "en": "Which group alone fails the rule that the positions of its first and last letters add to 27 and its middle letter is a vowel?",
+    "options": [
+      "HES",
+      "DEW",
+      "FUG",
+      "JIQ"
+    ],
+    "key": "C",
+    "explanation": "F and G sum to 13. D and W, H and S, and J and Q each sum to 27. Every middle letter is a vowel.",
+    "difficulty": "Advanced",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-2",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Analogy",
+    "marks": 2,
+    "en": "A thermometer measures temperature. Which pair has the same instrument-to-measured-quantity relationship?",
+    "options": [
+      "Barometer and pressure",
+      "Odometer and speed",
+      "Compass and distance",
+      "Ammeter and voltage"
+    ],
+    "key": "A",
+    "explanation": "A barometer measures pressure. A compass gives direction, an ammeter measures current and an odometer records distance travelled.",
+    "difficulty": "Standard",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-3",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Figure rotation",
+    "marks": 2,
+    "en": "An arrow points northwest. Rotate it 135° clockwise and then reflect its direction in a vertical mirror. Which way does the image point?",
+    "options": [
+      "East",
+      "South",
+      "West",
+      "North"
+    ],
+    "key": "C",
+    "explanation": "Three clockwise steps of 45° take northwest through north and northeast to east. Reflection across a vertical line interchanges east and west.",
+    "difficulty": "Advanced",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-4",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Odd one out",
+    "marks": 2,
+    "en": "Three pairs consist of a number and the sum of the squares of its digits. Which pair breaks the rule?",
+    "options": [
+      "34 and 25",
+      "81 and 65",
+      "57 and 72",
+      "62 and 40"
+    ],
+    "key": "C",
+    "explanation": "For 57 the sum is 25+49=74. The other sums are 9+16=25, 36+4=40 and 64+1=65.",
+    "difficulty": "Hard",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-5",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Spatial visualization",
+    "marks": 2,
+    "en": "A paper is folded once left over right and then bottom over top. A hole is punched away from the creases and edges through all layers. How many holes lie on the left half of the opened sheet?",
+    "options": [
+      "3",
+      "4",
+      "1",
+      "2"
+    ],
+    "key": "D",
+    "explanation": "Undoing the horizontal fold makes two holes on the right half. Reflecting them across the vertical crease adds exactly two on the left.",
+    "difficulty": "Advanced",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-6",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Letter series",
+    "marks": 2,
+    "en": "In the sequence AZ, CX, FU, JQ, the first letter advances by successive steps 2,3,4,… and the second retreats by the same steps. What follows?",
+    "options": [
+      "NK",
+      "ON",
+      "PL",
+      "OL"
+    ],
+    "key": "D",
+    "explanation": "Move J forward five positions to O and Q backward five positions to L. Both movements must be applied to the same pair.",
+    "difficulty": "Hard",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-7",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Direction",
+    "marks": 2,
+    "en": "A cyclist travels east, turns 90° anticlockwise, reverses direction and finally turns 45° to the left. Which direction is she facing?",
+    "options": [
+      "Southwest",
+      "Northwest",
+      "Southeast",
+      "Northeast"
+    ],
+    "key": "C",
+    "explanation": "The first turn gives north. Reversing gives south. A left turn from south moves toward east, placing the cyclist southeast.",
+    "difficulty": "Standard",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-8",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Classification",
+    "marks": 2,
+    "en": "A square, a rhombus, a rectangle and a general kite are compared. Which one need not have diagonals that bisect each other?",
+    "options": [
+      "Rhombus",
+      "Kite",
+      "Rectangle",
+      "Square"
+    ],
+    "key": "B",
+    "explanation": "All parallelograms have diagonals that bisect each other. The square, rectangle and rhombus share this property. A kite can have only one diagonal bisected.",
+    "difficulty": "Hard",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-9",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Relationship",
+    "marks": 2,
+    "en": "Pointing to a girl, Anu says “Her father is my mother's only brother.” What is Anu to the girl?",
+    "options": [
+      "Mother",
+      "Aunt",
+      "Cousin",
+      "Sister"
+    ],
+    "key": "C",
+    "explanation": "Anu's maternal uncle is the girl's father. The two children of the brother and sister are first cousins.",
+    "difficulty": "Standard",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-10",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Coding",
+    "marks": 2,
+    "en": "A code reverses the order of words in a sentence without reversing the words themselves. It then replaces the first letter of each word by its next alphabet letter. How is “red blue sky” written?",
+    "options": [
+      "tky bmeu red",
+      "tky clue sed",
+      "sed clue tky",
+      "yks eulb der"
+    ],
+    "key": "B",
+    "explanation": "Reverse the word order to sky blue red. Substituting s→t, b→c and r→s at the start gives tky clue sed.",
+    "difficulty": "Hard",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-11",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Number matrix",
+    "marks": 2,
+    "en": "In each row, double the sum of the outer entries and subtract the smaller outer entry to obtain the middle. The rows are (4,18,7), (9,23,5), (6,?,11). Find the missing entry.",
+    "options": [
+      "34",
+      "28",
+      "23",
+      "27"
+    ],
+    "key": "B",
+    "explanation": "The final outer sum is 17. Doubling it and subtracting six yields 28. The same operation gives 22−4=18 and 28−5=23 in the other rows.",
+    "difficulty": "Advanced",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-12",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Visual discrimination",
+    "marks": 2,
+    "en": "In the string ABBAABABBABA, how many adjacent pairs contain two identical letters? Count overlapping pairs if present.",
+    "options": [
+      "3",
+      "2",
+      "5",
+      "4"
+    ],
+    "key": "A",
+    "explanation": "Read consecutive symbols without rearranging. The equal pairs begin at positions 2, 4 and 8. All other consecutive letters differ.",
+    "difficulty": "Hard",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-13",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Ranking",
+    "marks": 2,
+    "en": "Five players earned distinct scores. K exceeded only M. N beat everyone except P. L beat K. Which player took the middle rank?",
+    "options": [
+      "N",
+      "M",
+      "L",
+      "K"
+    ],
+    "key": "C",
+    "explanation": "The top positions are P then N. Since K exceeded only M, the bottom positions are K then M. The remaining third position belongs to L.",
+    "difficulty": "Advanced",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-14",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Pattern recognition",
+    "marks": 2,
+    "en": "A border is made of unit squares in a single hollow layer around a 6 by 4 rectangle of empty cells. How many squares form the border?",
+    "options": [
+      "32",
+      "24",
+      "28",
+      "20"
+    ],
+    "key": "B",
+    "explanation": "The border enlarges the outer rectangle to 8 by 6. Subtract the 24 empty inner cells from 48, counting each corner only once.",
+    "difficulty": "Hard",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-15",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Logical deduction",
+    "marks": 2,
+    "en": "All copper tokens are round. A blue token is square. No square in this collection is round. What is certain about this particular blue token?",
+    "options": [
+      "Every blue token is square.",
+      "It is not copper.",
+      "It is copper.",
+      "It is the only square token."
+    ],
+    "key": "B",
+    "explanation": "Being square excludes roundness. Copper would require roundness, so this token cannot be copper. The premises do not classify all blue tokens.",
+    "difficulty": "Standard",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-16",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Ordering",
+    "marks": 2,
+    "en": "Four towns lie on a straight east-west road. H is 6 km east of J. K is 4 km west of H. L is halfway between J and K. Which town is immediately west of K?",
+    "options": [
+      "J",
+      "No town",
+      "L",
+      "H"
+    ],
+    "key": "C",
+    "explanation": "Use J as coordinate zero. H is at six and K at two, placing L at one. Hence the order is J,L,K,H from west to east.",
+    "difficulty": "Advanced",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-17",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Hidden figures",
+    "marks": 2,
+    "en": "A square is drawn with both diagonals and no other lines. Counting triangles of all sizes with sides on the drawn lines, how many are present?",
+    "options": [
+      "12",
+      "8",
+      "4",
+      "6"
+    ],
+    "key": "B",
+    "explanation": "Four small triangles meet at the centre. Each diagonal also divides the square into two large triangles, adding four distinct halves.",
+    "difficulty": "Advanced",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-18",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Arithmetic reasoning",
+    "marks": 2,
+    "en": "A row of posts has one lamp on every third post starting at post 3, and a reflector on every fourth starting at post 4. Up to and including post 50, how many posts carry both?",
+    "options": [
+      "7",
+      "5",
+      "4",
+      "3"
+    ],
+    "key": "C",
+    "explanation": "Both devices coincide at multiples of the least common multiple 12. The eligible posts are 12,24,36 and 48.",
+    "difficulty": "Hard",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-19",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Dictionary order",
+    "marks": 2,
+    "en": "When the letters of the word GARDEN are arranged alphabetically, how many letters remain at their original positions?",
+    "options": [
+      "2",
+      "0",
+      "3",
+      "1"
+    ],
+    "key": "B",
+    "explanation": "The sorted string is ADEGNR. The position pairs are G/A, A/D, R/E, D/G, E/N and N/R. None is unchanged.",
+    "difficulty": "Hard",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-20",
+    "section": "General Intelligence and Reasoning",
+    "type": "MCQ",
+    "topic": "Reasoning from rules",
+    "marks": 2,
+    "en": "A ticket code has three different digits chosen from 2,4,6,8. The middle digit is the arithmetic mean of its neighbours. How many codes are possible?",
+    "options": [
+      "2",
+      "8",
+      "6",
+      "4"
+    ],
+    "key": "D",
+    "explanation": "The only three-term arithmetic progressions are 2,4,6 and 4,6,8. Either may be written forwards or backwards, making four codes.",
+    "difficulty": "Hard",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · General Intelligence and Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-21",
+    "section": "General Knowledge and General Awareness",
+    "type": "MCQ",
+    "topic": "Space research",
+    "marks": 2,
+    "en": "India’s SpaDeX mission demonstrated the ability to join two spacecraft in orbit. Which follow-up operation did ISRO report completing in March 2025?",
+    "options": [
+      "Undocking the two satellites",
+      "Entering orbit around Mars",
+      "Returning lunar samples",
+      "Landing both satellites on the Moon"
+    ],
+    "key": "A",
+    "explanation": "The satellites were joined in orbit during the docking demonstration. Their controlled separation in March 2025 demonstrated the complementary operation called undocking.",
+    "difficulty": "Advanced",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · General Knowledge and General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-22",
+    "section": "General Knowledge and General Awareness",
+    "type": "MCQ",
+    "topic": "Sports",
+    "marks": 2,
+    "en": "Which team did India defeat in the final to win the 2025 ICC Women's Cricket World Cup?",
+    "options": [
+      "New Zealand",
+      "Australia",
+      "South Africa",
+      "England"
+    ],
+    "key": "C",
+    "explanation": "South Africa reached the title match against India. Australia was India's semifinal opponent, which distinguishes the two knockout fixtures.",
+    "difficulty": "Hard",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · General Knowledge and General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-23",
+    "section": "General Knowledge and General Awareness",
+    "type": "MCQ",
+    "topic": "Indian history",
+    "marks": 2,
+    "en": "An archaeological exhibition highlights large stone reservoirs and planned water channels at the Harappan city of Dholavira. In which present-day state is the site?",
+    "options": [
+      "Haryana",
+      "Gujarat",
+      "Punjab",
+      "Rajasthan"
+    ],
+    "key": "B",
+    "explanation": "Dholavira lies on Khadir island in the Rann of Kutch in Gujarat. The reservoirs reflect water management in a dry landscape.",
+    "difficulty": "Hard",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · General Knowledge and General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-24",
+    "section": "General Knowledge and General Awareness",
+    "type": "MCQ",
+    "topic": "Constitution",
+    "marks": 2,
+    "en": "A social reform poster cites the constitutional abolition of untouchability. Which article is being invoked?",
+    "options": [
+      "Article 14",
+      "Article 17",
+      "Article 24",
+      "Article 19"
+    ],
+    "key": "B",
+    "explanation": "Article 17 expressly abolishes untouchability. Article 14 deals with equality before the law more generally, while Article 24 concerns child employment in specified occupations.",
+    "difficulty": "Advanced",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · General Knowledge and General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-25",
+    "section": "General Knowledge and General Awareness",
+    "type": "MCQ",
+    "topic": "Fundamental duties",
+    "marks": 2,
+    "en": "The duty to develop scientific temper, humanism and a spirit of inquiry is located in which part of the Indian Constitution?",
+    "options": [
+      "Part IX",
+      "Part IV",
+      "Part IVA",
+      "Part III"
+    ],
+    "key": "C",
+    "explanation": "Article 51A(h) lists this among Fundamental Duties in Part IVA. Part IV contains Directive Principles and Part III contains Fundamental Rights.",
+    "difficulty": "Advanced",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · General Knowledge and General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-26",
+    "section": "General Knowledge and General Awareness",
+    "type": "MCQ",
+    "topic": "Geography",
+    "marks": 2,
+    "en": "Which channel separates the Andaman Islands from the Nicobar Islands?",
+    "options": [
+      "Nine Degree Channel",
+      "Palk Strait",
+      "Ten Degree Channel",
+      "Duncan Passage"
+    ],
+    "key": "C",
+    "explanation": "The Ten Degree Channel lies between Little Andaman and the northern Nicobar group. Duncan Passage is within the Andaman group.",
+    "difficulty": "Hard",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · General Knowledge and General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-27",
+    "section": "General Knowledge and General Awareness",
+    "type": "MCQ",
+    "topic": "Neighbouring countries",
+    "marks": 2,
+    "en": "Which country shares a land border with India and has Thimphu as its capital?",
+    "options": [
+      "Bhutan",
+      "Myanmar",
+      "Nepal",
+      "Bangladesh"
+    ],
+    "key": "A",
+    "explanation": "Thimphu is the capital of Bhutan. Kathmandu, Naypyidaw and Dhaka are the capitals of the other three neighbours respectively.",
+    "difficulty": "Standard",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · General Knowledge and General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-28",
+    "section": "General Knowledge and General Awareness",
+    "type": "MCQ",
+    "topic": "Economics",
+    "marks": 2,
+    "en": "An index of consumer prices rises from 120 to 126 over a year. What annual inflation rate does this indicate?",
+    "options": [
+      "1.05%",
+      "6%",
+      "4%",
+      "5%"
+    ],
+    "key": "D",
+    "explanation": "The increase is six index points on a base of 120. Dividing six by 120 and multiplying by 100 gives five percent.",
+    "difficulty": "Hard",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · General Knowledge and General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-29",
+    "section": "General Knowledge and General Awareness",
+    "type": "MCQ",
+    "topic": "Banking awareness",
+    "marks": 2,
+    "en": "In an ordinary RBI repo transaction providing liquidity to a bank, what distinguishes the repo from an outright purchase of securities?",
+    "options": [
+      "Permanent cancellation of the securities",
+      "A change in the face value of currency",
+      "A direct grant to households",
+      "An agreement to reverse the sale later"
+    ],
+    "key": "D",
+    "explanation": "A repo combines a present sale with an agreed future repurchase. The reverse transaction distinguishes this temporary funding arrangement from an outright sale.",
+    "difficulty": "Advanced",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · General Knowledge and General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-30",
+    "section": "General Knowledge and General Awareness",
+    "type": "MCQ",
+    "topic": "Culture",
+    "marks": 2,
+    "en": "A museum displays a traditional handwoven Assamese fabric made from a naturally golden silk. Which fibre is most likely represented?",
+    "options": [
+      "Muga",
+      "Linen",
+      "Jute",
+      "Coir"
+    ],
+    "key": "A",
+    "explanation": "Muga silkworms produce a distinctive golden silk associated with Assam. The other options are plant fibres rather than silk.",
+    "difficulty": "Hard",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · General Knowledge and General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-31",
+    "section": "General Knowledge and General Awareness",
+    "type": "MCQ",
+    "topic": "Historical chronology",
+    "marks": 2,
+    "en": "Which event occurred first?",
+    "options": [
+      "Partition of Bengal under Curzon",
+      "Dandi March",
+      "Launch of the Non-Cooperation Movement",
+      "Formation of the Indian National Congress"
+    ],
+    "key": "D",
+    "explanation": "The Congress was founded in 1885. The other events followed in 1905, 1920 and 1930 respectively. The earliest is therefore the founding of the Congress.",
+    "difficulty": "Advanced",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · General Knowledge and General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-32",
+    "section": "General Knowledge and General Awareness",
+    "type": "MCQ",
+    "topic": "Environment",
+    "marks": 2,
+    "en": "Why can a nutrient-rich discharge into a lake eventually reduce oxygen available to fish?",
+    "options": [
+      "Nitrogen immediately converts oxygen into helium.",
+      "Decomposers consume oxygen while breaking down excess dead algae.",
+      "Fish stop needing oxygen during blooms.",
+      "All algae absorb oxygen only in daylight."
+    ],
+    "key": "B",
+    "explanation": "Nutrients can trigger algal growth. When large amounts of biomass die, microbial decomposition increases oxygen demand and may deplete dissolved oxygen.",
+    "difficulty": "Hard",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · General Knowledge and General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-33",
+    "section": "General Knowledge and General Awareness",
+    "type": "MCQ",
+    "topic": "Physical geography",
+    "marks": 2,
+    "en": "A mountain range forces moist winds to rise. Why is its opposite slope often much drier?",
+    "options": [
+      "Moisture increases as air descends at constant water content.",
+      "Descending air warms and its relative humidity falls.",
+      "Rain can form only over oceans.",
+      "Descending air always freezes."
+    ],
+    "key": "B",
+    "explanation": "Air cools and loses moisture on ascent. On descent it compresses and warms, lowering relative humidity and favouring a rain shadow.",
+    "difficulty": "Advanced",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · General Knowledge and General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-34",
+    "section": "General Knowledge and General Awareness",
+    "type": "MCQ",
+    "topic": "Human physiology",
+    "marks": 2,
+    "en": "Which component of blood directly participates in forming the initial plug after a small blood vessel is damaged?",
+    "options": [
+      "Platelets",
+      "Plasma glucose",
+      "Red blood cells",
+      "Haemoglobin"
+    ],
+    "key": "A",
+    "explanation": "Platelets adhere at damaged vessel surfaces and aggregate into a temporary plug. Fibrin subsequently stabilizes the clot.",
+    "difficulty": "Standard",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · General Knowledge and General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-35",
+    "section": "General Knowledge and General Awareness",
+    "type": "MCQ",
+    "topic": "Everyday physics",
+    "marks": 2,
+    "en": "A metal jar lid loosens when briefly heated while the jar stays relatively cool. What is the main reason?",
+    "options": [
+      "The lid loses mass through melting.",
+      "The glass instantly contracts to half its size.",
+      "Air pressure outside becomes zero.",
+      "The lid expands and its internal diameter increases."
+    ],
+    "key": "D",
+    "explanation": "Thermal expansion increases dimensions of the metal ring, including the opening. Its fit around the cooler jar neck becomes less tight.",
+    "difficulty": "Standard",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · General Knowledge and General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-36",
+    "section": "General Knowledge and General Awareness",
+    "type": "MCQ",
+    "topic": "Public finance",
+    "marks": 2,
+    "en": "Government expenditure exceeds revenue receipts plus non-debt capital receipts. What is the conventional budget term for this gap?",
+    "options": [
+      "Primary surplus",
+      "Fiscal deficit",
+      "Trade deficit",
+      "Revenue surplus"
+    ],
+    "key": "B",
+    "explanation": "Fiscal deficit measures the expenditure remaining to be financed after accounting for receipts other than borrowings. A trade deficit compares imports and exports instead.",
+    "difficulty": "Advanced",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · General Knowledge and General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-37",
+    "section": "General Knowledge and General Awareness",
+    "type": "MCQ",
+    "topic": "Indian polity",
+    "marks": 2,
+    "en": "A state legislature wants to locate the constitutional list of subjects that may be entrusted to Panchayats under Article 243G. Which Schedule should it consult?",
+    "options": [
+      "Twelfth",
+      "Seventh",
+      "Tenth",
+      "Eleventh"
+    ],
+    "key": "D",
+    "explanation": "The Eleventh Schedule lists 29 matters associated with Panchayats under Article 243G. The Twelfth relates to municipalities.",
+    "difficulty": "Advanced",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · General Knowledge and General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-38",
+    "section": "General Knowledge and General Awareness",
+    "type": "MCQ",
+    "topic": "History of science",
+    "marks": 2,
+    "en": "The discovery commemorated by India's National Science Day concerns which phenomenon?",
+    "options": [
+      "Radioactive decay of uranium",
+      "Gravitational attraction between planets",
+      "A change in wavelength during light scattering",
+      "Electrolysis of water"
+    ],
+    "key": "C",
+    "explanation": "The Raman effect concerns inelastic scattering of light with a frequency shift. National Science Day on 28 February commemorates its discovery.",
+    "difficulty": "Hard",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · General Knowledge and General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-39",
+    "section": "General Knowledge and General Awareness",
+    "type": "MCQ",
+    "topic": "Agriculture",
+    "marks": 2,
+    "en": "Which crop is conventionally sown in the rabi season and harvested in spring in northern India?",
+    "options": [
+      "Rainfed kharif rice",
+      "Wheat",
+      "Jute",
+      "Cotton"
+    ],
+    "key": "B",
+    "explanation": "Wheat normally grows during the cooler winter months in northern India. The other listed crop choices are generally associated with the monsoon growing season.",
+    "difficulty": "Standard",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · General Knowledge and General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-40",
+    "section": "General Knowledge and General Awareness",
+    "type": "MCQ",
+    "topic": "Indian geography",
+    "marks": 2,
+    "en": "Which pair consists of islands belonging to the same Indian union territory?",
+    "options": [
+      "Minicoy and Kavaratti",
+      "Kavaratti and Little Andaman",
+      "Minicoy and Great Nicobar",
+      "Car Nicobar and Agatti"
+    ],
+    "key": "A",
+    "explanation": "Minicoy and Kavaratti both belong to Lakshadweep in the Arabian Sea. The other pairs mix a Lakshadweep island with one from the Andaman and Nicobar group.",
+    "difficulty": "Hard",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · General Knowledge and General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-41",
+    "section": "Elementary Mathematics",
+    "type": "MCQ",
+    "topic": "Numbers",
+    "marks": 2,
+    "en": "Consecutive integers from 1 onward are written without spaces. How many digits are written through 125 inclusive?",
+    "options": [
+      "265",
+      "266",
+      "268",
+      "267"
+    ],
+    "key": "D",
+    "explanation": "The first nine use nine digits, the next ninety use 180, and the 26 numbers from 100 through 125 use 78. Their sum is 267.",
+    "difficulty": "Advanced",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · Elementary Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-42",
+    "section": "Elementary Mathematics",
+    "type": "MCQ",
+    "topic": "Fractions",
+    "marks": 2,
+    "en": "A rope is cut into three lengths. The first is half the total and the second is two thirds as long as the first. The shortest piece is 7 m. What was the total length?",
+    "options": [
+      "42 m",
+      "28 m",
+      "35 m",
+      "49 m"
+    ],
+    "key": "A",
+    "explanation": "The first two pieces use one half and one third of the total, leaving one sixth. Seven metres is therefore one sixth of 42 m.",
+    "difficulty": "Hard",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · Elementary Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-43",
+    "section": "Elementary Mathematics",
+    "type": "MCQ",
+    "topic": "Ratio and time",
+    "marks": 2,
+    "en": "A worker takes 20 minutes to make 12 boxes, and another takes 15 minutes for 6 boxes. At constant rates, how many boxes can they make together in 50 minutes?",
+    "options": [
+      "54",
+      "48",
+      "45",
+      "50"
+    ],
+    "key": "D",
+    "explanation": "The rates are 12/20=0.6 and 6/15=0.4 box per minute. Together they complete one per minute, yielding fifty.",
+    "difficulty": "Standard",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · Elementary Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-44",
+    "section": "Elementary Mathematics",
+    "type": "MCQ",
+    "topic": "Percentage",
+    "marks": 2,
+    "en": "A town has 2,400 households. In a survey 75% respond and 40% of respondents favour a proposal. What percentage of all households actually sent a favourable response?",
+    "options": [
+      "40%",
+      "55%",
+      "30%",
+      "35%"
+    ],
+    "key": "C",
+    "explanation": "The favourable responses number 2400×0.75×0.40=720. Divide by all 2400 households, including nonrespondents, to get 30%.",
+    "difficulty": "Hard",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · Elementary Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-45",
+    "section": "Elementary Mathematics",
+    "type": "MCQ",
+    "topic": "Time and work",
+    "marks": 2,
+    "en": "A and B complete a repair together in 8 hours. A alone needs 12 hours. If B works alone for the first 6 hours and then A joins, how much longer will they need?",
+    "options": [
+      "8 hours",
+      "5 hours",
+      "4 hours",
+      "6 hours"
+    ],
+    "key": "D",
+    "explanation": "B's rate is 1/8−1/12=1/24. Six hours complete one quarter. At the combined rate the other three quarters take six hours.",
+    "difficulty": "Advanced",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · Elementary Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-46",
+    "section": "Elementary Mathematics",
+    "type": "MCQ",
+    "topic": "Speed",
+    "marks": 2,
+    "en": "A person walks 2 km in 24 minutes, rests for 6 minutes and walks 3 km in 30 minutes. Find the overall speed including the break.",
+    "options": [
+      "5 km/h",
+      "4.5 km/h",
+      "5.5 km/h",
+      "6 km/h"
+    ],
+    "key": "A",
+    "explanation": "Total time is exactly 60 minutes and total distance is five kilometres. The rest counts in elapsed time even though it adds no distance.",
+    "difficulty": "Standard",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · Elementary Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-47",
+    "section": "Elementary Mathematics",
+    "type": "MCQ",
+    "topic": "Averages",
+    "marks": 2,
+    "en": "A batsman averages 32 runs over 15 completed innings. How many runs in the next completed innings will raise his average to 35?",
+    "options": [
+      "77",
+      "80",
+      "67",
+      "83"
+    ],
+    "key": "B",
+    "explanation": "He has accumulated 15×32=480 runs. Sixteen innings averaging 35 require 560, so the difference is 80 runs.",
+    "difficulty": "Hard",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · Elementary Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-48",
+    "section": "Elementary Mathematics",
+    "type": "MCQ",
+    "topic": "Interest",
+    "marks": 2,
+    "en": "At a fixed simple annual interest rate, money grows to ₹7,200 in three years and ₹8,000 in five years. What is the initial principal?",
+    "options": [
+      "₹5,800",
+      "₹6,000",
+      "₹6,800",
+      "₹6,400"
+    ],
+    "key": "B",
+    "explanation": "The two-year difference of ₹800 means ₹400 per year. Three years added ₹1200 to the principal, so subtract that from ₹7200.",
+    "difficulty": "Hard",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · Elementary Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-49",
+    "section": "Elementary Mathematics",
+    "type": "MCQ",
+    "topic": "Profit",
+    "marks": 2,
+    "en": "A dealer sells 12 articles for the price originally paid for 15 identical articles. What is the profit as a percentage of the cost of the articles sold?",
+    "options": [
+      "15%",
+      "20%",
+      "30%",
+      "25%"
+    ],
+    "key": "D",
+    "explanation": "Take one article to cost one unit. The dealer collects fifteen for goods costing twelve. Gain of three on twelve is 25%.",
+    "difficulty": "Advanced",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · Elementary Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-50",
+    "section": "Elementary Mathematics",
+    "type": "MCQ",
+    "topic": "Discount",
+    "marks": 2,
+    "en": "A sale offers three identical shirts for the marked cost of two. A buyer needs six shirts. If the bill after the offer is ₹1,800, what is the marked price per shirt?",
+    "options": [
+      "₹400",
+      "₹600",
+      "₹450",
+      "₹300"
+    ],
+    "key": "C",
+    "explanation": "Six shirts form two groups, and two shirts per group are charged. The bill covers four marked prices. Dividing ₹1800 by four gives ₹450.",
+    "difficulty": "Hard",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · Elementary Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-51",
+    "section": "Elementary Mathematics",
+    "type": "MCQ",
+    "topic": "Decimals",
+    "marks": 2,
+    "en": "A length of 8.4 m is divided into pieces of 0.35 m. Three pieces are unusable. How many complete usable pieces remain?",
+    "options": [
+      "21",
+      "24",
+      "20",
+      "22"
+    ],
+    "key": "A",
+    "explanation": "Express both lengths in centimetres. Dividing 840 by 35 gives 24 pieces before rejection. Subtract the three unusable pieces.",
+    "difficulty": "Standard",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · Elementary Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-52",
+    "section": "Elementary Mathematics",
+    "type": "MCQ",
+    "topic": "Mensuration",
+    "marks": 2,
+    "en": "A circular garden has radius 14 m. A gate occupies 4 m of its circumference. Find the cost of fencing the rest at ₹25 per metre using π=22/7.",
+    "options": [
+      "₹2,000",
+      "₹2,300",
+      "₹2,100",
+      "₹2,200"
+    ],
+    "key": "C",
+    "explanation": "The full circumference is 88 m. The gate leaves 84 m of fencing. At ₹25 per metre this costs ₹2100.",
+    "difficulty": "Hard",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · Elementary Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-53",
+    "section": "Elementary Mathematics",
+    "type": "MCQ",
+    "topic": "Area",
+    "marks": 2,
+    "en": "A rectangular floor 7.2 m by 4.8 m is covered with square tiles of side 60 cm. How many tiles are needed if no cuts or gaps occur?",
+    "options": [
+      "84",
+      "96",
+      "120",
+      "108"
+    ],
+    "key": "B",
+    "explanation": "Convert the side to 0.6 m. There are twelve tiles along the length and eight across the width, giving 96 tiles.",
+    "difficulty": "Hard",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · Elementary Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-54",
+    "section": "Elementary Mathematics",
+    "type": "MCQ",
+    "topic": "Number relationships",
+    "marks": 2,
+    "en": "A two-digit number equals four times the sum of its digits. Its units digit is 6. Find the number.",
+    "options": [
+      "36",
+      "26",
+      "56",
+      "46"
+    ],
+    "key": "A",
+    "explanation": "With tens digit t the condition is 10t+6=4(t+6). Hence 6t=18 and t=3, making the number 36.",
+    "difficulty": "Advanced",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · Elementary Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-55",
+    "section": "Elementary Mathematics",
+    "type": "MCQ",
+    "topic": "Ratio",
+    "marks": 2,
+    "en": "A recipe uses flour and sugar in the ratio 5:2. A cook has 900 g of flour and 400 g of sugar. How much sugar remains after using as much of this recipe as possible?",
+    "options": [
+      "60 g",
+      "50 g",
+      "20 g",
+      "40 g"
+    ],
+    "key": "D",
+    "explanation": "Using all flour takes 900×2/5=360 g of sugar. This is available, so flour limits the batch and 40 g sugar remains.",
+    "difficulty": "Advanced",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · Elementary Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-56",
+    "section": "Elementary Mathematics",
+    "type": "MCQ",
+    "topic": "Volume",
+    "marks": 2,
+    "en": "A container 40 cm long and 25 cm wide has 18 litres of water. After 3 litres are removed, what is the new water depth if the base is horizontal and the walls vertical?",
+    "options": [
+      "15 cm",
+      "21 cm",
+      "12 cm",
+      "18 cm"
+    ],
+    "key": "A",
+    "explanation": "Remaining volume is 15000 cm³. The rectangular base has area 1000 cm². Dividing volume by area gives 15 cm.",
+    "difficulty": "Hard",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · Elementary Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-57",
+    "section": "Elementary Mathematics",
+    "type": "MCQ",
+    "topic": "Number system",
+    "marks": 2,
+    "en": "A positive integer has prime factorization 2³ × 3 × 5². How many trailing zeros does its square have in decimal notation?",
+    "options": [
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
+    "key": "B",
+    "explanation": "Squaring gives six factors of two and four of five. Each trailing zero requires a pair forming ten, so four pairs are available.",
+    "difficulty": "Hard",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · Elementary Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-58",
+    "section": "Elementary Mathematics",
+    "type": "MCQ",
+    "topic": "Arithmetic",
+    "marks": 2,
+    "en": "A delivery charge is ₹35 for the first parcel and ₹12 for each additional parcel in the same order. Two separate orders of five parcels each are combined. How much is saved?",
+    "options": [
+      "₹12",
+      "₹23",
+      "₹47",
+      "₹35"
+    ],
+    "key": "B",
+    "explanation": "Combining converts one first parcel from ₹35 to the additional rate of ₹12. The other nine charges are unchanged. The saving is ₹23.",
+    "difficulty": "Advanced",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · Elementary Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-59",
+    "section": "Elementary Mathematics",
+    "type": "MCQ",
+    "topic": "Time and distance",
+    "marks": 2,
+    "en": "Two runners race 400 m. When A finishes, B has covered 360 m. At the same constant speeds, how many metres of head start should B receive in a 600 m race to finish together?",
+    "options": [
+      "40 m",
+      "66 m",
+      "60 m",
+      "54 m"
+    ],
+    "key": "C",
+    "explanation": "B covers nine tenths of A's distance in equal time. While A covers 600 m B covers 540 m, so B needs a 60 m advantage.",
+    "difficulty": "Advanced",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · Elementary Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-60",
+    "section": "Elementary Mathematics",
+    "type": "MCQ",
+    "topic": "Averages",
+    "marks": 2,
+    "en": "The mean temperature over Monday to Wednesday is 28°C and over Tuesday to Thursday is 31°C. Monday was 25°C. Find Thursday's temperature.",
+    "options": [
+      "36°C",
+      "31°C",
+      "34°C",
+      "33°C"
+    ],
+    "key": "C",
+    "explanation": "The totals differ by 3×3=9 degrees. Tuesday and Wednesday cancel, leaving Thursday nine degrees warmer than Monday.",
+    "difficulty": "Advanced",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · Elementary Mathematics",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-61",
+    "section": "English",
+    "type": "MCQ",
+    "topic": "English usage",
+    "marks": 2,
+    "en": "Select the grammatically correct sentence about an event that has just finished.",
+    "options": [
+      "The last bus is just leaving yesterday.",
+      "The last bus has just leave.",
+      "The last bus have just left.",
+      "The last bus has just left."
+    ],
+    "key": "D",
+    "explanation": "The singular subject takes has and the present perfect requires the past participle left. The sentence ending in yesterday mixes present progressive with yesterday.",
+    "difficulty": "Standard",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · English",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-62",
+    "section": "English",
+    "type": "MCQ",
+    "topic": "Vocabulary",
+    "marks": 2,
+    "en": "A letter asks residents to refrain from parking outside a school. What does refrain mean here?",
+    "options": [
+      "Avoid",
+      "Permit",
+      "Delay briefly",
+      "Begin"
+    ],
+    "key": "A",
+    "explanation": "Refrain from asks someone to abstain from an action. It is a request to avoid parking there, without suggesting a short waiting period.",
+    "difficulty": "Hard",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · English",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-63",
+    "section": "English",
+    "type": "MCQ",
+    "topic": "Spelling",
+    "marks": 2,
+    "en": "Choose the correctly spelt word for a written acknowledgement of money received.",
+    "options": [
+      "Receipt",
+      "Receit",
+      "Receept",
+      "Reciept"
+    ],
+    "key": "A",
+    "explanation": "Receipt is written with ei after c and a silent p before t. Each alternative changes or omits part of that spelling.",
+    "difficulty": "Hard",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · English",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-64",
+    "section": "English",
+    "type": "MCQ",
+    "topic": "Opposites",
+    "marks": 2,
+    "en": "Choose the opposite of scarce in the context of drinking water supplies.",
+    "options": [
+      "Pure",
+      "Portable",
+      "Abundant",
+      "Costly"
+    ],
+    "key": "C",
+    "explanation": "Scarce describes insufficient availability. Abundant expresses a plentiful supply, while the other choices concern different properties.",
+    "difficulty": "Standard",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · English",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-65",
+    "section": "English",
+    "type": "MCQ",
+    "topic": "Prepositions",
+    "marks": 2,
+    "en": "Choose the best completion. The village is accessible ___ road throughout the year.",
+    "options": [
+      "by",
+      "for",
+      "over to",
+      "with"
+    ],
+    "key": "A",
+    "explanation": "By road is the standard phrase for the means of access. It answers how the village can be reached.",
+    "difficulty": "Standard",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · English",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-66",
+    "section": "English",
+    "type": "MCQ",
+    "topic": "Sentence meaning",
+    "marks": 2,
+    "en": "Which revision clearly expresses that the journey was completed without a single stop?",
+    "options": [
+      "They almost travelled nonstop.",
+      "They stopped only twice.",
+      "They travelled the entire distance nonstop.",
+      "They planned a nonstop trip."
+    ],
+    "key": "C",
+    "explanation": "The entire distance and nonstop together state that the journey was completed without stopping. An intention or an almost completed action does not establish this.",
+    "difficulty": "Hard",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · English",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-67",
+    "section": "English",
+    "type": "MCQ",
+    "topic": "Voice",
+    "marks": 2,
+    "en": "Which passive sentence preserves “The mechanic will replace the belt tomorrow”?",
+    "options": [
+      "The belt was replaced yesterday.",
+      "The belt will be replaced by the mechanic tomorrow.",
+      "The mechanic will be replaced by the belt tomorrow.",
+      "The belt is replacing the mechanic tomorrow."
+    ],
+    "key": "B",
+    "explanation": "The object belt becomes the subject. Future will is retained with be and the past participle replaced, and the mechanic remains the agent.",
+    "difficulty": "Hard",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · English",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-68",
+    "section": "English",
+    "type": "MCQ",
+    "topic": "Idioms",
+    "marks": 2,
+    "en": "When the chair invited everyone to break the ice, what was the intended outcome in a first meeting?",
+    "options": [
+      "Lower the room temperature",
+      "Cancel the discussion",
+      "Ease initial awkwardness",
+      "End the meeting abruptly"
+    ],
+    "key": "C",
+    "explanation": "Breaking the ice means making people more comfortable at the start of an interaction. A first meeting supplies the relevant social context.",
+    "difficulty": "Hard",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · English",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-69",
+    "section": "English",
+    "type": "MCQ",
+    "topic": "Articles",
+    "marks": 2,
+    "en": "Which pair completes the sentence? She waited for ___ hour before boarding ___ train mentioned in her ticket.",
+    "options": [
+      "a, the",
+      "the, an",
+      "a, a",
+      "an, the"
+    ],
+    "key": "D",
+    "explanation": "Hour starts with a vowel sound because h is silent. The ticket identifies a particular train, so the definite article follows.",
+    "difficulty": "Hard",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · English",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-70",
+    "section": "English",
+    "type": "MCQ",
+    "topic": "Cohesion",
+    "marks": 2,
+    "en": "Select the word indicating a purpose. The guard moved the barrier ___ that the ambulance could pass.",
+    "options": [
+      "so",
+      "despite",
+      "even",
+      "though"
+    ],
+    "key": "A",
+    "explanation": "So that introduces the intended result of an action. The barrier was moved to allow passage.",
+    "difficulty": "Hard",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · English",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-71",
+    "section": "English",
+    "type": "MCQ",
+    "topic": "Pronouns",
+    "marks": 2,
+    "en": "Choose the standard expression. The officer handed the certificates to Rina and ___.",
+    "options": [
+      "I",
+      "me",
+      "myself alone",
+      "mine"
+    ],
+    "key": "B",
+    "explanation": "The preposition to requires an object. Removing Rina and leaves handed the certificates to me, showing the appropriate form.",
+    "difficulty": "Hard",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · English",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-72",
+    "section": "English",
+    "type": "MCQ",
+    "topic": "Word meaning",
+    "marks": 2,
+    "en": "Which term describes a person who travels regularly between home and work?",
+    "options": [
+      "Tenant",
+      "Spectator",
+      "Commuter",
+      "Passenger list"
+    ],
+    "key": "C",
+    "explanation": "A commuter makes a regular journey between home and work. Being a tenant or spectator says nothing about that journey.",
+    "difficulty": "Standard",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · English",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-73",
+    "section": "English",
+    "type": "MCQ",
+    "topic": "Sentence order",
+    "marks": 2,
+    "en": "Arrange the fragments into a complete sentence. P: at the entrance Q: stood R: a young volunteer S: holding a sign. Start with the subject.",
+    "options": [
+      "R P S Q",
+      "P Q R S",
+      "Q S R P",
+      "R Q P S"
+    ],
+    "key": "D",
+    "explanation": "The subject is a young volunteer, followed by stood. The location at the entrance comes next, with holding a sign describing the volunteer.",
+    "difficulty": "Advanced",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · English",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-74",
+    "section": "English",
+    "type": "MCQ",
+    "topic": "Comprehension",
+    "marks": 2,
+    "en": "A library notice says “Returns may be left in the outside box after closing. New loans require a staffed desk.” What can a visitor do after closing if the desk is unattended?",
+    "options": [
+      "Borrow a book without using the desk",
+      "Ask the box to renew a card",
+      "Return a borrowed book using the box",
+      "Take a new loan from the box"
+    ],
+    "key": "C",
+    "explanation": "The outside box accepts returns after closing. The stated condition for a new loan is absent when no staff member is present.",
+    "difficulty": "Hard",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · English",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-75",
+    "section": "English",
+    "type": "MCQ",
+    "topic": "Inference",
+    "marks": 2,
+    "en": "A sign promises free entry for children under twelve when accompanied by an adult. Which visitor clearly qualifies under this rule?",
+    "options": [
+      "A twelve-year-old with an adult",
+      "A ten-year-old alone",
+      "An eleven-year-old with an adult",
+      "A thirteen-year-old with a parent"
+    ],
+    "key": "C",
+    "explanation": "The age must be strictly below twelve and the child must have an adult companion. Only the eleven-year-old with an adult meets both requirements.",
+    "difficulty": "Hard",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · English",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-76",
+    "section": "English",
+    "type": "MCQ",
+    "topic": "Word choice",
+    "marks": 2,
+    "en": "Choose the correct completion. A loose wheel may ___ the accuracy of the distance reading.",
+    "options": [
+      "effects",
+      "affected",
+      "effected",
+      "affect"
+    ],
+    "key": "D",
+    "explanation": "The modal may takes the base form. Affect is the verb meaning influence in this context.",
+    "difficulty": "Hard",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · English",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-77",
+    "section": "English",
+    "type": "MCQ",
+    "topic": "Phrasal verbs",
+    "marks": 2,
+    "en": "The coach asked the players to carry on despite the drizzle. What were they asked to do?",
+    "options": [
+      "Wait indoors",
+      "Continue",
+      "Move the equipment",
+      "Pack their bags"
+    ],
+    "key": "B",
+    "explanation": "Carry on means continue the activity already in progress. Despite signals that the drizzle should not interrupt it.",
+    "difficulty": "Standard",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · English",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-78",
+    "section": "English",
+    "type": "MCQ",
+    "topic": "Tense",
+    "marks": 2,
+    "en": "Choose the completion that places an action in progress when a second event occurred. We ___ dinner when the lights failed.",
+    "options": [
+      "were preparing",
+      "will prepare",
+      "are preparing tomorrow",
+      "have prepared"
+    ],
+    "key": "A",
+    "explanation": "The failure is a past event. The past continuous were preparing describes an activity already underway then.",
+    "difficulty": "Hard",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · English",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-79",
+    "section": "English",
+    "type": "MCQ",
+    "topic": "Comprehension",
+    "marks": 2,
+    "en": "A farmer sold vegetables locally until a bridge reopened. Afterwards she also sent produce to a nearby town. What does “also” indicate?",
+    "options": [
+      "She abandoned local sales completely.",
+      "She closed the bridge.",
+      "She stopped selling vegetables.",
+      "The town became an additional market."
+    ],
+    "key": "D",
+    "explanation": "Also adds the town to the earlier market. It gives no reason to infer that the local sales ended.",
+    "difficulty": "Hard",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · English",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_GD-01-80",
+    "section": "English",
+    "type": "MCQ",
+    "topic": "Editing",
+    "marks": 2,
+    "en": "Which revision removes the repeated meaning in “They returned back to the camp” while retaining the tense and destination?",
+    "options": [
+      "They went away from the camp.",
+      "They returned to the camp.",
+      "They had never reached the camp.",
+      "They return to the camp."
+    ],
+    "key": "B",
+    "explanation": "Returned already carries the sense of going back. Removing back preserves both the simple past and the original destination.",
+    "difficulty": "Hard",
+    "syllabus": "SSC GD Constable CBE · 2026 · English · English",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  }
+]

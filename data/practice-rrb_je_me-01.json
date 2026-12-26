@@ -1,0 +1,2852 @@
+[
+  {
+    "id": "RRB_JE_ME-01-1",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Indian geography",
+    "marks": 1,
+    "en": "A geological traverse crosses the Bhabar southward and enters a wetter belt where streams lost in coarse foothill deposits reappear. Which belt has the survey reached?",
+    "options": [
+      "Terai",
+      "Bhangar",
+      "Regur",
+      "Khadar"
+    ],
+    "key": "A",
+    "explanation": "Water infiltrates the porous Bhabar deposits. Farther south the water table intersects the ground and produces the marshy Terai.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-2",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Indian geography",
+    "marks": 1,
+    "en": "A vessel entering India’s largest brackish coastal lagoon through its sea mouth is off which state?",
+    "options": [
+      "Gujarat",
+      "Tamil Nadu",
+      "Odisha",
+      "Kerala"
+    ],
+    "key": "C",
+    "explanation": "Chilika is the extensive brackish lagoon on the Odisha coast. Its exchange with the Bay of Bengal maintains a salinity gradient.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-3",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Drainage",
+    "marks": 1,
+    "en": "A water transfer proposed between the Tungabhadra and the Bhima would connect two tributaries of which larger system?",
+    "options": [
+      "Cauvery",
+      "Krishna",
+      "Mahanadi",
+      "Godavari"
+    ],
+    "key": "B",
+    "explanation": "The Tungabhadra enters the Krishna from the south and the Bhima joins from the northwest. Both drain towards the Bay of Bengal through the Krishna.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-4",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Modern history",
+    "marks": 1,
+    "en": "Which British parliamentary measure created the Board of Control while retaining the East India Company’s Court of Directors, establishing a system of dual control?",
+    "options": [
+      "Charter Act of 1813",
+      "Government of India Act of 1858",
+      "Regulating Act of 1773",
+      "Pitt’s India Act of 1784"
+    ],
+    "key": "D",
+    "explanation": "The 1784 legislation placed political oversight under the Board of Control while retaining the Company’s directors. The 1858 Act later transferred rule to the Crown.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 §13.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-5",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Freedom movement",
+    "marks": 1,
+    "en": "Which sequence correctly places three landmarks of the freedom struggle in increasing order of year?",
+    "options": [
+      "Chauri Chaura, Champaran Satyagraha, Jallianwala Bagh",
+      "Jallianwala Bagh, Champaran Satyagraha, Chauri Chaura",
+      "Champaran Satyagraha, Chauri Chaura, Jallianwala Bagh",
+      "Champaran Satyagraha, Jallianwala Bagh, Chauri Chaura"
+    ],
+    "key": "D",
+    "explanation": "Champaran was in 1917, the Amritsar massacre in 1919 and the Chauri Chaura incident in 1922.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-6",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Indian culture",
+    "marks": 1,
+    "en": "An inscription at Mahabalipuram describes monuments built under the rulers who made Kanchipuram their capital. Which dynasty is indicated?",
+    "options": [
+      "Pallava",
+      "Paramara",
+      "Sena",
+      "Pala"
+    ],
+    "key": "A",
+    "explanation": "The Pallavas ruled from Kanchipuram. Their coastal centre at Mamallapuram is associated with the monolithic rathas and the Shore Temple.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-7",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Constitutional government",
+    "marks": 1,
+    "en": "A proposal changes the manner of electing the President of India. Besides the special parliamentary majority, what ratification does Article 368 require before presentation for assent?",
+    "options": [
+      "Only the five largest state assemblies",
+      "Legislatures of at least half the states",
+      "No state ratification",
+      "Every state by referendum"
+    ],
+    "key": "B",
+    "explanation": "The election of the President under Articles 54 and 55 is among the specified federal provisions. Amendments affecting it need ratification by at least half the states.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 §13.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-8",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Constitution",
+    "marks": 1,
+    "en": "Which pair correctly distinguishes the offices whose holders submit resignations to one another under Articles 56 and 67?",
+    "options": [
+      "Governor and Chief Minister",
+      "President and Prime Minister",
+      "President and Vice-President",
+      "Vice-President and Lok Sabha Speaker"
+    ],
+    "key": "C",
+    "explanation": "The President addresses a resignation to the Vice-President. Under Article 67 the Vice-President addresses a resignation to the President.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-9",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Public finance",
+    "marks": 1,
+    "en": "Expenditure is proposed for an unexpected emergency before the legislature can approve supplementary funding. Which Union fund is designed to provide advances for such unforeseen expenditure?",
+    "options": [
+      "Contingency Fund of India",
+      "Public Account of India",
+      "National Small Savings Fund",
+      "Finance Commission grants pool"
+    ],
+    "key": "A",
+    "explanation": "Article 267 provides for a contingency fund in the nature of an imprest. An advance meets the immediate need pending authorisation of the expenditure.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-10",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Economy",
+    "marks": 1,
+    "en": "In a simplified economy gross fixed capital formation is ₹520 crore, inventories rise by ₹35 crore and consumption of fixed capital is ₹65 crore. Ignore valuables. What is net capital formation?",
+    "options": [
+      "₹490 crore",
+      "₹455 crore",
+      "₹620 crore",
+      "₹420 crore"
+    ],
+    "key": "A",
+    "explanation": "The inventory increase adds to gross formation, giving 555 crore. Deduct 65 crore for consumption of fixed capital to obtain the net figure.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 §13.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-11",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Agriculture",
+    "marks": 1,
+    "en": "A district has a net sown area of 48,000 hectares during the year. Of that same area, 18,000 hectares also carry a second crop and 6,000 of those hectares carry a third. Find cropping intensity.",
+    "options": [
+      "162.5%",
+      "150%",
+      "125%",
+      "137.5%"
+    ],
+    "key": "B",
+    "explanation": "The gross cropped area is 48000 + 18000 + 6000 = 72000 hectares. Divide by the net sown area of 48000 and multiply by 100.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 §13.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-12",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Sports",
+    "marks": 1,
+    "en": "At the 2025 World Test Championship final at Lord’s, which side defeated Australia to win the title?",
+    "options": [
+      "South Africa",
+      "New Zealand",
+      "India",
+      "England"
+    ],
+    "key": "A",
+    "explanation": "South Africa successfully chased the fourth-innings target at Lord’s. New Zealand had won the inaugural final in 2021.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-13",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Current affairs",
+    "marks": 1,
+    "en": "Which city hosted the main United Nations climate conference COP30 in November 2025?",
+    "options": [
+      "Dubai",
+      "Glasgow",
+      "Baku",
+      "Belém"
+    ],
+    "key": "D",
+    "explanation": "COP30 took place in Belém in Brazil. Baku hosted COP29, while Dubai and Glasgow were earlier hosts.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-14",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Spaceflight",
+    "marks": 1,
+    "en": "Which launch vehicle carried the navigation satellite on the hundredth launch from Sriharikota in January 2025?",
+    "options": [
+      "LVM3-M4",
+      "SSLV-D3",
+      "GSLV-F15",
+      "PSLV-C58"
+    ],
+    "key": "C",
+    "explanation": "The hundredth flight from the Sriharikota spaceport was the GSLV-F15 mission carrying NVS-02. The milestone counts launches from the site across vehicle families.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-15",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Indian culture",
+    "marks": 1,
+    "en": "Which pair consists entirely of languages that India newly recognised as classical languages in October 2024?",
+    "options": [
+      "Telugu and Malayalam",
+      "Pali and Prakrit",
+      "Sanskrit and Odia",
+      "Tamil and Kannada"
+    ],
+    "key": "B",
+    "explanation": "The 2024 additions included Pali, Prakrit, Assamese, Bengali and Marathi. Both members of each other pair had received recognition before 2024.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-16",
+    "section": "Physics and Chemistry",
+    "type": "MCQ",
+    "topic": "Ray optics",
+    "marks": 1,
+    "en": "A concave lens forms a virtual image 12 cm from the lens for an object 36 cm away. What is its focal length using the Cartesian convention?",
+    "options": [
+      "−9 cm",
+      "−18 cm",
+      "−24 cm",
+      "+18 cm"
+    ],
+    "key": "B",
+    "explanation": "Both distances are negative. Thus 1/f = −1/12 + 1/36 = −1/18 per centimetre, giving a diverging lens of focal length −18 cm.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 §13.2 · Physics and Chemistry",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-17",
+    "section": "Physics and Chemistry",
+    "type": "MCQ",
+    "topic": "Reflection",
+    "marks": 1,
+    "en": "A stationary ray strikes a plane mirror. The mirror rotates through 7° in the plane of incidence while the incident direction stays fixed. Through what angle does the reflected ray turn?",
+    "options": [
+      "14°",
+      "7°",
+      "3.5°",
+      "21°"
+    ],
+    "key": "A",
+    "explanation": "The normal rotates with the mirror. Reflection changes the outgoing direction by twice the change of normal because the angles on both sides of the normal remain equal.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · Physics and Chemistry",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-18",
+    "section": "Physics and Chemistry",
+    "type": "MCQ",
+    "topic": "Atmospheric optics",
+    "marks": 1,
+    "en": "Why does a distant planet generally show less twinkling than an unresolved star of comparable brightness?",
+    "options": [
+      "Its light never undergoes refraction",
+      "It emits only one visible wavelength",
+      "Its distance prevents atmospheric turbulence",
+      "Light from different parts of its apparent disc averages the fluctuations"
+    ],
+    "key": "D",
+    "explanation": "A planet subtends a small disc. Atmospheric fluctuations affecting the paths from different parts tend to average out, unlike those of a point source.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · Physics and Chemistry",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-19",
+    "section": "Physics and Chemistry",
+    "type": "MCQ",
+    "topic": "Optical instruments",
+    "marks": 1,
+    "en": "A real image on a screen is three times the object height. The object and screen are fixed 80 cm apart with a single thin convex lens between them. How far is the lens from the screen?",
+    "options": [
+      "15 cm",
+      "20 cm",
+      "60 cm",
+      "40 cm"
+    ],
+    "key": "C",
+    "explanation": "Image distance is three times object distance in magnitude. The two distances together equal 80 cm, so they are 20 and 60 cm respectively.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 §13.2 · Physics and Chemistry",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-20",
+    "section": "Physics and Chemistry",
+    "type": "MCQ",
+    "topic": "Current electricity",
+    "marks": 1,
+    "en": "A device carries 300 mA for 40 seconds and then 100 mA for 80 seconds in the same direction. What steady current transfers the same charge in those two minutes?",
+    "options": [
+      "150 mA",
+      "166.7 mA",
+      "233.3 mA",
+      "200 mA"
+    ],
+    "key": "B",
+    "explanation": "The charges are 12 C and 8 C. Their total divided by 120 s is one sixth of an ampere, or about 166.7 mA.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · Physics and Chemistry",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-21",
+    "section": "Physics and Chemistry",
+    "type": "MCQ",
+    "topic": "Electricity",
+    "marks": 1,
+    "en": "A 6 Ω resistor and an unknown resistor are connected in parallel. A total current of 5 A flows when 12 V is applied. What is the unknown resistance?",
+    "options": [
+      "9 Ω",
+      "6 Ω",
+      "2.4 Ω",
+      "4 Ω"
+    ],
+    "key": "D",
+    "explanation": "The known resistor draws 12/6 = 2 A. The other branch therefore carries 3 A at 12 V, requiring 4 Ω.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · Physics and Chemistry",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-22",
+    "section": "Physics and Chemistry",
+    "type": "MCQ",
+    "topic": "Magnetism",
+    "marks": 1,
+    "en": "Iron filings gather most densely near the ends of a bar magnet. What change occurs if the magnet is cut across its length into two shorter pieces?",
+    "options": [
+      "Both pieces have north and south poles",
+      "One half has only north poles",
+      "Only the original ends remain magnetic poles",
+      "The cut produces two isolated magnetic charges"
+    ],
+    "key": "A",
+    "explanation": "Each piece remains a magnetic dipole. New poles appear at the cut faces, so the original poles cannot be separated this way.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · Physics and Chemistry",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-23",
+    "section": "Physics and Chemistry",
+    "type": "MCQ",
+    "topic": "Reaction types",
+    "marks": 1,
+    "en": "When ferrous sulphate is strongly heated after removal of water of crystallisation, which products account for the solid residue and gaseous output?",
+    "options": [
+      "Ferric oxide, sulphur dioxide and sulphur trioxide",
+      "Ferric chloride and water",
+      "Ferrous oxide and oxygen alone",
+      "Iron metal and sulphur alone"
+    ],
+    "key": "A",
+    "explanation": "The decomposition is 2FeSO₄ → Fe₂O₃ + SO₂ + SO₃. It conserves both iron atoms and both sulphur atoms while leaving an oxide residue.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 §13.2 · Physics and Chemistry",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-24",
+    "section": "Physics and Chemistry",
+    "type": "MCQ",
+    "topic": "Acids and bases",
+    "marks": 1,
+    "en": "A white solid reacts with dilute hydrochloric acid to give a gas that turns limewater milky. Which listed solid fits this test?",
+    "options": [
+      "Sodium hydrogen carbonate",
+      "Sodium hydroxide",
+      "Sodium chloride",
+      "Ammonium chloride"
+    ],
+    "key": "A",
+    "explanation": "Hydrogen carbonate releases carbon dioxide with acid. This gas forms suspended calcium carbonate in limewater, producing the observed milkiness.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · Physics and Chemistry",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-25",
+    "section": "Physics and Chemistry",
+    "type": "MCQ",
+    "topic": "Metals",
+    "marks": 1,
+    "en": "Why does a galvanised iron sheet retain some protection at a small scratch that exposes iron to moisture?",
+    "options": [
+      "Zinc converts iron completely to stainless steel",
+      "Zinc is less reactive than iron and cannot oxidise",
+      "The scratch prevents oxygen reaching the surface",
+      "Zinc oxidises preferentially while electrically connected to the iron"
+    ],
+    "key": "D",
+    "explanation": "Zinc is above iron in the reactivity series. Nearby zinc can supply electrons by oxidising and thereby limit oxidation of exposed iron.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · Physics and Chemistry",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-26",
+    "section": "Physics and Chemistry",
+    "type": "MCQ",
+    "topic": "Chemical formulae",
+    "marks": 1,
+    "en": "An element X loses three electrons per atom, while Y gains two. What smallest neutral formula and total electron transfer per formula unit are consistent with these changes?",
+    "options": [
+      "XY and five electrons",
+      "X₃Y₂ and six electrons",
+      "X₂Y₃ and six electrons",
+      "X₂Y₃ and three electrons"
+    ],
+    "key": "C",
+    "explanation": "Two X atoms release six electrons and three Y atoms accept six. Their charges cancel in a two-to-three ratio.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · Physics and Chemistry",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-27",
+    "section": "Physics and Chemistry",
+    "type": "MCQ",
+    "topic": "Carbon chemistry",
+    "marks": 1,
+    "en": "Complete combustion of one mole of ethanol produces two moles of carbon dioxide and three moles of water. How many moles of oxygen gas are consumed?",
+    "options": [
+      "3.5",
+      "3",
+      "4",
+      "2"
+    ],
+    "key": "B",
+    "explanation": "The products contain seven oxygen atoms per ethanol molecule. Ethanol supplies one of them, leaving six atoms to come from three O₂ molecules.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 §13.2 · Physics and Chemistry",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-28",
+    "section": "Physics and Chemistry",
+    "type": "MCQ",
+    "topic": "Carbon chemistry",
+    "marks": 1,
+    "en": "An unknown two-carbon liquid reacts with sodium metal to liberate hydrogen but does not release carbon dioxide from sodium hydrogen carbonate. Which compound is consistent with both observations?",
+    "options": [
+      "Ethene",
+      "Ethanol",
+      "Ethanoic acid",
+      "Ethane"
+    ],
+    "key": "B",
+    "explanation": "Ethanol’s hydroxyl hydrogen reacts with sodium, but the alcohol is too weakly acidic for the bicarbonate test. Ethanoic acid would release carbon dioxide.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · Physics and Chemistry",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-29",
+    "section": "Physics and Chemistry",
+    "type": "MCQ",
+    "topic": "Chemical reactions",
+    "marks": 1,
+    "en": "A student compares the reaction of equal masses of powdered and lump marble with excess acid. What should change when the same pure marble is powdered?",
+    "options": [
+      "No change in rate because acid is in excess",
+      "Greater initial gas evolution rate but unchanged final gas amount",
+      "Lower initial rate and lower final amount",
+      "Twice the final amount regardless of particle size"
+    ],
+    "key": "B",
+    "explanation": "Powdering increases exposed surface and hence the initial reaction rate. The amount of calcium carbonate limiting the total carbon dioxide remains unchanged.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · Physics and Chemistry",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-30",
+    "section": "Physics and Chemistry",
+    "type": "MCQ",
+    "topic": "Periodic properties",
+    "marks": 1,
+    "en": "Two main-group elements have atomic numbers 12 and 20. Which observation follows from their electron distributions?",
+    "options": [
+      "Both normally form singly negative ions",
+      "The element with atomic number 20 has fewer occupied shells",
+      "Both have two valence electrons but different numbers of occupied shells",
+      "They are in the same period with equal shell counts"
+    ],
+    "key": "C",
+    "explanation": "The shell arrangements are 2,8,2 and 2,8,8,2. A common outer pair places both in group 2 while their shell counts differ.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · Physics and Chemistry",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-31",
+    "section": "Basics of Computers and Applications",
+    "type": "MCQ",
+    "topic": "Computer architecture",
+    "marks": 1,
+    "en": "A processor completes 600 million instructions in 0.4 second on a 3 GHz clock. What is the average number of clock cycles per instruction?",
+    "options": [
+      "2",
+      "5",
+      "1.5",
+      "0.5"
+    ],
+    "key": "A",
+    "explanation": "In 0.4 s the clock supplies 1.2 billion cycles. Dividing by 600 million completed instructions gives two cycles per instruction on average.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 §13.2 · Basics of Computers and Applications",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-32",
+    "section": "Basics of Computers and Applications",
+    "type": "MCQ",
+    "topic": "Storage devices",
+    "marks": 1,
+    "en": "A disk rotates at 7,200 rpm. For requests arriving uniformly at random relative to sector position, what is the mean rotational latency before reading begins, excluding seek time?",
+    "options": [
+      "7.20 ms",
+      "2.08 ms",
+      "4.17 ms",
+      "8.33 ms"
+    ],
+    "key": "C",
+    "explanation": "The disk makes 120 revolutions per second. A random sector takes half a revolution on average, or 1/240 s.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 §13.2 · Basics of Computers and Applications",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-33",
+    "section": "Basics of Computers and Applications",
+    "type": "MCQ",
+    "topic": "Data representation",
+    "marks": 1,
+    "en": "A technician encodes decimal 59 using packed BCD with one nibble per digit and no sign nibble. What unsigned decimal value would result if the byte were mistakenly read as ordinary binary?",
+    "options": [
+      "95",
+      "62",
+      "89",
+      "59"
+    ],
+    "key": "C",
+    "explanation": "The digit nibbles are 0101 and 1001. The byte interpreted as hexadecimal 59 has binary place value 5 × 16 + 9 = 89 in decimal.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 §13.2 · Basics of Computers and Applications",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-34",
+    "section": "Basics of Computers and Applications",
+    "type": "MCQ",
+    "topic": "Operating systems",
+    "marks": 1,
+    "en": "Two different filenames in a Unix directory are hard links to the same file. One filename is removed. What happens to the file through the remaining name?",
+    "options": [
+      "The contents are automatically truncated",
+      "It still refers to the same stored contents",
+      "It becomes a directory",
+      "It becomes a dangling symbolic link"
+    ],
+    "key": "B",
+    "explanation": "A hard link is another name for the same underlying file. Removing one name reduces the link count without invalidating the other.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · Basics of Computers and Applications",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-35",
+    "section": "Basics of Computers and Applications",
+    "type": "MCQ",
+    "topic": "Spreadsheets",
+    "marks": 1,
+    "en": "A worksheet uses =IF(AND(B2>=40,C2>=40),AVERAGE(B2:C2),0). With B2 equal to 72 and C2 equal to 39, what is displayed?",
+    "options": [
+      "39",
+      "0",
+      "55.5",
+      "TRUE"
+    ],
+    "key": "B",
+    "explanation": "AND requires both scores to reach 40. The second score fails that test, so the formula returns the alternative result of zero.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · Basics of Computers and Applications",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-36",
+    "section": "Basics of Computers and Applications",
+    "type": "MCQ",
+    "topic": "Word processing",
+    "marks": 1,
+    "en": "A report must include a single landscape page between portrait pages while keeping the same document. Which layout method isolates the orientation change?",
+    "options": [
+      "Indent both margins equally",
+      "Insert section breaks around that page and change its section orientation",
+      "Change the printer’s default paper orientation only",
+      "Insert ordinary line breaks above and below it"
+    ],
+    "key": "B",
+    "explanation": "Page orientation is a section setting. Boundaries before and after the page let the adjacent sections retain their portrait settings.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · Basics of Computers and Applications",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-37",
+    "section": "Basics of Computers and Applications",
+    "type": "MCQ",
+    "topic": "Operating systems",
+    "marks": 1,
+    "en": "Which system component decides which ready process receives the CPU next on a time-shared machine?",
+    "options": [
+      "Short-term scheduler",
+      "File allocation table",
+      "Assembler",
+      "Disk controller"
+    ],
+    "key": "A",
+    "explanation": "The short-term scheduler selects a runnable process. The dispatcher then transfers processor control to the selected task.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · Basics of Computers and Applications",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-38",
+    "section": "Basics of Computers and Applications",
+    "type": "MCQ",
+    "topic": "Internet services",
+    "marks": 1,
+    "en": "A user enters https://example.org:8443/manual in a browser. What does 8443 designate?",
+    "options": [
+      "An explicitly selected server port",
+      "A version of the page",
+      "The network prefix length",
+      "The file size in bytes"
+    ],
+    "key": "A",
+    "explanation": "The number following the host and colon is the port. The path begins separately with the slash preceding manual.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · Basics of Computers and Applications",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-39",
+    "section": "Basics of Computers and Applications",
+    "type": "MCQ",
+    "topic": "Office applications",
+    "marks": 1,
+    "en": "A presenter wants to practise a timed slide show without assigning guessed durations in advance. Which PowerPoint feature records time spent on individual slides during practice?",
+    "options": [
+      "Slide Sorter alone",
+      "Format Painter",
+      "Rehearse Timings",
+      "Selection Pane"
+    ],
+    "key": "C",
+    "explanation": "Rehearsal measures the time taken as the presenter advances through the slides and can retain those timings for playback.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · Basics of Computers and Applications",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-40",
+    "section": "Basics of Computers and Applications",
+    "type": "MCQ",
+    "topic": "Input devices",
+    "marks": 1,
+    "en": "An archive needs searchable text from scanned typewritten pages. Which step converts the pictured characters into editable character codes?",
+    "options": [
+      "Increasing the display refresh rate",
+      "Image cropping alone",
+      "Defragmenting the storage drive",
+      "Optical character recognition"
+    ],
+    "key": "D",
+    "explanation": "Scanning produces a pixel image. OCR analyses the character shapes and returns machine-readable text that can be searched or edited.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · Basics of Computers and Applications",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-41",
+    "section": "Basics of Environment and Pollution Control",
+    "type": "MCQ",
+    "topic": "Air pollution",
+    "marks": 1,
+    "en": "Why is carbon monoxide from incomplete combustion especially harmful even at concentrations that barely affect ambient oxygen percentage?",
+    "options": [
+      "It is mainly harmful because it scatters light",
+      "It removes all nitrogen from the lungs",
+      "It turns atmospheric oxygen into water instantly",
+      "It binds strongly to haemoglobin and reduces oxygen transport"
+    ],
+    "key": "D",
+    "explanation": "Carbon monoxide forms carboxyhaemoglobin. Binding occupies oxygen-carrying sites and impairs delivery of oxygen to tissues despite oxygen still being present in air.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · Basics of Environment and Pollution Control",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-42",
+    "section": "Basics of Environment and Pollution Control",
+    "type": "MCQ",
+    "topic": "Air quality",
+    "marks": 1,
+    "en": "A factory doubles stack height without changing its fuel or gas treatment. Which outcome can follow without any reduction in the mass of pollutants emitted each hour?",
+    "options": [
+      "Automatic destruction of sulphur oxides",
+      "Conversion of all pollutants to water vapour",
+      "Complete removal of fine particles",
+      "A change in the distribution of ground-level concentrations"
+    ],
+    "key": "D",
+    "explanation": "A higher release point changes dispersion and the location of exposure. It does not itself remove the contamination carried in the exhaust.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · Basics of Environment and Pollution Control",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-43",
+    "section": "Basics of Environment and Pollution Control",
+    "type": "MCQ",
+    "topic": "Wastewater",
+    "marks": 1,
+    "en": "A wastewater sample has a BOD₅ of 180 mg/L and a COD of 450 mg/L. What is its BOD₅ to COD ratio, and why is it less than one?",
+    "options": [
+      "0.40, both tests quantify only suspended grit",
+      "0.40, chemical oxidation can include material not biodegraded within five days",
+      "0.60, COD measures only dissolved oxygen already present",
+      "2.50, biological demand is always greater"
+    ],
+    "key": "B",
+    "explanation": "Division gives 180/450 = 0.40. Chemical oxygen demand can include compounds that microbes oxidise slowly or incompletely during the five-day test.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 §13.2 · Basics of Environment and Pollution Control",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-44",
+    "section": "Basics of Environment and Pollution Control",
+    "type": "MCQ",
+    "topic": "Wastewater treatment",
+    "marks": 1,
+    "en": "A grease trap removes floating oil before wastewater enters a biological treatment unit. Which separation property is used primarily?",
+    "options": [
+      "A higher melting point of water than every oil",
+      "Complete solubility of oil in water",
+      "Rapid oxidation by ultraviolet light",
+      "Immiscibility and a lower oil density than water"
+    ],
+    "key": "D",
+    "explanation": "Free grease forms a separate phase and tends to rise. A suitably arranged chamber retains this floating phase while water passes below it.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · Basics of Environment and Pollution Control",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-45",
+    "section": "Basics of Environment and Pollution Control",
+    "type": "MCQ",
+    "topic": "Noise control",
+    "marks": 1,
+    "en": "A large sheet-metal panel on a machine radiates noise as it vibrates. Which treatment primarily reduces vibration of that panel itself?",
+    "options": [
+      "Paint a warning line on the floor",
+      "Increase the reverberation time of the room",
+      "Apply a bonded damping layer",
+      "Move the microphone farther away"
+    ],
+    "key": "C",
+    "explanation": "Damping dissipates mechanical vibration energy in the panel. Moving a receiver changes the measured exposure without reducing the source vibration.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · Basics of Environment and Pollution Control",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-46",
+    "section": "Basics of Environment and Pollution Control",
+    "type": "MCQ",
+    "topic": "Solid waste",
+    "marks": 1,
+    "en": "A town collects 120 tonnes of waste daily. Of this, 45% is composted and 30% is sent to a sorting plant that recovers two thirds of its input. All remaining material goes to landfill. How much is landfilled daily?",
+    "options": [
+      "30 tonnes",
+      "66 tonnes",
+      "42 tonnes",
+      "54 tonnes"
+    ],
+    "key": "C",
+    "explanation": "Composting diverts 54 tonnes. Sorting recovers 24 of its 36 tonnes. Subtract both recovered streams from 120 to leave 42 tonnes.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 §13.2 · Basics of Environment and Pollution Control",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-47",
+    "section": "Basics of Environment and Pollution Control",
+    "type": "MCQ",
+    "topic": "Climate science",
+    "marks": 1,
+    "en": "Why is a gas that absorbs outgoing terrestrial infrared radiation relevant to greenhouse warming even when it transmits much visible sunlight?",
+    "options": [
+      "It directly stops Earth’s rotation",
+      "It reflects all incoming sunlight back to space",
+      "It prevents any evaporation at the surface",
+      "It alters the rate at which thermal radiation escapes to space"
+    ],
+    "key": "D",
+    "explanation": "Solar input and terrestrial emission occupy different wavelength ranges. Infrared absorption and re-emission change the outgoing energy balance at a given temperature.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · Basics of Environment and Pollution Control",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-48",
+    "section": "Basics of Environment and Pollution Control",
+    "type": "MCQ",
+    "topic": "Waste disposal",
+    "marks": 1,
+    "en": "What is a principal purpose of collecting methane-rich gas from a municipal landfill after closure?",
+    "options": [
+      "Limit uncontrolled gas migration and allow controlled treatment or energy recovery",
+      "Increase the water content of the waste indefinitely",
+      "Remove all dissolved salts from leachate",
+      "Separate ferrous material magnetically"
+    ],
+    "key": "A",
+    "explanation": "Biodegradable material can keep generating gas under anaerobic conditions after closure. Collection provides a managed route for that gas.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · Basics of Environment and Pollution Control",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-49",
+    "section": "Basics of Environment and Pollution Control",
+    "type": "MCQ",
+    "topic": "Water pollution",
+    "marks": 1,
+    "en": "What explains a sharp decline in water transparency immediately below an eroding construction site during rainfall even when dissolved salt levels remain nearly unchanged?",
+    "options": [
+      "Rain instantly converts all minerals into dissolved ions",
+      "Fine suspended mineral particles scatter light",
+      "The stream has become optically transparent",
+      "Water has lost all dissolved gases"
+    ],
+    "key": "B",
+    "explanation": "Runoff carries silt and clay into the stream. These suspended particles cause turbidity independently of the concentration of dissolved salts.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 §13.2 · Basics of Environment and Pollution Control",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-50",
+    "section": "Basics of Environment and Pollution Control",
+    "type": "MCQ",
+    "topic": "Environmental management",
+    "marks": 1,
+    "en": "An environmental audit finds that a factory’s water use fell from 900 to 810 m³ per day while production rose from 300 to 360 units per day. What was the percentage reduction in water use per unit?",
+    "options": [
+      "20%",
+      "30%",
+      "10%",
+      "25%"
+    ],
+    "key": "D",
+    "explanation": "Specific consumption fell from 3 to 2.25 m³ per unit. Divide the saving of 0.75 by the original 3 to obtain a quarter.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 §13.2 · Basics of Environment and Pollution Control",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-51",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Force systems",
+    "marks": 1,
+    "en": "Two equal pulls of 100 N act at a point. Their resultant is also 100 N. Through what angle must one pull rotate towards the other for the resultant to become 100√3 N?",
+    "options": [
+      "120°",
+      "30°",
+      "90°",
+      "60°"
+    ],
+    "key": "D",
+    "explanation": "For equal forces the resultant is 200 cos(θ/2). The initial included angle is 120° and the final one is 60°, so the rotation is 60°.",
+    "difficulty": "Advanced",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-52",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Equilibrium",
+    "marks": 1,
+    "en": "A load is suspended at a knot from two cables making 30° and 60° with the horizontal on opposite sides. If the 30° cable carries 400 N, what vertical load is supported?",
+    "options": [
+      "400√3 N",
+      "400 N",
+      "600 N",
+      "800 N"
+    ],
+    "key": "D",
+    "explanation": "Horizontal balance requires the steeper cable to carry 400√3 N. Vertical components are 200 N and 600 N, which add to 800 N.",
+    "difficulty": "Advanced",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-53",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Friction",
+    "marks": 1,
+    "en": "A 500 N block rests on a rough horizontal floor. A 120 N horizontal force acts without producing motion. The coefficient of static friction is 0.4. How much additional horizontal force in the same direction brings it just to impending motion?",
+    "options": [
+      "200 N",
+      "80 N",
+      "320 N",
+      "120 N"
+    ],
+    "key": "B",
+    "explanation": "Limiting resistance is 0.4 × 500 = 200 N. The current static friction is only 120 N, leaving an 80 N margin.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-54",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Centre of gravity",
+    "marks": 1,
+    "en": "A uniform semicircular lamina has radius 90 mm. What is the distance of its centroid from its straight edge, measured along the axis of symmetry?",
+    "options": [
+      "30.00 mm",
+      "57.30 mm",
+      "38.20 mm",
+      "45.00 mm"
+    ],
+    "key": "C",
+    "explanation": "For a semicircular area the first moment about its diameter is 2R³/3. Divide by πR²/2 to obtain 4R/(3π), or 38.20 mm. The arc alone would give a different value.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-55",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Second moment of area",
+    "marks": 1,
+    "en": "A rectangle has width 40 mm and depth 60 mm. What is its area radius of gyration about the axis along its bottom edge?",
+    "options": [
+      "34.64 mm",
+      "20.00 mm",
+      "30.00 mm",
+      "17.32 mm"
+    ],
+    "key": "A",
+    "explanation": "The second moment about the base is bh³/3. Divide by the area bh and take the square root to get h/√3, or 34.64 mm.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-56",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Projectile motion",
+    "marks": 1,
+    "en": "A ball is launched horizontally at 12 m/s from a platform 20 m above level ground. With g = 10 m/s² and no drag, what is the magnitude of its velocity immediately before impact?",
+    "options": [
+      "20 m/s",
+      "23.32 m/s",
+      "32 m/s",
+      "16.49 m/s"
+    ],
+    "key": "B",
+    "explanation": "The vertical component grows to √(2gh) = 20 m/s. Combine it at right angles with the unchanged 12 m/s horizontal component to obtain √544 m/s.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-57",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Dynamics",
+    "marks": 1,
+    "en": "A lift accelerates downward at 2 m/s² while carrying a 70 kg passenger. Take g = 10 m/s². In a D’Alembert equilibrium diagram attached to the lift, what inertial force and scale reading apply?",
+    "options": [
+      "140 N upwards and 840 N",
+      "140 N upwards and 560 N",
+      "700 N downwards and 560 N",
+      "140 N downwards and 840 N"
+    ],
+    "key": "B",
+    "explanation": "The fictitious force opposes the downward acceleration and has magnitude ma = 140 N. It offsets part of the 700 N weight, so the normal reaction is 560 N.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-58",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Momentum",
+    "marks": 1,
+    "en": "A 3 kg trolley moving east at 4 m/s couples to a 1 kg trolley moving west at 2 m/s. How much kinetic energy is lost if external impulse is negligible?",
+    "options": [
+      "12.5 J",
+      "26 J",
+      "13.5 J",
+      "3 J"
+    ],
+    "key": "C",
+    "explanation": "Eastward momentum totals 12 − 2 = 10 kg·m/s. The joined trolleys move at 2.5 m/s. Initial energy is 26 J and final energy is 12.5 J.",
+    "difficulty": "Advanced",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-59",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Work and energy",
+    "marks": 1,
+    "en": "A spring of stiffness 4 kN/m is already compressed 50 mm. How much additional work is needed to compress it to 100 mm from its free length, with no losses?",
+    "options": [
+      "20 J",
+      "10 J",
+      "5 J",
+      "15 J"
+    ],
+    "key": "D",
+    "explanation": "Spring energy is proportional to the square of total compression. Subtract the initial 5 J from the final 20 J instead of treating the extra travel as starting from zero force.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-60",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Simple machines",
+    "marks": 1,
+    "en": "A machine has velocity ratio 12 and moves a 900 N load through 0.5 m while the effort is 100 N. What work is lost per lift?",
+    "options": [
+      "450 J",
+      "600 J",
+      "50 J",
+      "150 J"
+    ],
+    "key": "D",
+    "explanation": "Effort travel is twelve times load travel, or 6 m. The input of 600 J exceeds the useful output of 450 J by 150 J.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-61",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Mechanical properties",
+    "marks": 1,
+    "en": "A metal can be rolled into very thin sheets without edge cracking but fractures early in a wire-drawing test. Which distinction best fits these observations?",
+    "options": [
+      "High brittleness with no plastic flow",
+      "High hardness proved by rolling",
+      "High creep resistance proved by both tests",
+      "High malleability with limited ductility"
+    ],
+    "key": "D",
+    "explanation": "Sheet rolling tests plastic deformation mainly under compression. Wire drawing requires tensile deformation, so the two operations probe different forming properties.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-62",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Tensile testing",
+    "marks": 1,
+    "en": "A specimen has an original diameter of 12 mm and a minimum diameter of 9 mm after fracture. Find the percentage reduction of area.",
+    "options": [
+      "25%",
+      "43.75%",
+      "56.25%",
+      "33.33%"
+    ],
+    "key": "B",
+    "explanation": "Circular cross-sectional areas scale as diameter squared. The remaining fraction is (9/12)² = 0.5625, leaving an area reduction of 43.75%.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-63",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Impact testing",
+    "marks": 1,
+    "en": "A pendulum of weight 250 N is released with its centre of mass 1.20 m above the lowest point and rises to 0.72 m after breaking a specimen. A blank run indicates 5 J of machine losses over the swing. What energy did the specimen absorb?",
+    "options": [
+      "125 J",
+      "175 J",
+      "115 J",
+      "120 J"
+    ],
+    "key": "C",
+    "explanation": "The gravitational energy decrease is 250 × (1.20 − 0.72) = 120 J. Remove the independently measured 5 J loss to isolate fracture energy.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-64",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Fatigue",
+    "marks": 1,
+    "en": "A rotating shaft under a stationary transverse load develops a crack at a keyway despite its peak nominal stress being below yield. Which explanation is most consistent with this event?",
+    "options": [
+      "Alternating bending at the surface combined with a stress concentration",
+      "Uniform compressive creep at every point",
+      "A complete absence of stress reversals",
+      "A change in density at the neutral axis"
+    ],
+    "key": "A",
+    "explanation": "A given surface point alternates between tension and compression as the shaft rotates. The keyway raises local cyclic stress and promotes fatigue initiation.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-65",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Creep",
+    "marks": 1,
+    "en": "A component under constant load at elevated temperature shows a long interval of nearly constant strain rate followed by an accelerating strain rate. Which transition has occurred?",
+    "options": [
+      "Primary to secondary creep",
+      "Secondary to tertiary creep",
+      "Elastic recovery to unloading",
+      "Work hardening to purely elastic loading"
+    ],
+    "key": "B",
+    "explanation": "Secondary creep proceeds at a nearly steady rate. Damage and reduction of effective area can accelerate deformation during tertiary creep.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-66",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Steel heat treatment",
+    "marks": 1,
+    "en": "Two identical medium-carbon steel samples are austenitised. One cools slowly in the furnace and the other in still air. Which conventional treatment usually produces the finer pearlitic structure?",
+    "options": [
+      "Spheroidising by rapid quenching",
+      "Tempering before austenitising",
+      "Normalising by cooling in air",
+      "Full annealing by cooling in the furnace"
+    ],
+    "key": "C",
+    "explanation": "Air cooling generally increases undercooling compared with furnace cooling. Normalising therefore produces finer transformation products in the stated steel.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-67",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Surface hardening",
+    "marks": 1,
+    "en": "A low-carbon steel gear needs a carbon-rich exterior for hardening while retaining a tougher low-carbon core. Which process changes the surface composition in the required direction?",
+    "options": [
+      "Carburising",
+      "Decarburising",
+      "Stress relieving",
+      "Normalising"
+    ],
+    "key": "A",
+    "explanation": "Carburising diffuses carbon into the outer layer. The enriched case can harden on subsequent heat treatment while the interior retains its lower carbon content.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-68",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Heat treatment",
+    "marks": 1,
+    "en": "Why is a hardened steel tool commonly reheated below its lower critical temperature after quenching?",
+    "options": [
+      "To remove all alloying elements",
+      "To maximise untempered martensite",
+      "To relieve internal stresses and improve toughness at a controlled hardness loss",
+      "To return the entire tool to austenite"
+    ],
+    "key": "C",
+    "explanation": "Tempering allows changes in the supersaturated quenched structure and relieves stresses. This reduces the brittleness associated with freshly formed martensite.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-69",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Material selection",
+    "marks": 1,
+    "en": "A steel part needs a hard wear-resistant case with minimal dimensional change and no final quench. Which treatment relies on forming alloy nitrides below the usual austenitising range?",
+    "options": [
+      "Hot rolling",
+      "Nitriding",
+      "Full annealing",
+      "Flame hardening followed by water quenching"
+    ],
+    "key": "B",
+    "explanation": "Nitrogen diffuses into the surface and forms hard nitrides with suitable alloying elements. The process can develop case hardness without a martensitic quench.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-70",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Factor of safety",
+    "marks": 1,
+    "en": "A tie made of a ductile material has yield strength 300 MPa. The working load is 36 kN and the smallest net area is 240 mm². What is the factor of safety against first yield for uniform axial stress?",
+    "options": [
+      "2.0",
+      "3.0",
+      "1.5",
+      "2.5"
+    ],
+    "key": "A",
+    "explanation": "Working stress at the net section is 36000/240 = 150 N/mm². Dividing the yield strength by that stress gives two.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-71",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Strain energy",
+    "marks": 1,
+    "en": "A straight elastic bar extends 0.8 mm when its tensile load rises gradually from zero to 20 kN. How much strain energy is released when it unloads elastically to 10 kN?",
+    "options": [
+      "2 J",
+      "6 J",
+      "8 J",
+      "4 J"
+    ],
+    "key": "B",
+    "explanation": "The original energy is half of 20000 × 0.0008, or 8 J. At half load energy is one quarter of the original, leaving 2 J stored and 6 J released.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-72",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Resilience",
+    "marks": 1,
+    "en": "An elastic material has proportional limit 240 MPa and E = 200 GPa. Assuming linear behaviour up to that limit, find the modulus of resilience.",
+    "options": [
+      "576 kJ/m³",
+      "120 kJ/m³",
+      "288 kJ/m³",
+      "144 kJ/m³"
+    ],
+    "key": "D",
+    "explanation": "The triangular area under the elastic stress–strain curve is σ²/(2E). Substitution in pascals gives 144000 joules per cubic metre.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-73",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Thermal stresses",
+    "marks": 1,
+    "en": "A steel bar 2 m long has a 0.6 mm gap to a rigid stop. The other end is fixed. For a rise of 50°C, α = 12 × 10⁻⁶ per °C and E = 200 GPa, what compressive stress results after contact?",
+    "options": [
+      "120 MPa",
+      "60 MPa",
+      "Zero",
+      "30 MPa"
+    ],
+    "key": "B",
+    "explanation": "The free expansion would be 1.2 mm. The gap accommodates half of this, leaving a restrained strain of 0.6/2000. Multiplication by 200000 MPa gives 60 MPa.",
+    "difficulty": "Advanced",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-74",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Shaft torsion",
+    "marks": 1,
+    "en": "A hollow shaft has outside diameter 80 mm and inside diameter 40 mm. At the same allowable shear stress, what fraction of the torque capacity of a solid 80 mm shaft does it retain?",
+    "options": [
+      "50%",
+      "75%",
+      "93.75%",
+      "87.5%"
+    ],
+    "key": "C",
+    "explanation": "The outer radius is unchanged, so torque capacity scales with polar moment. The hollow-to-solid ratio is 1 − (40/80)⁴ = 15/16.",
+    "difficulty": "Advanced",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-75",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Shaft power",
+    "marks": 1,
+    "en": "A gearbox receives 30 kW at 1,200 rpm and delivers power at 300 rpm with 90% efficiency. Estimate output torque.",
+    "options": [
+      "716 N·m",
+      "859 N·m",
+      "215 N·m",
+      "955 N·m"
+    ],
+    "key": "B",
+    "explanation": "Delivered power is 27000 W and output angular speed is 300 × 2π/60 rad/s. Their ratio is about 859 N·m.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-76",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Springs",
+    "marks": 1,
+    "en": "A close-coiled helical spring has 12 active coils. It is cut into two identical halves, each retaining six active coils, and the halves are used in parallel. What is the combined stiffness relative to the original?",
+    "options": [
+      "One half",
+      "Four times",
+      "Twice",
+      "Unchanged"
+    ],
+    "key": "B",
+    "explanation": "With unchanged wire and coil diameters, stiffness varies inversely with active turns. Each half is twice as stiff and parallel stiffnesses add.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-77",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Thin shells",
+    "marks": 1,
+    "en": "A closed thin cylindrical tank has equal longitudinal and circumferential joint efficiencies initially. Only the efficiency of the longitudinal seam falls to 75% of that of the circumferential seam. What is the ratio of thickness required for the longitudinal seam to that required for the circumferential seam at equal allowable stress?",
+    "options": [
+      "2:1",
+      "4:3",
+      "3:2",
+      "8:3"
+    ],
+    "key": "D",
+    "explanation": "The longitudinal seam resists hoop stress, twice the axial stress resisted by the circumferential seam. Thickness also varies inversely with joint efficiency, giving 2/0.75 = 8/3.",
+    "difficulty": "Advanced",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-78",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Beam diagrams",
+    "marks": 1,
+    "en": "A simply supported 8 m beam carries a 12 kN point load 2 m from the left support. At what distance from the left end is the bending moment 12 kN·m on the longer segment to the right of the load?",
+    "options": [
+      "2 m",
+      "1.33 m",
+      "4 m",
+      "6 m"
+    ],
+    "key": "C",
+    "explanation": "The right reaction is 12 × 2/8 = 3 kN. On the right segment M = 3(8 − x). Setting M to 12 gives x = 4 m.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-79",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Fixed beams",
+    "marks": 1,
+    "en": "A prismatic beam fixed against rotation at both ends carries a uniform load w over its entire span L. What is the ratio of the magnitude of either end moment to the positive midspan moment in elastic theory?",
+    "options": [
+      "2:1",
+      "4:1",
+      "1:2",
+      "3:2"
+    ],
+    "key": "A",
+    "explanation": "The end hogging magnitude is wL²/12. Deducting it from the simply supported midspan value wL²/8 leaves wL²/24, half the end magnitude.",
+    "difficulty": "Advanced",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-80",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Shear force",
+    "marks": 1,
+    "en": "A concentrated clockwise couple is applied at an interior section of a beam with no point force there. What occurs in the shear-force and bending-moment diagrams at that location?",
+    "options": [
+      "Shear remains continuous and moment jumps by the couple magnitude",
+      "Both diagrams must cross zero",
+      "Both diagrams jump by the same numerical amount",
+      "Shear jumps while moment remains continuous"
+    ],
+    "key": "A",
+    "explanation": "A couple carries moment but no resultant vertical force. Equilibrium of a short segment requires a moment discontinuity and no corresponding step in shear.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-81",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Lathe operations",
+    "marks": 1,
+    "en": "A 60 mm bar is reduced to 48 mm by three equal longitudinal turning passes. What radial depth of cut is set on each pass?",
+    "options": [
+      "4 mm",
+      "6 mm",
+      "2 mm",
+      "1 mm"
+    ],
+    "key": "C",
+    "explanation": "The diameter must decrease by 12 mm, equivalent to 6 mm of radial removal. Dividing by three passes gives 2 mm per pass.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-82",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Turning time",
+    "marks": 1,
+    "en": "A lathe must turn 180 mm of stock with 6 mm total allowance for approach and overtravel. The spindle runs at 500 rpm with feed 0.24 mm per revolution. Find the cutting time for one pass.",
+    "options": [
+      "93 s",
+      "46.5 s",
+      "77.5 s",
+      "90 s"
+    ],
+    "key": "A",
+    "explanation": "Axial feed rate is 500 × 0.24 = 120 mm/min. The tool travels 186 mm, requiring 1.55 minutes or 93 seconds.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-83",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Taper turning",
+    "marks": 1,
+    "en": "A taper reduces diameter from 54 mm to 38 mm over 80 mm axial length. Which angle should the compound slide make with the spindle axis for straight taper turning?",
+    "options": [
+      "10.00°",
+      "11.31°",
+      "2.86°",
+      "5.71°"
+    ],
+    "key": "D",
+    "explanation": "The tool travels radially by half the diameter difference, or 8 mm. The tangent of the setting angle is 8/80, giving 5.71°.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-84",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Screw cutting",
+    "marks": 1,
+    "en": "A lathe has a lead screw of 6 mm pitch and a single-start thread of 1.5 mm pitch is required. What is the required ratio of lead screw speed to spindle speed with the half nuts engaged?",
+    "options": [
+      "3:2",
+      "1:4",
+      "4:1",
+      "1:3"
+    ],
+    "key": "B",
+    "explanation": "One spindle turn must move the carriage 1.5 mm. A lead screw turn moves it 6 mm, so a quarter turn of the lead screw is needed.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-85",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Tool geometry",
+    "marks": 1,
+    "en": "A freshly ground single-point tool has adequate rake but its flank rubs the newly machined surface immediately behind the cutting edge. Which angle is most likely insufficient?",
+    "options": [
+      "Included angle of the workpiece taper",
+      "Side cutting-edge angle alone",
+      "Clearance angle",
+      "Helix angle of the lead screw"
+    ],
+    "key": "C",
+    "explanation": "Clearance separates the flank from the generated surface. Inadequate relief causes rubbing even if the chip flows freely over the rake face.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-86",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Tool geometry",
+    "marks": 1,
+    "en": "In an orthogonal section the positive rake angle is 12° and the clearance angle is 8°. What is the included wedge angle of the cutting tool?",
+    "options": [
+      "86°",
+      "82°",
+      "70°",
+      "78°"
+    ],
+    "key": "C",
+    "explanation": "In the orthogonal plane, rake, wedge and clearance angles total 90°. Subtracting both specified angles leaves 70°.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-87",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Hole finishing",
+    "marks": 1,
+    "en": "A previously drilled hole is appreciably off the intended axis. Which operation is better suited to correcting the axis before final sizing?",
+    "options": [
+      "Reaming with a floating holder alone",
+      "Burnishing the existing bore only",
+      "Knurling the surrounding surface",
+      "Single-point boring with the work located on the desired axis"
+    ],
+    "key": "D",
+    "explanation": "A boring tool generates a new cylindrical surface relative to the machine axis. A floating reamer largely follows the existing hole.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-88",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Shaping machines",
+    "marks": 1,
+    "en": "A shaper completes 30 double strokes per minute. Cutting time to return time is 3:2. If the ram stroke is 400 mm, find the average cutting speed during the forward stroke.",
+    "options": [
+      "30 m/min",
+      "24 m/min",
+      "12 m/min",
+      "20 m/min"
+    ],
+    "key": "D",
+    "explanation": "A full cycle takes two seconds and cutting occupies 1.2 seconds. Covering 0.4 m in that interval gives 0.333 m/s, or 20 m/min.",
+    "difficulty": "Advanced",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-89",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Milling",
+    "marks": 1,
+    "en": "A face mill has eight effective teeth and rotates at 250 rpm. The table travels at 300 mm/min. What is feed per tooth?",
+    "options": [
+      "0.30 mm",
+      "0.15 mm",
+      "1.20 mm",
+      "0.075 mm"
+    ],
+    "key": "B",
+    "explanation": "Two thousand tooth engagements occur per minute. Divide table travel of 300 mm by 2000 to obtain 0.15 mm per tooth.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-90",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Gear production",
+    "marks": 1,
+    "en": "A dividing head has a 40:1 worm reduction. What crank movement indexes one tooth for a 32-tooth gear using simple indexing?",
+    "options": [
+      "One turn plus five spaces on a 20-hole circle",
+      "Two turns plus five spaces on a 20-hole circle",
+      "Eight spaces on a 20-hole circle",
+      "One turn plus four spaces on a 20-hole circle"
+    ],
+    "key": "A",
+    "explanation": "The required crank rotation is 40/32 = 1.25 turns. A quarter turn corresponds to five spaces on the 20-hole circle.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-91",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Broaching",
+    "marks": 1,
+    "en": "What feature of a conventional progressive broach provides the cutting feed in a single linear stroke?",
+    "options": [
+      "The work must rotate once per tooth",
+      "The operator advances the work after each tooth",
+      "Every tooth has the same height and zero clearance",
+      "Successive teeth increase in height along the cutting portion"
+    ],
+    "key": "D",
+    "explanation": "The rise per tooth determines the incremental layer removed. The stroke brings progressively larger cutting teeth across the work.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-92",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Lathe operations",
+    "marks": 1,
+    "en": "An operator needs a regular raised diamond grip on a cylindrical handwheel rim with little intended loss of material. Which conventional lathe operation forms the pattern by plastic displacement?",
+    "options": [
+      "Form knurling",
+      "Facing",
+      "Counterboring",
+      "Parting"
+    ],
+    "key": "A",
+    "explanation": "Hardened patterned rollers impress the surface and displace metal into the raised texture. The other operations primarily remove stock.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-93",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Welding processes",
+    "marks": 1,
+    "en": "A fabrication specification calls for a nonconsumable tungsten electrode, inert shielding and independently controlled filler addition. Which process meets all three requirements?",
+    "options": [
+      "GTAW",
+      "Submerged arc welding",
+      "GMAW",
+      "Shielded metal arc welding"
+    ],
+    "key": "A",
+    "explanation": "Gas tungsten arc welding uses a tungsten electrode to sustain the arc. Filler, if needed, is supplied separately rather than through a consumable electrode wire.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-94",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Welding heat input",
+    "marks": 1,
+    "en": "An arc runs at 24 V and 180 A with travel speed 360 mm/min. If 75% of the electrical energy enters the joint, calculate net heat input per millimetre.",
+    "options": [
+      "405 J/mm",
+      "540 J/mm",
+      "900 J/mm",
+      "720 J/mm"
+    ],
+    "key": "B",
+    "explanation": "The net heating power is 24 × 180 × 0.75 = 3240 W. The travel speed is 6 mm/s, so the joint receives 540 J per millimetre.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-95",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Weld inspection",
+    "marks": 1,
+    "en": "Which inspection method can locate a fine crack open to the surface of a clean, nonporous aluminium weld without requiring ferromagnetism?",
+    "options": [
+      "Brinell hardness measurement",
+      "A tensile test of an unrelated coupon",
+      "Liquid penetrant testing",
+      "Magnetic particle testing"
+    ],
+    "key": "C",
+    "explanation": "A penetrant enters a surface-breaking flaw by capillary action and is drawn out by a developer. Magnetic particle testing requires a ferromagnetic workpiece.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-96",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Weld defects",
+    "marks": 1,
+    "en": "A weld cross-section shows an unfilled groove melted into the parent metal along the weld toe. Which defect does this describe?",
+    "options": [
+      "Undercut",
+      "Excess reinforcement",
+      "Slag inclusion",
+      "Root porosity"
+    ],
+    "key": "A",
+    "explanation": "Undercut is local loss of base metal at the edge of a weld that deposited metal has failed to fill. It reduces section and concentrates stress.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-97",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Joining methods",
+    "marks": 1,
+    "en": "A filler alloy melts at 650°C and flows by capillarity between closely fitted steel surfaces that remain solid. How is this joint classified?",
+    "options": [
+      "Fusion weld",
+      "Brazed joint",
+      "Soft-soldered joint",
+      "Autogenous weld"
+    ],
+    "key": "B",
+    "explanation": "The filler liquidus is above the conventional 450°C boundary while the parent surfaces remain below their melting point. This is brazing.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-98",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Submerged arc welding",
+    "marks": 1,
+    "en": "Why is conventional submerged arc welding well suited to long straight seams in the flat position but less convenient for overhead work?",
+    "options": [
+      "The work must be transparent to radiation",
+      "The arc requires direct sunlight",
+      "The process has no consumable wire",
+      "The arc and weld pool are covered by loose granular flux"
+    ],
+    "key": "D",
+    "explanation": "A granular flux blanket shields the arc and forms slag. Gravity helps retain that layer on a flat seam but complicates overhead use.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-99",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Joining processes",
+    "marks": 1,
+    "en": "Which process can join thin metal foils by high-frequency mechanical vibration under pressure without requiring bulk melting?",
+    "options": [
+      "Ultrasonic welding",
+      "Oxyfuel fusion welding",
+      "Submerged arc welding",
+      "Gas metal arc welding"
+    ],
+    "key": "A",
+    "explanation": "Relative vibratory motion disrupts surface films and creates intimate contact under pressure, producing a solid-state joint.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-100",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Weld testing",
+    "marks": 1,
+    "en": "A transverse guided bend test is performed on a welded coupon. Why is the root placed on the convex side in a root bend test?",
+    "options": [
+      "To expose root discontinuities under tensile strain",
+      "To measure electrode electrical resistance",
+      "To keep the root permanently in compression",
+      "To prevent any deformation near the root"
+    ],
+    "key": "A",
+    "explanation": "The outer convex fibres elongate during bending. Putting the root there tends to open lack-of-fusion defects or cracks for inspection.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-101",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Grinding wheels",
+    "marks": 1,
+    "en": "A grinding wheel retains blunt abrasive grains too long and develops a shiny surface despite open chip spaces. Which condition and corrective change best fit?",
+    "options": [
+      "Loading, choose a harder grade to trap chips",
+      "Loading, eliminate chip clearance",
+      "Unbalance, increase bond strength alone",
+      "Glazing, choose a softer grade for easier grain release"
+    ],
+    "key": "D",
+    "explanation": "Glazing occurs when worn grains remain bonded instead of exposing sharp edges. A softer grade releases them more readily. Loading refers to chips filling the spaces.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-102",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Wheel specification",
+    "marks": 1,
+    "en": "In the wheel marking A 46 K 5 V, which symbol indicates how strongly the bond retains the grains?",
+    "options": [
+      "V",
+      "46",
+      "K",
+      "5"
+    ],
+    "key": "C",
+    "explanation": "K is the grade symbol for grain retention. The number 46 indicates grit size, 5 indicates structure and V denotes vitrified bond.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-103",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Centreless grinding",
+    "marks": 1,
+    "en": "Which element mainly controls the rotation and axial progression of a cylindrical workpiece during through-feed centreless grinding?",
+    "options": [
+      "Grinding wheel guard",
+      "Stationary work-rest blade alone",
+      "Inclined regulating wheel",
+      "Wheel dresser"
+    ],
+    "key": "C",
+    "explanation": "The regulating wheel provides frictional drive and its inclination supplies an axial velocity component. The blade supports the work without imposing the feed.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-104",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Grinding speed",
+    "marks": 1,
+    "en": "A grinding wheel wears from 400 mm diameter to 320 mm while spindle speed remains constant. What percentage decrease occurs in its peripheral speed?",
+    "options": [
+      "36%",
+      "20%",
+      "25%",
+      "64%"
+    ],
+    "key": "B",
+    "explanation": "Surface speed equals πDN at fixed rotational speed. The diameter ratio is 320/400 = 0.8, leaving 80% of the original surface speed.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-105",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Abrasive finishing",
+    "marks": 1,
+    "en": "A cast-iron cylinder bore requires a cross-hatched finish capable of retaining lubricant. Which operation combines rotation and reciprocation of abrasive stones inside the bore?",
+    "options": [
+      "Honing",
+      "External centreless grinding",
+      "Wire brushing",
+      "Roller burnishing"
+    ],
+    "key": "A",
+    "explanation": "A honing head rotates while traversing axially. The intersecting abrasive paths produce the characteristic cross-hatch.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-106",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Surface finishing",
+    "marks": 1,
+    "en": "A precision optical flat is finished with fine loose abrasive particles between the component and a softer mating plate. Which process is being used?",
+    "options": [
+      "Hobbing",
+      "Broaching",
+      "Lapping",
+      "Shaping"
+    ],
+    "key": "C",
+    "explanation": "Lapping uses fine abrasive slurry and relative motion against a lap to remove small surface irregularities and improve form accuracy.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-107",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Coatings",
+    "marks": 1,
+    "en": "An aluminium instrument housing is treated electrochemically so its own surface becomes a thickened protective oxide layer. Which process is specified?",
+    "options": [
+      "Zinc electroplating",
+      "Metal spraying",
+      "Anodising",
+      "Hot-dip tinning"
+    ],
+    "key": "C",
+    "explanation": "The aluminium component serves as the anode and forms a controlled oxide film. The alternatives deposit a separate metallic layer.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-108",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Surface protection",
+    "marks": 1,
+    "en": "A steel sheet receives a phosphate conversion layer to improve subsequent paint adhesion. Which treatment is commonly associated with this coating?",
+    "options": [
+      "Anodising aluminium",
+      "Carburising",
+      "Flame hardening",
+      "Parkerising"
+    ],
+    "key": "D",
+    "explanation": "Parkerising reacts the steel surface with a phosphate treatment, forming a conversion coating suitable as a paint base.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-109",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Linear measurement",
+    "marks": 1,
+    "en": "A micrometer screw has pitch 0.5 mm and the thimble has 50 divisions. The sleeve shows 12.5 mm and the thimble reads 27 divisions. A closed reading shows +0.03 mm. Find the corrected dimension.",
+    "options": [
+      "12.77 mm",
+      "12.80 mm",
+      "12.74 mm",
+      "12.24 mm"
+    ],
+    "key": "C",
+    "explanation": "Each division represents 0.01 mm. The indicated dimension is 12.77 mm. Subtract the positive zero error of 0.03 mm.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-110",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Sine bar",
+    "marks": 1,
+    "en": "A 200 mm sine bar rests on gauge stacks of 65 mm and 15 mm under opposite rollers. What angle is set relative to the surface plate?",
+    "options": [
+      "18.97°",
+      "23.58°",
+      "14.04°",
+      "14.48°"
+    ],
+    "key": "D",
+    "explanation": "The height difference is 50 mm and the roller centre distance is the hypotenuse. The angle is arcsin(50/200), approximately 14.48°.",
+    "difficulty": "Advanced",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-111",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Comparators",
+    "marks": 1,
+    "en": "A comparator is zeroed on a 25.000 mm master. A part produces a pointer displacement of 9 mm in the direction of increasing size. Magnification is 1,500. Find the part size.",
+    "options": [
+      "25.006 mm",
+      "25.060 mm",
+      "25.009 mm",
+      "24.994 mm"
+    ],
+    "key": "A",
+    "explanation": "The actual increase is pointer movement divided by magnification, or 9/1500 = 0.006 mm. Add this positive deviation to the master size.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-112",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Slip gauges",
+    "marks": 1,
+    "en": "Why are two precision slip gauges wrung together when constructing a reference dimension?",
+    "options": [
+      "To plastically deform both gauge blocks",
+      "To obtain close face contact with minimal interfacial separation",
+      "To increase their combined length by a known air gap",
+      "To magnetise the measuring faces permanently"
+    ],
+    "key": "B",
+    "explanation": "Clean, flat gauge faces adhere when wrung, forming a stable assembly with very little separation. A significant air gap would bias the reference.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-113",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Dial indicators",
+    "marks": 1,
+    "en": "A dial indicator on a perfectly round eccentric journal records a maximum of +0.08 mm and minimum of −0.04 mm during one turn about the reference axis. Find the centre offset.",
+    "options": [
+      "0.06 mm",
+      "0.04 mm",
+      "0.12 mm",
+      "0.02 mm"
+    ],
+    "key": "A",
+    "explanation": "The peak-to-peak runout is 0.12 mm. For a circular section whose only error is eccentricity, total runout is twice the centre offset.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-114",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Surface texture",
+    "marks": 1,
+    "en": "At four equally weighted positions, the profile deviations from the mean line are +2, −4, +4 and −2 μm. What is the arithmetic mean roughness Ra for this discrete sample?",
+    "options": [
+      "4 μm",
+      "3 μm",
+      "3.16 μm",
+      "0 μm"
+    ],
+    "key": "B",
+    "explanation": "Ra averages absolute heights. Their sum is 12 μm, which gives 3 μm after division by four. Signed averaging would cancel the deviations.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-115",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Optical metrology",
+    "marks": 1,
+    "en": "An optical flat shows five fringe intervals from one edge of an air wedge to the other under normally incident light of wavelength 600 nm. What change in air-film thickness do these intervals represent?",
+    "options": [
+      "6.0 μm",
+      "0.3 μm",
+      "3.0 μm",
+      "1.5 μm"
+    ],
+    "key": "D",
+    "explanation": "In reflection the light traverses the film twice. Each complete fringe interval corresponds to a thickness change of half a wavelength, or 300 nm.",
+    "difficulty": "Advanced",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-116",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Profile projection",
+    "marks": 1,
+    "en": "An enlarged silhouette of a thread spans 48 mm over six complete pitch intervals on a projector screen. With 20× linear magnification, find actual pitch.",
+    "options": [
+      "0.4 mm",
+      "0.8 mm",
+      "2.4 mm",
+      "0.24 mm"
+    ],
+    "key": "A",
+    "explanation": "The projected pitch is 48/6 = 8 mm. Divide by the optical magnification of twenty to recover the actual spacing.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-117",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Pneumatic comparators",
+    "marks": 1,
+    "en": "In a back-pressure air gauge supplied through a fixed restriction, what generally happens when the clearance between the measuring nozzle and the work decreases within its useful range?",
+    "options": [
+      "The supply restriction disappears",
+      "Back pressure rises as discharge is restricted",
+      "Nozzle pressure must remain atmospheric",
+      "Back pressure falls because the exit opens"
+    ],
+    "key": "B",
+    "explanation": "A smaller exit area restricts flow to the atmosphere. The pressure drop across the upstream restriction falls, leaving greater pressure in the measuring chamber.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-118",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Fluid properties",
+    "marks": 1,
+    "en": "A sealed chamber of liquid experiences a pressure rise of 3 MPa. Its volume falls from 20.00 litres to 19.97 litres at constant temperature. Estimate its bulk modulus using the initial volume.",
+    "options": [
+      "2 GPa",
+      "4.5 GPa",
+      "0.5 GPa",
+      "20 GPa"
+    ],
+    "key": "A",
+    "explanation": "The fractional contraction is 0.03/20 = 0.0015. Dividing the pressure rise by that strain gives 2000 MPa, or 2 GPa.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-119",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Fluid mechanics",
+    "marks": 1,
+    "en": "A plate of area 0.25 m² slides at 0.8 m/s over a fixed surface separated by a 0.5 mm film of Newtonian oil. If the velocity profile is linear and viscosity is 0.1 Pa·s, what viscous force acts on the plate?",
+    "options": [
+      "80 N",
+      "160 N",
+      "40 N",
+      "20 N"
+    ],
+    "key": "C",
+    "explanation": "The velocity gradient is 0.8/0.0005 = 1600 per second. Multiplying by viscosity gives shear stress 160 Pa, which acts on one quarter square metre.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-120",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Surface tension",
+    "marks": 1,
+    "en": "For the same radius and surface tension, how does the excess pressure inside a thin soap bubble in air compare with that inside a liquid droplet in air?",
+    "options": [
+      "Both have the same excess pressure",
+      "The droplet has twice the excess pressure",
+      "The bubble has twice the excess pressure",
+      "The bubble has four times the excess pressure"
+    ],
+    "key": "C",
+    "explanation": "A droplet has one interface and pressure rise 2σ/r. The thin bubble has two interfaces giving approximately 4σ/r.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-121",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Hydraulic systems",
+    "marks": 1,
+    "en": "A hydraulic press has piston diameters 25 mm and 150 mm. A force of 200 N acts on the smaller piston. If actual output force is 90% of ideal, find that force.",
+    "options": [
+      "6.48 kN",
+      "1.08 kN",
+      "7.20 kN",
+      "5.40 kN"
+    ],
+    "key": "A",
+    "explanation": "Pressure transmission multiplies force by the area ratio, which is 6² = 36. Apply the 0.9 factor to the ideal 7200 N.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-122",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Pressure measurement",
+    "marks": 1,
+    "en": "A U-tube with mercury measures the pressure difference between two water pipes at the same elevation. Mercury levels differ by 100 mm. Take mercury specific gravity 13.6 and g = 9.81 m/s². What is the pressure difference?",
+    "options": [
+      "12.36 kPa",
+      "13.34 kPa",
+      "0.981 kPa",
+      "14.32 kPa"
+    ],
+    "key": "A",
+    "explanation": "The water above the mercury offsets part of its head. Use the density difference (13.6 − 1) × 1000 times 9.81 times 0.1 m.",
+    "difficulty": "Advanced",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-123",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Flow similarity",
+    "marks": 1,
+    "en": "A water model uses a pipe of one fifth the prototype diameter. If the same water at the same temperature is used in both, which model velocity matches prototype Reynolds number for a prototype velocity of 0.6 m/s?",
+    "options": [
+      "0.12 m/s",
+      "1.34 m/s",
+      "3 m/s",
+      "15 m/s"
+    ],
+    "key": "C",
+    "explanation": "With unchanged kinematic viscosity Reynolds similarity requires equal products of velocity and diameter. Reducing diameter fivefold requires five times the velocity.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-124",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Flow measurement",
+    "marks": 1,
+    "en": "A Pitot-static tube in water records a stagnation pressure 18 kPa above static pressure. With density 1000 kg/m³ and unit calibration coefficient, determine local speed.",
+    "options": [
+      "9 m/s",
+      "6 m/s",
+      "18 m/s",
+      "3 m/s"
+    ],
+    "key": "B",
+    "explanation": "The differential equals dynamic pressure ρv²/2. Solving gives the square root of 36000/1000, or 6 m/s.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-125",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Venturimeters",
+    "marks": 1,
+    "en": "For an ideal horizontal venturimeter carrying incompressible liquid, throat area is half the inlet area. What is the inlet-to-throat pressure head drop expressed in terms of the inlet velocity head h?",
+    "options": [
+      "2h",
+      "3h",
+      "4h",
+      "0.75h"
+    ],
+    "key": "B",
+    "explanation": "Continuity doubles speed at the throat, raising velocity head from h to 4h. Bernoulli’s equation requires a pressure head reduction of 3h.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-126",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Jet momentum",
+    "marks": 1,
+    "en": "A water jet at 20 m/s strikes a stationary flat plate normally. The flow of 0.015 m³/s leaves tangentially along the plate. What normal force does the water exert? Use density 1000 kg/m³.",
+    "options": [
+      "30 N",
+      "600 N",
+      "300 N",
+      "150 N"
+    ],
+    "key": "C",
+    "explanation": "The mass rate is 15 kg/s. Its normal component of velocity falls from 20 m/s to zero, so the momentum transfer is 300 N.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-127",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Centrifugal pumps",
+    "marks": 1,
+    "en": "A centrifugal pump has impeller outlet speed 24 m/s and absolute outlet whirl component 15 m/s. Inlet whirl is zero and measured manometric head is 30 m. Take g = 9.81 m/s². Find manometric efficiency.",
+    "options": [
+      "90%",
+      "65.4%",
+      "81.75%",
+      "73.58%"
+    ],
+    "key": "C",
+    "explanation": "Euler work per unit mass is 24 × 15 = 360 J/kg. Actual head represents 9.81 × 30 = 294.3 J/kg, giving the ratio 0.8175.",
+    "difficulty": "Advanced",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-128",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Pump performance",
+    "marks": 1,
+    "en": "A pump’s volumetric, hydraulic and mechanical efficiencies are 96%, 85% and 90%. Under the multiplicative efficiency model, what shaft input is required for 18.36 kW of useful hydraulic output?",
+    "options": [
+      "25 kW",
+      "21.6 kW",
+      "24 kW",
+      "22.5 kW"
+    ],
+    "key": "A",
+    "explanation": "The product of the three efficiencies is 0.7344. Divide 18.36 by that product to obtain 25 kW.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-129",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Cavitation",
+    "marks": 1,
+    "en": "A pump draws from an open tank. Atmospheric pressure head is 10.2 m of liquid, vapour pressure head is 2.0 m, the pump is 3.0 m above the surface and suction losses are 1.2 m. What is the available net positive suction head?",
+    "options": [
+      "8.0 m",
+      "4.0 m",
+      "6.4 m",
+      "7.0 m"
+    ],
+    "key": "B",
+    "explanation": "Starting with atmospheric head, subtract suction lift, friction loss and vapour pressure head. The remaining margin is 10.2 − 3.0 − 1.2 − 2.0 = 4.0 m.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-130",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Production planning",
+    "marks": 1,
+    "en": "A planner has already chosen the machines and sequence for each part. The next task is to assign start and finish times subject to machine capacity. Which production-control function is this?",
+    "options": [
+      "Dispatching",
+      "Expediting",
+      "Scheduling",
+      "Routing"
+    ],
+    "key": "C",
+    "explanation": "Routing determines the path of work. Scheduling assigns times, dispatching authorises work to begin and expediting follows up progress.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-131",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Job analysis",
+    "marks": 1,
+    "en": "A document lists the minimum education, experience and physical abilities needed by the person occupying a job. Which output of job analysis is it?",
+    "options": [
+      "Machine loading chart",
+      "Job specification",
+      "Process route sheet",
+      "Job description limited to duties"
+    ],
+    "key": "B",
+    "explanation": "A job specification describes the qualifications of the person. A job description concentrates on the work and responsibilities of the position.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-132",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Motivation",
+    "marks": 1,
+    "en": "Under Herzberg’s two-factor model, which intervention is a motivator that can enhance satisfaction rather than a hygiene factor controlling dissatisfaction?",
+    "options": [
+      "Greater responsibility for completing a whole task",
+      "Revised company rules",
+      "Improved workplace lighting",
+      "More predictable employment security"
+    ],
+    "key": "A",
+    "explanation": "Responsibility and achievement relate to the content of the work. Administration, conditions and security are treated as contextual hygiene factors.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-133",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "PERT",
+    "marks": 1,
+    "en": "An activity has optimistic, most likely and pessimistic durations of 3, 6 and 15 days. Under the conventional PERT approximation, what are the expected duration and variance?",
+    "options": [
+      "7 days and 4 days²",
+      "7 days and 2 days²",
+      "6 days and 4 days²",
+      "8 days and 2 days²"
+    ],
+    "key": "A",
+    "explanation": "The weighted mean is (3 + 4 × 6 + 15)/6 = 7 days. The range divided by six is 2 days, whose square gives variance 4.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-134",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Project networks",
+    "marks": 1,
+    "en": "A project consists of two parallel paths with durations of 16 and 14 days. They share only the start and finish milestones. An activity unique to the longer path is shortened by three days and one unique to the shorter path is lengthened by one day. How does project duration change?",
+    "options": [
+      "Rises by one day",
+      "Falls by three days",
+      "Falls by two days",
+      "Falls by one day"
+    ],
+    "key": "D",
+    "explanation": "After the changes the two path lengths are 13 and 15 days. The formerly shorter path now controls completion, reducing duration from 16 to 15 days.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-135",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Inventory control",
+    "marks": 1,
+    "en": "Annual demand and ordering cost per order are unchanged. Annual holding cost per unit rises by 44%. Under the basic EOQ model what happens to the previous optimum order of 600 units?",
+    "options": [
+      "It falls to 416.67 units",
+      "It rises to 720 units",
+      "It falls to 500 units",
+      "It falls to 336 units"
+    ],
+    "key": "C",
+    "explanation": "EOQ varies inversely with the square root of holding cost. Divide 600 by √1.44 = 1.2 to obtain the revised order quantity.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-136",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Inventory classification",
+    "marks": 1,
+    "en": "Four spare parts have annual usage and unit costs as follows. Which has the highest annual consumption value for ABC ranking?",
+    "options": [
+      "2,000 units at ₹50 each",
+      "120 units at ₹900 each",
+      "500 units at ₹210 each",
+      "40 units at ₹2,500 each"
+    ],
+    "key": "B",
+    "explanation": "The 120-unit part costs ₹108000 annually. The 500-unit part costs ₹105000, and each remaining item accounts for ₹100000. The 120-unit item ranks highest.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-137",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Stores records",
+    "marks": 1,
+    "en": "A bin card opens with 260 units. It records receipts of 140 units, issues of 185 units and a return of 15 unused units from production to stores. A physical check finds 224 units. What discrepancy exists?",
+    "options": [
+      "Shortage of 6 units",
+      "Surplus of 9 units",
+      "Surplus of 6 units",
+      "Shortage of 21 units"
+    ],
+    "key": "A",
+    "explanation": "The return increases stock. Book balance is 260 + 140 − 185 + 15 = 230. The count is six below that balance.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-138",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Break-even analysis",
+    "marks": 1,
+    "en": "A component sells for ₹450 and incurs ₹270 variable cost. Annual fixed cost is ₹540,000. At planned sales of 4,000 units, what is the margin of safety as a percentage of planned sales?",
+    "options": [
+      "40%",
+      "25%",
+      "33.33%",
+      "75%"
+    ],
+    "key": "B",
+    "explanation": "Unit contribution is ₹180, so break-even occurs at 3000 units. The surplus 1000 units divided by planned sales of 4000 is 25%.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-139",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Materials handling",
+    "marks": 1,
+    "en": "A conveyor moves uniformly spaced carriers at 0.6 m/s. Carrier pitch is 1.2 m and every loaded carrier holds 25 kg. With 80% of carrier positions loaded, what is the average throughput?",
+    "options": [
+      "45 t/h",
+      "18 t/h",
+      "28.8 t/h",
+      "36 t/h"
+    ],
+    "key": "D",
+    "explanation": "Half a carrier passes per second. Multiplying by 0.8 and 25 kg gives 10 kg/s, equivalent to 36 tonnes per hour.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-140",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Reorder policy",
+    "marks": 1,
+    "en": "A store consumes 40 units per working day. Lead time is six working days and safety stock is 75 units. Under continuous review, a delivery of 100 units is outstanding and 190 are on hand with no backorders. How far below the reorder point is the inventory position?",
+    "options": [
+      "25 units",
+      "125 units",
+      "50 units",
+      "75 units"
+    ],
+    "key": "A",
+    "explanation": "The reorder point is 40 × 6 + 75 = 315. Inventory position includes outstanding orders, so it is 190 + 100 = 290. The gap is 25 units.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-141",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Thermodynamics",
+    "marks": 1,
+    "en": "A heat engine running in a cycle rejects 420 kJ to its sink while delivering 180 kJ of net work per cycle. If it runs at five cycles per minute, what is the average rate of heat supplied?",
+    "options": [
+      "50 kW",
+      "35 kW",
+      "15 kW",
+      "20 kW"
+    ],
+    "key": "A",
+    "explanation": "Over a complete cycle stored energy returns to its initial value. The source supplies 420 + 180 = 600 kJ per cycle, or 3000 kJ per minute. Divide by 60 for kilowatts.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-142",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Perfect gases",
+    "marks": 1,
+    "en": "A rigid tank holds air at 500 kPa absolute and 300 K. After some air escapes, the remaining air reaches 400 kPa absolute and 320 K. What percentage of the original mass escaped, assuming ideal behaviour?",
+    "options": [
+      "15%",
+      "20%",
+      "33.33%",
+      "25%"
+    ],
+    "key": "D",
+    "explanation": "At constant volume the mass ratio is the pressure ratio times the inverse temperature ratio. The remainder is (400/500)(300/320) = 0.75 of the initial mass.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-143",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Polytropic processes",
+    "marks": 1,
+    "en": "A gas expands from 0.2 m³ at 600 kPa to 0.5 m³ at 200 kPa along a polytropic path. Without using a stated index, estimate the boundary work done by the gas.",
+    "options": [
+      "20 kJ",
+      "100.5 kJ",
+      "183.3 kJ",
+      "120 kJ"
+    ],
+    "key": "B",
+    "explanation": "From pVⁿ constant, n = ln 3/ln 2.5, about 1.199. Work is (p₂V₂ − p₁V₁)/(1 − n) = −20/(1 − n) kJ, about 100.5 kJ.",
+    "difficulty": "Advanced",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-144",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Throttling",
+    "marks": 1,
+    "en": "A refrigerant enters an insulated expansion valve at specific enthalpy 230 kJ/kg. At the exit pressure, saturated liquid and vapour enthalpies are 170 and 410 kJ/kg. Neglect changes in kinetic and potential energy. What fraction by mass emerges as vapour?",
+    "options": [
+      "0.25",
+      "0.56",
+      "0.14",
+      "0.75"
+    ],
+    "key": "A",
+    "explanation": "Throttling preserves the stream enthalpy. The liquid reference accounts for 170 kJ/kg. The remaining 60 kJ/kg divided by latent enthalpy 240 kJ/kg gives quality 0.25.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-145",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Heat conduction",
+    "marks": 1,
+    "en": "A plane wall consists of 100 mm brick with k = 0.5 W/(m·K) and 50 mm insulation with k = 0.05 W/(m·K). The outer faces differ by 36 K. Find the steady temperature drop through the brick alone.",
+    "options": [
+      "12 K",
+      "30 K",
+      "6 K",
+      "18 K"
+    ],
+    "key": "C",
+    "explanation": "The per-area resistances are 0.2 and 1.0 m²·K/W. Brick accounts for one sixth of total resistance and therefore one sixth of the temperature drop.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-146",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Thermal radiation",
+    "marks": 1,
+    "en": "A small black surface initially at 600 K radiates to large black surroundings at 300 K. If the surface cools to 450 K, what fraction of the initial net radiative power remains?",
+    "options": [
+      "5/16",
+      "81/256",
+      "13/48",
+      "1/2"
+    ],
+    "key": "C",
+    "explanation": "The net power scales with the difference of fourth powers. In units of 150 K the ratio is (3⁴ − 2⁴)/(4⁴ − 2⁴) = 65/240 = 13/48.",
+    "difficulty": "Advanced",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-147",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Air-standard cycles",
+    "marks": 1,
+    "en": "Two air-standard cycles start compression at the same conditions and use the same compression ratio. One adds heat at constant volume and the other at constant pressure. During the latter’s heat addition, temperature doubles from 800 K to 1600 K. What are the volume ratios at the end versus start of heat addition for the first and second cycles respectively?",
+    "options": [
+      "1 and 1",
+      "1 and 2",
+      "2 and 1",
+      "1 and 0.5"
+    ],
+    "key": "B",
+    "explanation": "Otto heat addition holds volume fixed. Diesel heat addition holds pressure fixed, so the ideal-gas volume ratio equals the absolute temperature ratio 1600/800.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-148",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Engine performance",
+    "marks": 1,
+    "en": "A four-cylinder four-stroke engine at 1,800 rpm develops indicated work of 450 J per cylinder per cycle. If its brake power is 21.6 kW, what is its mechanical efficiency?",
+    "options": [
+      "90%",
+      "40%",
+      "75%",
+      "80%"
+    ],
+    "key": "D",
+    "explanation": "Each cylinder completes 15 cycles per second. Four cylinders develop 4 × 15 × 450 = 27000 W indicated. The ratio 21.6/27 gives 80%.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-149",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Compressors",
+    "marks": 1,
+    "en": "A two-stage air compressor with perfect intercooling takes air at 1 bar absolute and delivers it at 16 bar absolute. With identical stage characteristics and negligible pressure losses, what intermediate absolute pressure minimises compression work?",
+    "options": [
+      "8 bar",
+      "4 bar",
+      "2 bar",
+      "8.5 bar"
+    ],
+    "key": "B",
+    "explanation": "Minimum work occurs at equal stage pressure ratios. Solving p/1 = 16/p gives p = 4 bar absolute, the geometric mean of the limits.",
+    "difficulty": "Standard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "RRB_JE_ME-01-150",
+    "section": "Mechanical and Allied Engineering",
+    "type": "MCQ",
+    "topic": "Refrigeration",
+    "marks": 1,
+    "en": "A vapour-compression plant has refrigerant enthalpies of 390 kJ/kg at compressor inlet, 430 kJ/kg at compressor outlet and 250 kJ/kg at condenser outlet. With ideal throttling and negligible line losses, find the refrigeration COP.",
+    "options": [
+      "2.5",
+      "4.5",
+      "3.5",
+      "5.6"
+    ],
+    "key": "C",
+    "explanation": "Throttling preserves the 250 kJ/kg enthalpy. The evaporator absorbs 390 − 250 = 140 kJ/kg and the compressor adds 40 kJ/kg. Their ratio gives a COP of 3.5.",
+    "difficulty": "Hard",
+    "syllabus": "CEN 05/2025 Annexure VII-D · Mechanical and Allied Engineering",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  }
+]

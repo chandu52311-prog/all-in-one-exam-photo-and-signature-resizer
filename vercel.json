@@ -1,0 +1,11 @@
+{
+  "buildCommand": "node build-public.cjs",
+  "outputDirectory": "dist",
+  "redirects": [
+    {
+      "source": "/terms.html",
+      "destination": "/terms-and-conditions.html",
+      "permanent": true
+    }
+  ]
+}

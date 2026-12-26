@@ -1,0 +1,1602 @@
+[
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-1",
+    "section": "Reasoning",
+    "type": "MCQ",
+    "topic": "Linear arrangement",
+    "marks": 1,
+    "en": "Six desks numbered 1 to 6 from the door seat A to F. A sits two places before B. C and D occupy desks 2 and 5 respectively. E sits later than B. Who must occupy desk 1?",
+    "options": [
+      "E",
+      "B",
+      "A",
+      "F",
+      "Cannot be fixed"
+    ],
+    "key": "C",
+    "explanation": "The free positions are 1,3,4,6. The possible A and B pairs are (1,3) and (4,6). E needs a later desk, ruling out the second pair.",
+    "difficulty": "Hard",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-2",
+    "section": "Reasoning",
+    "type": "MCQ",
+    "topic": "Circular arrangement",
+    "marks": 1,
+    "en": "Six friends sit at equal intervals around a circular table. P faces S across the centre. Q is immediately clockwise of P and R is immediately counterclockwise of S. T is opposite Q. Counting clockwise from R, how many seats are passed before reaching the sixth friend U, excluding both endpoints?",
+    "options": [
+      "2",
+      "0",
+      "1",
+      "4",
+      "3"
+    ],
+    "key": "A",
+    "explanation": "Fix P at position zero. Q,R,S,T,U then occupy positions 1,2,3,4,5 clockwise. S and T lie between R and U.",
+    "difficulty": "Advanced",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-3",
+    "section": "Reasoning",
+    "type": "MCQ",
+    "topic": "Scheduling",
+    "marks": 1,
+    "en": "Four reports J,K,L,M are filed on different days from Monday through Thursday. K comes after J, L immediately before M and M before K. How many possible filing orders exist?",
+    "options": [
+      "3",
+      "4",
+      "1",
+      "6",
+      "2"
+    ],
+    "key": "E",
+    "explanation": "K must follow all three others. The remaining slots contain the block LM and the single J. Their two orders give LMJK and JLMK.",
+    "difficulty": "Advanced",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-4",
+    "section": "Reasoning",
+    "type": "MCQ",
+    "topic": "Floor puzzle",
+    "marks": 1,
+    "en": "On floors 1 through 7, a bank occupies two floors exactly three floors apart in floor number. A clinic occupies the middle floor of the building. Neither bank floor is adjacent to the clinic or on the ground-level floor 1. Which pair can the bank use if floor 4 is also forbidden?",
+    "options": [
+      "4 and 7",
+      "No pair fits",
+      "3 and 6",
+      "2 and 5",
+      "2 and 6"
+    ],
+    "key": "B",
+    "explanation": "Removing floors 1,3,4,5 leaves only 2,6,7. Their pairwise differences are 4,5 and 1. None is three.",
+    "difficulty": "Advanced",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-5",
+    "section": "Reasoning",
+    "type": "MCQ",
+    "topic": "Selection",
+    "marks": 1,
+    "en": "A three-member panel is selected from P,Q,R,S,T. Exactly one of P and Q is selected. R can serve only with S. T cannot serve with Q. Which person is on every valid panel?",
+    "options": [
+      "Q",
+      "T",
+      "S",
+      "P",
+      "R"
+    ],
+    "key": "C",
+    "explanation": "Two members must come from R,S,T. Omitting S would require R with T, violating the rule for R. Both PQ alternatives can work with RS and P can also serve with ST.",
+    "difficulty": "Advanced",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-6",
+    "section": "Reasoning",
+    "type": "MCQ",
+    "topic": "Inequalities",
+    "marks": 1,
+    "en": "Given A ≥ B > C = D ≤ E < F, which relation cannot be true?",
+    "options": [
+      "B = F",
+      "C = E",
+      "A ≤ D",
+      "A < F",
+      "B > E"
+    ],
+    "key": "C",
+    "explanation": "A is at least B and B strictly exceeds C, which equals D. Thus A must exceed D. E and F have no fixed upper bound relative to B.",
+    "difficulty": "Hard",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-7",
+    "section": "Reasoning",
+    "type": "MCQ",
+    "topic": "Syllogisms",
+    "marks": 1,
+    "en": "Some ledgers are bound. All bound items are numbered. No numbered item is disposable. Which intersection is guaranteed to be nonempty?",
+    "options": [
+      "Unnumbered items and bound items",
+      "Ledgers and unnumbered items",
+      "Disposable items and ledgers",
+      "Ledgers and nondisposable items",
+      "Disposable items and numbered items"
+    ],
+    "key": "D",
+    "explanation": "Take any bound ledger guaranteed by the first premise. It must have a number and therefore cannot be disposable. The premises do not require any unnumbered ledger.",
+    "difficulty": "Hard",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-8",
+    "section": "Reasoning",
+    "type": "MCQ",
+    "topic": "Coded relations",
+    "marks": 1,
+    "en": "In a family code X @ Y means X is the father of Y. X # Y means X is the sister of Y. X % Y means X is the mother of Y. In P # Q @ R % S, how is Q related to S?",
+    "options": [
+      "Father",
+      "Brother",
+      "Paternal grandfather",
+      "Maternal uncle",
+      "Maternal grandfather"
+    ],
+    "key": "E",
+    "explanation": "Read the chain from S. R is the mother of S and Q is the father of R. P's relation is unnecessary for identifying the maternal grandfather.",
+    "difficulty": "Standard",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-9",
+    "section": "Reasoning",
+    "type": "MCQ",
+    "topic": "Direction sense",
+    "marks": 1,
+    "en": "Two couriers leave the same branch. One goes 9 km north and 5 km east. The other goes 3 km south and 10 km east. What is their straight-line separation?",
+    "options": [
+      "17 km",
+      "12 km",
+      "13 km",
+      "15 km",
+      "14 km"
+    ],
+    "key": "C",
+    "explanation": "The north-south separation is 12 km while the east-west separation is 5 km. The diagonal is √(144+25)=13 km.",
+    "difficulty": "Standard",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-10",
+    "section": "Reasoning",
+    "type": "MCQ",
+    "topic": "Ranking",
+    "marks": 1,
+    "en": "Meera ranks 14th in a list without ties. Four people above her and six below withdraw. She is then 17th from the bottom. How many people were originally listed?",
+    "options": [
+      "35",
+      "40",
+      "36",
+      "33",
+      "37"
+    ],
+    "key": "C",
+    "explanation": "Her new rank from the top is ten. With 17th from below the remaining total is 10+17−1=26. Restore ten withdrawals to get 36.",
+    "difficulty": "Hard",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-11",
+    "section": "Reasoning",
+    "type": "MCQ",
+    "topic": "Code language",
+    "marks": 1,
+    "en": "In a substitution code each distinct word has a distinct token and token order is arbitrary. “fresh green tea” is “mu da si”, “green tea leaves” is “si ro da”, and “tea cup” is “da ke”. Which token means green?",
+    "options": [
+      "mu",
+      "si",
+      "ro",
+      "ke",
+      "da"
+    ],
+    "key": "B",
+    "explanation": "The last phrase shares only tea with the first, identifying da. The other common token between the first two phrases must therefore be green.",
+    "difficulty": "Standard",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-12",
+    "section": "Reasoning",
+    "type": "MCQ",
+    "topic": "Input output",
+    "marks": 1,
+    "en": "A machine repeatedly moves the largest remaining number to the front of the unprocessed suffix and keeps the relative order of the others. On input 18,32,11,27,45,19, which number is fourth after two steps?",
+    "options": [
+      "32",
+      "18",
+      "27",
+      "11",
+      "19"
+    ],
+    "key": "D",
+    "explanation": "Moving 45 then 32 yields the fixed prefix 45,32. The remaining suffix is 18,11,27,19, so its second item is fourth overall.",
+    "difficulty": "Hard",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-13",
+    "section": "Reasoning",
+    "type": "MCQ",
+    "topic": "Alphabet test",
+    "marks": 1,
+    "en": "Write the distinct letters of TRANSACTION once each in alphabetical order. Remove the vowels A,E,I,O,U. Which letter is second from the right?",
+    "options": [
+      "T",
+      "C",
+      "S",
+      "R",
+      "N"
+    ],
+    "key": "C",
+    "explanation": "The distinct letters are A,C,I,N,O,R,S,T. Removing vowels leaves C,N,R,S,T, with S immediately before T.",
+    "difficulty": "Standard",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-14",
+    "section": "Reasoning",
+    "type": "MCQ",
+    "topic": "Logical implication",
+    "marks": 1,
+    "en": "A branch releases funds only after verification. Verification requires an identity check. Funds were released for account X. Which conclusion is justified?",
+    "options": [
+      "Verification is sufficient for release.",
+      "No other account was verified.",
+      "An identity check was completed for X.",
+      "Every checked account received funds.",
+      "The identity check came after release."
+    ],
+    "key": "C",
+    "explanation": "Release implies prior verification and that implies the identity check. Reversing either implication would claim sufficiency without support.",
+    "difficulty": "Standard",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-15",
+    "section": "Reasoning",
+    "type": "MCQ",
+    "topic": "Data sufficiency",
+    "marks": 1,
+    "en": "In a row of distinct heights A,B,C,D, who is tallest? I: A is taller than B and C. II: D is shorter than B but taller than C. Decide which information suffices.",
+    "options": [
+      "Even together insufficient",
+      "Either alone",
+      "II alone",
+      "Both together only",
+      "I alone"
+    ],
+    "key": "D",
+    "explanation": "I leaves D unrestricted. II leaves A unrestricted. Together they place A above B, which is above D and C, fixing the tallest.",
+    "difficulty": "Advanced",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-16",
+    "section": "Reasoning",
+    "type": "MCQ",
+    "topic": "Stack ordering",
+    "marks": 1,
+    "en": "Files H,J,K,L enter a stack in that order, with removals allowed between arrivals. Which proposed removal order is impossible?",
+    "options": [
+      "J K L H",
+      "L K J H",
+      "K H J L",
+      "H J K L",
+      "J H L K"
+    ],
+    "key": "C",
+    "explanation": "Removing K first leaves J above H. The next removal cannot be H, even if L is added. Each alternative can be formed by popping only the current top.",
+    "difficulty": "Advanced",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-17",
+    "section": "Reasoning",
+    "type": "MCQ",
+    "topic": "Venn reasoning",
+    "marks": 1,
+    "en": "In a staff group, every auditor knows Excel. Some auditors teach. Nobody who teaches works nights. Which conclusion must hold even if every nonteacher works nights?",
+    "options": [
+      "No auditor works nights.",
+      "Some night workers teach.",
+      "All Excel users teach.",
+      "All teachers audit.",
+      "Some Excel users do not work nights."
+    ],
+    "key": "E",
+    "explanation": "A teaching auditor belongs to the Excel group and is excluded from night work. No premise determines all other Excel users or auditors.",
+    "difficulty": "Hard",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-18",
+    "section": "Reasoning",
+    "type": "MCQ",
+    "topic": "Constraint count",
+    "marks": 1,
+    "en": "Four interviewees A,B,C,D receive different slots 1 to 4. A must be somewhere before B, and C must be somewhere before D. How many orders put A and B in consecutive slots?",
+    "options": [
+      "6",
+      "1",
+      "3",
+      "2",
+      "4"
+    ],
+    "key": "C",
+    "explanation": "Treat AB as one fixed block. Choose its starting position from 1,2,3. The remaining slots are uniquely filled by C then D.",
+    "difficulty": "Advanced",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-19",
+    "section": "Reasoning",
+    "type": "MCQ",
+    "topic": "Calendar logic",
+    "marks": 1,
+    "en": "A team meets every ninth day, starting with a Wednesday meeting. On which weekday is the tenth meeting?",
+    "options": [
+      "Saturday",
+      "Monday",
+      "Tuesday",
+      "Thursday",
+      "Sunday"
+    ],
+    "key": "E",
+    "explanation": "The tenth meeting follows nine intervals of nine days. Since 81 leaves remainder four on division by seven, move four weekdays ahead from Wednesday.",
+    "difficulty": "Standard",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-20",
+    "section": "Reasoning",
+    "type": "MCQ",
+    "topic": "Conditional reasoning",
+    "marks": 1,
+    "en": "Exactly one of servers U and V is online. If U is online then W is offline. If V is online then W is online. How many consistent online/offline triples are possible?",
+    "options": [
+      "2",
+      "3",
+      "1",
+      "4",
+      "6"
+    ],
+    "key": "A",
+    "explanation": "Choose U alone among U,V and W must be off. Choose V instead and W must be on. Each choice fixes the remaining state uniquely.",
+    "difficulty": "Advanced",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-21",
+    "section": "Reasoning",
+    "type": "MCQ",
+    "topic": "Order reconstruction",
+    "marks": 1,
+    "en": "A five-digit pass number uses 1,2,3,4,5 once each. The even digits are adjacent in increasing order. Digit 3 is first and digit 1 follows 5 immediately. What is the largest possible number?",
+    "options": [
+      "35241",
+      "34125",
+      "32451",
+      "35421",
+      "35124"
+    ],
+    "key": "E",
+    "explanation": "The two blocks after 3 are 24 and 51. Leading with 51 makes the larger number. The other valid order gives 32451.",
+    "difficulty": "Advanced",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-22",
+    "section": "Reasoning",
+    "type": "MCQ",
+    "topic": "Symbol substitution",
+    "marks": 1,
+    "en": "Replace every plus sign with multiplication and every multiplication sign with subtraction simultaneously. Evaluate 18 × 3 + 4 × 2 using ordinary precedence after replacement.",
+    "options": [
+      "12",
+      "6",
+      "58",
+      "10",
+      "4"
+    ],
+    "key": "E",
+    "explanation": "The new expression is 18−3×4−2. Multiplication gives twelve before either subtraction, leaving four.",
+    "difficulty": "Standard",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-23",
+    "section": "Reasoning",
+    "type": "MCQ",
+    "topic": "Analogy",
+    "marks": 1,
+    "en": "The transformation from CAB to 312 concatenates the alphabet positions of the letters in order. Which word maps to 5144?",
+    "options": [
+      "EID",
+      "DNE",
+      "EAD",
+      "AND",
+      "END"
+    ],
+    "key": "E",
+    "explanation": "END gives E=5, N=14 and D=4. EAD and EID instead give 514 and 594. Checking the listed words removes ambiguity about digit boundaries.",
+    "difficulty": "Hard",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-24",
+    "section": "Reasoning",
+    "type": "MCQ",
+    "topic": "Assumptions",
+    "marks": 1,
+    "en": "A manager proposes moving the lunch break to reduce queues without changing staff hours. Which assumption is essential for this change alone to help?",
+    "options": [
+      "Every transaction takes exactly a minute.",
+      "The building needs more space.",
+      "The timing of available staff relative to demand matters.",
+      "No employee eats lunch.",
+      "All customers arrive together."
+    ],
+    "key": "C",
+    "explanation": "Changing the break redistributes capacity across time. If queueing were unaffected by when staff were available, this change could not reduce it.",
+    "difficulty": "Advanced",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-25",
+    "section": "Reasoning",
+    "type": "MCQ",
+    "topic": "Contradictions",
+    "marks": 1,
+    "en": "A signed record states exactly two of R,S,T attended. R and S each claim that T was absent. An independent record confirms S was absent. Assuming both records are accurate, which statement follows?",
+    "options": [
+      "Only S's claim is true.",
+      "Only R's claim is true.",
+      "Both claims about T are false.",
+      "Attendance is undetermined.",
+      "Both claims are true."
+    ],
+    "key": "C",
+    "explanation": "With S absent the two attendees must be R and T. Both claims assert the same false statement, regardless of who made them.",
+    "difficulty": "Advanced",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-26",
+    "section": "Reasoning",
+    "type": "MCQ",
+    "topic": "Matrix arrangement",
+    "marks": 1,
+    "en": "Boxes A,B,C,D fill a 2 by 2 grid. A lies directly above B, C is diagonally opposite B and D is in the right column. Which box is at the top right?",
+    "options": [
+      "B",
+      "Cannot be determined",
+      "C",
+      "D",
+      "A"
+    ],
+    "key": "C",
+    "explanation": "A and B fill one column. D being on the right forces A above B on the left. The diagonal opposite bottom-left B is top-right C.",
+    "difficulty": "Hard",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-27",
+    "section": "Reasoning",
+    "type": "MCQ",
+    "topic": "Data interpretation",
+    "marks": 1,
+    "en": "A counter serves tokens 1 to 36 in order except that every multiple of four is redirected before service. Which token is the 20th actually served?",
+    "options": [
+      "24",
+      "27",
+      "26",
+      "28",
+      "25"
+    ],
+    "key": "C",
+    "explanation": "Six complete groups of four supply eighteen customers through token 24. Tokens 25 and 26 then supply customers nineteen and twenty.",
+    "difficulty": "Hard",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-28",
+    "section": "Reasoning",
+    "type": "MCQ",
+    "topic": "Route constraints",
+    "marks": 1,
+    "en": "One-way connections are P to Q, P to R, Q to S, R to S, Q to R and S to T. How many distinct directed routes lead from P to T?",
+    "options": [
+      "5",
+      "3",
+      "2",
+      "4",
+      "6"
+    ],
+    "key": "B",
+    "explanation": "Every route ends through S. Before S the choices are P-Q, P-R and P-Q-R. No reverse edges or cycles create further routes.",
+    "difficulty": "Hard",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-29",
+    "section": "Reasoning",
+    "type": "MCQ",
+    "topic": "Word ordering",
+    "marks": 1,
+    "en": "Sort CART, CAR, CARRY, CARE and CARGO in dictionary order. Which word falls immediately before CARRY?",
+    "options": [
+      "None",
+      "CARGO",
+      "CART",
+      "CARE",
+      "CAR"
+    ],
+    "key": "B",
+    "explanation": "The shorter common prefix CAR comes first. Comparing the fourth letters E,G,R,T then gives CARE, CARGO, CARRY and CART.",
+    "difficulty": "Standard",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-30",
+    "section": "Reasoning",
+    "type": "MCQ",
+    "topic": "Input comparison",
+    "marks": 1,
+    "en": "For positive integers x,y, x+y=13 and xy=40. Which additional fact is sufficient by itself to identify the ordered pair?",
+    "options": [
+      "Their difference in magnitude is three",
+      "Both are less than ten",
+      "The product is even",
+      "The sum is odd",
+      "x is even"
+    ],
+    "key": "E",
+    "explanation": "The factors are 5 and 8 in either order. Only the parity of x distinguishes which position holds eight. All the other observations hold for both orders.",
+    "difficulty": "Advanced",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-31",
+    "section": "Reasoning",
+    "type": "MCQ",
+    "topic": "Seating deduction",
+    "marks": 1,
+    "en": "Eight people occupy numbered seats in a circle. Opposite seats differ by four. A sits in seat 3. B sits opposite A. C is two positions clockwise from B, increasing the number and wrapping after 8. Who occupies the seat opposite C?",
+    "options": [
+      "The occupant of seat 2",
+      "A",
+      "The occupant of seat 4",
+      "The occupant of seat 5",
+      "B"
+    ],
+    "key": "D",
+    "explanation": "B is at 7, C moves through 8 to 1, and the opposite of 1 is 5. The person's name is not specified, but the seat is fixed.",
+    "difficulty": "Hard",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-32",
+    "section": "Reasoning",
+    "type": "MCQ",
+    "topic": "Coding pairs",
+    "marks": 1,
+    "en": "Each letter in a pair is replaced by its mirror in the English alphabet, then the two results are sorted alphabetically. Which input produces DZ?",
+    "options": [
+      "DW",
+      "AW",
+      "AZ",
+      "WD",
+      "AD"
+    ],
+    "key": "B",
+    "explanation": "D mirrors W and Z mirrors A. The input must contain A and W in either order. Only AW has both letters.",
+    "difficulty": "Standard",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-33",
+    "section": "Reasoning",
+    "type": "MCQ",
+    "topic": "Position tracking",
+    "marks": 1,
+    "en": "A queue initially reads K,L,M,N,P,Q from front to rear. The second person moves to the rear, then the new fourth person moves to the front. Who is immediately behind N now?",
+    "options": [
+      "Q",
+      "M",
+      "P",
+      "K",
+      "L"
+    ],
+    "key": "A",
+    "explanation": "Moving L gives K,M,N,P,Q,L. Bringing P forward gives P,K,M,N,Q,L, in which Q follows N.",
+    "difficulty": "Hard",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-34",
+    "section": "Reasoning",
+    "type": "MCQ",
+    "topic": "Argument testing",
+    "marks": 1,
+    "en": "A bank attributes higher usage of its app to a redesigned menu. Which finding most weakens this causal claim?",
+    "options": [
+      "The app displays the date.",
+      "Branches stopped accepting the same requests in person on launch day.",
+      "The logo stayed unchanged.",
+      "The menu has a help link.",
+      "Some employees liked the colours."
+    ],
+    "key": "B",
+    "explanation": "Removing the in-person alternative could independently drive usage upward. The other observations do not provide a comparable alternative cause for the increase.",
+    "difficulty": "Hard",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-35",
+    "section": "Reasoning",
+    "type": "MCQ",
+    "topic": "Number reasoning",
+    "marks": 1,
+    "en": "Starting at 7, apply the repeating operations add 5, double, subtract 4, in that order. What is the value after seven operations?",
+    "options": [
+      "55",
+      "50",
+      "51",
+      "47",
+      "46"
+    ],
+    "key": "C",
+    "explanation": "The first cycle gives 12,24,20. The next gives 25,50,46. Operation seven adds five to obtain 51.",
+    "difficulty": "Standard",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-36",
+    "section": "Reasoning",
+    "type": "MCQ",
+    "topic": "Grouping",
+    "marks": 1,
+    "en": "Eight staff members form four fixed pairs. A new team takes exactly one member from each pair. Two named people from different pairs cannot both serve. How many teams are possible?",
+    "options": [
+      "16",
+      "10",
+      "12",
+      "14",
+      "8"
+    ],
+    "key": "C",
+    "explanation": "There are sixteen unconstrained choices. Fixing the forbidden two members leaves four possible selections from the other pairs. Remove those four.",
+    "difficulty": "Hard",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-37",
+    "section": "Reasoning",
+    "type": "MCQ",
+    "topic": "Comparison logic",
+    "marks": 1,
+    "en": "X scored more than Y but less than Z. W scored more than Y. Which extra fact by itself forces W to rank second among these four distinct scores?",
+    "options": [
+      "W < X",
+      "W > Z",
+      "W < Z",
+      "W > X",
+      "X < W < Z"
+    ],
+    "key": "E",
+    "explanation": "The original chain is Z above X above Y. Inserting W strictly between Z and X gives second place. A single upper or lower bound alone leaves another position possible or forces the wrong one.",
+    "difficulty": "Advanced",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-38",
+    "section": "Reasoning",
+    "type": "MCQ",
+    "topic": "Information ordering",
+    "marks": 1,
+    "en": "A report is accepted only after both editing and approval. Approval can precede editing. Printing starts strictly after acceptance. Which event must be third if these four events occur at distinct times?",
+    "options": [
+      "Acceptance",
+      "Printing",
+      "Approval",
+      "Cannot be fixed",
+      "Editing"
+    ],
+    "key": "A",
+    "explanation": "The first two events are editing and approval in either order. Acceptance must follow both and precede printing, fixing it in position three.",
+    "difficulty": "Hard",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-39",
+    "section": "Reasoning",
+    "type": "MCQ",
+    "topic": "Classification",
+    "marks": 1,
+    "en": "Which string alone cannot be split into two equal-length halves with the same multiset of letters?",
+    "options": [
+      "MNONOM",
+      "AACCAA",
+      "PQRRPQ",
+      "ABCCBAAABC",
+      "ABBA"
+    ],
+    "key": "D",
+    "explanation": "The first string splits as ABCCB and AAABC, whose letter counts differ. The others split into rearrangements of PQR, AB, MNO and AAC respectively.",
+    "difficulty": "Hard",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-40",
+    "section": "Reasoning",
+    "type": "MCQ",
+    "topic": "Logical equivalence",
+    "marks": 1,
+    "en": "Which rule is logically equivalent to “No overdue account is eligible for renewal”?",
+    "options": [
+      "No account qualifies.",
+      "Every account that is not overdue is eligible.",
+      "All ineligible accounts are overdue.",
+      "Some overdue accounts qualify.",
+      "Every account eligible for renewal is not overdue."
+    ],
+    "key": "E",
+    "explanation": "The original rule excludes the intersection of overdue and eligible. Looking from the eligible side gives the same exclusion. It does not guarantee eligibility to every account outside the overdue set.",
+    "difficulty": "Hard",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Reasoning",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-41",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Work rates",
+    "marks": 1,
+    "en": "Branches X and Y can clear the same batch in 12 and 36 hours respectively. They work together for 3 hours, then X alone clears the rest. How many more hours does X work?",
+    "options": [
+      "8",
+      "9",
+      "6",
+      "10",
+      "7"
+    ],
+    "key": "A",
+    "explanation": "Together they clear one ninth per hour. Three hours clear one third. X needs two thirds of its solo time, or eight hours.",
+    "difficulty": "Advanced",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-42",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Interest",
+    "marks": 1,
+    "en": "A loan earns ₹1,260 simple interest in 18 months at 8% per annum. What compound interest would the same principal earn in two years at 10% compounded annually?",
+    "options": [
+      "₹2,310",
+      "₹2,205",
+      "₹2,520",
+      "₹1,995",
+      "₹2,100"
+    ],
+    "key": "B",
+    "explanation": "Divide 1260 by 0.08×1.5 to obtain ₹10500. Two annual compound periods earn 21% of this principal, or ₹2205.",
+    "difficulty": "Hard",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-43",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Ratio",
+    "marks": 1,
+    "en": "Two funds contain balances in the ratio 5:7. Moving ₹900 from the larger to the smaller makes the ratio 4:5. What was their combined balance?",
+    "options": [
+      "₹21,600",
+      "₹36,000",
+      "₹32,400",
+      "₹27,000",
+      "₹43,200"
+    ],
+    "key": "C",
+    "explanation": "Set balances to 5x and 7x. Cross multiplication gives 25x+4500=28x−3600. Hence x=2700 and twelve parts total ₹32400.",
+    "difficulty": "Advanced",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-44",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Discounts",
+    "marks": 1,
+    "en": "An invoice for ₹8,000 is reduced by 15%. A service charge of 5% is then added to the discounted amount. How much lower is the final bill than the original?",
+    "options": [
+      "₹1,200",
+      "₹860",
+      "₹740",
+      "₹800",
+      "₹920"
+    ],
+    "key": "B",
+    "explanation": "The discounted base is ₹6800. Add ₹340 for service, giving ₹7140. Subtract this from ₹8000.",
+    "difficulty": "Standard",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-45",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Averages",
+    "marks": 1,
+    "en": "A mean of 42 for 25 transactions rises to 45 after five more transactions are added. The last four of the new transactions average 54. Find the first new transaction.",
+    "options": [
+      "60",
+      "84",
+      "72",
+      "90",
+      "78"
+    ],
+    "key": "B",
+    "explanation": "The five additions total 30×45−25×42=300. Four contribute 216, leaving 84.",
+    "difficulty": "Hard",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-46",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Mixtures",
+    "marks": 1,
+    "en": "A tank holds 60 litres of a solution with 30% concentrate. Ten litres of well-mixed solution are removed and replaced by water. How many litres of pure concentrate must now be added to restore 30%? Give the exact value.",
+    "options": [
+      "18/5",
+      "3",
+      "30/7",
+      "4",
+      "5"
+    ],
+    "key": "C",
+    "explanation": "The tank now contains 15 litres of concentrate. Set (15+x)/(60+x)=0.30. This yields 0.7x=3, so x=30/7.",
+    "difficulty": "Advanced",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-47",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Partnership",
+    "marks": 1,
+    "en": "A invests ₹40,000 for a year. B joins after three months with ₹60,000. C joins for the last six months with ₹50,000. From ₹22,000 profit proportional to capital-time, what is B's share?",
+    "options": [
+      "₹11,000",
+      "₹6,000",
+      "₹9,000",
+      "₹8,000",
+      "₹10,000"
+    ],
+    "key": "C",
+    "explanation": "Capital-months in thousands are 480,540,300. Dividing by 60 gives 8:9:5, so B receives nine of twenty-two parts.",
+    "difficulty": "Advanced",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-48",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Boat speed",
+    "marks": 1,
+    "en": "A boat covers 24 km downstream and 12 km upstream in 3 hours. Its downstream speed is twice its upstream speed. Find its still-water speed.",
+    "options": [
+      "14 km/h",
+      "12 km/h",
+      "8 km/h",
+      "16 km/h",
+      "10 km/h"
+    ],
+    "key": "B",
+    "explanation": "With upstream speed u the total time is 24/(2u)+12/u=3. Hence u=8. The mean of 8 and 16 is 12 km/h.",
+    "difficulty": "Hard",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-49",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Growth",
+    "marks": 1,
+    "en": "A balance rises 25%, then falls by a percentage that leaves it 5% below the starting balance. Find the percentage fall from the peak.",
+    "options": [
+      "25%",
+      "24%",
+      "20%",
+      "30%",
+      "19%"
+    ],
+    "key": "B",
+    "explanation": "Start at 100. From the peak of 125 the balance falls to 95. The loss of 30 represents 30/125=24%.",
+    "difficulty": "Standard",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-50",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Data interpretation",
+    "marks": 1,
+    "en": "In April a branch processed 320 deposits and 180 withdrawals. In May deposits increased by 15% while withdrawals fell by 10%. How many more transactions occurred in May?",
+    "options": [
+      "12",
+      "66",
+      "30",
+      "48",
+      "24"
+    ],
+    "key": "C",
+    "explanation": "Deposits increase by 48 while withdrawals decrease by 18. Their net change is thirty transactions.",
+    "difficulty": "Standard",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-51",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Quadratic comparison",
+    "marks": 1,
+    "en": "Positive x and y satisfy x²−11x+28=0 and y²−13y+42=0. What relation is certain for all possible choices of roots?",
+    "options": [
+      "x > y",
+      "x ≥ y",
+      "x < y",
+      "x ≤ y",
+      "No fixed ordering"
+    ],
+    "key": "E",
+    "explanation": "The roots for x are 4 and 7, and for y they are 6 and 7. Pairs (4,6), (7,6) and (7,7) allow all three comparisons.",
+    "difficulty": "Advanced",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-52",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Simplification",
+    "marks": 1,
+    "en": "Evaluate (0.125 × 640 + 35% of 200) ÷ √225.",
+    "options": [
+      "20",
+      "10",
+      "8",
+      "12",
+      "15"
+    ],
+    "key": "B",
+    "explanation": "One eighth of 640 is 80 and 35% of 200 is 70. The sum 150 divided by 15 is ten.",
+    "difficulty": "Standard",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-53",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Number series",
+    "marks": 1,
+    "en": "A balance starts at 160. Each update deducts 25% of the current balance and then credits 12. What is the balance after three updates?",
+    "options": [
+      "105",
+      "83.25",
+      "99",
+      "95.25",
+      "111"
+    ],
+    "key": "D",
+    "explanation": "The first balance becomes 120+12=132. Next it is 99+12=111. The last update gives 83.25+12=95.25.",
+    "difficulty": "Hard",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-54",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Profit and loss",
+    "marks": 1,
+    "en": "One batch of 80 items costs ₹50 each. Ten items are given away and ten sold at cost. At what price should each remaining item sell for a 20% overall gain?",
+    "options": [
+      "₹70",
+      "₹80",
+      "₹68⅓",
+      "₹75",
+      "₹71⅔"
+    ],
+    "key": "E",
+    "explanation": "Required revenue is ₹4800. The ten sales at cost bring ₹500. The remaining sixty must earn ₹4300, so divide 4300 by 60.",
+    "difficulty": "Hard",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-55",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Probability",
+    "marks": 1,
+    "en": "A drawer contains five red and four blue tokens. Two are drawn without replacement. Given that at least one is blue, what is the chance both are blue?",
+    "options": [
+      "1/6",
+      "2/9",
+      "5/18",
+      "4/13",
+      "3/13"
+    ],
+    "key": "E",
+    "explanation": "Of 36 pairs, ten contain only red tokens. The conditional sample has 26 pairs including six blue-blue pairs, so 6/26=3/13.",
+    "difficulty": "Advanced",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-56",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Mensuration",
+    "marks": 1,
+    "en": "A rectangular courtyard has perimeter 100 m and area 600 m². A path 1 m wide runs along the entire inside boundary. How many square metres does it occupy?",
+    "options": [
+      "104",
+      "92",
+      "98",
+      "100",
+      "96"
+    ],
+    "key": "E",
+    "explanation": "The sides sum to 50 and multiply to 600, so they are 20 and 30. The inner area is 18×28=504. Subtract from 600.",
+    "difficulty": "Hard",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-57",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Age ratios",
+    "marks": 1,
+    "en": "The present ages of A and B are in the ratio 7:4. Six years ago their ages were in the ratio 2:1. What will be the difference between their ages ten years from now?",
+    "options": [
+      "24 years",
+      "12 years",
+      "28 years",
+      "18 years",
+      "21 years"
+    ],
+    "key": "D",
+    "explanation": "From 7x−6=2(4x−6), obtain x=6. The difference 3x=18 does not change when both age equally.",
+    "difficulty": "Hard",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-58",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Compound growth",
+    "marks": 1,
+    "en": "A machine loses 20% of its value in year one and 10% of its reduced value in year two. It is then valued at ₹54,000. Find the total depreciation.",
+    "options": [
+      "₹22,500",
+      "₹16,200",
+      "₹20,000",
+      "₹21,000",
+      "₹18,000"
+    ],
+    "key": "D",
+    "explanation": "The retained fraction is 0.8×0.9=0.72. Dividing 54000 by this yields an initial ₹75000. The decrease is ₹21000.",
+    "difficulty": "Hard",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-59",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Time and distance",
+    "marks": 1,
+    "en": "A bus leaves 20 minutes late for a 120 km trip. Raising its speed by 12 km/h enables it to arrive on time. What was the scheduled speed?",
+    "options": [
+      "66 km/h",
+      "72 km/h",
+      "60 km/h",
+      "54 km/h",
+      "48 km/h"
+    ],
+    "key": "C",
+    "explanation": "The time saved satisfies 120/v−120/(v+12)=1/3. Hence v(v+12)=4320. The positive solution is 60.",
+    "difficulty": "Advanced",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-60",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Pipes",
+    "marks": 1,
+    "en": "Three pipes working alone fill a pool in 6, 8 and 12 hours respectively. All start together. The fastest is closed after one hour. Find the total filling time.",
+    "options": [
+      "5 h",
+      "3 h",
+      "4 h",
+      "4 h 20 min",
+      "3 h 30 min"
+    ],
+    "key": "C",
+    "explanation": "The first hour fills 4/24+3/24+2/24=9/24. The remaining 15/24 takes three hours at 5/24 per hour.",
+    "difficulty": "Hard",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-61",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Data interpretation",
+    "marks": 1,
+    "en": "A lender approves 72% of 450 rural applications and 65% of 600 urban applications. How many more urban than rural applications are rejected?",
+    "options": [
+      "66",
+      "90",
+      "76",
+      "84",
+      "114"
+    ],
+    "key": "D",
+    "explanation": "Rural rejections are 28% of 450=126 and urban rejections are 35% of 600=210. Their difference is 84.",
+    "difficulty": "Hard",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-62",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Weighted average",
+    "marks": 1,
+    "en": "A bank has 60 loans averaging ₹40,000. Ten are repaid and the remaining average rises by ₹3,000. What was the average principal of the repaid loans?",
+    "options": [
+      "₹22,000",
+      "₹25,000",
+      "₹27,000",
+      "₹30,000",
+      "₹37,000"
+    ],
+    "key": "B",
+    "explanation": "The original total was ₹2400000. The remaining total is 50×43000=₹2150000. Divide the ₹250000 difference by ten.",
+    "difficulty": "Hard",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-63",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Successive ratios",
+    "marks": 1,
+    "en": "A:B=4:7 and B:C=14:9. If C exceeds A by 320, find B.",
+    "options": [
+      "5120",
+      "2240",
+      "3200",
+      "4480",
+      "2880"
+    ],
+    "key": "D",
+    "explanation": "Scale the first ratio by two to obtain 8:14:9. The gap between C and A is one part, so B is 14×320.",
+    "difficulty": "Standard",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-64",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Simple interest",
+    "marks": 1,
+    "en": "Two sums are lent at 6% and 9% simple annual interest. Together they earn ₹1,620 in a year on principal ₹22,000. How much was lent at 9%?",
+    "options": [
+      "₹8,000",
+      "₹10,000",
+      "₹14,000",
+      "₹9,000",
+      "₹12,000"
+    ],
+    "key": "B",
+    "explanation": "At 6% the entire principal earns ₹1320. The extra ₹300 comes from three additional percentage points on ₹10000.",
+    "difficulty": "Hard",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-65",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Speed comparison",
+    "marks": 1,
+    "en": "Two cyclists ride around a 900 m circular track from the same point in opposite directions at 6 and 9 m/s. At what distance from the start along the slower rider's direction is their third meeting after departure?",
+    "options": [
+      "360 m",
+      "720 m",
+      "540 m",
+      "0 m",
+      "180 m"
+    ],
+    "key": "E",
+    "explanation": "Their combined speed is 15 m/s, so meetings occur every 60 seconds. In 180 seconds the slower rider covers 1080 m, leaving a remainder of 180 m.",
+    "difficulty": "Advanced",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-66",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Number properties",
+    "marks": 1,
+    "en": "How many positive divisors of 360 are divisible by 6 but not by 12?",
+    "options": [
+      "4",
+      "8",
+      "12",
+      "6",
+      "10"
+    ],
+    "key": "A",
+    "explanation": "In 360=2³×3²×5, the exponent of two must be exactly one. The exponent of three may be one or two and the exponent of five zero or one. This gives four choices.",
+    "difficulty": "Advanced",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-67",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Combinations",
+    "marks": 1,
+    "en": "A six-person team has three analysts and three clerks. Choose a captain and a different deputy so that at least one is an analyst. How many ordered choices are possible?",
+    "options": [
+      "18",
+      "21",
+      "27",
+      "12",
+      "24"
+    ],
+    "key": "E",
+    "explanation": "The unrestricted count is 6×5=30. Both officers would be clerks in 3×2=6 choices. Subtract six.",
+    "difficulty": "Hard",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-68",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Approximation",
+    "marks": 1,
+    "en": "Which listed integer is closest to 49.8% of 602 plus √1599?",
+    "options": [
+      "350",
+      "340",
+      "360",
+      "330",
+      "345"
+    ],
+    "key": "B",
+    "explanation": "The first term is 299.796. The root is just below 40, so the total is approximately 339.78 and nearest to 340.",
+    "difficulty": "Hard",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-69",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Expenditure",
+    "marks": 1,
+    "en": "A household saves 30% of its income. Income increases by 20% and spending by 10%. By what percentage do savings increase?",
+    "options": [
+      "20%",
+      "33⅓%",
+      "43⅓%",
+      "30%",
+      "40%"
+    ],
+    "key": "C",
+    "explanation": "Starting from income 100 gives spending 70 and savings 30. The new savings equal 120−77=43. The increase of 13 on 30 is 43⅓%.",
+    "difficulty": "Hard",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-70",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Algebra",
+    "marks": 1,
+    "en": "For nonzero x satisfying x−1/x=3, evaluate x²+1/x²−2.",
+    "options": [
+      "7",
+      "13",
+      "11",
+      "9",
+      "5"
+    ],
+    "key": "D",
+    "explanation": "The expression equals (x−1/x)² exactly. The supplied difference is three, so its square is nine.",
+    "difficulty": "Standard",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-71",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Data sufficiency",
+    "marks": 1,
+    "en": "A product sells at a positive profit. Which statement suffices to find the cost price? I: The profit is 25% of cost. II: The sale price exceeds cost by ₹150.",
+    "options": [
+      "I alone",
+      "Neither together",
+      "II alone",
+      "Both together only",
+      "Either alone"
+    ],
+    "key": "D",
+    "explanation": "Statement I gives only a rate and II only a profit amount. Together 0.25 times cost is ₹150, giving ₹600.",
+    "difficulty": "Hard",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-72",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Fractions",
+    "marks": 1,
+    "en": "A sum is split among A,B,C. A receives 2/5 of the whole and B gets 1/3 of the remainder. If C gets ₹720 more than B, what did A receive?",
+    "options": [
+      "₹1,800",
+      "₹1,440",
+      "₹720",
+      "₹2,160",
+      "₹1,080"
+    ],
+    "key": "B",
+    "explanation": "The fractions are 2/5,1/5,2/5. The difference of one fifth represents ₹720, so A gets twice that amount.",
+    "difficulty": "Hard",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-73",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Averages",
+    "marks": 1,
+    "en": "The mean of seven consecutive odd integers is 35. What is the mean of the squares of the smallest and largest integers?",
+    "options": [
+      "1296",
+      "1225",
+      "1261",
+      "1301",
+      "1249"
+    ],
+    "key": "C",
+    "explanation": "The outer values are 35±6. Squaring and averaging cancels the cross terms, leaving 35²+6²=1261.",
+    "difficulty": "Hard",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-74",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Workforce",
+    "marks": 1,
+    "en": "Twenty workers plan to finish a job in 18 days. After six days five workers leave. How many additional workers beyond the remaining fifteen are needed from day seven to finish two days early? Assume equal rates.",
+    "options": [
+      "8",
+      "5",
+      "10",
+      "6",
+      "9"
+    ],
+    "key": "E",
+    "explanation": "The unfinished work is 20×12=240 worker-days. Only ten days remain before day sixteen ends. Twenty-four workers are required, nine above fifteen.",
+    "difficulty": "Advanced",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-75",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Mixture cost",
+    "marks": 1,
+    "en": "A shop combines rice at ₹48 and ₹66 per kg. A 30 kg mixture sells for ₹1,980 at 10% profit on cost. How many kg came from the costlier variety?",
+    "options": [
+      "12",
+      "10",
+      "18",
+      "20",
+      "15"
+    ],
+    "key": "D",
+    "explanation": "Cost per kg is 1980/(1.1×30)=60. The premium above 48 is 12, which is two thirds of the price gap 18. Two thirds of 30 kg is 20.",
+    "difficulty": "Hard",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-76",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Installment arithmetic",
+    "marks": 1,
+    "en": "An interest-free purchase is paid in six instalments. Each instalment after the first is ₹120 more than the preceding one. If the final instalment is ₹1,000, what is the total paid?",
+    "options": [
+      "₹3,600",
+      "₹4,200",
+      "₹3,900",
+      "₹4,800",
+      "₹4,500"
+    ],
+    "key": "B",
+    "explanation": "The first payment is 1000−5×120=400. The average of the first and last is ₹700. Multiplying by six gives ₹4200.",
+    "difficulty": "Hard",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-77",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Percentage points",
+    "marks": 1,
+    "en": "A recovery rate rises from 64% to 80%. The relative increase exceeds the increase measured in percentage points by what numerical amount?",
+    "options": [
+      "25",
+      "20",
+      "9",
+      "4",
+      "16"
+    ],
+    "key": "C",
+    "explanation": "The point change is 16. The relative change is 16/64×100=25 percent. Comparing the two numerical values gives nine.",
+    "difficulty": "Hard",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-78",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Data comparison",
+    "marks": 1,
+    "en": "A cashier counts ₹10, ₹20 and ₹50 notes in the ratio 3:4:2. What fraction of the total value is in ₹50 notes?",
+    "options": [
+      "4/9",
+      "1/2",
+      "10/21",
+      "5/9",
+      "2/9"
+    ],
+    "key": "C",
+    "explanation": "One ratio bundle has value ₹30+₹80+₹100=₹210. The ₹50 notes contribute ₹100, giving 10/21.",
+    "difficulty": "Hard",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-79",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Combined rates",
+    "marks": 1,
+    "en": "A printer completes one batch in 15 minutes. A scanner checks a printed batch in 10 minutes. Each machine processes one batch at a time. Scanning starts only after a full batch is printed. How long from starting the first print until five batches are checked if machines overlap whenever possible?",
+    "options": [
+      "95 min",
+      "125 min",
+      "85 min",
+      "75 min",
+      "100 min"
+    ],
+    "key": "C",
+    "explanation": "Printing finishes at minutes 15,30,45,60,75. The scanner clears each batch before the next arrives. Only the final ten-minute check extends beyond minute 75.",
+    "difficulty": "Advanced",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "BANKING_IBPS_RRB_PO-01-80",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Probability",
+    "marks": 1,
+    "en": "A box contains tickets numbered 1 to 30. One is drawn uniformly. What is the probability its number is divisible by exactly one of 3 and 5?",
+    "options": [
+      "8/15",
+      "1/3",
+      "3/5",
+      "7/15",
+      "2/5"
+    ],
+    "key": "E",
+    "explanation": "Ten tickets are multiples of three and six of five. Tickets 15 and 30 are in both lists. Removing both overlaps twice leaves twelve of thirty, or 2/5.",
+    "difficulty": "Hard",
+    "syllabus": "IBPS RRB Officer Scale I prelims · XV 2026 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  }
+]

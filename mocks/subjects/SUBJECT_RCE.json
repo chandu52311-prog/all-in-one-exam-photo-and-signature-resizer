@@ -1,0 +1,132 @@
+[
+  {
+    "slug": "subject-rce-mock-01",
+    "title": "Civil fundamentals",
+    "group": "RRB JE · CE",
+    "difficulty": "Foundation",
+    "duration_mins": 6,
+    "questions_json": [
+      {
+        "id": "rrb_je_ce_m01_q006",
+        "number": 1,
+        "section": "Civil fundamentals",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "Calculate the gauge hydrostatic pressure at a depth of 16 m below the free surface of water (ρ = 1000 kg/m^3, g = 9.81 m/s^2).",
+        "options": [
+          "0.613 kPa",
+          "78.48 kPa",
+          "156.96 kPa",
+          "156960.00 kPa"
+        ],
+        "correct": 2,
+        "explanation": "Gauge pressure excludes atmospheric pressure. The water column contributes 1000 × 9.81 × 16 = 156960 Pa. Divide by 1000 to get 156.96 kPa."
+      },
+      {
+        "id": "rrb_je_ce_m01_q016",
+        "number": 2,
+        "section": "Civil fundamentals",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "The SI unit of pressure is:",
+        "options": [
+          "watt",
+          "pascal",
+          "newton",
+          "joule"
+        ],
+        "correct": 1,
+        "explanation": "Pressure divides normal force by area. One newton acting over one square metre gives one pascal."
+      },
+      {
+        "id": "rrb_je_ce_m01_q026",
+        "number": 3,
+        "section": "Civil fundamentals",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "What is the approximate density of fresh water near 4°C?",
+        "options": [
+          "1000 kg/m³",
+          "100 kg/m³",
+          "500 kg/m³",
+          "10,000 kg/m³"
+        ],
+        "correct": 0,
+        "explanation": "Fresh water is near its maximum density at 4°C. A litre has a mass close to 1 kg, so a cubic metre has about 1000 kg."
+      },
+      {
+        "id": "rrb_je_ce_m01_q036",
+        "number": 4,
+        "section": "Civil fundamentals",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "The neutral axis of a homogeneous beam under pure bending passes through its:",
+        "options": [
+          "top surface",
+          "bottom surface",
+          "shear centre only",
+          "centroid"
+        ],
+        "correct": 3,
+        "explanation": "In homogeneous elastic pure bending, tension and compression balance to zero net axial force. This places the neutral axis through the area centroid."
+      },
+      {
+        "id": "rrb_je_ce_m01_q046",
+        "number": 5,
+        "section": "Civil fundamentals",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "What is the SI unit of kinematic viscosity?",
+        "options": [
+          "kg/m³",
+          "m²/s",
+          "Pa·s",
+          "N/m²"
+        ],
+        "correct": 1,
+        "explanation": "Kinematic viscosity is dynamic viscosity divided by density. Dividing kg/(m·s) by kg/m³ leaves m²/s."
+      },
+      {
+        "id": "rrb_je_ce_m01_q056",
+        "number": 6,
+        "section": "Civil fundamentals",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "In Darcy's law, seepage velocity is proportional to hydraulic:",
+        "options": [
+          "grain size squared",
+          "total head only",
+          "gradient",
+          "porosity alone"
+        ],
+        "correct": 2,
+        "explanation": "At fixed conductivity and effective porosity, seepage speed is proportional to head loss per unit length. This ratio is the hydraulic gradient."
+      },
+      {
+        "id": "rrb_je_ce_m01_q066",
+        "number": 7,
+        "section": "Civil fundamentals",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "The liquid limit and plastic limit are used to classify:",
+        "options": [
+          "fine-grained soils",
+          "coarse aggregates",
+          "bituminous binders",
+          "structural steel"
+        ],
+        "correct": 0,
+        "explanation": "Both limits track how water content changes soil consistency. Their difference is the plasticity index used in classifying fine-grained soils."
+      }
+    ],
+    "total_marks": 7,
+    "question_count": 7
+  }
+]

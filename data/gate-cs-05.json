@@ -1,0 +1,1039 @@
+[
+  {
+    "id": "CS05-1",
+    "section": "GA",
+    "math": false,
+    "marks": 1,
+    "topic": "Usage",
+    "en": "Choose the completion that expresses an unreal past condition. If the sensor had failed, the alarm ___ silent.",
+    "options": [
+      "remains",
+      "would have remained",
+      "will remain",
+      "would remain tomorrow"
+    ],
+    "key": "B",
+    "explanation": "The imagined failure and its consequence both belong to the past. Use had plus participle in the condition and would have plus participle in the result.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS05-2",
+    "section": "GA",
+    "math": false,
+    "marks": 1,
+    "topic": "Vocabulary",
+    "en": "An editor removed words that merely repeated an idea. What did the editor reduce?",
+    "options": [
+      "Ambiguity",
+      "Accuracy",
+      "Redundancy",
+      "Coherence"
+    ],
+    "key": "C",
+    "explanation": "Redundancy is unnecessary repetition. Ambiguity concerns several possible meanings, rather than restating the same one.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS05-3",
+    "section": "GA",
+    "math": false,
+    "marks": 1,
+    "topic": "Arithmetic",
+    "en": "A merchant pays for 12 notebooks and receives 15 identical notebooks. Relative to the listed unit price, what effective discount is obtained per notebook?",
+    "options": [
+      "20%",
+      "25%",
+      "15%",
+      "12%"
+    ],
+    "key": "A",
+    "explanation": "The effective unit cost is 12/15 of the listed price. The saving is one fifth of that price.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS05-4",
+    "section": "GA",
+    "math": false,
+    "marks": 1,
+    "topic": "Ordering",
+    "en": "K is east of J and north of L. M is directly west of L and directly south of J. Which corner of the rectangle is M?",
+    "options": [
+      "Northwest",
+      "Southeast",
+      "Northeast",
+      "Southwest"
+    ],
+    "key": "D",
+    "explanation": "K lies at the northeast corner. Moving south to L and west to M reaches the opposite corner.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS05-5",
+    "section": "GA",
+    "math": false,
+    "marks": 1,
+    "topic": "Divisibility",
+    "en": "For every odd integer m, which of these must divide m²−1?",
+    "options": [
+      "16",
+      "8",
+      "5",
+      "3"
+    ],
+    "key": "B",
+    "explanation": "The neighbours m−1 and m+1 are consecutive even numbers. One contributes a factor of four and the other a factor of two. Taking m=3 rules out the other choices.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS05-6",
+    "section": "GA",
+    "math": false,
+    "marks": 2,
+    "topic": "Rates",
+    "en": "A tank initially contains 60 litres of solution with 20% salt by volume. Fifteen litres of the well-mixed solution are withdrawn and replaced by water. How many litres of water must then evaporate to restore the original concentration? Assume no salt evaporates.",
+    "options": [
+      "9",
+      "12",
+      "15",
+      "18"
+    ],
+    "key": "C",
+    "explanation": "Withdrawal removes three of the twelve litres of salt. The nine remaining litres require a total volume of 45 litres at 20%. Evaporate 15 from 60.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS05-7",
+    "section": "GA",
+    "math": false,
+    "marks": 2,
+    "topic": "Data analysis",
+    "en": "A batch of 40 readings has mean 18. Two readings were accidentally doubled during entry. After correction the mean is 17.25. The true values of those two readings differ by 6. What was the larger true value?",
+    "options": [
+      "18",
+      "21",
+      "24",
+      "30"
+    ],
+    "key": "A",
+    "explanation": "The excess total is 40×0.75=30. This equals the sum of the two true readings. Half of 30+6 gives the larger value.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS05-8",
+    "section": "GA",
+    "math": false,
+    "marks": 2,
+    "topic": "Geometry",
+    "en": "Two perpendicular roads of uniform width 4 m pass all the way through a rectangular park 80 m long and 50 m wide, each parallel to a side. A third road 4 m wide parallel to the longer side crosses the shorter road but does not overlap the first long road. Find the area covered by roads in square metres.",
+    "options": [
+      "808",
+      "824",
+      "832",
+      "840"
+    ],
+    "key": "A",
+    "explanation": "The three strips total 4×(80+50+80)=840. Two intersections of area 16 each have been counted twice. Subtract 32.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS05-9",
+    "section": "GA",
+    "math": false,
+    "marks": 2,
+    "topic": "Deduction",
+    "en": "A parcel is in one of boxes A, B, C. Their labels read respectively “Not in B”, “In A”, “Not in A”. Exactly one label is true. Where is the parcel?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "Cannot be determined"
+    ],
+    "key": "B",
+    "explanation": "The last two statements are complements, so one of them is already true. The first must be false, forcing the parcel into B.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS05-10",
+    "section": "GA",
+    "math": false,
+    "marks": 2,
+    "topic": "Reasoning",
+    "en": "A school reports that the mean score increased in each of two departments but decreased for the school overall. The school has no other department. Which change could explain this?",
+    "options": [
+      "The departmental enrolments were unchanged",
+      "Each department enrolled twice as many students",
+      "A much larger fraction of students joined the lower-scoring department",
+      "Both departmental means rose above the previous school mean"
+    ],
+    "key": "C",
+    "explanation": "The overall score is a weighted mean. Shifting weight toward a lower mean can offset both gains. Fixed proportions preserve the direction of improvement, as do two new means above the old overall value.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS05-11",
+    "section": "CS",
+    "math": true,
+    "marks": 1,
+    "topic": "Probability",
+    "en": "A fair coin is tossed three times. Let A denote equal first and second outcomes, B equal second and third outcomes and C equal first and third outcomes. Which assertions hold?",
+    "options": [
+      "A and B are independent",
+      "A,B,C are mutually independent",
+      "A and C are independent",
+      "A and B together imply C"
+    ],
+    "key": "ACD",
+    "explanation": "Each event has probability one half. Any pair intersects exactly when all three tosses agree, with probability one quarter. The triple intersection is also one quarter rather than one eighth.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS05-12",
+    "section": "CS",
+    "math": true,
+    "marks": 1,
+    "topic": "Sets",
+    "en": "Functions f and g map a finite set into itself. If g composed with f is the identity, which claims follow?",
+    "options": [
+      "f is injective",
+      "g is surjective",
+      "f composed with g is the identity",
+      "f and g must be identical"
+    ],
+    "key": "ABC",
+    "explanation": "A left inverse makes f injective and g surjective. On a finite common domain both are bijections and mutual inverses. A three-cycle differs from its inverse.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS05-13",
+    "section": "CS",
+    "math": true,
+    "marks": 1,
+    "topic": "Graph theory",
+    "en": "A simple connected bipartite graph has parts of sizes 4 and 7. If every vertex in the larger part has degree 3, what is the sum of degrees in the smaller part?",
+    "options": [
+      "11",
+      "21",
+      "28",
+      "42"
+    ],
+    "key": "B",
+    "explanation": "Every edge has one endpoint in each part. Counting from the seven vertices gives 21 edges and hence the same degree sum on the other side.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS05-14",
+    "section": "CS",
+    "math": true,
+    "marks": 1,
+    "topic": "Linear algebra",
+    "en": "The equations x+y=1, y+z=2, x+2y+z=k have infinitely many real solutions for which value of k?",
+    "options": [
+      "0",
+      "2",
+      "3",
+      "4"
+    ],
+    "key": "C",
+    "explanation": "The third left side is the sum of the first two. Consistency requires k=3. The independent first two equations leave one free variable.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS05-15",
+    "section": "CS",
+    "math": true,
+    "marks": 1,
+    "topic": "Limits",
+    "en": "What is the limit of (1−cos(3x))/x² as x tends to zero in radians?",
+    "options": [
+      "0",
+      "1.5",
+      "3",
+      "4.5"
+    ],
+    "key": "D",
+    "explanation": "Use 1−cos u = 2 sin²(u/2). The sine divided by its argument tends to one, giving 2×(3/2)².",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS05-16",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Digital logic",
+    "en": "For Boolean variables x,y,z consider xy+x′z+yz. Which expressions are equivalent to it?",
+    "options": [
+      "xy+x′z",
+      "(x+z)(x′+y)",
+      "xz+x′y",
+      "xy+yz"
+    ],
+    "key": "AB",
+    "explanation": "When yz is true either xy or x′z is already true, so yz is redundant. Expanding the product in the second choice recovers all three terms. At x=0,y=0,z=1 the remaining expressions fail.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS05-17",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Number representation",
+    "en": "A signed fixed-point format uses eight bits in two's complement with three fractional bits. What is the largest representable positive number?",
+    "options": [
+      "15.875",
+      "16",
+      "31.875",
+      "7.9375"
+    ],
+    "key": "A",
+    "explanation": "The largest signed integer code is 127. Scaling by 2 raised to minus three gives 127/8.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS05-18",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Architecture",
+    "en": "A byte-addressable processor has a 24-bit address bus and a 16-bit data bus. What is the maximum directly addressable memory in MiB without bank switching?",
+    "options": [
+      "8",
+      "16",
+      "24",
+      "32"
+    ],
+    "key": "B",
+    "explanation": "There are 2²⁴ byte addresses. Data bus width affects bytes moved per transfer rather than the number of byte addresses.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS05-19",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "I/O",
+    "en": "An interrupt-driven device raises 4000 interrupts per second. Each handler consumes 2500 processor cycles including entry and return. What percentage of a 500 MHz CPU does this occupy?",
+    "options": [
+      "2",
+      "0.2",
+      "5",
+      "20"
+    ],
+    "key": "A",
+    "explanation": "Handlers use ten million cycles each second. Divide by five hundred million and multiply by one hundred.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS05-20",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "C semantics",
+    "en": "For unsigned int x=40, which expressions evaluate to zero in C?",
+    "options": [
+      "x & (x−1)",
+      "x & 7",
+      "x >> 6",
+      "x ^ 40"
+    ],
+    "key": "BCD",
+    "explanation": "Forty has bits 5 and 3 set. Its low three bits are clear and shifting right by six clears both set bits. XOR with itself vanishes. Clearing only the lowest set bit leaves 32.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS05-21",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Trees",
+    "en": "Which traversal pairs always determine a binary tree with distinct keys uniquely?",
+    "options": [
+      "Inorder and preorder",
+      "Preorder and postorder",
+      "Inorder and postorder",
+      "Level order and inorder"
+    ],
+    "key": "ACD",
+    "explanation": "Preorder, reversed postorder or level order identifies the root. Inorder then splits the two subtrees recursively. Preorder and postorder alone cannot determine which side holds a lone child.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS05-22",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Complexity",
+    "en": "A loop starts at integer i=2 and repeatedly sets i to i² while i<n. Ignoring overflow, how many assignments of this squaring form occur when n=65536?",
+    "options": [
+      "3",
+      "5",
+      "6",
+      "4"
+    ],
+    "key": "D",
+    "explanation": "The values after successive updates are 4,16,256 and 65536. Equality stops the loop.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS05-23",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Algorithms",
+    "en": "Which greedy approaches guarantee an optimum on every connected undirected graph with strictly positive edge weights?",
+    "options": [
+      "Kruskal for minimum spanning trees",
+      "Dijkstra for single-source shortest paths",
+      "Longest simple path by always choosing the heaviest outgoing unused edge",
+      "Minimum spanning tree by always taking the most expensive edge across a cut"
+    ],
+    "key": "AB",
+    "explanation": "Kruskal or Prim uses the light-edge cut property. Dijkstra works with positive weights. A heavy edge can lead into a dead end, and heaviest cut edges need not minimize total weight.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS05-24",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Formal languages",
+    "en": "Over {0,1}, which descriptions define the same language as the regular expression 1*0(0 or 1)*?",
+    "options": [
+      "Strings ending in zero",
+      "Strings with exactly one zero",
+      "Strings containing at least one zero",
+      "Strings starting with zero"
+    ],
+    "key": "C",
+    "explanation": "Choose the first zero as the required one. Every earlier symbol must be one and the suffix can be arbitrary.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS05-25",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Compiler design",
+    "en": "A compiler evaluates x=2+3 at compile time, then replaces a later use of x by 5 on a path with no intervening definition. Which transformations occur in order?",
+    "options": [
+      "Constant propagation then folding",
+      "Constant folding then propagation",
+      "Loop fusion then unrolling",
+      "Inlining then dead-code elimination"
+    ],
+    "key": "B",
+    "explanation": "Computing a literal expression is folding. Carrying its known result to another program point is propagation.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS05-26",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Processes",
+    "en": "A single-threaded process executes two successive successful fork calls. Every process continues after each call. Each final process calls print once. Ignore buffered output before the first call. How many print calls execute?",
+    "options": [],
+    "key": "4",
+    "explanation": "The first fork creates two processes, both of which execute the second fork. Each of the resulting four runs the print statement.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS05-27",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "CPU scheduling",
+    "en": "A job arrives at time 4, first runs at time 9, waits for I/O from time 11 to 16 and then runs continuously from 16 to completion at 20. What is its response time in these time units?",
+    "options": [
+      "5",
+      "6",
+      "11",
+      "16"
+    ],
+    "key": "A",
+    "explanation": "Response time ends at the first dispatch. Subtract arrival 4 from start 9. Completion and later I/O affect turnaround instead.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS05-28",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Relational algebra",
+    "en": "For union-compatible sets R and S, which expressions equal R intersect S for every input?",
+    "options": [
+      "R−(R−S)",
+      "S−(S−R)",
+      "(R union S)−(R−S)",
+      "(R union S)−((R−S) union (S−R))"
+    ],
+    "key": "ABD",
+    "explanation": "The first two remove elements unique to one side. The last removes both kinds of unique element. The third leaves all of S, including elements absent from R.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS05-29",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "SQL",
+    "en": "A relation contains exactly three rows with unique integer ids 2,5,9. How many rows result from a self join with aliases a,b and condition a.id < b.id?",
+    "options": [
+      "3",
+      "6",
+      "9",
+      "0"
+    ],
+    "key": "A",
+    "explanation": "Each unordered pair contributes exactly once, with the smaller id on the left. There are three such pairs.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS05-30",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Transactions",
+    "en": "Which are possible under basic two-phase locking without a requirement to hold exclusive locks until commit?",
+    "options": [
+      "Conflict serializability",
+      "Deadlock",
+      "Cascading aborts",
+      "A transaction acquiring a new lock after releasing one"
+    ],
+    "key": "ABC",
+    "explanation": "Lock points order transactions for conflict serializability. Opposite acquisition orders may deadlock. Early unlock can expose uncommitted writes. The shrinking phase forbids new locks.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS05-31",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Network layering",
+    "en": "An Ethernet frame carries an IPv4 packet with a UDP datagram. Ignoring optional fields, which identifier selects the application endpoint at the receiving host after transport demultiplexing?",
+    "options": [
+      "EtherType",
+      "Destination MAC address",
+      "UDP destination port",
+      "IPv4 time to live"
+    ],
+    "key": "C",
+    "explanation": "The MAC and IP layers deliver to the interface and host. UDP uses its destination port to select the receiving endpoint in the relevant address context.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS05-32",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Switching",
+    "en": "An Ethernet switch with an empty forwarding table receives three unicast frames in order from A to B, C to A and B to C. Hosts use separate ports, all active in one VLAN. With no expiry, how many frames are flooded?",
+    "options": [],
+    "key": "1",
+    "explanation": "The first frame teaches A but B is unknown. The second teaches C and finds A. The third teaches B and finds C. Only the first destination is unknown.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS05-33",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Routing",
+    "en": "A router has a directly connected IPv4 subnet 172.16.8.64/26. Which addresses are usable unicast hosts in this subnet?",
+    "options": [
+      "172.16.8.64",
+      "172.16.8.65",
+      "172.16.8.126",
+      "172.16.8.127"
+    ],
+    "key": "BC",
+    "explanation": "The six host bits span values 0 to 63. Addresses ending 64 and 127 are the network and directed broadcast addresses.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS05-34",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Parsing",
+    "en": "A lexical analyzer recognizes identifiers as a letter followed by zero or more letters or digits. Decimal numbers are nonempty digit strings. The only other token is +. Under longest match, how many tokens occur in a12+34b5+c?",
+    "options": [],
+    "key": "6",
+    "explanation": "The tokens are a12, +, 34, b5, + and c. A number ends before the first letter.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS05-35",
+    "section": "CS",
+    "math": false,
+    "marks": 1,
+    "topic": "Memory allocation",
+    "en": "A variable-partition allocator has free holes of sizes 14,6,20,9 KiB in address order. A request for 8 KiB uses best fit. What is the size in KiB of the residual fragment in the chosen hole?",
+    "options": [
+      "4",
+      "6",
+      "1",
+      "12"
+    ],
+    "key": "C",
+    "explanation": "Eligible holes are 14,20 and 9. Best fit chooses the smallest eligible size, leaving one KiB.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS05-36",
+    "section": "CS",
+    "math": true,
+    "marks": 2,
+    "topic": "Combinatorics",
+    "en": "How many distinct arrangements of the letters of BANANA have no two As adjacent?",
+    "options": [],
+    "key": "12",
+    "explanation": "Arrange BNN in three ways. The resulting sequence has four gaps including both ends. Choose three distinct gaps for the As, giving 3×4.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS05-37",
+    "section": "CS",
+    "math": true,
+    "marks": 2,
+    "topic": "Probability",
+    "en": "An integer is drawn uniformly from 1 through 60. Given that it is divisible by 3 or 5, find the probability it is divisible by exactly one of them. Round to three decimals.",
+    "options": [],
+    "key": "0.857",
+    "explanation": "There are 20 multiples of three and 12 of five, with four in both groups. The union contains 28 and the exclusive portion 24. The ratio 24/28 rounds to 0.857.",
+    "type": "NAT",
+    "tolerance": 0.0005
+  },
+  {
+    "id": "CS05-38",
+    "section": "CS",
+    "math": true,
+    "marks": 2,
+    "topic": "Relations",
+    "en": "How many equivalence relations on a labelled set of six elements have exactly three equivalence classes, each of size two?",
+    "options": [],
+    "key": "15",
+    "explanation": "Pair the least remaining element with one of five partners. Repeat with three possible partners and then one. Fixing the first member at each stage avoids counting the same pairing in different orders.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS05-39",
+    "section": "CS",
+    "math": true,
+    "marks": 2,
+    "topic": "Linear algebra",
+    "en": "A real square matrix satisfies A²−5A+6I=0. Which assertions must hold?",
+    "options": [
+      "A is invertible",
+      "Every eigenvalue belongs to {2,3}",
+      "Both 2 and 3 must occur as eigenvalues",
+      "A is diagonalizable over the reals"
+    ],
+    "key": "ABD",
+    "explanation": "The polynomial factors into distinct linear factors. Every vector v splits into (3I−A)v and (A−2I)v. The equation makes these components lie in the eigenspaces of 2 and 3 respectively. Thus eigenvectors span the space and no eigenvalue is zero. The matrix 2I shows both values need not occur.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS05-40",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Boolean circuits",
+    "en": "A multiplexer uses selectors A and B in that order. Data inputs indexed 0,1,2,3 are C XOR D, C, D and 1. How many assignments to A,B,C,D make the output one?",
+    "options": [],
+    "key": "10",
+    "explanation": "The four selectors define disjoint blocks. XOR accepts two combinations, C alone two, D alone two and the constant accepts all four.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS05-41",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Sequential circuits",
+    "en": "A four-bit right shift register starts at 1000. The new left bit is the XOR of the previous two rightmost bits. The old rightmost bit is discarded. What is the unsigned decimal value after five shifts?",
+    "options": [],
+    "key": "6",
+    "explanation": "The states after successive shifts are 0100,0010,1001,1100,0110. The last word represents six.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS05-42",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Addressing",
+    "en": "A word-addressed processor executes an indirect indexed load. It first adds index register value 5 to the address field 20. It reads the word at that address as a pointer and loads the word pointed to. Memory contains M[20]=12, M[25]=40, M[40]=17 and M[45]=26. What is loaded?",
+    "options": [
+      "12",
+      "17",
+      "26",
+      "40"
+    ],
+    "key": "B",
+    "explanation": "Indexing occurs before dereferencing. The pointer is M[25]=40, so the data is M[40]=17. Applying the index after dereferencing would describe a different mode.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS05-43",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Cache writes",
+    "en": "An empty write-back, write-allocate cache holds two fully associative blocks with LRU replacement. Each request below modifies or reads just one block. For W(A), R(B), W(B), R(C), W(C), R(A), how many main-memory block transfers occur, including a final flush of dirty blocks?",
+    "options": [],
+    "key": "7",
+    "explanation": "Four misses fetch A,B,C,A. Fetching C evicts dirty A and fetching A evicts dirty B. The flush writes C. Thus there are four reads and three writes.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS05-44",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Performance",
+    "en": "Machine P executes 40% fewer instructions than Q for the same task. P has CPI 2 and Q has CPI 1.2. Their clock frequencies are 3 GHz and 2 GHz respectively. Find the speedup of P over Q, defined as Q time divided by P time.",
+    "options": [
+      "0.6",
+      "1",
+      "1.5",
+      "2.5"
+    ],
+    "key": "C",
+    "explanation": "For Q instruction count N, times in common units are N×1.2/2 and 0.6N×2/3. Their ratio is 0.6/0.4=1.5.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS05-45",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "C control flow",
+    "en": "For integer i from 0 through 5 in order, execute switch(i%3) with cases in this order. Case 0 adds 1 to s and falls through. Case 1 adds 2 and breaks. The default doubles s. Starting with s=0, what is the final s?",
+    "options": [],
+    "key": "30",
+    "explanation": "Each block of three iterations adds three, adds two and doubles. The first block yields 10 and the next yields 30.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS05-46",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Linked lists",
+    "en": "A doubly linked circular list initially contains 1,2,3,4,5,6 in that order. Starting at 1, move two next links, remove the current node and restart at its successor. Repeat until two nodes have been removed. Find the product of the two removed labels.",
+    "options": [],
+    "key": "18",
+    "explanation": "The first two moves reach 3. Removing it makes 4 the new starting node. Two moves now reach 6, so the product is 3×6.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS05-47",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Binary search trees",
+    "en": "Insert 40,20,60,10,30,50,70,25,35,27 into an empty unbalanced BST. Delete 20 by copying its inorder successor and removing that successor from its original position. Which statements hold?",
+    "options": [
+      "The new left child of 40 is 25",
+      "The left child of 30 becomes 27",
+      "The right child of 10 becomes 27",
+      "The inorder sequence remains sorted"
+    ],
+    "key": "ABD",
+    "explanation": "The least key above 20 is 25, originally left of 30 with right child 27. That child fills the gap below 30. The replacement preserves the search invariant.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS05-48",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Hashing",
+    "en": "An initially empty table of size 7 uses quadratic probing at (k+i²) mod 7 starting at i=0. Insert 0,7,14,21,28 in order. Which statements are true after trying all five insertions?",
+    "options": [
+      "Four keys are stored",
+      "Slot 2 is occupied",
+      "The final insertion fails despite free space",
+      "Slot 3 holds 21"
+    ],
+    "key": "ABC",
+    "explanation": "The distinct quadratic residues encountered are 0,1,4,2. The fourth key reaches 2. No larger i reaches another residue, so 28 cannot be placed.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS05-49",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Dynamic programming",
+    "en": "A 0/1 knapsack has capacity 9. Four items have (weight,value) pairs (3,5), (4,7), (5,8), (6,9). Which statements hold?",
+    "options": [
+      "The maximum value is 15",
+      "An optimum uses items of weights 3 and 6",
+      "Choosing by descending value per unit weight can miss an optimum",
+      "Every optimum fills the capacity"
+    ],
+    "key": "ACD",
+    "explanation": "Weights 4 and 5 give 15. Weights 3 and 6 give 14. No triple fits. Density order starts with 4 then 3 and gets stuck at value 12. Only the 4 and 5 pair attains 15.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS05-50",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Algorithms",
+    "en": "An array of 64 distinct values is processed using the pairwise algorithm for finding both minimum and maximum. Compare each pair once, then find the maximum among the larger elements and the minimum among the smaller elements. Find the total number of comparisons.",
+    "options": [],
+    "key": "94",
+    "explanation": "Splitting into 32 pairs costs 32 comparisons. Selecting both extremes requires 31 comparisons in each group, giving 32+62=94.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS05-51",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Graphs",
+    "en": "An undirected graph has edges ab,bc,ca,cd,de,ef,fd,eg. Which statements hold?",
+    "options": [
+      "c and d are articulation points",
+      "e is an articulation point",
+      "Edge de is a bridge",
+      "Exactly two edges are bridges"
+    ],
+    "key": "ABD",
+    "explanation": "Removing c or d separates the triangles. Removing e isolates g. The only bridges are cd and eg because every other edge belongs to a cycle.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS05-52",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Automata",
+    "en": "A complete DFA has states A,B,C,D with start A and accepting states C,D. Transitions on 0 and 1 respectively are A:(B,C), B:(A,D), C:(D,A), D:(C,B). How many states remain after minimization?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "key": "B",
+    "explanation": "A and B both stay in their class on zero and enter the accepting class on one. C and D behave symmetrically. The two classes are distinguished by the empty word.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS05-53",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Language theory",
+    "en": "Let L be the set of encodings of Turing machines that accept at least one binary input. Which statements are true?",
+    "options": [
+      "L is recursively enumerable",
+      "L is decidable",
+      "Its complement is recursively enumerable",
+      "Membership can be semidecided by interleaving runs on all inputs"
+    ],
+    "key": "AD",
+    "explanation": "Dovetailing discovers any accepting computation. Nonemptiness is a nontrivial semantic property and is undecidable by Rice's theorem. Enumerability of the complement too would give a decision procedure.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS05-54",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Parsing",
+    "en": "An LL(1) grammar has S → A B, A → a A or ε and B → b B or ε. On the token stream a a b b b followed by the end marker, how many production applications occur before acceptance?",
+    "options": [],
+    "key": "8",
+    "explanation": "Expand S once. A needs two recursive steps and one empty step. B needs three recursive steps and one empty step. The total is 1+3+4.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS05-55",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Translation",
+    "en": "A syntax-directed definition parses subtraction as left associative and multiplication as higher precedence. For a−b×c−d×e, which strings describe correct translations? Treat each space-separated operator as binary.",
+    "options": [
+      "Postfix a b c × − d e × −",
+      "Prefix − − a × b c × d e",
+      "Postfix a b c × d e × − −",
+      "Prefix − a − × b c × d e"
+    ],
+    "key": "AB",
+    "explanation": "The root subtracts d×e from a−b×c. Preorder gives the second choice and postorder the first. The other expressions associate subtraction to the right.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS05-56",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Scheduling",
+    "en": "On one CPU with nonpreemptive static priority, smaller numbers mean higher priority. Jobs are (arrival,burst,priority) A(0,4,3), B(1,3,2), C(2,1,1), D(4,2,2). Resolve ties by earliest arrival. What is the sum of all waiting times?",
+    "options": [],
+    "key": "10",
+    "explanation": "A runs through 4, then C through 5, B through 8 and D through 10. Waiting times are 0,2,4,4 in execution order.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS05-57",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Synchronization",
+    "en": "A shared integer starts at 1. Under one shared mutex each of three threads executes exactly one atomic transformation, respectively x←2x, x←x+3 and x←x². Which final values are possible?",
+    "options": [
+      "7",
+      "10",
+      "25",
+      "32"
+    ],
+    "key": "ACD",
+    "explanation": "Enumerating orders gives 25,7,64,32,5,8. The mutex makes each execution one of these serial permutations.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS05-58",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Memory management",
+    "en": "An address space has 48-bit virtual byte addresses with 4 KiB pages. A multilevel page table uses exactly 512 entries per table and holds one translation at a leaf entry. How many table levels are required to span the full address space?",
+    "options": [
+      "3",
+      "6",
+      "5",
+      "4"
+    ],
+    "key": "D",
+    "explanation": "The offset consumes 12 bits and each table level resolves nine. There are 36 translation bits, requiring four levels.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS05-59",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Disk scheduling",
+    "en": "A disk head starts at cylinder 50 moving toward larger numbers. Pending requests are 16,38,60,72,95. Under LOOK, reverse only at the last request in that direction. Find total cylinder movement until all requests finish.",
+    "options": [],
+    "key": "124",
+    "explanation": "The head visits 60,72,95 before reversing to 38 and 16. The increasing leg spans 45 cylinders and the decreasing leg 79.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS05-60",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Database design",
+    "en": "R(A,B,C,D) satisfies A→B and C→D with no other nontrivial dependencies except consequences. Which statements are true?",
+    "options": [
+      "AC is a candidate key",
+      "The decomposition into AB and CD is lossless",
+      "The decomposition into AB, CD and AC is lossless",
+      "The latter decomposition preserves both dependencies"
+    ],
+    "key": "ACD",
+    "explanation": "A and C cannot be inferred. Together they determine all attributes. AB and CD alone lose their pairing. AC restores exactly the pairings, and both given dependencies remain local.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS05-61",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Query evaluation",
+    "en": "A block nested-loop join has R occupying 20 blocks, S occupying 50 blocks and seven available buffers. One buffer is reserved for inner reads and one for output. Ignore output writes and assume the inner relation is reread for every outer chunk. How many block reads are saved by using R as the outer relation instead of S?",
+    "options": [],
+    "key": "30",
+    "explanation": "With five outer buffers, R outside costs 20+4×50=220. S outside costs 50+10×20=250. The difference is thirty.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS05-62",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Transactions",
+    "en": "A transaction reads the same row twice at READ COMMITTED isolation. Another transaction commits an update between those reads. Which statements are correct for the standard isolation guarantees?",
+    "options": [
+      "The two values may differ",
+      "An uncommitted intermediate value must be visible",
+      "The change is an example of a possible nonrepeatable read",
+      "The first read guarantees the same snapshot for the whole transaction"
+    ],
+    "key": "AC",
+    "explanation": "READ COMMITTED excludes dirty reads but permits a later read to observe a newly committed version. A transaction-wide unchanging snapshot is not required.",
+    "type": "MSQ"
+  },
+  {
+    "id": "CS05-63",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Networks",
+    "en": "An organization receives 10.20.0.0/20. It allocates half the addresses to one subnet and divides the remaining half equally into eight contiguous subnets. What prefix length does each smaller subnet use?",
+    "options": [
+      "24",
+      "23",
+      "25",
+      "26"
+    ],
+    "key": "A",
+    "explanation": "A /20 contains 4096 addresses. After reserving half, 2048 remain. Each eighth has 256 addresses and therefore eight host bits.",
+    "type": "MCQ"
+  },
+  {
+    "id": "CS05-64",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Network delays",
+    "en": "Four equal packets pass through two serial store-and-forward links. Transmission takes 2 ms per packet on the first and 5 ms on the second. The links each have 1 ms propagation delay. Packets are sent back to back, with no other traffic or processing. When does the last bit arrive in ms from the first transmission start?",
+    "options": [],
+    "key": "24",
+    "explanation": "The first packet arrives after 2+1+5+1=9 ms. The second link is the bottleneck and remains busy. Three more packets add 15 ms, giving 24.",
+    "type": "NAT",
+    "tolerance": 0
+  },
+  {
+    "id": "CS05-65",
+    "section": "CS",
+    "math": false,
+    "marks": 2,
+    "topic": "Transport",
+    "en": "A receiver has a 12000-byte TCP receive buffer. Its application has read through byte 3999. Bytes 4000 through 10999 are present in order with no other data buffered. Which pair gives the next cumulative ACK number and the available window in bytes without scaling?",
+    "options": [
+      "10999 and 5000",
+      "11000 and 5000",
+      "11000 and 7000",
+      "10999 and 7000"
+    ],
+    "key": "B",
+    "explanation": "The next missing byte is 11000. Seven thousand received bytes await reading, so the receiver can accept five thousand more.",
+    "type": "MCQ"
+  }
+]

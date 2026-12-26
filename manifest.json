@@ -1,8 +1,8 @@
 {
   "name": "ExamResizer Pro - Pan-India Academic & Career Suite",
   "short_name": "ExamResizer",
-  "description": "All-India competitive examination utilities: Photo/Sign Resizer, PDF Suite, PYQ Archive, Live Alerts, and CBT Mock Simulator.",
-  "start_url": "/index.html",
+  "description": "All-India competitive examination utilities: Photo/Sign Resizer, PDF Suite, PYQ Archive, Study Library, and Timed Topic Practice.",
+  "start_url": "/",
   "display": "standalone",
   "background_color": "#090d16",
   "theme_color": "#090d16",
@@ -15,7 +15,7 @@
       "purpose": "any"
     },
     {
-      "src": "/favicon.png",
+      "src": "/favicon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"

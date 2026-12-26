@@ -1,0 +1,1910 @@
+[
+  {
+    "id": "SSC_CHSL-01-1",
+    "section": "English Language",
+    "type": "MCQ",
+    "topic": "Error detection",
+    "marks": 2,
+    "en": "Which part needs correction in “The list of spare parts / along with two invoices / were sent yesterday / by registered post”?",
+    "options": [
+      "were sent yesterday",
+      "The list of spare parts",
+      "by registered post",
+      "along with two invoices"
+    ],
+    "key": "A",
+    "explanation": "The subject is the singular list. The intervening phrase adds information without changing number, so the verb should be was sent.",
+    "difficulty": "Hard",
+    "syllabus": "CHSL 2026 §13.10.1 · English Language",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-2",
+    "section": "English Language",
+    "type": "MCQ",
+    "topic": "Error detection",
+    "marks": 2,
+    "en": "Select the faulty segment in “The new clerk / is senior than / all the other recruits / in this office.”",
+    "options": [
+      "The new clerk",
+      "is senior than",
+      "all the other recruits",
+      "in this office"
+    ],
+    "key": "B",
+    "explanation": "Senior takes the preposition to in this comparison. The corrected phrase is is senior to.",
+    "difficulty": "Standard",
+    "syllabus": "CHSL 2026 §13.10.1 · English Language",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-3",
+    "section": "English Language",
+    "type": "MCQ",
+    "topic": "Verb forms",
+    "marks": 2,
+    "en": "When the lights went out, the technicians ___ the generator for nearly an hour. Choose the form that stresses the duration already elapsed.",
+    "options": [
+      "will have tested",
+      "have been testing",
+      "are testing",
+      "had been testing"
+    ],
+    "key": "D",
+    "explanation": "The testing began before a past interruption and continued up to it. The past perfect progressive expresses that duration.",
+    "difficulty": "Standard",
+    "syllabus": "CHSL 2026 §13.10.1 · English Language",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-4",
+    "section": "English Language",
+    "type": "MCQ",
+    "topic": "Vocabulary",
+    "marks": 2,
+    "en": "The committee considered the estimate tentative. Which word is closest to tentative here?",
+    "options": [
+      "Compulsory",
+      "Inflated",
+      "Precise",
+      "Provisional"
+    ],
+    "key": "D",
+    "explanation": "A tentative estimate remains open to revision. Provisional conveys that status without implying a numerical error.",
+    "difficulty": "Standard",
+    "syllabus": "CHSL 2026 §13.10.1 · English Language",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-5",
+    "section": "English Language",
+    "type": "MCQ",
+    "topic": "Antonyms",
+    "marks": 2,
+    "en": "Which word most nearly reverses the meaning of frugal in “a frugal household”?",
+    "options": [
+      "Modest",
+      "Thrifty",
+      "Cautious",
+      "Extravagant"
+    ],
+    "key": "D",
+    "explanation": "A frugal household spends sparingly. Extravagant describes spending beyond what is necessary or reasonable.",
+    "difficulty": "Standard",
+    "syllabus": "CHSL 2026 §13.10.1 · English Language",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-6",
+    "section": "English Language",
+    "type": "MCQ",
+    "topic": "Homophones",
+    "marks": 2,
+    "en": "Select the pair that completes “The school ___ explained the ___ behind the rule.”",
+    "options": [
+      "principal, principal",
+      "principal, principle",
+      "principle, principal",
+      "principle, principle"
+    ],
+    "key": "B",
+    "explanation": "The school head is the principal. The underlying idea that explains a rule is a principle.",
+    "difficulty": "Standard",
+    "syllabus": "CHSL 2026 §13.10.1 · English Language",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-7",
+    "section": "English Language",
+    "type": "MCQ",
+    "topic": "Spelling",
+    "marks": 2,
+    "en": "Choose the correctly spelt word for the regular inspection and upkeep of equipment.",
+    "options": [
+      "Maintenence",
+      "Maintenance",
+      "Maintanance",
+      "Maintainance"
+    ],
+    "key": "B",
+    "explanation": "The noun is formed with the spelling mainten- followed by -ance. It does not retain the complete verb maintain.",
+    "difficulty": "Standard",
+    "syllabus": "CHSL 2026 §13.10.1 · English Language",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-8",
+    "section": "English Language",
+    "type": "MCQ",
+    "topic": "Idioms",
+    "marks": 2,
+    "en": "The clerk said, “I will look into the matter, but do not hold your breath.” What was the listener advised against?",
+    "options": [
+      "Expecting a quick result",
+      "Withdrawing the complaint",
+      "Disclosing confidential facts",
+      "Speaking without a pause"
+    ],
+    "key": "A",
+    "explanation": "The idiom warns that an event may take a long time or may never happen. It expresses doubt about a prompt outcome.",
+    "difficulty": "Standard",
+    "syllabus": "CHSL 2026 §13.10.1 · English Language",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-9",
+    "section": "English Language",
+    "type": "MCQ",
+    "topic": "Idioms",
+    "marks": 2,
+    "en": "A surveyor who refuses to cut corners is unwilling to do what?",
+    "options": [
+      "Walk around a boundary",
+      "Sacrifice proper procedure to save effort",
+      "Revise a mistaken figure",
+      "Accept a longer assignment"
+    ],
+    "key": "B",
+    "explanation": "To cut corners is to omit necessary steps for speed or economy. Refusal signals a commitment to completing those steps.",
+    "difficulty": "Standard",
+    "syllabus": "CHSL 2026 §13.10.1 · English Language",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-10",
+    "section": "English Language",
+    "type": "MCQ",
+    "topic": "One-word substitution",
+    "marks": 2,
+    "en": "Which word denotes a written statement made voluntarily and confirmed by oath for use as evidence?",
+    "options": [
+      "Agenda",
+      "Inventory",
+      "Circular",
+      "Affidavit"
+    ],
+    "key": "D",
+    "explanation": "An affidavit is a sworn written declaration. An inventory lists items and a circular distributes information.",
+    "difficulty": "Standard",
+    "syllabus": "CHSL 2026 §13.10.1 · English Language",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-11",
+    "section": "English Language",
+    "type": "MCQ",
+    "topic": "One-word substitution",
+    "marks": 2,
+    "en": "What is a person who collects and studies coins called?",
+    "options": [
+      "Cartographer",
+      "Numismatist",
+      "Calligrapher",
+      "Philatelist"
+    ],
+    "key": "B",
+    "explanation": "Numismatics concerns coins and related objects. A philatelist collects or studies postage stamps.",
+    "difficulty": "Standard",
+    "syllabus": "CHSL 2026 §13.10.1 · English Language",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-12",
+    "section": "English Language",
+    "type": "MCQ",
+    "topic": "Sentence improvement",
+    "marks": 2,
+    "en": "Choose the best replacement for “in spite of he was tired” in “In spite of he was tired, he completed the sketch.”",
+    "options": [
+      "Although of his tiredness",
+      "Although he was tired",
+      "Despite he was tired",
+      "In spite he was tired"
+    ],
+    "key": "B",
+    "explanation": "Although introduces a finite clause with a subject and verb. In spite of would instead require a noun phrase or a gerund construction.",
+    "difficulty": "Standard",
+    "syllabus": "CHSL 2026 §13.10.1 · English Language",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-13",
+    "section": "English Language",
+    "type": "MCQ",
+    "topic": "Voice",
+    "marks": 2,
+    "en": "Change “Who approved the revised estimate?” into the formal passive voice.",
+    "options": [
+      "Who was approving the revised estimate?",
+      "By whom was the revised estimate approved?",
+      "By whom has the revised estimate approved?",
+      "By whom did the revised estimate approve?"
+    ],
+    "key": "B",
+    "explanation": "The object becomes the passive subject. Simple past approved changes to was approved, and the original subject follows by in the objective form whom.",
+    "difficulty": "Hard",
+    "syllabus": "CHSL 2026 §13.10.1 · English Language",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-14",
+    "section": "English Language",
+    "type": "MCQ",
+    "topic": "Voice",
+    "marks": 2,
+    "en": "Choose the active equivalent of “The missing files are being traced by the audit team.”",
+    "options": [
+      "The audit team has traced the missing files.",
+      "The audit team traces the missing files.",
+      "The audit team is tracing the missing files.",
+      "The audit team was tracing the missing files."
+    ],
+    "key": "C",
+    "explanation": "The passive is present continuous. The active version therefore uses the present continuous with the audit team as subject.",
+    "difficulty": "Standard",
+    "syllabus": "CHSL 2026 §13.10.1 · English Language",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-15",
+    "section": "English Language",
+    "type": "MCQ",
+    "topic": "Narration",
+    "marks": 2,
+    "en": "Convert to indirect speech using normal tense backshift. Arun asked Leela, “Where did you leave the register?”",
+    "options": [
+      "Arun asked Leela that where did she leave the register.",
+      "Arun asked Leela where had she left the register.",
+      "Arun asked Leela where she had left the register.",
+      "Arun told Leela where she leaves the register."
+    ],
+    "key": "C",
+    "explanation": "An indirect question uses statement word order. The earlier action becomes had left and you refers to Leela.",
+    "difficulty": "Hard",
+    "syllabus": "CHSL 2026 §13.10.1 · English Language",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-16",
+    "section": "English Language",
+    "type": "MCQ",
+    "topic": "Narration",
+    "marks": 2,
+    "en": "The guard requested the visitors not to lean against the railing. Which direct utterance best preserves both the request and the prohibition?",
+    "options": [
+      "“Why are you leaning against the railing?”",
+      "“You may lean against the railing.”",
+      "“I did not lean against the railing.”",
+      "“Please do not lean against the railing.”"
+    ],
+    "key": "D",
+    "explanation": "Please expresses a request and the negative imperative tells the visitors which action to avoid. A question would change the speech act.",
+    "difficulty": "Standard",
+    "syllabus": "CHSL 2026 §13.10.1 · English Language",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-17",
+    "section": "English Language",
+    "type": "MCQ",
+    "topic": "Sentence order",
+    "marks": 2,
+    "en": "Arrange the fragments into a grammatical sentence beginning with P. P. only after the last passenger Q. did the driver R. had boarded S. close the doors.",
+    "options": [
+      "R P Q S",
+      "P R Q S",
+      "P S R Q",
+      "P Q S R"
+    ],
+    "key": "B",
+    "explanation": "The fronted restriction begins Only after the last passenger had boarded. It triggers inversion in the main clause, giving did the driver close the doors.",
+    "difficulty": "Hard",
+    "syllabus": "CHSL 2026 §13.10.1 · English Language",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-18",
+    "section": "English Language",
+    "type": "MCQ",
+    "topic": "Cloze",
+    "marks": 2,
+    "en": "Which verb best fits gap 1, meaning to discover something previously unnoticed?",
+    "options": [
+      "concealed",
+      "disputed",
+      "postponed",
+      "revealed"
+    ],
+    "key": "D",
+    "explanation": "The next sentence explains what the inspection brought to light. Revealed introduces a newly discovered discrepancy.",
+    "difficulty": "Standard",
+    "syllabus": "CHSL 2026 §13.10.1 · English Language",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate.",
+    "context": "Select the best word for each numbered gap.\nA routine inspection (1) ___ a defect in the footbridge. Its paintwork was intact, (2) ___ several concealed joints were badly corroded. As a (3) ___, the engineer closed the crossing while a detailed assessment was made. After repairs and a final check, the closure was (4) ___ and unrestricted entry resumed."
+  },
+  {
+    "id": "SSC_CHSL-01-19",
+    "section": "English Language",
+    "type": "MCQ",
+    "topic": "Cloze",
+    "marks": 2,
+    "en": "Which choice fits gap 2 and directly contrasts the two stated conditions?",
+    "options": [
+      "therefore",
+      "unless",
+      "whereas",
+      "because"
+    ],
+    "key": "C",
+    "explanation": "The outer appearance and the interior condition differ. Whereas joins contrasting clauses without asserting that one caused the other.",
+    "difficulty": "Standard",
+    "syllabus": "CHSL 2026 §13.10.1 · English Language",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate.",
+    "context": "Select the best word for each numbered gap.\nA routine inspection (1) ___ a defect in the footbridge. Its paintwork was intact, (2) ___ several concealed joints were badly corroded. As a (3) ___, the engineer closed the crossing while a detailed assessment was made. After repairs and a final check, the closure was (4) ___ and unrestricted entry resumed."
+  },
+  {
+    "id": "SSC_CHSL-01-20",
+    "section": "English Language",
+    "type": "MCQ",
+    "topic": "Cloze",
+    "marks": 2,
+    "en": "Which word fits gap 3 to describe an action taken to prevent possible harm?",
+    "options": [
+      "permission",
+      "precaution",
+      "preference",
+      "prediction"
+    ],
+    "key": "B",
+    "explanation": "Acting as a precaution means intervening to reduce a possible risk before all the facts are known.",
+    "difficulty": "Standard",
+    "syllabus": "CHSL 2026 §13.10.1 · English Language",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate.",
+    "context": "Select the best word for each numbered gap.\nA routine inspection (1) ___ a defect in the footbridge. Its paintwork was intact, (2) ___ several concealed joints were badly corroded. As a (3) ___, the engineer closed the crossing while a detailed assessment was made. After repairs and a final check, the closure was (4) ___ and unrestricted entry resumed."
+  },
+  {
+    "id": "SSC_CHSL-01-21",
+    "section": "English Language",
+    "type": "MCQ",
+    "topic": "Cloze",
+    "marks": 2,
+    "en": "Which word completes gap 4 to mean that the closure was withdrawn?",
+    "options": [
+      "imposed",
+      "announced",
+      "extended",
+      "lifted"
+    ],
+    "key": "D",
+    "explanation": "Once unrestricted entry resumes, the restriction has been lifted. Extending or imposing a closure would keep entry restricted.",
+    "difficulty": "Standard",
+    "syllabus": "CHSL 2026 §13.10.1 · English Language",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate.",
+    "context": "Select the best word for each numbered gap.\nA routine inspection (1) ___ a defect in the footbridge. Its paintwork was intact, (2) ___ several concealed joints were badly corroded. As a (3) ___, the engineer closed the crossing while a detailed assessment was made. After repairs and a final check, the closure was (4) ___ and unrestricted entry resumed."
+  },
+  {
+    "id": "SSC_CHSL-01-22",
+    "section": "English Language",
+    "type": "MCQ",
+    "topic": "Comprehension",
+    "marks": 2,
+    "en": "Why did the reading room originally appear to need more seats?",
+    "options": [
+      "Readers regularly removed the chairs.",
+      "The occupancy survey covered only its crowded lunch interval.",
+      "All available tables had been damaged.",
+      "Every visitor was counted twice."
+    ],
+    "key": "B",
+    "explanation": "The survey covered the lunch interval, when every chair was taken. The later all-day record showed that the peak was brief.",
+    "difficulty": "Standard",
+    "syllabus": "CHSL 2026 §13.10.1 · English Language",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate.",
+    "context": "A public reading room asked for twenty more chairs after a survey conducted between one and two in the afternoon found every seat occupied. Before approving the expense, the librarian asked staff to record occupancy each hour for a month. Although the lunch interval was crowded, more than a third of the chairs were usually empty by three. Many of those waiting at lunchtime had come to collect reserved books, which were released only at one. They sat down to read while staff retrieved their parcels.\n\nIn the second month the staff made reserved books available from ten in the morning. The queue dispersed across several hours. The average number of readers waiting for seats at half past one fell from twelve to three. No chairs had been added. The librarian kept the request on file, proposing another survey during the examination season."
+  },
+  {
+    "id": "SSC_CHSL-01-23",
+    "section": "English Language",
+    "type": "MCQ",
+    "topic": "Comprehension",
+    "marks": 2,
+    "en": "What did the staff change in the second month?",
+    "options": [
+      "The number of days the room opened",
+      "The total number of study chairs",
+      "The time at which reserved books could be collected",
+      "The price of borrowing a book"
+    ],
+    "key": "C",
+    "explanation": "Staff allowed earlier collection. The passage explicitly rules out any change to the number of chairs.",
+    "difficulty": "Standard",
+    "syllabus": "CHSL 2026 §13.10.1 · English Language",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate.",
+    "context": "A public reading room asked for twenty more chairs after a survey conducted between one and two in the afternoon found every seat occupied. Before approving the expense, the librarian asked staff to record occupancy each hour for a month. Although the lunch interval was crowded, more than a third of the chairs were usually empty by three. Many of those waiting at lunchtime had come to collect reserved books, which were released only at one. They sat down to read while staff retrieved their parcels.\n\nIn the second month the staff made reserved books available from ten in the morning. The queue dispersed across several hours. The average number of readers waiting for seats at half past one fell from twelve to three. No chairs had been added. The librarian kept the request on file, proposing another survey during the examination season."
+  },
+  {
+    "id": "SSC_CHSL-01-24",
+    "section": "English Language",
+    "type": "MCQ",
+    "topic": "Comprehension",
+    "marks": 2,
+    "en": "What does “dispersed” mean in the account of the queue?",
+    "options": [
+      "Was permanently prohibited",
+      "Moved to another building",
+      "Spread out over time",
+      "Became more orderly in a single line"
+    ],
+    "key": "C",
+    "explanation": "Arrivals were distributed across several hours when earlier collection became possible. The word describes timing rather than a new location.",
+    "difficulty": "Standard",
+    "syllabus": "CHSL 2026 §13.10.1 · English Language",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate.",
+    "context": "A public reading room asked for twenty more chairs after a survey conducted between one and two in the afternoon found every seat occupied. Before approving the expense, the librarian asked staff to record occupancy each hour for a month. Although the lunch interval was crowded, more than a third of the chairs were usually empty by three. Many of those waiting at lunchtime had come to collect reserved books, which were released only at one. They sat down to read while staff retrieved their parcels.\n\nIn the second month the staff made reserved books available from ten in the morning. The queue dispersed across several hours. The average number of readers waiting for seats at half past one fell from twelve to three. No chairs had been added. The librarian kept the request on file, proposing another survey during the examination season."
+  },
+  {
+    "id": "SSC_CHSL-01-25",
+    "section": "English Language",
+    "type": "MCQ",
+    "topic": "Comprehension",
+    "marks": 2,
+    "en": "Which conclusion is best supported by both months of observations?",
+    "options": [
+      "Changing collection hours reduced peak crowding without adding chairs.",
+      "No reader ever had to wait again.",
+      "The building could never require expansion.",
+      "Every reader preferred an early visit."
+    ],
+    "key": "A",
+    "explanation": "The waiting figures changed after hours were adjusted while seating capacity stayed fixed. The record does not establish universal preferences or future demand.",
+    "difficulty": "Hard",
+    "syllabus": "CHSL 2026 §13.10.1 · English Language",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate.",
+    "context": "A public reading room asked for twenty more chairs after a survey conducted between one and two in the afternoon found every seat occupied. Before approving the expense, the librarian asked staff to record occupancy each hour for a month. Although the lunch interval was crowded, more than a third of the chairs were usually empty by three. Many of those waiting at lunchtime had come to collect reserved books, which were released only at one. They sat down to read while staff retrieved their parcels.\n\nIn the second month the staff made reserved books available from ten in the morning. The queue dispersed across several hours. The average number of readers waiting for seats at half past one fell from twelve to three. No chairs had been added. The librarian kept the request on file, proposing another survey during the examination season."
+  },
+  {
+    "id": "SSC_CHSL-01-26",
+    "section": "General Intelligence",
+    "type": "MCQ",
+    "topic": "Semantic analogy",
+    "marks": 2,
+    "en": "A glossary explains terms. Which reference work performs the comparable function of identifying places and describing them geographically?",
+    "options": [
+      "Concordance",
+      "Almanac",
+      "Gazetteer",
+      "Anthology"
+    ],
+    "key": "C",
+    "explanation": "A gazetteer is a geographical dictionary. A concordance instead locates occurrences of words within a text.",
+    "difficulty": "Standard",
+    "syllabus": "CHSL 2026 §13.10.2 · General Intelligence",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-27",
+    "section": "General Intelligence",
+    "type": "MCQ",
+    "topic": "Classification",
+    "marks": 2,
+    "en": "Choose the term that differs in function from the other three.",
+    "options": [
+      "Hygrometer",
+      "Thermometer",
+      "Thermostat",
+      "Barometer"
+    ],
+    "key": "C",
+    "explanation": "A thermostat regulates temperature through a control action. The other instruments primarily measure temperature, pressure and humidity respectively.",
+    "difficulty": "Standard",
+    "syllabus": "CHSL 2026 §13.10.2 · General Intelligence",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-28",
+    "section": "General Intelligence",
+    "type": "MCQ",
+    "topic": "Number analogy",
+    "marks": 2,
+    "en": "In a coding exercise, a two-digit number is mapped to the sum of the cubes of its digits. Which number maps to 341?",
+    "options": [
+      "47",
+      "38",
+      "26",
+      "56"
+    ],
+    "key": "D",
+    "explanation": "Five cubed is 125 and six cubed is 216. Their sum is 341. The alternative pairs of digits give different sums.",
+    "difficulty": "Standard",
+    "syllabus": "CHSL 2026 §13.10.2 · General Intelligence",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-29",
+    "section": "General Intelligence",
+    "type": "MCQ",
+    "topic": "Letter patterns",
+    "marks": 2,
+    "en": "In a code, the first, third and fifth letters advance two places and the second and fourth retreat one, wrapping around the alphabet. How is ZEBRA written?",
+    "options": [
+      "BDDQC",
+      "BDDSC",
+      "BDCQB",
+      "YFASC"
+    ],
+    "key": "A",
+    "explanation": "Z advances through A to B. E retreats to D, B advances to D, R retreats to Q and A advances to C.",
+    "difficulty": "Hard",
+    "syllabus": "CHSL 2026 §13.10.2 · General Intelligence",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-30",
+    "section": "General Intelligence",
+    "type": "MCQ",
+    "topic": "Word building",
+    "marks": 2,
+    "en": "A printer has one tile for each letter in CHARACTER. After printing CART without replacing the tiles, which word can be printed with all the tiles left over?",
+    "options": [
+      "CHEER",
+      "RACER",
+      "CHART",
+      "REACH"
+    ],
+    "key": "D",
+    "explanation": "CHARACTER contains two Cs, two As and two Rs, plus H, T and E. Removing C, A, R and T leaves C, A, R, H and E, which form REACH.",
+    "difficulty": "Hard",
+    "syllabus": "CHSL 2026 §13.10.2 · General Intelligence",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-31",
+    "section": "General Intelligence",
+    "type": "MCQ",
+    "topic": "Alphabet series",
+    "marks": 2,
+    "en": "Complete the series AZ, CX, FU, JQ, ___.",
+    "options": [
+      "OM",
+      "PL",
+      "OL",
+      "NK"
+    ],
+    "key": "C",
+    "explanation": "The first letters advance by two, three and four places, then five. The second letters move back by the same increments. J becomes O and Q becomes L.",
+    "difficulty": "Standard",
+    "syllabus": "CHSL 2026 §13.10.2 · General Intelligence",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-32",
+    "section": "General Intelligence",
+    "type": "MCQ",
+    "topic": "Number series",
+    "marks": 2,
+    "en": "Find the missing term in 14, 17, 25, 40, 64, __ using the successive differences formed by consecutive squares minus one.",
+    "options": [
+      "98",
+      "99",
+      "95",
+      "100"
+    ],
+    "key": "B",
+    "explanation": "The differences are 3, 8, 15 and 24, one below the squares of 2 through 5. The next difference is 36 − 1 = 35.",
+    "difficulty": "Standard",
+    "syllabus": "CHSL 2026 §13.10.2 · General Intelligence",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-33",
+    "section": "General Intelligence",
+    "type": "MCQ",
+    "topic": "Coding",
+    "marks": 2,
+    "en": "A code moves the final two letters to the front, preserving their order, and then swaps the two central letters of the resulting six-letter string. What does MARKET become?",
+    "options": [
+      "ETARMK",
+      "ETAMRK",
+      "ETMARK",
+      "TEAMRK"
+    ],
+    "key": "B",
+    "explanation": "The first operation produces ETMARK. Its third and fourth letters are M and A. Interchanging them produces ETAMRK.",
+    "difficulty": "Hard",
+    "syllabus": "CHSL 2026 §13.10.2 · General Intelligence",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-34",
+    "section": "General Intelligence",
+    "type": "MCQ",
+    "topic": "Numerical reasoning",
+    "marks": 2,
+    "en": "An operator replaces two numbers a and b by the larger number minus twice the smaller. Starting with 4 and 15, first apply the operation to them, then apply it to the result and 18. What is the final value?",
+    "options": [
+      "14",
+      "10",
+      "4",
+      "7"
+    ],
+    "key": "C",
+    "explanation": "The first result is 15 − 2 × 4 = 7. The second operation uses 18 as the larger number and gives 18 − 2 × 7 = 4.",
+    "difficulty": "Standard",
+    "syllabus": "CHSL 2026 §13.10.2 · General Intelligence",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-35",
+    "section": "General Intelligence",
+    "type": "MCQ",
+    "topic": "Ranking",
+    "marks": 2,
+    "en": "Renu is eighteenth from the front. After she moves ahead of six people, she is twenty-third from the back. How many people are in the queue?",
+    "options": [
+      "41",
+      "40",
+      "34",
+      "35"
+    ],
+    "key": "C",
+    "explanation": "Her new front rank is twelve. Front and back ranks count her twice, giving 12 + 23 − 1 = 34 people.",
+    "difficulty": "Standard",
+    "syllabus": "CHSL 2026 §13.10.2 · General Intelligence",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-36",
+    "section": "General Intelligence",
+    "type": "MCQ",
+    "topic": "Direction sense",
+    "marks": 2,
+    "en": "A cyclist travels 7 km north, turns right for 5 km, turns right again for 12 km and finally turns left for 7 km. What is the shortest distance and direction from the starting point?",
+    "options": [
+      "12 km east",
+      "13 km southeast",
+      "17 km southeast",
+      "13 km southwest"
+    ],
+    "key": "B",
+    "explanation": "The last turn from south points east. Total eastward displacement is 12 km and net southward displacement is 5 km. Their resultant is 13 km towards the southeast.",
+    "difficulty": "Hard",
+    "syllabus": "CHSL 2026 §13.10.2 · General Intelligence",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-37",
+    "section": "General Intelligence",
+    "type": "MCQ",
+    "topic": "Orientation",
+    "marks": 2,
+    "en": "A compass is faulty. When a traveller faces true east, its display reads northwest. If the angular error is constant, what true direction corresponds to a display of south?",
+    "options": [
+      "Southeast",
+      "Southwest",
+      "Northwest",
+      "Northeast"
+    ],
+    "key": "C",
+    "explanation": "From east to northwest the display is displaced 135° anticlockwise. Undo that error by turning clockwise 135° from south to reach northwest.",
+    "difficulty": "Hard",
+    "syllabus": "CHSL 2026 §13.10.2 · General Intelligence",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-38",
+    "section": "General Intelligence",
+    "type": "MCQ",
+    "topic": "Blood relations",
+    "marks": 2,
+    "en": "Anu points to a woman and says, “Her son is the father of my mother’s only daughter.” Anu is a woman. How is the woman related to Anu?",
+    "options": [
+      "Maternal grandmother",
+      "Paternal grandmother",
+      "Paternal aunt",
+      "Mother"
+    ],
+    "key": "B",
+    "explanation": "The mother’s only daughter is Anu herself. The woman’s son is therefore Anu’s father, making the woman her paternal grandmother.",
+    "difficulty": "Standard",
+    "syllabus": "CHSL 2026 §13.10.2 · General Intelligence",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-39",
+    "section": "General Intelligence",
+    "type": "MCQ",
+    "topic": "Syllogisms",
+    "marks": 2,
+    "en": "All enamel cups are vessels. No vessel is a tool. Some blue objects are tools. Which conclusion necessarily follows?",
+    "options": [
+      "All blue objects are vessels.",
+      "Some tools are enamel cups.",
+      "Some blue objects are not enamel cups.",
+      "No blue object is a vessel."
+    ],
+    "key": "C",
+    "explanation": "The blue objects that are tools cannot be vessels. Because every enamel cup is a vessel, those particular blue objects cannot be enamel cups.",
+    "difficulty": "Standard",
+    "syllabus": "CHSL 2026 §13.10.2 · General Intelligence",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-40",
+    "section": "General Intelligence",
+    "type": "MCQ",
+    "topic": "Set reasoning",
+    "marks": 2,
+    "en": "A school offers debate, sport and music. Every pupil joins exactly two clubs. The respective enrolments are 32, 28 and 24. How many pupils join both debate and sport?",
+    "options": [
+      "14",
+      "30",
+      "36",
+      "18"
+    ],
+    "key": "D",
+    "explanation": "The 84 memberships represent 42 pupils because each joins twice. Exactly 24 join music. The other 18 must belong to both debate and sport.",
+    "difficulty": "Hard",
+    "syllabus": "CHSL 2026 §13.10.2 · General Intelligence",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-41",
+    "section": "General Intelligence",
+    "type": "MCQ",
+    "topic": "Calendar",
+    "marks": 2,
+    "en": "A 31-day month contains five Mondays, five Tuesdays and five Wednesdays. On what day does the following month begin?",
+    "options": [
+      "Friday",
+      "Wednesday",
+      "Thursday",
+      "Sunday"
+    ],
+    "key": "C",
+    "explanation": "Four complete weeks account for 28 days. The three extra weekdays occur at the start and end of the month, so its final day is Wednesday.",
+    "difficulty": "Standard",
+    "syllabus": "CHSL 2026 §13.10.2 · General Intelligence",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-42",
+    "section": "General Intelligence",
+    "type": "MCQ",
+    "topic": "Clock reasoning",
+    "marks": 2,
+    "en": "At 5:20, through what smaller angle must the minute hand turn clockwise to reach the hour hand’s current position, treating that position as fixed during the measurement?",
+    "options": [
+      "40°",
+      "30°",
+      "60°",
+      "50°"
+    ],
+    "key": "A",
+    "explanation": "The minute hand is at 120°. The hour hand has travelled 10° beyond the five mark at 150°, placing it at 160°. The clockwise gap is 40°.",
+    "difficulty": "Hard",
+    "syllabus": "CHSL 2026 §13.10.2 · General Intelligence",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-43",
+    "section": "General Intelligence",
+    "type": "MCQ",
+    "topic": "Linear ordering",
+    "marks": 2,
+    "en": "Five parcels K, L, M, N and P form a row. K is immediately before M. N is last. Exactly two parcels separate P and N. L precedes K. Which parcel is third?",
+    "options": [
+      "K",
+      "L",
+      "P",
+      "M"
+    ],
+    "key": "A",
+    "explanation": "N takes position five and P takes two. The only remaining adjacent pair for K followed by M is three and four. L must be first.",
+    "difficulty": "Hard",
+    "syllabus": "CHSL 2026 §13.10.2 · General Intelligence",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-44",
+    "section": "General Intelligence",
+    "type": "MCQ",
+    "topic": "Critical reasoning",
+    "marks": 2,
+    "en": "A notice says that valid passes are required to enter the workshop, but even pass holders may be turned away when it is full. Which inference is justified if the rule is followed?",
+    "options": [
+      "Everyone admitted holds a valid pass.",
+      "Every valid pass holder is admitted.",
+      "A full workshop admits people without passes.",
+      "Everyone refused entry lacks a pass."
+    ],
+    "key": "A",
+    "explanation": "A pass is a necessary condition. The capacity condition prevents it from being sufficient, so denial need not mean the pass was missing.",
+    "difficulty": "Standard",
+    "syllabus": "CHSL 2026 §13.10.2 · General Intelligence",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-45",
+    "section": "General Intelligence",
+    "type": "MCQ",
+    "topic": "Social intelligence",
+    "marks": 2,
+    "en": "Two trainees give incompatible accounts of how a shared tool was damaged. What should a supervisor do first to establish responsibility fairly?",
+    "options": [
+      "Accept the senior trainee’s version without checking.",
+      "Hear each account separately and check the issue log.",
+      "Penalise the trainee who reported the incident.",
+      "Announce a verdict before examining the tool."
+    ],
+    "key": "B",
+    "explanation": "Separate accounts reduce influence between witnesses. Comparing both with a contemporaneous record supplies evidence before responsibility is assigned.",
+    "difficulty": "Standard",
+    "syllabus": "CHSL 2026 §13.10.2 · General Intelligence",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-46",
+    "section": "General Intelligence",
+    "type": "MCQ",
+    "topic": "Problem solving",
+    "marks": 2,
+    "en": "A lift can carry 450 kg. Four crates weigh 170, 165, 140 and 125 kg. If only two trips are allowed, what is the smallest possible value of the heavier trip’s load?",
+    "options": [
+      "335 kg",
+      "315 kg",
+      "310 kg",
+      "305 kg"
+    ],
+    "key": "D",
+    "explanation": "Pairing the heaviest with the lightest gives 295 kg against 305 kg. The other two-pair arrangements have maxima of 310 and 335 kg. Any three-crate trip weighs at least 430 kg.",
+    "difficulty": "Advanced",
+    "syllabus": "CHSL 2026 §13.10.2 · General Intelligence",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-47",
+    "section": "General Intelligence",
+    "type": "MCQ",
+    "topic": "Numerical reasoning",
+    "marks": 2,
+    "en": "A shop exchanges five empty cartridges for one filled cartridge. Every filled cartridge becomes one empty after use. Starting with 29 empty cartridges and no borrowing, how many filled cartridges can be obtained and used in total?",
+    "options": [
+      "7",
+      "8",
+      "6",
+      "5"
+    ],
+    "key": "A",
+    "explanation": "Each completed exchange and use reduces the empty stock by four. Six exchanges leave five empties, allowing a seventh exchange that leaves only one.",
+    "difficulty": "Hard",
+    "syllabus": "CHSL 2026 §13.10.2 · General Intelligence",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-48",
+    "section": "General Intelligence",
+    "type": "MCQ",
+    "topic": "Letter classification",
+    "marks": 2,
+    "en": "Which group does not follow the same pattern of forward alphabet gaps as the other three?",
+    "options": [
+      "CFKR",
+      "EHMT",
+      "ADIP",
+      "KNSX"
+    ],
+    "key": "D",
+    "explanation": "In ADIP, CFKR and EHMT the jumps are 3, 5 and 7. KNSX advances by 3, 5 and 5, so its last step differs.",
+    "difficulty": "Standard",
+    "syllabus": "CHSL 2026 §13.10.2 · General Intelligence",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-49",
+    "section": "General Intelligence",
+    "type": "MCQ",
+    "topic": "Logical sequence",
+    "marks": 2,
+    "en": "Arrange these actions in a feasible order for a manuscript where proofing requires typeset pages and printing requires an approved proof. A. Print copies. B. Typeset edited text. C. Approve the proof. D. Edit the draft. E. Check the typeset proof.",
+    "options": [
+      "B D C E A",
+      "D E B C A",
+      "D B E C A",
+      "D B C A E"
+    ],
+    "key": "C",
+    "explanation": "Editing supplies the text for typesetting. The resulting proof must be checked before approval, and approval precedes printing.",
+    "difficulty": "Standard",
+    "syllabus": "CHSL 2026 §13.10.2 · General Intelligence",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-50",
+    "section": "General Intelligence",
+    "type": "MCQ",
+    "topic": "Letter positions",
+    "marks": 2,
+    "en": "The first thirteen letters of the English alphabet are reversed while the last thirteen remain in place. Which letter is fifth to the left of the seventeenth letter from the left in the resulting arrangement?",
+    "options": [
+      "L",
+      "C",
+      "M",
+      "B"
+    ],
+    "key": "D",
+    "explanation": "Move from position 17 to position 12. The reversed first block starts with M and ends with A, so position 12 contains B.",
+    "difficulty": "Hard",
+    "syllabus": "CHSL 2026 §13.10.2 · General Intelligence",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-51",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Remainders",
+    "marks": 2,
+    "en": "What is the least positive integer which, when added to 7, gives a multiple of 12, 15 and 18 and which itself is greater than 200?",
+    "options": [
+      "353",
+      "367",
+      "533",
+      "173"
+    ],
+    "key": "A",
+    "explanation": "The least common multiple is 180. Subtracting seven from its first multiple gives 173, below the bound. The next candidate is 360 − 7 = 353.",
+    "difficulty": "Hard",
+    "syllabus": "CHSL 2026 §13.10.3 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-52",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Fractions",
+    "marks": 2,
+    "en": "A tank is seven twelfths full. After 18 litres are drawn and 10 litres added, it is three eighths full. What is its capacity?",
+    "options": [
+      "38.4 litres",
+      "48 litres",
+      "40 litres",
+      "28.8 litres"
+    ],
+    "key": "A",
+    "explanation": "The net loss of eight litres represents 7/12 − 3/8 = 5/24 of capacity. Dividing eight by this fraction gives 38.4 litres.",
+    "difficulty": "Hard",
+    "syllabus": "CHSL 2026 §13.10.3 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-53",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Percentage change",
+    "marks": 2,
+    "en": "A library’s membership rose by 20% and the fraction of members using the reading room fell from 50% to 45%. What was the percentage change in the number of reading-room users?",
+    "options": [
+      "8% increase",
+      "10% increase",
+      "5% decrease",
+      "4% decrease"
+    ],
+    "key": "A",
+    "explanation": "For every 100 original members there were 50 users. The new membership of 120 produces 54 users, a gain of four on the original fifty.",
+    "difficulty": "Hard",
+    "syllabus": "CHSL 2026 §13.10.3 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-54",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Ratio",
+    "marks": 2,
+    "en": "A sum is shared among A, B and C so that A:B = 4:7 and B:C = 3:5. If C receives ₹460 more than A, what does B receive?",
+    "options": [
+      "₹360",
+      "₹480",
+      "₹420",
+      "₹700"
+    ],
+    "key": "C",
+    "explanation": "Equalise B to obtain 12:21:35. The 23-part difference represents ₹460, so B receives 21 × ₹20.",
+    "difficulty": "Hard",
+    "syllabus": "CHSL 2026 §13.10.3 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-55",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Surds",
+    "marks": 2,
+    "en": "Evaluate √(17 + 12√2) − √(17 − 12√2), taking principal square roots.",
+    "options": [
+      "4√2",
+      "3√2",
+      "6",
+      "2√2"
+    ],
+    "key": "A",
+    "explanation": "The radicands are the squares of 3 + 2√2 and 3 − 2√2. Both bases are positive, so subtracting leaves 4√2.",
+    "difficulty": "Advanced",
+    "syllabus": "CHSL 2026 §13.10.3 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-56",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Averages",
+    "marks": 2,
+    "en": "The average of eleven results is 64. The first six average 61 and the last six average 68. What is the sixth result?",
+    "options": [
+      "66",
+      "70",
+      "64.5",
+      "74"
+    ],
+    "key": "B",
+    "explanation": "The two six-result totals include the sixth result twice. Subtract the eleven-result total from 366 + 408 to get 70.",
+    "difficulty": "Hard",
+    "syllabus": "CHSL 2026 §13.10.3 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-57",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Simple interest",
+    "marks": 2,
+    "en": "A sum of ₹12,000 is split between deposits earning 6% and 9% simple interest per annum. If total interest after two years is ₹1,800, how much was invested at 9%?",
+    "options": [
+      "₹4,000",
+      "₹6,000",
+      "₹8,000",
+      "₹7,200"
+    ],
+    "key": "B",
+    "explanation": "Yearly interest is ₹900. At 6% alone it would be ₹720. The extra ₹180 comes from a three-point rate difference on ₹6000.",
+    "difficulty": "Hard",
+    "syllabus": "CHSL 2026 §13.10.3 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-58",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Compound interest",
+    "marks": 2,
+    "en": "An investment earns 20% a year compounded half-yearly. After one year the amount exceeds the amount under annual compounding at the same stated rate by ₹135. Find the principal.",
+    "options": [
+      "₹6,750",
+      "₹13,500",
+      "₹1,350",
+      "₹27,000"
+    ],
+    "key": "B",
+    "explanation": "The half-yearly factor is 1.1² = 1.21 against 1.20 annually. Their difference is one percent of the principal, so the principal is ₹13500.",
+    "difficulty": "Hard",
+    "syllabus": "CHSL 2026 §13.10.3 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-59",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Profit and loss",
+    "marks": 2,
+    "en": "A dealer sells two stools at ₹960 each. On one he gains 20% and on the other he loses 20%. What is his overall loss in rupees?",
+    "options": [
+      "₹160",
+      "₹80",
+      "₹40",
+      "₹96"
+    ],
+    "key": "B",
+    "explanation": "The two costs are 960/1.2 = 800 and 960/0.8 = 1200. Total receipts of ₹1920 fall ₹80 short of total cost.",
+    "difficulty": "Hard",
+    "syllabus": "CHSL 2026 §13.10.3 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-60",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Discount",
+    "marks": 2,
+    "en": "After a discount of 15%, a second discount of ₹102 leaves a bill of ₹1,428. What single percentage discount on the marked price gives the same bill?",
+    "options": [
+      "20 2/3%",
+      "21%",
+      "22.5%",
+      "19 1/3%"
+    ],
+    "key": "A",
+    "explanation": "The first discounted amount was ₹1530, so the marked price was ₹1800. The total reduction is ₹372, which is 20 and two thirds percent of ₹1800.",
+    "difficulty": "Advanced",
+    "syllabus": "CHSL 2026 §13.10.3 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-61",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Partnership",
+    "marks": 2,
+    "en": "Two partners contribute capital in the ratio 3:2 for a full year. The second receives a fixed management fee of ₹4,000 from the profit before division. If both finally receive equal amounts, what was the total profit?",
+    "options": [
+      "₹24,000",
+      "₹20,000",
+      "₹16,000",
+      "₹28,000"
+    ],
+    "key": "A",
+    "explanation": "The first partner’s advantage on the divided balance is one fifth of that balance. It must offset the ₹4000 fee. Thus ₹20000 was divided after the fee.",
+    "difficulty": "Hard",
+    "syllabus": "CHSL 2026 §13.10.3 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-62",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Mixtures",
+    "marks": 2,
+    "en": "Equal volumes of two milk-and-water mixtures are combined. Their milk-to-water ratios are 3:2 and 5:3. How much water is in 80 litres of the resulting mixture?",
+    "options": [
+      "33 litres",
+      "32 litres",
+      "31 litres",
+      "30 litres"
+    ],
+    "key": "C",
+    "explanation": "Each original mixture supplies 40 litres. The contributions of water are 40 × 2/5 = 16 and 40 × 3/8 = 15 litres.",
+    "difficulty": "Hard",
+    "syllabus": "CHSL 2026 §13.10.3 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-63",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Work rates",
+    "marks": 2,
+    "en": "A can finish a job in 15 days. B can finish it in 10 days. They work together for four days, after which A leaves. B works at half his usual rate for the remainder. Find the total elapsed time.",
+    "options": [
+      "10 2/3 days",
+      "11 1/3 days",
+      "7 1/3 days",
+      "9 days"
+    ],
+    "key": "A",
+    "explanation": "Combined daily output is one sixth, so four days complete two thirds. At one twentieth per day B needs another 20/3 days, giving 32/3 days in total.",
+    "difficulty": "Hard",
+    "syllabus": "CHSL 2026 §13.10.3 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-64",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Speed and distance",
+    "marks": 2,
+    "en": "A delivery van must average 48 km/h over 120 km including a scheduled 15-minute halt. It covers the first 60 km at 40 km/h. What moving speed must it maintain for the rest of the trip?",
+    "options": [
+      "72 km/h",
+      "80 km/h",
+      "64 km/h",
+      "60 km/h"
+    ],
+    "key": "B",
+    "explanation": "The total allowance is 2.5 hours. After 1.5 hours of driving and 0.25 hour stopped, 0.75 hour remains. The last 60 km therefore requires 80 km/h.",
+    "difficulty": "Hard",
+    "syllabus": "CHSL 2026 §13.10.3 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-65",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Trains",
+    "marks": 2,
+    "en": "A train takes 21 seconds to pass a 180 m bridge and 13 seconds to pass a 60 m platform. At the same speed how long will it take to pass a stationary signal?",
+    "options": [
+      "9 seconds",
+      "8 seconds",
+      "11 seconds",
+      "12 seconds"
+    ],
+    "key": "A",
+    "explanation": "An extra 120 m takes eight seconds, so speed is 15 m/s. In 13 seconds the train covers 195 m including the platform. Its own 135 m length takes nine seconds.",
+    "difficulty": "Hard",
+    "syllabus": "CHSL 2026 §13.10.3 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-66",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Algebra",
+    "marks": 2,
+    "en": "If a + b = 9 and a² + b² = 53, find a³ + b³.",
+    "options": [
+      "351",
+      "405",
+      "378",
+      "459"
+    ],
+    "key": "A",
+    "explanation": "The square of the sum gives 2ab = 81 − 53 = 28. The cube sum is 9³ − 3 × 14 × 9 = 351.",
+    "difficulty": "Hard",
+    "syllabus": "CHSL 2026 §13.10.3 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-67",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Linear equations",
+    "marks": 2,
+    "en": "For which number k do the lines 3x − 2y = 7 and kx + 4y = 5 have no common point?",
+    "options": [
+      "3",
+      "6",
+      "−6",
+      "−3"
+    ],
+    "key": "C",
+    "explanation": "Multiplying the first equation by −2 gives −6x + 4y = −14. Choosing k = −6 makes the left sides identical but leaves unequal constants, producing distinct parallel lines.",
+    "difficulty": "Hard",
+    "syllabus": "CHSL 2026 §13.10.3 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-68",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Triangle centres",
+    "marks": 2,
+    "en": "In a triangle, a median has length 18 cm. The centroid is joined to the vertex and to the midpoint on that median. What is the difference between those two segment lengths?",
+    "options": [
+      "9 cm",
+      "6 cm",
+      "12 cm",
+      "3 cm"
+    ],
+    "key": "B",
+    "explanation": "The centroid divides a median in the ratio 2:1 from the vertex. The segments measure 12 and 6 cm, so their difference is 6 cm.",
+    "difficulty": "Standard",
+    "syllabus": "CHSL 2026 §13.10.3 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-69",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Circles",
+    "marks": 2,
+    "en": "A chord of length 24 cm and another of length 16 cm are parallel and lie on opposite sides of the centre of a circle of radius 13 cm. What is the distance between them?",
+    "options": [
+      "5 + √69 cm",
+      "17 cm",
+      "√105 − 5 cm",
+      "5 + √105 cm"
+    ],
+    "key": "D",
+    "explanation": "Perpendiculars from the centre bisect the chords. The distances are √(169 − 144) = 5 and √(169 − 64) = √105. Opposite sides require addition.",
+    "difficulty": "Advanced",
+    "syllabus": "CHSL 2026 §13.10.3 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-70",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Tangents",
+    "marks": 2,
+    "en": "A point P is 25 cm from a circle’s centre O. A tangent from P touches the circle at T. If the perimeter of triangle OPT is 60 cm, what is its area?",
+    "options": [
+      "120 cm²",
+      "150 cm²",
+      "175 cm²",
+      "210 cm²"
+    ],
+    "key": "B",
+    "explanation": "The radius and tangent form perpendicular legs with sum 35 and squared sum 625. Their product is (35² − 625)/2 = 300. Half that is the area.",
+    "difficulty": "Advanced",
+    "syllabus": "CHSL 2026 §13.10.3 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-71",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Mensuration",
+    "marks": 2,
+    "en": "A closed cylindrical tin has height equal to its diameter. Its total surface area is 924 cm². Use π = 22/7. Find its volume.",
+    "options": [
+      "3,234 cm³",
+      "1,078 cm³",
+      "4,312 cm³",
+      "2,156 cm³"
+    ],
+    "key": "D",
+    "explanation": "With height 2r, the area is 6πr² = 924, yielding r = 7 cm. Volume is π × 49 × 14 = 2156 cm³.",
+    "difficulty": "Hard",
+    "syllabus": "CHSL 2026 §13.10.3 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-72",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Solid geometry",
+    "marks": 2,
+    "en": "A rectangular box with inner dimensions 24 cm by 18 cm by 40 cm is empty. What is the length of the longest straight rod with negligible thickness that fits completely inside it?",
+    "options": [
+      "50 cm",
+      "52 cm",
+      "48 cm",
+      "46 cm"
+    ],
+    "key": "A",
+    "explanation": "The base diagonal is 30 cm from the 18–24–30 triangle. Combining that diagonal with the height gives √(30² + 40²) = 50 cm.",
+    "difficulty": "Hard",
+    "syllabus": "CHSL 2026 §13.10.3 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-73",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Trigonometry",
+    "marks": 2,
+    "en": "For an acute angle θ, sin θ + cos θ = 7/5. Find tan θ + cot θ.",
+    "options": [
+      "12/25",
+      "7/5",
+      "49/25",
+      "25/12"
+    ],
+    "key": "D",
+    "explanation": "Squaring gives 2 sin θ cos θ = 24/25. The required sum equals (sin² θ + cos² θ)/(sin θ cos θ), giving 25/12.",
+    "difficulty": "Advanced",
+    "syllabus": "CHSL 2026 §13.10.3 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-74",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Heights and distances",
+    "marks": 2,
+    "en": "A 12 m pole breaks without separating. Its top touches the ground at a point 4 m from the foot. At what height above the level ground did it break?",
+    "options": [
+      "6 m",
+      "4 m",
+      "5 1/3 m",
+      "8 m"
+    ],
+    "key": "C",
+    "explanation": "If the upright part is x, the broken part has length 12 − x. Squaring gives (12 − x)² = x² + 16, so 24x = 128.",
+    "difficulty": "Advanced",
+    "syllabus": "CHSL 2026 §13.10.3 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-75",
+    "section": "Quantitative Aptitude",
+    "type": "MCQ",
+    "topic": "Number system",
+    "marks": 2,
+    "en": "When 77/1400 is written as a terminating decimal without trailing zeros, how many digits appear after the decimal point?",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "5"
+    ],
+    "key": "A",
+    "explanation": "Cancel seven to obtain 11/200. Multiplying numerator and denominator by five gives 55/1000 = 0.055. The initial zero after the decimal point counts, so three places are needed.",
+    "difficulty": "Hard",
+    "syllabus": "CHSL 2026 §13.10.3 · Quantitative Aptitude",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-76",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Ancient India",
+    "marks": 2,
+    "en": "The inscriptions of Ashoka at Maski are particularly important because they help link which personal name to titles used in many other edicts?",
+    "options": [
+      "Ashoka",
+      "Samudragupta",
+      "Bindusara",
+      "Chandragupta"
+    ],
+    "key": "A",
+    "explanation": "The Maski minor rock edict uses the personal name Ashoka alongside a royal designation. This helps identify the ruler behind the more widely used titles.",
+    "difficulty": "Hard",
+    "syllabus": "CHSL 2026 §13.10.4 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-77",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Medieval India",
+    "marks": 2,
+    "en": "Which traveller from Morocco served as a qazi under Muhammad bin Tughlaq and later described his experiences in the Rihla?",
+    "options": [
+      "Al-Biruni",
+      "Marco Polo",
+      "Ibn Battuta",
+      "Abdur Razzaq"
+    ],
+    "key": "C",
+    "explanation": "Ibn Battuta reached Delhi in the fourteenth century and served the Tughlaq court. His travel account is known as the Rihla.",
+    "difficulty": "Standard",
+    "syllabus": "CHSL 2026 §13.10.4 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-78",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Modern India",
+    "marks": 2,
+    "en": "The Vernacular Press Act restricted the Indian-language press in 1878. Under which Viceroy was it repealed in 1882?",
+    "options": [
+      "Lord Curzon",
+      "Lord Dalhousie",
+      "Lord Ripon",
+      "Lord Lytton"
+    ],
+    "key": "C",
+    "explanation": "Lytton’s administration enacted the restriction. Ripon’s government subsequently repealed it, making the distinction between enactment and repeal important.",
+    "difficulty": "Hard",
+    "syllabus": "CHSL 2026 §13.10.4 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-79",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Freedom struggle",
+    "marks": 2,
+    "en": "The slogan “Simon Go Back” was directed at a commission opposed primarily for which reason?",
+    "options": [
+      "It abolished all provincial councils on arrival.",
+      "It cancelled the Dandi March.",
+      "It contained no Indian member.",
+      "It proposed the immediate partition of Bengal."
+    ],
+    "key": "C",
+    "explanation": "The commission appointed to review constitutional arrangements consisted entirely of British members. Exclusion of Indians provoked widespread opposition.",
+    "difficulty": "Standard",
+    "syllabus": "CHSL 2026 §13.10.4 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-80",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Indian culture",
+    "marks": 2,
+    "en": "A performance uses a large pot-shaped drum called a mizhavu in the Sanskrit theatre tradition of Kerala. Which tradition is this?",
+    "options": [
+      "Nautanki",
+      "Kutiyattam",
+      "Yakshagana",
+      "Bhavai"
+    ],
+    "key": "B",
+    "explanation": "Kutiyattam preserves Sanskrit theatre in Kerala and the mizhavu provides characteristic percussion. The other traditions have different regional settings.",
+    "difficulty": "Hard",
+    "syllabus": "CHSL 2026 §13.10.4 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-81",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Indian culture",
+    "marks": 2,
+    "en": "The stupa railings of Bharhut, known for early narrative reliefs, were excavated in which present-day state?",
+    "options": [
+      "Madhya Pradesh",
+      "Odisha",
+      "Uttar Pradesh",
+      "Bihar"
+    ],
+    "key": "A",
+    "explanation": "Bharhut lies in the Satna region of Madhya Pradesh. Many of its sculptured remains are displayed in the Indian Museum in Kolkata, away from the original site.",
+    "difficulty": "Standard",
+    "syllabus": "CHSL 2026 §13.10.4 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-82",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Geography",
+    "marks": 2,
+    "en": "Which Indian river forms the Dhuandhar Falls as it passes through the marble-rock landscape near Jabalpur?",
+    "options": [
+      "Narmada",
+      "Son",
+      "Tapi",
+      "Chambal"
+    ],
+    "key": "A",
+    "explanation": "The Narmada flows through the marble gorge at Bhedaghat near Jabalpur. The spray from the drop gives Dhuandhar its name.",
+    "difficulty": "Standard",
+    "syllabus": "CHSL 2026 §13.10.4 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-83",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Indian rivers",
+    "marks": 2,
+    "en": "Which river is known as the Siang or Dihang after entering Arunachal Pradesh from Tibet?",
+    "options": [
+      "Teesta",
+      "Brahmaputra",
+      "Sutlej",
+      "Indus"
+    ],
+    "key": "B",
+    "explanation": "The Yarlung Tsangpo enters Arunachal Pradesh as the Siang. Downstream of its meeting with the Dibang and Lohit, the river is known as the Brahmaputra.",
+    "difficulty": "Standard",
+    "syllabus": "CHSL 2026 §13.10.4 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-84",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Agriculture",
+    "marks": 2,
+    "en": "Which condition most directly favours tea cultivation on the slopes of the northeastern hills?",
+    "options": [
+      "Severe frost throughout the growing season",
+      "Low rainfall with saline soil",
+      "High rainfall with well-drained acidic soil",
+      "Permanent waterlogging in alkaline soil"
+    ],
+    "key": "C",
+    "explanation": "Tea requires moisture but its roots also need aeration. Sloping, well-drained acidic soils combine drainage with a humid growing environment.",
+    "difficulty": "Standard",
+    "syllabus": "CHSL 2026 §13.10.4 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-85",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Neighbouring countries",
+    "marks": 2,
+    "en": "The rivers Padma and Jamuna join before meeting the Meghna in which neighbouring country of India?",
+    "options": [
+      "Myanmar",
+      "Bangladesh",
+      "Nepal",
+      "Bhutan"
+    ],
+    "key": "B",
+    "explanation": "In Bangladesh the main Ganga channel is called the Padma and the main Brahmaputra channel the Jamuna. Their combined flow meets the Meghna downstream.",
+    "difficulty": "Standard",
+    "syllabus": "CHSL 2026 §13.10.4 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-86",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Constitution",
+    "marks": 2,
+    "en": "A state passes a law on a subject in the Concurrent List that conflicts with an earlier parliamentary law. Under Article 254(2), whose assent can allow the reserved state law to prevail in that state, subject to later parliamentary action?",
+    "options": [
+      "Speaker of the Lok Sabha",
+      "Chairman of the Finance Commission",
+      "Chief Justice of India",
+      "President of India"
+    ],
+    "key": "D",
+    "explanation": "The state law must be reserved for consideration by the President and receive presidential assent. Parliament retains power to legislate again on that subject.",
+    "difficulty": "Advanced",
+    "syllabus": "CHSL 2026 §13.10.4 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-87",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Legislature",
+    "marks": 2,
+    "en": "A proposed law is certified as a Money Bill in the Union Parliament. How long may the Rajya Sabha retain it before it is deemed passed in the form approved by the Lok Sabha if it has not been returned?",
+    "options": [
+      "Three months",
+      "14 days",
+      "30 days",
+      "Six months"
+    ],
+    "key": "B",
+    "explanation": "Article 109 gives the Rajya Sabha fourteen days to return a Money Bill with recommendations. After that interval the lower house version is deemed passed.",
+    "difficulty": "Standard",
+    "syllabus": "CHSL 2026 §13.10.4 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-88",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Local government",
+    "marks": 2,
+    "en": "Which institution prepares a draft development plan for a district by consolidating plans of panchayats and municipalities under Article 243ZD?",
+    "options": [
+      "Inter-State Council",
+      "Public Accounts Committee",
+      "District Planning Committee",
+      "State Election Commission"
+    ],
+    "key": "C",
+    "explanation": "The District Planning Committee integrates rural and urban local plans into a district draft. The State Election Commission administers local elections.",
+    "difficulty": "Hard",
+    "syllabus": "CHSL 2026 §13.10.4 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-89",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Indian economy",
+    "marks": 2,
+    "en": "In a government budget, revenue receipts are ₹820 crore, revenue expenditure is ₹940 crore and grants for creation of capital assets are ₹35 crore. What is the effective revenue deficit?",
+    "options": [
+      "₹120 crore",
+      "₹155 crore",
+      "₹785 crore",
+      "₹85 crore"
+    ],
+    "key": "D",
+    "explanation": "Revenue deficit is 940 − 820 = 120 crore. Deduct the specified capital-asset creation grants to get the effective deficit of 85 crore.",
+    "difficulty": "Hard",
+    "syllabus": "CHSL 2026 §13.10.4 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-90",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Banking",
+    "marks": 2,
+    "en": "Which operation by the Reserve Bank of India injects liquidity into the banking system through an outright open market transaction, other things equal?",
+    "options": [
+      "Collecting additional direct taxes",
+      "Selling government securities to banks",
+      "Purchasing government securities from banks",
+      "Increasing the cash reserve ratio"
+    ],
+    "key": "C",
+    "explanation": "An outright purchase credits funds to the sellers in exchange for securities. A sale instead absorbs funds from the banking system.",
+    "difficulty": "Standard",
+    "syllabus": "CHSL 2026 §13.10.4 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-91",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Economics",
+    "marks": 2,
+    "en": "A household buys the same basket of goods for ₹2,400 in the base year and ₹2,760 this year. With the base index set at 100, what is the current fixed-basket price index?",
+    "options": [
+      "15",
+      "135",
+      "115",
+      "87"
+    ],
+    "key": "C",
+    "explanation": "Divide the current basket cost by the base cost and multiply by 100. The index is 115, while the percentage increase alone is 15.",
+    "difficulty": "Standard",
+    "syllabus": "CHSL 2026 §13.10.4 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-92",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Biology",
+    "marks": 2,
+    "en": "Which structure in the small intestine increases the area available for absorption and contains both blood capillaries and a lacteal?",
+    "options": [
+      "Villus",
+      "Nephron",
+      "Alveolus",
+      "Glomerulus"
+    ],
+    "key": "A",
+    "explanation": "Each intestinal villus projects into the lumen and contains capillaries and a lymphatic lacteal. The arrangement supports absorption and transport of nutrients.",
+    "difficulty": "Standard",
+    "syllabus": "CHSL 2026 §13.10.4 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-93",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "General science",
+    "marks": 2,
+    "en": "When a green leaf is viewed under ideal monochromatic red light, why may it appear very dark?",
+    "options": [
+      "It converts every red photon into visible green light.",
+      "It absorbs much of the incident red light and receives no green light to reflect.",
+      "Its surface stops interacting with light.",
+      "The pupil blocks red light completely."
+    ],
+    "key": "B",
+    "explanation": "Perceived colour depends on the wavelengths illuminating the surface and those it reflects. Chlorophyll absorbs strongly in the red region, leaving little light to return.",
+    "difficulty": "Standard",
+    "syllabus": "CHSL 2026 §13.10.4 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-94",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Biology",
+    "marks": 2,
+    "en": "A plant shoot bends towards light coming from one side. In the standard explanation of shoot phototropism, which side elongates more?",
+    "options": [
+      "The illuminated side",
+      "Neither side elongates",
+      "Both sides elongate identically",
+      "The shaded side"
+    ],
+    "key": "D",
+    "explanation": "Auxin redistribution promotes greater cell elongation on the shaded side of the shoot. The longer shaded side bends the tip towards the light.",
+    "difficulty": "Standard",
+    "syllabus": "CHSL 2026 §13.10.4 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-95",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Everyday science",
+    "marks": 2,
+    "en": "Why does water in an unglazed earthen pot usually cool more effectively in dry air than in humid air at the same temperature?",
+    "options": [
+      "Humidity prevents all heat conduction.",
+      "Dry air increases the boiling point sharply.",
+      "Clay produces ice crystals in sunlight.",
+      "Evaporation through the pores is faster in dry air."
+    ],
+    "key": "D",
+    "explanation": "Water reaching the porous outer surface evaporates and removes latent heat. Drier air permits more evaporation under otherwise similar conditions.",
+    "difficulty": "Standard",
+    "syllabus": "CHSL 2026 §13.10.4 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-96",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Space research",
+    "marks": 2,
+    "en": "Which instrument on Chandrayaan-3’s Pragyan rover used laser-induced breakdown spectroscopy to confirm sulphur near the lunar south polar region?",
+    "options": [
+      "RAMBHA-LP",
+      "ILSA",
+      "LIBS",
+      "ChaSTE"
+    ],
+    "key": "C",
+    "explanation": "LIBS studies emission from material excited by laser pulses. The other listed instruments were lander payloads for thermal, seismic or plasma measurements.",
+    "difficulty": "Standard",
+    "syllabus": "CHSL 2026 §13.10.4 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-97",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Current affairs",
+    "marks": 2,
+    "en": "Which Indian organisation developed the indigenous atomic clock flown on the NVS-01 navigation satellite launched in 2023?",
+    "options": [
+      "Indian Institute of Tropical Meteorology, Pune",
+      "Space Applications Centre, Ahmedabad",
+      "National Institute of Oceanography, Goa",
+      "Botanical Survey of India, Kolkata"
+    ],
+    "key": "B",
+    "explanation": "The Space Applications Centre developed the indigenous rubidium atomic clock for NVS-01. Navigation needs precise timing to derive distance from signal travel time.",
+    "difficulty": "Hard",
+    "syllabus": "CHSL 2026 §13.10.4 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-98",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Sports",
+    "marks": 2,
+    "en": "Which country won the inaugural ICC Women’s Under-19 T20 World Cup in 2023 and retained the title in 2025?",
+    "options": [
+      "South Africa",
+      "India",
+      "Australia",
+      "England"
+    ],
+    "key": "B",
+    "explanation": "India beat England in the inaugural final and South Africa in the 2025 final, securing consecutive titles.",
+    "difficulty": "Standard",
+    "syllabus": "CHSL 2026 §13.10.4 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-99",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "International organisations",
+    "marks": 2,
+    "en": "Which city hosts the headquarters of the International Solar Alliance in India?",
+    "options": [
+      "Jaipur",
+      "Gurugram",
+      "Hyderabad",
+      "Pune"
+    ],
+    "key": "B",
+    "explanation": "The Alliance’s headquarters is at the National Institute of Solar Energy campus in Gurugram, Haryana. The Alliance was jointly launched by India and France.",
+    "difficulty": "Standard",
+    "syllabus": "CHSL 2026 §13.10.4 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  },
+  {
+    "id": "SSC_CHSL-01-100",
+    "section": "General Awareness",
+    "type": "MCQ",
+    "topic": "Environment",
+    "marks": 2,
+    "en": "The 2025 World Environment Day global campaign focused on which pollution issue under the call to beat it?",
+    "options": [
+      "Noise pollution",
+      "Plastic pollution",
+      "Thermal pollution",
+      "Radioactive pollution"
+    ],
+    "key": "B",
+    "explanation": "The 2025 campaign highlighted plastic pollution and encouraged action across the life cycle of plastics, from production to disposal.",
+    "difficulty": "Standard",
+    "syllabus": "CHSL 2026 §13.10.4 · General Awareness",
+    "review": "Independent academic review pending. Difficulty is an editorial estimate."
+  }
+]

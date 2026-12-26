@@ -1,0 +1,1602 @@
+[
+  {
+    "id": "RRB_NTPC-01-1",
+    "topic": "Railways",
+    "en": "Which pair of cities was linked by the first passenger railway journey in India in 1853?",
+    "options": [
+      "Calcutta and Patna",
+      "Bombay and Thane",
+      "Madras and Mysore",
+      "Delhi and Agra"
+    ],
+    "explanation": "The first passenger service ran from Bori Bunder in Bombay to Thane in April 1853.",
+    "key": "B",
+    "marks": 1,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-2",
+    "topic": "Railways",
+    "en": "What is the nominal distance between the inner rail faces on Indian broad gauge?",
+    "options": [
+      "1435 mm",
+      "1000 mm",
+      "1676 mm",
+      "762 mm"
+    ],
+    "explanation": "Indian broad gauge corresponds to five feet six inches, conventionally 1676 mm.",
+    "key": "C",
+    "marks": 1,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-3",
+    "topic": "Polity",
+    "en": "The constitutional amendment giving a framework to rural Panchayati Raj institutions was which one?",
+    "options": [
+      "74th",
+      "42nd",
+      "86th",
+      "73rd"
+    ],
+    "explanation": "The 73rd Amendment introduced Part IX dealing with panchayats.",
+    "key": "D",
+    "marks": 1,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-4",
+    "topic": "Geography",
+    "en": "Which pass connects the Kashmir Valley and Ladakh along the Srinagar–Leh route?",
+    "options": [
+      "Nathu La",
+      "Bhor Ghat",
+      "Zoji La",
+      "Palghat Gap"
+    ],
+    "explanation": "Zoji La crosses the mountain barrier between the Kashmir Valley and the Dras side.",
+    "key": "C",
+    "marks": 1,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-5",
+    "topic": "History",
+    "en": "The meeting of the Indian National Congress in December 1885 took place in which city?",
+    "options": [
+      "Bombay",
+      "Lucknow",
+      "Lahore",
+      "Calcutta"
+    ],
+    "explanation": "The first Congress session met in Bombay under W C Bonnerjee.",
+    "key": "A",
+    "marks": 1,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-6",
+    "topic": "Computers",
+    "en": "What is the decimal value of binary 101101?",
+    "options": [
+      "53",
+      "41",
+      "45",
+      "43"
+    ],
+    "explanation": "The set bits contribute 32, 8, 4 and 1 for a total of 45.",
+    "key": "C",
+    "marks": 1,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-7",
+    "topic": "Astronomy",
+    "en": "What mainly causes the seasonal change in the length of daylight on Earth?",
+    "options": [
+      "Solar eclipses",
+      "Daily ocean tides",
+      "Phases of the Moon",
+      "Tilt of the rotation axis during revolution"
+    ],
+    "explanation": "Earth’s tilted axis changes the illuminated part of each latitude circle during the year.",
+    "key": "D",
+    "marks": 1,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-8",
+    "topic": "Environment",
+    "en": "The Ramsar Convention deals primarily with conservation of which ecosystems?",
+    "options": [
+      "Wetlands",
+      "Subterranean mines",
+      "Urban streets",
+      "Alpine deserts only"
+    ],
+    "explanation": "The convention promotes conservation and wise use of wetlands.",
+    "key": "A",
+    "marks": 1,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-9",
+    "topic": "Physics",
+    "en": "A metal spoon feels colder than a wooden spoon at the same room temperature below skin temperature. Why?",
+    "options": [
+      "Metal conducts heat away faster",
+      "Wood creates heat",
+      "Metal has no heat capacity",
+      "Metal is always below room temperature"
+    ],
+    "explanation": "A higher rate of heat transfer from the hand gives the sensation of greater cold.",
+    "key": "A",
+    "marks": 1,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-10",
+    "topic": "Chemistry",
+    "en": "What is the chemical formula of washing soda crystals?",
+    "options": [
+      "Na₂CO₃·10H₂O",
+      "NaHCO₃",
+      "NaCl",
+      "CaCO₃"
+    ],
+    "explanation": "Washing soda is sodium carbonate decahydrate with ten waters per formula unit.",
+    "key": "A",
+    "marks": 1,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-11",
+    "topic": "Biology",
+    "en": "Where is the genetic material of a typical plant cell mainly enclosed?",
+    "options": [
+      "Cell wall",
+      "Ribosome",
+      "Nucleus",
+      "Vacuole"
+    ],
+    "explanation": "Most plant cell DNA is in the nucleus, with smaller amounts in organelles.",
+    "key": "C",
+    "marks": 1,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-12",
+    "topic": "Geography",
+    "en": "Which Indian state contains the source of the Godavari near Trimbakeshwar?",
+    "options": [
+      "Maharashtra",
+      "Odisha",
+      "Karnataka",
+      "Telangana"
+    ],
+    "explanation": "The Godavari originates near Trimbakeshwar in Nashik district.",
+    "key": "A",
+    "marks": 1,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-13",
+    "topic": "Culture",
+    "en": "Which instrument is most closely associated with Bismillah Khan?",
+    "options": [
+      "Sarod",
+      "Shehnai",
+      "Sitar",
+      "Tabla"
+    ],
+    "explanation": "Bismillah Khan helped establish the shehnai on the classical concert stage.",
+    "key": "B",
+    "marks": 1,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-14",
+    "topic": "History",
+    "en": "Which ruler is associated with the rock edicts describing remorse after the Kalinga war?",
+    "options": [
+      "Harsha",
+      "Ashoka",
+      "Chandragupta I",
+      "Akbar"
+    ],
+    "explanation": "Ashoka’s Major Rock Edict XIII reflects on the suffering caused by the conquest.",
+    "key": "B",
+    "marks": 1,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-15",
+    "topic": "Economy",
+    "en": "Which institution issues most Indian currency notes under the RBI Act?",
+    "options": [
+      "Reserve Bank of India",
+      "NABARD",
+      "SEBI",
+      "State Bank of India"
+    ],
+    "explanation": "The RBI issues banknotes, with the one-rupee note issued by the Government of India.",
+    "key": "A",
+    "marks": 1,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-16",
+    "topic": "Science",
+    "en": "In a household circuit why are independent appliances normally connected in parallel?",
+    "options": [
+      "Each branch receives the supply voltage",
+      "The total resistance becomes infinite",
+      "All currents must be identical",
+      "Every appliance stops when one opens"
+    ],
+    "explanation": "Parallel branches share the same two supply nodes and can operate independently.",
+    "key": "A",
+    "marks": 1,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-17",
+    "topic": "Sport",
+    "en": "The Thomas Cup is a men’s team competition in which sport?",
+    "options": [
+      "Badminton",
+      "Chess",
+      "Hockey",
+      "Football"
+    ],
+    "explanation": "The Thomas Cup is the international men’s badminton team championship.",
+    "key": "A",
+    "marks": 1,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-18",
+    "topic": "Polity",
+    "en": "Which writ requires a detained person to be brought before a court to examine the legality of detention?",
+    "options": [
+      "Prohibition",
+      "Quo warranto",
+      "Mandamus",
+      "Habeas corpus"
+    ],
+    "explanation": "Habeas corpus enables judicial examination of the grounds for detention.",
+    "key": "D",
+    "marks": 1,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-19",
+    "topic": "Art",
+    "en": "The monument known as the Sun Temple at Konark lies in which state?",
+    "options": [
+      "Bihar",
+      "Rajasthan",
+      "Odisha",
+      "Gujarat"
+    ],
+    "explanation": "Konark’s chariot-shaped temple stands near the Odisha coast.",
+    "key": "C",
+    "marks": 1,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-20",
+    "topic": "Computers",
+    "en": "In a spreadsheet copied down one row, which reference keeps both column and row fixed?",
+    "options": [
+      "$B4",
+      "B4",
+      "$B$4",
+      "B$4"
+    ],
+    "explanation": "A dollar sign before both the column and row makes both components absolute.",
+    "key": "C",
+    "marks": 1,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-21",
+    "topic": "History",
+    "en": "Who founded the Mauryan empire?",
+    "options": [
+      "Samudragupta",
+      "Chandragupta Maurya",
+      "Kanishka",
+      "Bindusara"
+    ],
+    "explanation": "Chandragupta established Mauryan rule before Bindusara and Ashoka.",
+    "key": "B",
+    "marks": 1,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-22",
+    "topic": "Geography",
+    "en": "Which latitude passes through India and marks the northern limit of the overhead midday Sun?",
+    "options": [
+      "Arctic Circle",
+      "Tropic of Cancer",
+      "Tropic of Capricorn",
+      "Equator"
+    ],
+    "explanation": "The Tropic of Cancer lies about 23.5 degrees north and crosses India.",
+    "key": "B",
+    "marks": 1,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-23",
+    "topic": "Chemistry",
+    "en": "What term describes two atoms with equal proton counts but different neutron counts?",
+    "options": [
+      "Isotones",
+      "Isobars",
+      "Isotopes",
+      "Allotropes"
+    ],
+    "explanation": "The same atomic number identifies one element while differing neutron counts change mass number.",
+    "key": "C",
+    "marks": 1,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-24",
+    "topic": "Ecology",
+    "en": "Which organisms form the first trophic level of a typical grazing food chain?",
+    "options": [
+      "Primary carnivores",
+      "Herbivores",
+      "Green plants",
+      "Top predators"
+    ],
+    "explanation": "Photosynthetic producers convert light energy into the organic matter consumed by grazers.",
+    "key": "C",
+    "marks": 1,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-25",
+    "topic": "Physics",
+    "en": "Which SI derived unit is equivalent to a kilogram metre per second squared?",
+    "options": [
+      "Watt",
+      "Joule",
+      "Newton",
+      "Pascal"
+    ],
+    "explanation": "Force equals mass times acceleration and the corresponding SI unit is the newton.",
+    "key": "C",
+    "marks": 1,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-26",
+    "topic": "History",
+    "en": "The Permanent Settlement of Bengal is linked with which Governor-General?",
+    "options": [
+      "Dalhousie",
+      "Wellesley",
+      "Cornwallis",
+      "Canning"
+    ],
+    "explanation": "The land revenue settlement was introduced in 1793 under Cornwallis.",
+    "key": "C",
+    "marks": 1,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-27",
+    "topic": "Geography",
+    "en": "Which river flows through the city of Srinagar in Kashmir?",
+    "options": [
+      "Ravi",
+      "Sutlej",
+      "Jhelum",
+      "Beas"
+    ],
+    "explanation": "The Jhelum winds through Srinagar before flowing toward Wular Lake.",
+    "key": "C",
+    "marks": 1,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-28",
+    "topic": "Institutions",
+    "en": "Which United Nations agency is headquartered in Paris and works on education, science and culture?",
+    "options": [
+      "ILO",
+      "WHO",
+      "UNESCO",
+      "FAO"
+    ],
+    "explanation": "UNESCO’s mandate covers education, science and culture and its headquarters are in Paris.",
+    "key": "C",
+    "marks": 1,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-29",
+    "topic": "Public finance",
+    "en": "Which is an indirect tax on consumption in India?",
+    "options": [
+      "Corporation tax",
+      "GST",
+      "Capital gains tax",
+      "Personal income tax"
+    ],
+    "explanation": "GST applies to supplies of goods and services and is designed as a consumption tax.",
+    "key": "B",
+    "marks": 1,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-30",
+    "topic": "Polity",
+    "en": "Which Indian constitutional office audits Union and state government accounts?",
+    "options": [
+      "Chief Election Commissioner",
+      "Comptroller and Auditor General",
+      "Cabinet Secretary",
+      "Attorney General"
+    ],
+    "explanation": "Articles 148 to 151 concern the CAG and public audit arrangements.",
+    "key": "B",
+    "marks": 1,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-31",
+    "topic": "Computers",
+    "en": "Which device connects different IP networks and forwards packets according to destination network?",
+    "options": [
+      "Monitor",
+      "Passive cable",
+      "Router",
+      "Keyboard"
+    ],
+    "explanation": "A router uses network routing information to select a next hop.",
+    "key": "C",
+    "marks": 1,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-32",
+    "topic": "Literature",
+    "en": "Who wrote the original Bengali song that became India’s national anthem?",
+    "options": [
+      "Subramania Bharati",
+      "Rabindranath Tagore",
+      "Muhammad Iqbal",
+      "Sarojini Naidu"
+    ],
+    "explanation": "Jana Gana Mana was composed by Rabindranath Tagore.",
+    "key": "B",
+    "marks": 1,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-33",
+    "topic": "Energy",
+    "en": "Which energy conversion is primary in a photovoltaic cell?",
+    "options": [
+      "Light to electricity",
+      "Heat to motion",
+      "Motion to heat",
+      "Electricity to sound"
+    ],
+    "explanation": "Photovoltaic devices produce electrical energy when light creates mobile carriers.",
+    "key": "A",
+    "marks": 1,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-34",
+    "topic": "Geography",
+    "en": "Which strait separates the Indian mainland from Sri Lanka on the northeast side of the Gulf of Mannar?",
+    "options": [
+      "Bering Strait",
+      "Hormuz Strait",
+      "Palk Strait",
+      "Malacca Strait"
+    ],
+    "explanation": "Palk Strait lies between Tamil Nadu and northern Sri Lanka.",
+    "key": "C",
+    "marks": 1,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-35",
+    "topic": "History",
+    "en": "Where did Gandhi undertake the 1917 campaign connected with indigo cultivators?",
+    "options": [
+      "Kheda",
+      "Champaran",
+      "Ahmedabad",
+      "Chauri Chaura"
+    ],
+    "explanation": "The Champaran movement addressed grievances of indigo cultivators in Bihar.",
+    "key": "B",
+    "marks": 1,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-36",
+    "topic": "Space",
+    "en": "India’s Chandrayaan-3 lander reached the surface of which celestial body in August 2023?",
+    "options": [
+      "Mercury",
+      "Venus",
+      "Mars",
+      "Moon"
+    ],
+    "explanation": "The Vikram lander made a soft landing on the Moon on 23 August 2023.",
+    "key": "D",
+    "marks": 1,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-37",
+    "topic": "Sport",
+    "en": "How many players from one team are normally on court during play in indoor volleyball?",
+    "options": [
+      "6",
+      "9",
+      "7",
+      "5"
+    ],
+    "explanation": "Standard indoor volleyball fields six players per team, arranged in two rows.",
+    "key": "A",
+    "marks": 1,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-38",
+    "topic": "Chemistry",
+    "en": "Which gas makes up the greatest volume fraction of dry air near Earth’s surface?",
+    "options": [
+      "Carbon dioxide",
+      "Nitrogen",
+      "Argon",
+      "Oxygen"
+    ],
+    "explanation": "Molecular nitrogen accounts for approximately 78 percent by volume of dry air.",
+    "key": "B",
+    "marks": 1,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-39",
+    "topic": "Physical geography",
+    "en": "Which process forms a river delta when flow slows near its mouth?",
+    "options": [
+      "Wind abrasion",
+      "Volcanic intrusion",
+      "Deposition of sediment",
+      "Glacial plucking"
+    ],
+    "explanation": "Reduced transport capacity allows suspended and bed material to accumulate.",
+    "key": "C",
+    "marks": 1,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-40",
+    "topic": "Governance",
+    "en": "Who is the ex officio chairperson of India’s Rajya Sabha?",
+    "options": [
+      "Chief Justice of India",
+      "Prime Minister",
+      "Vice-President",
+      "Lok Sabha Speaker"
+    ],
+    "explanation": "Article 64 makes the Vice-President ex officio Chairman of the Council of States.",
+    "key": "C",
+    "marks": 1,
+    "section": "General awareness",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-41",
+    "topic": "Fractions",
+    "en": "What fraction of 3/4 must be added to 3/4 to obtain 1?",
+    "options": [
+      "3/8",
+      "1/3",
+      "2/3",
+      "1/4"
+    ],
+    "explanation": "Divide the missing quarter by three quarters to get one third.",
+    "key": "B",
+    "marks": 1,
+    "section": "Mathematics",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-42",
+    "topic": "Decimals",
+    "en": "Express 0.272727… as a reduced fraction.",
+    "options": [
+      "27/100",
+      "27/90",
+      "3/11",
+      "2/7"
+    ],
+    "explanation": "Subtract the number from 100 times itself to get 99x=27.",
+    "key": "C",
+    "marks": 1,
+    "section": "Mathematics",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-43",
+    "topic": "Divisibility",
+    "en": "Which digit replaces X in 52X8 if the number is divisible by 9?",
+    "options": [
+      "2",
+      "6",
+      "9",
+      "3"
+    ],
+    "explanation": "The known digit sum is 15. Adding 3 makes the multiple 18.",
+    "key": "D",
+    "marks": 1,
+    "section": "Mathematics",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-44",
+    "topic": "LCM",
+    "en": "Bells sound every 12, 18 and 30 minutes. Starting together at noon, when do all next coincide?",
+    "options": [
+      "6 pm",
+      "2 pm",
+      "1:30 pm",
+      "3 pm"
+    ],
+    "explanation": "The common interval is 2²×3²×5=180 minutes, three hours after noon.",
+    "key": "D",
+    "marks": 1,
+    "section": "Mathematics",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-45",
+    "topic": "HCF",
+    "en": "A floor 420 cm by 300 cm is tiled with the largest identical whole square tiles without cuts. How many are needed?",
+    "options": [
+      "42",
+      "60",
+      "70",
+      "35"
+    ],
+    "explanation": "The greatest common side is 60 cm. The grid contains 7 × 5 tiles.",
+    "key": "D",
+    "marks": 1,
+    "section": "Mathematics",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-46",
+    "topic": "Percentages",
+    "en": "In a hall 20% of 350 seats remain empty. After 42 more people sit, what percent remain empty?",
+    "options": [
+      "12%",
+      "8%",
+      "6%",
+      "10%"
+    ],
+    "explanation": "Initially 70 seats are vacant. The remaining 28 are 8 percent of 350.",
+    "key": "B",
+    "marks": 1,
+    "section": "Mathematics",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-47",
+    "topic": "Simple interest",
+    "en": "At simple interest a sum grows to ₹5400 after three years and ₹6200 after five. Find the original sum.",
+    "options": [
+      "₹4600",
+      "₹4000",
+      "₹4200",
+      "₹4800"
+    ],
+    "explanation": "Two years add ₹800. Subtract three annual amounts of ₹400 from ₹5400.",
+    "key": "C",
+    "marks": 1,
+    "section": "Mathematics",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-48",
+    "topic": "Time",
+    "en": "An express due at 22:48 arrives 97 minutes late. What is the arrival time on a 24-hour clock?",
+    "options": [
+      "23:45",
+      "00:25",
+      "01:05",
+      "00:15"
+    ],
+    "explanation": "Adding 72 minutes reaches midnight with another 25 minutes remaining.",
+    "key": "B",
+    "marks": 1,
+    "section": "Mathematics",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-49",
+    "topic": "Distance",
+    "en": "A train at 72 km/h passes a stationary signal in 14 seconds. Find its length.",
+    "options": [
+      "180 m",
+      "200 m",
+      "350 m",
+      "280 m"
+    ],
+    "explanation": "Convert speed to 20 m/s and multiply by the 14 seconds at the signal.",
+    "key": "D",
+    "marks": 1,
+    "section": "Mathematics",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-50",
+    "topic": "Ratio",
+    "en": "A bag contains ₹1 and ₹2 coins in count ratio 5:3. If their value is ₹143, how many coins are there?",
+    "options": [
+      "117",
+      "91",
+      "88",
+      "104"
+    ],
+    "explanation": "Each eight-coin group is worth ₹11. Thirteen groups contain 104 coins.",
+    "key": "D",
+    "marks": 1,
+    "section": "Mathematics",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-51",
+    "topic": "Average",
+    "en": "The average of five consecutive odd integers is 47. Find the smallest.",
+    "options": [
+      "39",
+      "43",
+      "41",
+      "45"
+    ],
+    "explanation": "The middle integer is the mean. Move two odd-number steps back from 47.",
+    "key": "B",
+    "marks": 1,
+    "section": "Mathematics",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-52",
+    "topic": "Boat speed",
+    "en": "A boat covers 45 km downstream in 3 hours and upstream in 5 hours. Find current speed.",
+    "options": [
+      "12 km/h",
+      "3 km/h",
+      "6 km/h",
+      "4 km/h"
+    ],
+    "explanation": "Downstream and upstream speeds are 15 and 9. Half their difference is 3.",
+    "key": "B",
+    "marks": 1,
+    "section": "Mathematics",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-53",
+    "topic": "Ages",
+    "en": "A father is now four times his son’s age. In twelve years he will be twice his son’s age. How old is the son now?",
+    "options": [
+      "6",
+      "12",
+      "4",
+      "8"
+    ],
+    "explanation": "Write 4x+12=2(x+12). This reduces to 2x=12.",
+    "key": "A",
+    "marks": 1,
+    "section": "Mathematics",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-54",
+    "topic": "Work",
+    "en": "Fifteen workers need 16 days. After 6 days five leave. At equal rates how many more days are required?",
+    "options": [
+      "15",
+      "10",
+      "12",
+      "18"
+    ],
+    "explanation": "Remaining work equals 15×10 worker-days. Ten workers finish it in 15 days.",
+    "key": "A",
+    "marks": 1,
+    "section": "Mathematics",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-55",
+    "topic": "Arithmetic",
+    "en": "Evaluate 96 ÷ 8 × 3 − (14−9)².",
+    "options": [
+      "16",
+      "−21",
+      "11",
+      "31"
+    ],
+    "explanation": "Division and multiplication give 36 from left to right. The square is 25.",
+    "key": "C",
+    "marks": 1,
+    "section": "Mathematics",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-56",
+    "topic": "Algebra",
+    "en": "If 3x−2y=7 and x+y=9, find x−y.",
+    "options": [
+      "1",
+      "3",
+      "5",
+      "2"
+    ],
+    "explanation": "Substitute y=9−x to get 5x=25. Thus x=5 and y=4.",
+    "key": "A",
+    "marks": 1,
+    "section": "Mathematics",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-57",
+    "topic": "Profit",
+    "en": "A vendor sells 15 pens for the cost of 18 identical pens. What is the gain percentage?",
+    "options": [
+      "15%",
+      "20%",
+      "16⅔%",
+      "25%"
+    ],
+    "explanation": "The excess equals the cost of three pens relative to the cost of fifteen.",
+    "key": "B",
+    "marks": 1,
+    "section": "Mathematics",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-58",
+    "topic": "Geometry",
+    "en": "A rectangle has perimeter 74 cm and length 23 cm. Find its area.",
+    "options": [
+      "276 cm²",
+      "322 cm²",
+      "391 cm²",
+      "350 cm²"
+    ],
+    "explanation": "The sides sum to 37, so width is 14. Multiply 23 by 14.",
+    "key": "B",
+    "marks": 1,
+    "section": "Mathematics",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-59",
+    "topic": "Mensuration",
+    "en": "A wheel of diameter 70 cm turns 200 times without slipping. Using π=22/7 find the distance in metres.",
+    "options": [
+      "140",
+      "440",
+      "220",
+      "880"
+    ],
+    "explanation": "Circumference is 220 cm. Two hundred turns cover 44000 cm.",
+    "key": "B",
+    "marks": 1,
+    "section": "Mathematics",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-60",
+    "topic": "Volume",
+    "en": "A tank 2 m long, 1.5 m wide and 0.8 m deep holds how many litres when full?",
+    "options": [
+      "240",
+      "2400",
+      "3000",
+      "1200"
+    ],
+    "explanation": "The volume is 2.4 cubic metres and each cubic metre is 1000 litres.",
+    "key": "B",
+    "marks": 1,
+    "section": "Mathematics",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-61",
+    "topic": "Trigonometry",
+    "en": "A ladder makes 60° with level ground and reaches a vertical height of 6√3 m. What is its length?",
+    "options": [
+      "6 m",
+      "12 m",
+      "9 m",
+      "18 m"
+    ],
+    "explanation": "The height equals length times sin 60°. Divide by √3/2.",
+    "key": "B",
+    "marks": 1,
+    "section": "Mathematics",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-62",
+    "topic": "Statistics",
+    "en": "Find the median after adding 18 to the observations 3, 7, 11, 14, 19.",
+    "options": [
+      "14",
+      "11",
+      "12.5",
+      "13.5"
+    ],
+    "explanation": "The sorted six values have middle pair 11 and 14, whose average is 12.5.",
+    "key": "C",
+    "marks": 1,
+    "section": "Mathematics",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-63",
+    "topic": "Roots",
+    "en": "Which smallest positive integer multiplies 180 to give a perfect square?",
+    "options": [
+      "5",
+      "10",
+      "2",
+      "3"
+    ],
+    "explanation": "Factor 180=2²×3²×5. The exponent of five alone is odd.",
+    "key": "A",
+    "marks": 1,
+    "section": "Mathematics",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-64",
+    "topic": "Compound growth",
+    "en": "A colony of 4000 households increases by 10% annually for two years. What is the total increase in households?",
+    "options": [
+      "800",
+      "840",
+      "4840",
+      "880"
+    ],
+    "explanation": "The final count is 4000×1.21=4840. Subtract the starting count.",
+    "key": "B",
+    "marks": 1,
+    "section": "Mathematics",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-65",
+    "topic": "Rates",
+    "en": "A printer produces 360 tickets in 9 minutes. How long will three such printers need for 900 tickets at constant rates?",
+    "options": [
+      "6 min",
+      "7.5 min",
+      "22.5 min",
+      "9 min"
+    ],
+    "explanation": "Each produces 40 per minute. Divide 900 by the combined rate of 120.",
+    "key": "B",
+    "marks": 1,
+    "section": "Mathematics",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-66",
+    "topic": "Pipes",
+    "en": "Two taps fill equal fractions per minute. Together they fill 3/5 of a tank in 18 minutes. How long does one take for a whole tank?",
+    "options": [
+      "45 min",
+      "60 min",
+      "30 min",
+      "90 min"
+    ],
+    "explanation": "Together they need 30 minutes for all the water. One takes twice that.",
+    "key": "B",
+    "marks": 1,
+    "section": "Mathematics",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-67",
+    "topic": "Discount",
+    "en": "A ticket after a 15% concession costs ₹510. How much money was saved?",
+    "options": [
+      "₹90",
+      "₹100",
+      "₹76.50",
+      "₹85"
+    ],
+    "explanation": "The full ticket costs 510/0.85=600. The difference is ₹90.",
+    "key": "A",
+    "marks": 1,
+    "section": "Mathematics",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-68",
+    "topic": "Geometry",
+    "en": "Two angles of a triangle are in ratio 4:5 and the third is 63°. Find the largest angle.",
+    "options": [
+      "65°",
+      "72°",
+      "52°",
+      "63°"
+    ],
+    "explanation": "The other two sum to 117°. Their shares give 52° and 65°, the latter exceeding 63°.",
+    "key": "A",
+    "marks": 1,
+    "section": "Mathematics",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-69",
+    "topic": "Number systems",
+    "en": "Find the units digit of 7 raised to the power 103.",
+    "options": [
+      "1",
+      "7",
+      "3",
+      "9"
+    ],
+    "explanation": "Units digits cycle 7,9,3,1. The exponent leaves remainder 3 on division by four.",
+    "key": "C",
+    "marks": 1,
+    "section": "Mathematics",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-70",
+    "topic": "Proportion",
+    "en": "A map scale is 1:50000. A route measures 7.2 cm on the map. What is the actual distance?",
+    "options": [
+      "3.6 km",
+      "7.2 km",
+      "0.36 km",
+      "36 km"
+    ],
+    "explanation": "The real length is 360000 cm. Divide by 100000 for kilometres.",
+    "key": "A",
+    "marks": 1,
+    "section": "Mathematics",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-71",
+    "topic": "Analogy",
+    "en": "Chapter is to book as carriage is to what, using a part-to-whole relation?",
+    "options": [
+      "Passenger",
+      "Wheel",
+      "Train",
+      "Seat"
+    ],
+    "explanation": "A carriage forms part of a train as a chapter forms part of a book.",
+    "key": "C",
+    "marks": 1,
+    "section": "Reasoning",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-72",
+    "topic": "Number sequence",
+    "en": "Continue the repeated rule double then subtract three. 5, 7, 11, 19, 35, …",
+    "options": [
+      "67",
+      "69",
+      "71",
+      "65"
+    ],
+    "explanation": "Applying the stated operation to 35 gives 70−3 = 67.",
+    "key": "A",
+    "marks": 1,
+    "section": "Reasoning",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-73",
+    "topic": "Alphabet",
+    "en": "Take alternate letters starting with B. Which is the tenth selected letter?",
+    "options": [
+      "R",
+      "S",
+      "T",
+      "U"
+    ],
+    "explanation": "Selected positions are the even numbers. The tenth is position 20, letter T.",
+    "key": "C",
+    "marks": 1,
+    "section": "Reasoning",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-74",
+    "topic": "Reasoning",
+    "en": "A station has lifts on all even platforms and no others. Which pair both have lifts?",
+    "options": [
+      "8 and 14",
+      "7 and 11",
+      "6 and 9",
+      "3 and 12"
+    ],
+    "explanation": "Both platform numbers must be divisible by two. Only 8 and 14 satisfy both checks.",
+    "key": "A",
+    "marks": 1,
+    "section": "Reasoning",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-75",
+    "topic": "Direction",
+    "en": "A traveller goes 4 km west, 12 km north and 9 km east. How far from the start in a straight line?",
+    "options": [
+      "13 km",
+      "15 km",
+      "25 km",
+      "17 km"
+    ],
+    "explanation": "Net legs are 5 east and 12 north. The hypotenuse is 13.",
+    "key": "A",
+    "marks": 1,
+    "section": "Reasoning",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-76",
+    "topic": "Ordering",
+    "en": "A train halts at K before M and after J. L lies between K and M. Which stop immediately precedes L among these four?",
+    "options": [
+      "K",
+      "M",
+      "J",
+      "Cannot determine"
+    ],
+    "explanation": "The only order compatible with the clues is J, K, L, M.",
+    "key": "A",
+    "marks": 1,
+    "section": "Reasoning",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-77",
+    "topic": "Coding",
+    "en": "Under one fixed forward alphabet shift, STOP is written UVQR. What is the code for RAIL?",
+    "options": [
+      "TCKN",
+      "TCJM",
+      "SBJM",
+      "UCLO"
+    ],
+    "explanation": "The sample advances each letter by two. R,A,I,L become T,C,K,N.",
+    "key": "A",
+    "marks": 1,
+    "section": "Reasoning",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-78",
+    "topic": "Logic",
+    "en": "Some tickets are passes and no passes are transferable. What is guaranteed?",
+    "options": [
+      "All tickets are transferable",
+      "Some tickets are nontransferable",
+      "No tickets are passes",
+      "All tickets are passes"
+    ],
+    "explanation": "The tickets known to be passes must also be nontransferable.",
+    "key": "B",
+    "marks": 1,
+    "section": "Reasoning",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-79",
+    "topic": "Calendar",
+    "en": "If a common year starts on Friday, which day begins the following year?",
+    "options": [
+      "Sunday",
+      "Saturday",
+      "Thursday",
+      "Friday"
+    ],
+    "explanation": "A common year contains 52 complete weeks plus one day.",
+    "key": "B",
+    "marks": 1,
+    "section": "Reasoning",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-80",
+    "topic": "Kinship",
+    "en": "Meera’s mother has exactly one sibling, a man called Hari. Hari’s daughter is Meera’s what?",
+    "options": [
+      "Cousin",
+      "Niece",
+      "Sister",
+      "Aunt"
+    ],
+    "explanation": "Hari is Meera’s maternal uncle. His daughter belongs to Meera’s generation as a cousin.",
+    "key": "A",
+    "marks": 1,
+    "section": "Reasoning",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-81",
+    "topic": "Puzzle",
+    "en": "There are bicycles and three-wheelers, 17 vehicles with 43 wheels altogether. How many are three-wheelers?",
+    "options": [
+      "8",
+      "10",
+      "9",
+      "7"
+    ],
+    "explanation": "Assign two wheels to every vehicle first. The nine extra wheels identify nine three-wheelers.",
+    "key": "C",
+    "marks": 1,
+    "section": "Reasoning",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-82",
+    "topic": "Operations",
+    "en": "Interchange + and − throughout 28 − 9 + 4 − 3. Find the new value.",
+    "options": [
+      "34",
+      "36",
+      "30",
+      "20"
+    ],
+    "explanation": "The translated expression is 28+9−4+3, which totals 36.",
+    "key": "B",
+    "marks": 1,
+    "section": "Reasoning",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-83",
+    "topic": "Venn diagrams",
+    "en": "Which set relation holds for positive multiples of six and positive multiples of three?",
+    "options": [
+      "Every multiple of six is a multiple of three",
+      "They are disjoint",
+      "They coincide",
+      "Every multiple of three is a multiple of six"
+    ],
+    "explanation": "Write 6k=3(2k). The number 3 demonstrates that the converse fails.",
+    "key": "A",
+    "marks": 1,
+    "section": "Reasoning",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-84",
+    "topic": "Classification",
+    "en": "Find the item that is not a unit of length.",
+    "options": [
+      "Yard",
+      "Metre",
+      "Hectare",
+      "Mile"
+    ],
+    "explanation": "A hectare measures area and equals ten thousand square metres.",
+    "key": "C",
+    "marks": 1,
+    "section": "Reasoning",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-85",
+    "topic": "Ranking",
+    "en": "Nina moves from 19th to 12th in a race with no ties, passing others without being passed. How many runners did she overtake?",
+    "options": [
+      "6",
+      "8",
+      "31",
+      "7"
+    ],
+    "explanation": "Each overtaking improves her rank by one. The improvement is 19−12.",
+    "key": "D",
+    "marks": 1,
+    "section": "Reasoning",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-86",
+    "topic": "Directions",
+    "en": "A person facing south makes three consecutive left quarter-turns. Which direction is now ahead?",
+    "options": [
+      "East",
+      "West",
+      "South",
+      "North"
+    ],
+    "explanation": "The successive headings are east, north and then west.",
+    "key": "B",
+    "marks": 1,
+    "section": "Reasoning",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-87",
+    "topic": "Pattern",
+    "en": "Fill the missing entry if each column total is 20. Rows are (4,7,6), (9,8,5), (7,?,9).",
+    "options": [
+      "6",
+      "4",
+      "5",
+      "7"
+    ],
+    "explanation": "In the second column 7+8=15, leaving 5 to reach 20.",
+    "key": "C",
+    "marks": 1,
+    "section": "Reasoning",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-88",
+    "topic": "Sufficiency",
+    "en": "Can the exact value of x be found? I. x²=49. II. x is negative. Assume x is real.",
+    "options": [
+      "II alone",
+      "Both together only",
+      "I alone",
+      "Neither together"
+    ],
+    "explanation": "The square permits ±7. Negativity selects −7 but alone does not give magnitude.",
+    "key": "B",
+    "marks": 1,
+    "section": "Reasoning",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-89",
+    "topic": "Spatial",
+    "en": "A square sheet is folded in half twice along perpendicular midlines. One hole away from folds and edges passes through all layers. How many holes after unfolding?",
+    "options": [
+      "2",
+      "1",
+      "8",
+      "4"
+    ],
+    "explanation": "Two halvings produce four layers. Off the folds the four reflected positions are distinct.",
+    "key": "D",
+    "marks": 1,
+    "section": "Reasoning",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-90",
+    "topic": "Sequence",
+    "en": "In 6, 11, 21, 41, 81 each gap doubles. Which term is next?",
+    "options": [
+      "161",
+      "151",
+      "162",
+      "121"
+    ],
+    "explanation": "The most recent gap is 40. Doubling gives 80, which takes 81 to 161.",
+    "key": "A",
+    "marks": 1,
+    "section": "Reasoning",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-91",
+    "topic": "Statement analysis",
+    "en": "A notice says a desk opens only on working days. Today is a working day. Is opening certain from this alone?",
+    "options": [
+      "Yes, every day is a working day",
+      "Yes, all working days require opening",
+      "No, working day is only necessary",
+      "No, the desk never opens"
+    ],
+    "explanation": "The notice excludes other days without promising opening on every working day.",
+    "key": "C",
+    "marks": 1,
+    "section": "Reasoning",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-92",
+    "topic": "Time order",
+    "en": "The 09:05 service runs 18 minutes late. The 09:20 service runs 4 minutes late. Which leaves first and by how much?",
+    "options": [
+      "09:05 service by one minute",
+      "09:20 service by one minute",
+      "09:05 service by five minutes",
+      "Both together"
+    ],
+    "explanation": "Actual departures are 09:23 and 09:24, one minute apart.",
+    "key": "A",
+    "marks": 1,
+    "section": "Reasoning",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-93",
+    "topic": "Word formation",
+    "en": "Which word can be formed using letters of PLATFORM at most as often as printed?",
+    "options": [
+      "ALARM",
+      "FLOAT",
+      "FARMER",
+      "TOOL"
+    ],
+    "explanation": "FLOAT uses one each of F,L,O,A,T. Other choices repeat unavailable letters or require E.",
+    "key": "B",
+    "marks": 1,
+    "section": "Reasoning",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-94",
+    "topic": "Seating",
+    "en": "Eight people sit equally spaced around a circle. How many seats lie strictly between opposite people along either semicircle?",
+    "options": [
+      "6",
+      "2",
+      "4",
+      "3"
+    ],
+    "explanation": "Opposite seats are four steps apart. Three intermediate seats lie on each arc.",
+    "key": "D",
+    "marks": 1,
+    "section": "Reasoning",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-95",
+    "topic": "Schedule constraints",
+    "en": "A train serves four stations P, Q, R and S exactly once. Q is immediately before R. P cannot be first or last. S precedes Q. Which station must be second?",
+    "options": [
+      "S",
+      "Q",
+      "P",
+      "R"
+    ],
+    "explanation": "Treat QR as a block. S must precede that block. Placing P before S or after R puts P at an endpoint, leaving S P Q R as the sole order.",
+    "key": "C",
+    "marks": 1,
+    "section": "Reasoning",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-96",
+    "topic": "Coding",
+    "en": "A code swaps every adjacent pair from the left. What does MARKET become?",
+    "options": [
+      "MAKRTE",
+      "AMKRTE",
+      "TEKRAM",
+      "AMRKTE"
+    ],
+    "explanation": "Reverse MA, RK and ET separately to get AM, KR and TE.",
+    "key": "B",
+    "marks": 1,
+    "section": "Reasoning",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-97",
+    "topic": "Decisions",
+    "en": "A shortlist requires at least 60 overall and at least 20 in maths. Which score pair (overall, maths) qualifies?",
+    "options": [
+      "59,30",
+      "72,19",
+      "58,18",
+      "60,20"
+    ],
+    "explanation": "Both lower bounds are inclusive. The pair 60,20 meets both exactly.",
+    "key": "D",
+    "marks": 1,
+    "section": "Reasoning",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-98",
+    "topic": "Data reading",
+    "en": "Platform entries for three hours are 42, 58 and 50. Which hour is exactly at the mean?",
+    "options": [
+      "First",
+      "Third",
+      "Second",
+      "None"
+    ],
+    "explanation": "The total 150 divided by three gives 50, the third hour’s count.",
+    "key": "B",
+    "marks": 1,
+    "section": "Reasoning",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-99",
+    "topic": "Logic",
+    "en": "Exactly one of A and B is open. B and C share the same open or closed status. If C is closed, which is open?",
+    "options": [
+      "B only",
+      "A and C",
+      "A only",
+      "None"
+    ],
+    "explanation": "C closed forces B closed. The exclusive choice then requires A open.",
+    "key": "C",
+    "marks": 1,
+    "section": "Reasoning",
+    "type": "MCQ"
+  },
+  {
+    "id": "RRB_NTPC-01-100",
+    "topic": "Analogy",
+    "en": "Apply the relation (m,n) → m²−n² that maps (7,3) to 40. What does (9,4) give?",
+    "options": [
+      "25",
+      "61",
+      "65",
+      "77"
+    ],
+    "explanation": "Nine squared less four squared gives 81−16 = 65.",
+    "key": "C",
+    "marks": 1,
+    "section": "Reasoning",
+    "type": "MCQ"
+  }
+]

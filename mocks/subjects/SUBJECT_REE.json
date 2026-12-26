@@ -1,0 +1,115 @@
+[
+  {
+    "slug": "subject-ree-mock-01",
+    "title": "Electrical fundamentals",
+    "group": "RRB JE · EE",
+    "difficulty": "Foundation",
+    "duration_mins": 5,
+    "questions_json": [
+      {
+        "id": "rrb_je_ee_m01_q006",
+        "number": 1,
+        "section": "Electrical fundamentals",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "An 11 kW DC load operates at 206 V. What is the steady-state current drawn?",
+        "options": [
+          "106.80 A",
+          "26.70 A",
+          "53.40 A",
+          "0.0534 A"
+        ],
+        "correct": 2,
+        "explanation": "Convert the power to 11000 W. On DC, P = VI, so 11000/206 gives 53.40 A."
+      },
+      {
+        "id": "rrb_je_ee_m01_q016",
+        "number": 2,
+        "section": "Electrical fundamentals",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "The SI unit of electric current is:",
+        "options": [
+          "coulomb",
+          "ampere",
+          "volt",
+          "ohm"
+        ],
+        "correct": 1,
+        "explanation": "Current measures the rate of charge flow. One coulomb per second is one ampere."
+      },
+      {
+        "id": "rrb_je_ee_m01_q036",
+        "number": 3,
+        "section": "Electrical fundamentals",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "For a purely resistive AC load, voltage and current are:",
+        "options": [
+          "in phase",
+          "90° apart",
+          "180° apart",
+          "unrelated"
+        ],
+        "correct": 0,
+        "explanation": "For a pure resistance v(t) = Ri(t) at each instant. Their peaks and zero crossings coincide."
+      },
+      {
+        "id": "rrb_je_ee_m01_q046",
+        "number": 4,
+        "section": "Electrical fundamentals",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "The SI unit of magnetic flux is:",
+        "options": [
+          "weber",
+          "tesla",
+          "henry",
+          "ampere-turn"
+        ],
+        "correct": 0,
+        "explanation": "Magnetic flux integrates the normal component of flux density over area. One tesla times one square metre equals one weber."
+      },
+      {
+        "id": "rrb_je_ee_m01_q056",
+        "number": 5,
+        "section": "Electrical fundamentals",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "The power factor of a purely inductive ideal load is:",
+        "options": [
+          "unity",
+          "zero leading",
+          "0.5 leading",
+          "zero lagging"
+        ],
+        "correct": 3,
+        "explanation": "In a pure inductance current lags voltage by a quarter cycle. The cosine of 90° is zero, with lagging current."
+      },
+      {
+        "id": "rrb_je_ee_m01_q066",
+        "number": 6,
+        "section": "Electrical fundamentals",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "A transformer operates on the principle of:",
+        "options": [
+          "thermionic emission",
+          "mutual electromagnetic induction",
+          "electrolysis",
+          "photoelectric emission"
+        ],
+        "correct": 1,
+        "explanation": "Changing current in the primary produces changing magnetic flux linking the secondary. An induced voltage across a different winding is mutual induction."
+      }
+    ],
+    "total_marks": 6,
+    "question_count": 6
+  }
+]

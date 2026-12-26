@@ -1,0 +1,98 @@
+[
+  {
+    "slug": "subject-sme-mock-01",
+    "title": "Mechanics and heat",
+    "group": "SSC JE · ME",
+    "difficulty": "Applied",
+    "duration_mins": 7,
+    "questions_json": [
+      {
+        "id": "ssc_je_me_m01_q008",
+        "number": 1,
+        "section": "Mechanics and heat",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "A steel component has stress 100 MPa and E=200 GPa. Find elastic strain.",
+        "options": [
+          "0.0005",
+          "0.00025",
+          "0.00075",
+          "0.001"
+        ],
+        "correct": 0,
+        "explanation": "For linear elastic response use stress divided by Young’s modulus. Convert 200 GPa to 200000 MPa before dividing 100 by 200000."
+      },
+      {
+        "id": "ssc_je_me_m01_q016",
+        "number": 2,
+        "section": "Mechanics and heat",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "A steel rod of length 2 m warms by 50 K. With α=12×10⁻⁶ K⁻¹, find expansion.",
+        "options": [
+          "1.2 mm",
+          "0.6 mm",
+          "1.8 mm",
+          "2.4 mm"
+        ],
+        "correct": 0,
+        "explanation": "Free thermal expansion is αLΔT. The product 12 × 10⁻⁶ × 2 × 50 = 0.0012 m equals 1.2 mm."
+      },
+      {
+        "id": "ssc_je_me_m01_q017",
+        "number": 3,
+        "section": "Mechanics and heat",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "A shaft delivers 10 N·m at 600 rpm. Find power.",
+        "options": [
+          "1.257 kW",
+          "0.628 kW",
+          "0.314 kW",
+          "0.942 kW"
+        ],
+        "correct": 1,
+        "explanation": "At 600 rpm the shaft rotates 10 times each second. Multiply 20π rad/s by 10 N·m to get 628.3 W or 0.628 kW."
+      },
+      {
+        "id": "ssc_je_me_m01_q020",
+        "number": 4,
+        "section": "Mechanics and heat",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "2 kg of water (cp=4.2 kJ/kg·K) warms by 20 K. Find heat absorbed.",
+        "options": [
+          "84 kJ",
+          "252 kJ",
+          "336 kJ",
+          "168 kJ"
+        ],
+        "correct": 3,
+        "explanation": "Heat absorbed without a phase change is mass times specific heat times temperature rise. This gives 2 × 4.2 × 20 = 168 kJ."
+      },
+      {
+        "id": "ssc_je_me_m01_q028",
+        "number": 5,
+        "section": "Mechanics and heat",
+        "question_type": "MCQ",
+        "marks": 1,
+        "negativeMarks": 0.25,
+        "en": "A machine receives 100 kW and delivers 80 kW. Find efficiency.",
+        "options": [
+          "120%",
+          "160%",
+          "80%",
+          "40%"
+        ],
+        "correct": 2,
+        "explanation": "Compare useful output to input. The fraction 80/100 is 0.8, hence 80% efficiency. The remaining 20 kW is lost."
+      }
+    ],
+    "total_marks": 5,
+    "question_count": 5
+  }
+]
