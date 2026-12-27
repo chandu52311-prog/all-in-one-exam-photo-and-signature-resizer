@@ -24,18 +24,13 @@
 <link rel="stylesheet" href="/front.css">
 </head>
 <body class="front min-h-screen flex flex-col selection:bg-amber-500 selection:text-black">
-<dialog id="studentPass" aria-labelledby="passTitle" aria-describedby="passDates passOffer passValue">
+<dialog id="studentPass" aria-labelledby="passTitle" aria-describedby="passOffer">
   <form method="dialog">
-    <button class="pass-close" type="submit" aria-label="Close student pass" value="close">×</button>
+    <button class="pass-close" type="submit" aria-label="Close New Year offer" value="close">×</button>
     <div class="pass-content">
-      <div class="pass-brand">
-        <img src="/favicon-192.png" alt="" width="34" height="34">
-        <span>Exam<b>Resizer</b></span>
-      </div>
-      <h2 id="passTitle">Happy New Year!</h2>
-      <p id="passDates">New Year Pass <span>·</span> Jan – Mar 2027</p>
+      <img class="pass-brand" src="/favicon-192.png" alt="ExamResizer" width="58" height="58">
+      <h2 id="passTitle">New Year Offer</h2>
       <p id="passOffer">3 months free</p>
-      <p id="passValue">Full access to ExamResizer at no cost.</p>
     </div>
     <div class="pass-actions">
       <button class="pass-start" type="submit" value="start" autofocus>Start <span aria-hidden="true">→</span></button>
@@ -97,7 +92,7 @@
   <div class="world-copy">
     <div class="kicker">The challenge world</div>
     <h2 id="worldTitle">Six skills.<br><em>One journey.</em></h2>
-    <p id="worldProgress">Scroll from island to island. Tap a question to pause the scene, then choose your answer.</p>
+    <p id="worldProgress">Scroll from island to island. Solve one question on each to light up all six.</p>
     <a class="world-link" href="/iq.html">Play the full games →</a>
   </div>
   <div class="planet">
@@ -105,10 +100,7 @@
     <div class="planet-brand"><img src="/favicon-192.png" width="44" height="44" alt="" loading="lazy"><span>ExamResizer</span></div>
   </div>
 </section>
-<div class="flight-controls" hidden>
-  <span id="flightProgress" role="status">0 of 6 skills solved</span>
-  <button type="button" id="spin">Pause motion</button>
-</div>
+<div id="flightProgress" role="status">0 of 6 skills solved</div>
 <div id="flight" aria-label="Six aptitude challenges" role="region"></div>
 <div class="landing">
   <h2>Ready for another round?</h2>

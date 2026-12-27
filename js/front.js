@@ -88,6 +88,7 @@
     }
     parent.prepend(layer);
   }
+  stars(document.querySelector('.opening'), 35);
   stars(world,155);
   const cards=[];
   for(const [index,[name,id,questions]] of games.entries()){

@@ -5,7 +5,6 @@
   const canvas = document.getElementById('earth');
   const ctx = canvas?.getContext('2d');
   if (!ctx) return;
-  const toggle = document.getElementById('spin');
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
   const rad = Math.PI/180;
   const tilt = 21*rad;
@@ -19,7 +18,7 @@
       }
     }
   }
-  let angle=73*rad, playing=!motion.matches, visible=false, frame=0, last=0;
+  let angle=73*rad, visible=false, frame=0, last=0;
   function draw() {
     const unit=canvas.width/520;
     ctx.setTransform(unit,0,0,unit,canvas.width/2,canvas.height/2);
@@ -97,28 +96,18 @@
     }
     frame=requestAnimationFrame(animate);
   }
-  function sync(){
+  function sync() {
     cancelAnimationFrame(frame);
-    last=0;
-    toggle.textContent=playing?'Ⅱ  Pause motion':'▷  Resume motion';
-    document.body.classList.toggle('still',!playing);
-    if (!visible || document.hidden) return;
-    draw();
-    if(playing) frame=requestAnimationFrame(animate);
+    last = 0;
+    if (visible && !document.hidden && !motion.matches) {
+      frame = requestAnimationFrame(animate);
+    }
   }
-  const world = document.getElementById('challengeWorld');
-  toggle.parentElement.hidden=false;
-  function pause() {
-    if (playing) {playing=false;sync();}
-  }
-  for(const name of ['pointerdown','focusin']) world.addEventListener(name,event=>{
-    if (event.target !== world && !toggle.contains(event.target)) pause();
-  });
-  // Paint the map once for a full-page view. Only animate while it is on screen.
   draw();
-  sync();
-  toggle.onclick=()=>{playing=!playing;sync();};
-  motion.addEventListener('change',()=>{playing=!motion.matches;sync();});
-  document.addEventListener('visibilitychange',sync);
-  new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;sync();}).observe(canvas);
+  motion.addEventListener('change', sync);
+  document.addEventListener('visibilitychange', sync);
+  new IntersectionObserver(([entry]) => {
+    visible = entry.isIntersecting;
+    sync();
+  }).observe(canvas);
 })();

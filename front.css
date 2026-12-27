@@ -5,10 +5,25 @@ body.front{
 }
 .study-home,.front .mast{width:var(--home-width);margin-inline:auto}
 .front .mast{min-height:86px;border-color:#b6c9e329}
-.front main{width:100%;padding:0}
+.front main{width:100%;padding:0;overflow-x:clip}
 .front svg{width:21px;height:21px;flex:none;stroke-width:1.65}
 .opening{display:grid;grid-template-columns:52% 48%;position:relative;align-items:center;isolation:isolate;min-height:clamp(490px,43vw,590px)}
 .desk{position:absolute;right:-3%;width:55%;top:50%;transform:translateY(-50%);z-index:-1;mask-image:radial-gradient(ellipse closest-side,#000 70%,transparent 100%);pointer-events:none}
+.opening::before {
+  content: '';
+  position: absolute;
+  inset: -6% -18% -10% 5%;
+  z-index: -2;
+  pointer-events: none;
+  background: url('/night-clouds.webp') center / 100% 100% no-repeat;
+  mask-image: linear-gradient(90deg,transparent 15%,black 48% 93%,transparent),
+              linear-gradient(transparent,black 22% 80%,transparent);
+  mask-composite: intersect;
+}
+.opening .night-sky {
+  inset: 0 -7% 0 42%;
+  mask-image: linear-gradient(90deg,transparent,black 15% 95%,transparent);
+}
 .intro{padding:56px 0}
 .kicker,.shortcuts h2,.noteHead{font:700 11px/1.5 'Segoe UI',sans-serif;letter-spacing:.17em;text-transform:uppercase}
 .kicker{display:flex;gap:14px;align-items:center;color:#ffc75a}
@@ -48,7 +63,19 @@ body.front{
 .front :focus-visible{outline:3px solid #faba39;outline-offset:4px}
 #challenge :focus-visible{outline-color:#24446e}
 @media(prefers-reduced-motion:no-preference){
-.intro,.desk{animation:arrive .65s ease-out}
+.intro{animation:arrive .65s ease-out}
+.desk {
+  animation: arrive .65s ease-out, floatBooks 3.6s .65s ease-in-out infinite alternate;
+}
+@keyframes driftSky {
+  from { transform: translate3d(-4%, 2%, 0); }
+  to { transform: translate3d(4%, -2%, 0); }
+}
+.opening::before { animation: driftSky 14s ease-in-out infinite alternate; }
+@keyframes floatBooks {
+  from { translate: 0 0; rotate: 0deg; }
+  to { translate: 0 clamp(-16px, -1.3vw, -9px); rotate: -.8deg; }
+}
 @keyframes arrive{from{opacity:0;translate:0 10px}}
 }
 @media(max-width:1100px){
@@ -68,6 +95,12 @@ body.front{
 @media(max-width:740px){
 .opening{display:flex;flex-direction:column;min-height:0;text-align:center}
 .intro{padding:40px 0 0}
+.opening::before {
+  inset: auto -24% -5%;
+  height: min(70%, 475px);
+  mask-image: linear-gradient(transparent, black 32% 82%, transparent);
+}
+.opening .night-sky { inset: 50% -5% 0; }
 .front h1{font-size:clamp(40px,11.5vw,66px);margin:17px 0}
 .intro p{font-size:15px;margin:auto}
 .desk{position:relative;right:auto;top:auto;transform:none;width:min(100%,390px);margin:-4% auto -2%;aspect-ratio:1;object-fit:contain}
@@ -108,8 +141,20 @@ body.front{
 .world a,.landing a,.flight-links a,.flight-links button{color:#ffd585;font-weight:650;display:inline-flex;align-items:center;min-height:44px}
 .world-link{margin-top:14px}
 #earth{width:100%;height:auto;display:block}
-.flight-controls:not([hidden]){display:flex;align-items:center;justify-content:space-between;position:sticky;top:12px;z-index:5;width:min(94%,470px);margin:4px auto 0;background:#081428f5;border:1px solid #c6ae786b;border-radius:38px;font-size:14px;padding:4px 5px 4px 22px;box-shadow:0 8px 28px #0005}
-#spin{background:#ffcb68;color:#091525;font-weight:700;border-radius:28px;padding:10px 18px;min-height:44px}
+#flightProgress {
+  position: sticky;
+  top: 12px;
+  z-index: 5;
+  width: fit-content;
+  margin: 6px auto;
+  color: #ffe0a4;
+  background: #081428f5;
+  border: 1px solid #c6ae786b;
+  border-radius: 28px;
+  font-size: 14px;
+  padding: 10px 22px;
+  box-shadow: 0 8px 28px #0005;
+}
 #flight {
   position: relative;
   padding: 18px 4% 35px;
@@ -216,14 +261,13 @@ body.front{
 .landing p{margin:0 auto 17px}
 .landing a{margin:0 14px}
 @media(prefers-reduced-motion:no-preference){
-body:not(.still) .night-sky i,body:not(.still) .planet-brand:after{animation:twinkle 4s infinite ease-in-out alternate}
+.night-sky i,.planet-brand:after{animation:twinkle 4s infinite ease-in-out alternate}
 .station.in-view .island{animation:hoverFlight 6s ease-in-out infinite alternate}
 .station:nth-child(even) .island{animation-delay:-3s}
 .station.solved .challenge-card:after,.landing.complete:before{animation:lightStar .65s ease-out}
 @keyframes lightStar{from{scale:.7}45%{scale:1.35}to{scale:1}}
 .cosmos:before,.cosmos:after,#flight:before{animation:cloudPass 26s ease-in-out infinite alternate}
 .cosmos:after{animation-delay:-19s}
-.still .station .island,.still .cosmos:before,.still .cosmos:after,.still #flight:before{animation-play-state:paused}
 @keyframes twinkle{from{opacity:.32;scale:.8}to{opacity:1;scale:1.13}}
 @keyframes cloudPass{from{background-position:30% 36%;translate:0 -20px}to{background-position:65% 65%;translate:0 26px}}
 @keyframes hoverFlight{from{translate:0 -6px}to{translate:0 8px}}
@@ -243,8 +287,6 @@ body:not(.still) .night-sky i,body:not(.still) .planet-brand:after{animation:twi
 .challenge-card:after,.station:nth-child(even) .challenge-card:after{top:38px;left:-20px;font-size:19px}
 .station.solved .challenge-card:after{font-size:26px}
 .flight-links{font-size:13px;gap:0 8px}
-.flight-controls:not([hidden]){width:100%;font-size:13px;padding-left:13px}
-#spin{padding:8px 12px}
 }
 @media(max-width:500px){.station h3{font-size:27px}.flight-links a,.flight-links button{font-size:12px}}
 
@@ -333,21 +375,14 @@ html:has(#studentPass[open]) { overflow: hidden; }
   scrollbar-color: #c59a52 #0a192e;
   padding: 34px 6% 0;
   background:
-    linear-gradient(transparent 90px, #081427 290px),
+    linear-gradient(transparent 40%, #081427),
     url('/new-year-sky.webp') center top / 100% auto no-repeat;
 }
 .pass-brand {
-  display: flex;
-  gap: 9px;
-  justify-content: center;
-  align-items: center;
-  font-size: 15px;
-  font-weight: 900;
-  letter-spacing: .04em;
-  text-transform: uppercase;
+  margin-inline: auto;
+  border-radius: 50%;
+  box-shadow: 0 0 24px #ffce6330;
 }
-.pass-brand b { color: #ffc143; font-weight: inherit; }
-.pass-brand img { border-radius: 50%; }
 #passTitle {
   margin: 15px 0 20px;
   color: #ffd078;
@@ -355,24 +390,11 @@ html:has(#studentPass[open]) { overflow: hidden; }
   letter-spacing: -.045em;
   text-shadow: 0 3px 12px #040d22, 0 0 28px #ffce6338;
 }
-#passDates {
-  font-size: clamp(11px, 1.7vw, 13px);
-  font-weight: 700;
-  color: #ffdc97;
-  text-transform: uppercase;
-  letter-spacing: .13em;
-}
-#passDates span { margin-inline: .3em; }
 #passOffer {
-  margin: 9px 0;
-  font: 400 clamp(38px, 6.8vw, 54px)/1.1 Georgia, serif;
-  letter-spacing: -.04em;
-}
-#passValue {
-  color: #dce6f8;
-  font-size: clamp(15px, 2vw, 18px);
-  line-height: 1.5;
-  text-wrap: balance;
+  font-size: clamp(26px, 4vw, 36px);
+  line-height: 1.2;
+  font-weight: 650;
+  letter-spacing: -.025em;
 }
 .pass-actions { padding: 26px 6% 34px; }
 .pass-start {
@@ -399,19 +421,18 @@ html:has(#studentPass[open]) { overflow: hidden; }
   .pass-content {
     padding: 18px 5% 0;
     background:
-      linear-gradient(transparent 60px, #081427 210px),
+      linear-gradient(transparent 40%, #081427),
       url('/new-year-sky.webp') center top / 116% auto no-repeat;
   }
-  .pass-brand { font-size: 12px; gap: 6px; }
-  .pass-brand img { width: 27px; height: 27px; }
+  .pass-brand { width: 46px; height: 46px; }
   .pass-close { top: 6px; right: 6px; }
   #passTitle { margin: 18px 0; font-size: clamp(31px, 9.7vw, 47px); }
-  #passDates { letter-spacing: .08em; }
   .pass-actions { padding: 22px 7% 24px; }
 }
 @media (max-height: 480px) {
   .pass-content { padding-top: 12px; }
   #passTitle { margin: 5px 0; font-size: 32px; }
-  #passOffer { font-size: 32px; margin: 4px 0; }
+  .pass-brand { width: 35px; height: 35px; }
+  #passOffer { font-size: 24px; }
   .pass-actions { padding-block: 10px 14px; }
 }
