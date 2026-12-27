@@ -56,11 +56,13 @@
     for(const button of buttons) {
       const stream=button.dataset.stream || button.id.slice(5);
       const name=button.dataset.exam || ('GATE '+stream+(stream==='CS'?' Computer Science Information Technology':''));
-      const label=name.replaceAll('_',' ')+' '+button.textContent+' paper '+(button.dataset.paper || '01');
+      const series=button.closest('.exam-series');
+      const heading=series?.querySelector('h3')?.textContent || '';
+      const label=[name.replaceAll('_',' '),heading,button.textContent,'paper',button.dataset.paper || '01'].join(' ');
       const words=label.toLowerCase().split(/[^a-z0-9]+/);
       button.hidden=(directory.value && directory.value!==(button.dataset.exam || 'GATE_'+stream)) || terms.some(term=>!words.some(word=>
         /^\d+$/.test(term) ? /^\d+$/.test(word) && Number(word)===Number(term) : word.startsWith(term)));
-      if(button.dataset.exam){
+      if(button.dataset.exam && !series){
         button.previousElementSibling.hidden=button.hidden;
         button.previousElementSibling.previousElementSibling.hidden=button.hidden;
       }
@@ -68,6 +70,14 @@
     }
     for(const group of document.querySelectorAll('#fullPaper section')){
       group.hidden=!group.querySelector('button:not([hidden])');
+    }
+    const alternative=document.getElementById('examAlternative');
+    const selected=directory.selectedOptions[0]?.dataset;
+    alternative.hidden=count>0;
+    if (!count) {
+      const link=alternative.querySelector('a');
+      link.href=selected?.lesson ? '/library.html#'+selected.lesson : '/library.html';
+      link.textContent=selected?.lesson ? 'Study '+selected.topic+' in the library →' : 'Browse topics in the Study Library →';
     }
     document.getElementById('paperCount').textContent=!count && directory.value?'No full paper is available for this selection. Choose another exam or browse the separate short exercises below.':count===1?'1 timed paper found':count+' timed papers found';
   };

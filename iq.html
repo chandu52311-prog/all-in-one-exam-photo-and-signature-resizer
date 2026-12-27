@@ -27,6 +27,7 @@
 <nav aria-label="Main"><a href="/library.html">Study Library</a><a href="/iq.html">Aptitude games</a><a href="/mock.html">Mock tests</a><a href="/pyq.html">Previous papers</a><a href="/resizer.html">Photo & signature</a><a href="/pdf.html">PDF tools</a></nav><button id="pwa-install-btn" class="hidden">Install</button>
 <details class="navmenu"><summary>Menu <span aria-hidden="true">☰</span></summary><nav aria-label="Mobile"><a href="/library.html">Study Library</a><a href="/iq.html">Aptitude games</a><a href="/mock.html">Mock tests</a><a href="/pyq.html">Previous papers</a><a href="/resizer.html">Photo & signature</a><a href="/pdf.html">PDF tools</a></nav></details></header>
 <main id="main"><nav class="wayback" aria-label="Page navigation"><a href="/">← Home</a><a href="#how-to">How to use ↓</a></nav><h1>Aptitude games</h1><p class="lead">Play 20 questions against the clock. Practise accuracy first, then build speed.</p>
+<noscript><style>#iq-hub-screen{display:none!important}</style><p class="guide-links">Timed rounds need JavaScript. Work through the six examples below and open each explanation to check your answer.</p></noscript>
 <section id="iq-zone" class="space-y-4">
 
       <div class="glass-card rounded-2xl p-6 border border-purple-500/30 space-y-6">
@@ -35,7 +36,7 @@
         <div id="iq-hub-screen" class="space-y-4">
           <div class="panel"><h2>Today’s revision</h2><p id="dailyCount" aria-live="polite"></p>
           <button id="dailyStart">Start today’s drill</button><button id="dailyClear">Reset daily count</button>
-          <p>Choose any drill below or use the daily suggestion. Practice questions repeat as the pool cycles. Finish 20 questions with at least 10 correct to progress.</p></div>
+          <p>Choose a drill to start the timer or <a href="#warm-up">try an untimed example</a>. Practice questions repeat as the pool cycles. Finish 20 questions with at least 10 correct to progress.</p></div>
           <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5">
 
             <div role="button" tabindex="0" onclick="startIQGame('tables', 'Multiplication')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();startIQGame('tables', 'Multiplication');}" class="glass-card border border-white/10 hover:border-amber-400/60 p-5 rounded-xl cursor-pointer transition transform hover:-translate-y-1 group">
@@ -126,7 +127,7 @@
               ← All games
             </button>
             <div class="text-right">
-              <span id="arena-timer-text" class="text-emerald-400 font-mono font-extrabold text-xl">60s</span>
+              <span id="arena-timer-text" class="text-emerald-400 font-mono font-extrabold text-xl">300s</span>
             </div>
           </div>
 
@@ -148,22 +149,22 @@
                 id="arena-math-input"
                 type="number"
                 inputmode="numeric"
-                aria-label="Enter numeric answer"
+                aria-label="Enter numeric answer" aria-describedby="arena-math-question"
                 placeholder="Type or scroll..."
                 autocomplete="off"
                 class="w-full text-center py-3.5 bg-black/70 border-2 border-white/20 rounded-xl text-2xl font-mono font-bold text-white focus:outline-none focus:border-amber-400 transition"
               />
-              <p class="text-[11px] text-slate-500 text-center mt-2">Auto-validates on correct match or press Enter</p>
+              <p class="text-[11px] text-slate-500 text-center mt-2">Correct answers advance automatically. Press Enter to submit any other answer.</p>
             </div>
           </div>
 
           <!-- English 4 Option Buttons -->
           <div id="arena-english-interface" class="hidden flex flex-col py-2">
-            <div id="arena-english-question" class="text-lg sm:text-xl font-bold text-white text-center my-3"></div>
+            <div id="arena-english-question" tabindex="-1" class="text-lg sm:text-xl font-bold text-white text-center my-3"></div>
             <div id="arena-english-options" class="flex flex-col gap-2.5 mt-2"></div>
           </div>
 
-          <div id="arena-feedback-indicator" class="h-6 text-xs font-semibold text-center opacity-0 transition-opacity"></div>
+          <div id="arena-feedback-indicator" role="status" class="h-6 text-xs font-semibold text-center opacity-0 transition-opacity"></div>
         </div>
 
         <!-- 3. SCORECARD: RESULTS INTERFACE -->
@@ -171,7 +172,7 @@
           <div>
             <span class="text-4xl">📊</span>
           </div>
-          <h3 class="text-2xl font-extrabold text-white">Round results</h3>
+          <h2 id="round-results-title" tabindex="-1" class="text-2xl font-extrabold text-white">Round results</h2>
           <p id="score-game-name" class="text-xs text-amber-400 font-semibold uppercase tracking-wider"></p>
 
           <div>
@@ -181,7 +182,7 @@
           <div class="grid grid-cols-2 gap-3 text-left">
             <div class="p-3 rounded-xl bg-black/60 border border-white/10">
               <span class="text-[11px] text-slate-400 block">Attempted</span>
-              <span id="score-attempted" class="text-base font-bold text-white font-mono">0 / 10</span>
+              <span id="score-attempted" class="text-base font-bold text-white font-mono">0 / 20</span>
             </div>
             <div class="p-3 rounded-xl bg-black/60 border border-white/10">
               <span class="text-[11px] text-slate-400 block">Accuracy</span>
@@ -204,53 +205,49 @@
             <span id="score-streak" class="text-amber-400 font-bold font-mono">0 Streak</span>
           </div>
 
-          <!-- Dynamic Action Dock -->
-          <div id="scorecard-dynamic-actions" class="flex flex-col sm:flex-row gap-2.5 pt-2">
-            <button type="button" onclick="window.startIQGame(window.arenaSession.gameId, window.arenaSession.gameTitle, window.arenaSession.currentLevelIdx)" class="flex-1 py-3 px-4 rounded-xl luxury-action-btn text-black font-extrabold text-xs transition">
-              Play Level Again
-            </button>
-            <button type="button" onclick="window.returnToIQHub()" class="py-3 px-4 rounded-xl bg-white/5 border border-white/10 hover:bg-white/10 text-white font-bold text-xs transition">
-              ← All games
-            </button>
-          </div>
+          <div id="scorecard-dynamic-actions" class="flex flex-col sm:flex-row gap-2.5 pt-2"></div>
+          <section class="round-ledger" aria-labelledby="review-title">
+            <h2 id="review-title">Review your answers</h2>
+            <p id="review-intro"></p>
+            <label><input type="checkbox" id="review-filter"> Show only mistakes and unanswered questions</label>
+            <div id="round-review"></div>
+            <p>Starting a new round or leaving this page clears these answers. <a href="/contact.html">Report a question</a> with the wording and your working.</p>
+            <a href="#round-results-title">Back to results ↑</a>
+          </section>
         </div>
 
-        <article class="glass-card p-5 rounded-2xl border border-purple-500/30 space-y-4 text-xs leading-relaxed text-slate-300">
-          <h2 class="text-base font-black text-purple-300">How to advance through the levels</h2>
-          <p>Choose Tables, Squares, Roots, Cubes, BODMAS, or English vocabulary from the selection hub. Each drill has progressive levels and twenty questions per timed sprint. Speed has value when accuracy is stable: a fast result filled with avoidable calculation or reading errors does not indicate exam readiness.</p>
-          <div class="grid md:grid-cols-3 gap-3">
-            <div>
-              <h3 class="font-bold text-white mb-1">Stage mechanics</h3>
-              <p>Start with Level 1. Complete the twenty-question attempt or let the timer end, then read the scorecard for attempted questions, correct and wrong answers, accuracy, average speed, and peak streak. A clearing score unlocks the next stage.</p>
-            </div>
-            <div>
-              <h3 class="font-bold text-white mb-1">Timer and streak</h3>
-              <p>The countdown continues for the selected sprint and does not advance as a result of changing tools. Consecutive correct answers increase the streak and the scorecard records the peak streak. An incorrect answer breaks the streak.</p>
-            </div>
-            <div>
-              <h3 class="font-bold text-white mb-1">Question controls</h3>
-              <p>Numeric drills accept typed values and commonly validate when Enter is pressed or the correct value is matched. English drills use four visible choices. Keyboard and pointer input are alternatives for the same answer action.</p>
-            </div>
-          </div>
-          <h3 class="font-black text-white">How to practise each calculation area</h3>
-          <div class="grid md:grid-cols-2 gap-3">
-            <p><strong class="text-white">Tables and cubes:</strong> Recall 1–20 multiplication patterns and 1–30 cubes. Write the difficult values once by hand, then attempt a timed recall before the next sprint. Repeated table weakness is better corrected by spaced recall than by random answers.</p>
-            <p><strong class="text-white">Squares and roots:</strong> Memorise common square values and recognise nearby perfect squares. For a square root, narrow the answer with the closest perfect root; verify the final digit and value rather than guessing.</p>
-            <p><strong class="text-white">BODMAS:</strong> Resolve brackets first, then powers or roots, division and multiplication, and finally addition and subtraction. Multiplication and division share a left-to-right order within an expression.</p>
-            <p><strong class="text-white">English vocabulary:</strong> Separate meanings, synonyms, antonyms, spelling, and confusing word pairs. After a miss, read the full word and one sample meaning rather than memorising only the letter option.</p>
-          </div>
-          <h3 class="font-black text-white">Common errors and fixes</h3>
-          <div class="grid md:grid-cols-3 gap-3">
-            <p><strong class="text-white">Rushing:</strong> Guessing under timer pressure breaks accuracy and streak. Pause for one second to verify signs, decimal points, and place value.</p>
-            <p><strong class="text-white">Repeating:</strong> Retaking immediately can reuse short-term memory. Review weak facts, wait, then retry the level for a more meaningful score.</p>
-            <p><strong class="text-white">Mixing methods:</strong> Do not estimate a BODMAS question and submit the estimate as an exact answer. Use approximation only to check whether an exact result is plausible.</p>
-          </div>
-          <h3 class="font-black text-white">Preparation workflow and FAQs</h3>
-          <p>For a 20-minute study block, use one warm-up level, record every missed question, revise the underlying rule, and finish with a retry. A useful progression is accuracy first, then consistency, and only then a lower average time. Keep a short error log by topic and return to high-frequency mistakes weekly.</p>
-          <div class="grid md:grid-cols-2 gap-3">
-            <p><strong class="text-purple-300">FAQ:</strong> Why did the level not advance? Check the required pass score and accuracy shown by the scorecard. A high attempted count does not necessarily replace the required correct-answer threshold.</p>
-            <p><strong class="text-purple-300">FAQ:</strong> What if the timer expires? Stop adding attempts and use the displayed result to classify weak topics. Replay after a short revision rather than repeating without review.</p>
-          </div>
+        <article class="panel round-ledger" id="warm-up">
+          <h2>Six ways to check your work</h2>
+          <p>Try a question before opening its solution. If you make an error, say which step you would change, then try the second example without the clock.</p>
+          <details><summary><span>Multiplication</span><strong>How much is 19 × 36?</strong></summary>
+            <p>Twenty bundles of 36 make 720. Remove one whole bundle, so 19 × 36 = 720 − 36 = <strong>684</strong>. If you got 701, you subtracted the number of bundles instead of the size of one bundle.</p>
+            <p>Check yourself with 21 × 36. This time add one bundle to 720 to get 756. The two answers should be equally far from 720.</p>
+          </details>
+          <details><summary><span>Squares</span><strong>Is 49² just one less than 50²?</strong></summary>
+            <p>Imagine a 50 by 50 grid. Remove one row and one column. The corner belongs to both, so you remove 50 + 50 − 1 = 99 cells. That leaves <strong>2,401</strong>. The missing 99 also equals 50 + 49.</p>
+            <p>Try stepping up from 50² to 51². Two strips of 50 and a new corner add 101, giving 2,601.</p>
+          </details>
+          <details><summary><span>Square and cube roots</span><strong>What is √324 + ∛729?</strong></summary>
+            <p>The small 3 changes the operation. You need a number whose cube is 729. Check 9 × 9 × 9 = 729. The other term is 18 because 18 × 18 = 324. Add 18 + 9 to get <strong>27</strong>.</p>
+            <p>Change just the second root to √729. The answer becomes 18 + 27 = 45. Check the index on each radical before calculating.</p>
+          </details>
+          <details><summary><span>Cubes</span><strong>Why is 12³ greater than three lots of 12²?</strong></summary>
+            <p>One layer in a cube has 12 × 12 = 144 blocks. A full cube has twelve layers. Ten layers give 1,440 and two more give 288, making <strong>1,728</strong>. Three layers would give only 432.</p>
+            <p>For 14³, start from a layer of 196. Ten layers give 1,960 and four give 784. The cube contains 2,744 blocks.</p>
+          </details>
+          <details><summary><span>Mental maths</span><strong>Evaluate 48 ÷ 6 × 2 + 15% of 240.</strong></summary>
+            <p>Multiplication and division share priority. Read from the left to get 8 × 2 = 16. For the second term, 10% is 24 and half of that is 12. Add 16 + 24 + 12 for <strong>52</strong>.</p>
+            <p>How would brackets change it? In 48 ÷ (6 × 2) + 36, divide by 12 to get 4. The answer is now 40.</p>
+          </details>
+          <details><summary><span>English vocabulary</span><strong>“A few seats remained vacant.” Could “vacant” mean “reserved”?</strong></summary>
+            <p>Vacant describes an <strong>unoccupied</strong> seat. Reserved describes a booking. A passenger might have booked a seat and still be waiting on the platform. The seat could then be both vacant and reserved, but the words do different jobs.</p>
+            <p>Try “The post has been vacant since May.” The post is unfilled. The sentence gives no reason for the vacancy. Avoid choosing an option that adds a cause.</p>
+          </details>
+          <h3>What your results mean</h3>
+          <p>Level 1 gives you five minutes. Each level takes ten seconds off the limit until it reaches two minutes. Answer all 20 and get at least 10 right to advance. A submitted blank counts as a mistake.</p>
+          <p>For example, 9 correct from 12 attempts gives 75% accuracy. Eight questions still need answers. If time ran out, practise those eight without the clock before trying a faster round. Average time includes the time spent waiting for the next question and any time left running before expiry.</p>
+          <p>Each correct answer earns 10 game coins, with 15 extra at each fifth consecutive success. Clearing a level earns 50 more. These points have no cash value.</p>
+          <p>Continue with <a href="/study-ssc-quant.html">quantitative aptitude</a> or <a href="/study-ssc-english.html">English usage</a>.</p>
         </article>
 
       </div>
@@ -262,7 +259,7 @@
 <ol>
 <li><h3>Pick a skill</h3><p>Try the daily suggestion or choose a game. Start with multiplication if longer calculations slow you down.</p></li>
 <li><h3>Play a round</h3><p>Type a number for maths questions. A correct answer advances automatically. Press Enter to submit another answer. For English, choose the best option.</p></li>
-<li><h3>Review your score</h3><p>Finish 20 questions with at least 10 correct to advance. If your accuracy drops, repeat the skill and work out where the errors began.</p></li>
+<li><h3>Review your score</h3><p>Finish 20 questions with at least 10 correct to advance. Open a missed question to retry it and see the worked solution before starting another round.</p></li>
 </ol>
 <p class="guide-note">All games returns to the game list. Reset daily count clears today’s counter, not your saved levels.</p>
 </section>
@@ -282,6 +279,5 @@
     </div>
     <p class="text-[11px] text-slate-500">© 2026 ExamResizer. Independent study and application tools.</p>
   </footer>
-<script src="/vendor/lucide.min.js"></script>
 <script src="/js/app.js"></script>
 <script src="/js/iq-arena.js"></script></body></html>

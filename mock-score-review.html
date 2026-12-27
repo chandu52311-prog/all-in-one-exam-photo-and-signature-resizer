@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Real Google Search Console Verification -->
+  <meta name="google-site-verification" content="iId_f8e82ivBzeD_5ya7rZTJa2ama4Mkf80pJc08fws" />
+  <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#03060c">
+
+<title>Negative marking calculator and mock test review | ExamResizer</title>
+<meta name="description" content="Calculate raw marks, attempts, blanks and accuracy. Work through mixed GATE marking rules and build a revision plan from your last practice test.">
+<link rel="canonical" href="https://www.examresizer.me/mock-score-review.html">
+<meta property="og:title" content="Negative marking calculator and mock test review | ExamResizer">
+<meta property="og:image" content="https://www.examresizer.me/og-image.png">
+<link rel="stylesheet" href="/utilities.css">
+<link rel="stylesheet" href="/brand.css">
+<link rel="stylesheet" href="/site.css">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.examresizer.me/og-image.png">
+<script defer src="/js/guides.js"></script>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-amber-500 selection:text-black">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast"><a href="/" class="wordmark"><img src="/favicon-192.png" width="46" height="46" alt="" style="margin-right:10px"> EXAM<span>RESIZER</span></a>
+<nav aria-label="Main"><a href="/library.html">Study Library</a><a href="/iq.html">Aptitude games</a><a href="/mock.html">Mock tests</a><a href="/pyq.html">Previous papers</a><a href="/resizer.html">Photo & signature</a><a href="/pdf.html">PDF tools</a></nav><button id="pwa-install-btn" class="hidden">Install</button>
+<details class="navmenu"><summary>Menu <span aria-hidden="true">☰</span></summary><nav aria-label="Mobile"><a href="/library.html">Study Library</a><a href="/iq.html">Aptitude games</a><a href="/mock.html">Mock tests</a><a href="/pyq.html">Previous papers</a><a href="/resizer.html">Photo & signature</a><a href="/pdf.html">PDF tools</a></nav></details></header>
+<main id="main" class="guide-page">
+<nav class="wayback" aria-label="Page navigation"><a href="/mock.html">← Mock tests</a><a href="#calculator">Try the calculator ↓</a></nav>
+<article>
+<h1>What did the wrong answers cost you?</h1>
+<p class="lead">A test report can show 80% accuracy and a score of 50%. Both numbers can be right. The difference tells you which part of your attempt to investigate.</p>
+<h2>Start with three counts</h2>
+<p>Suppose a section has 30 one-mark questions. You answer 16 correctly and four incorrectly, leaving ten blank. Each wrong answer costs a quarter mark. The 20 attempts give 16 ÷ 20 = 80% accuracy. The penalty is 4 × ¼ = 1 mark. Your raw score is 15 out of 30, or 50% of the available marks.</p>
+<p>Now compare two changes. Solving a blank correctly would give you 16 marks. Correcting a wrong answer would give you 16.25 because you also recover the quarter mark. That distinction is useful when you decide which mistakes to revisit.</p>
+<section class="panel" id="calculator">
+<h2>Calculate a section score</h2>
+<p>Group questions with identical marks and penalties. Enter the total for that group, including blanks. Assume zero for each blank and full credit for each correct answer. Read your paper’s instructions before choosing the rule.</p>
+<form data-guide="score" hidden>
+<div class="filters"><label>Questions<input type="number" name="total" min="1" max="100000" step="1" value="30" required></label><label>Correct<input type="number" name="right" min="0" max="100000" step="1" value="16" required></label><label>Wrong<input type="number" name="wrong" min="0" max="100000" step="1" value="4" required></label><label>Scoring rule<select name="rule">
+<option value="quarter">+1, −¼</option>
+<option value="third">+1, −⅓</option>
+<option value="double">+2, −⅔</option>
+<option value="one">+1, no penalty</option>
+<option value="two">+2, no penalty</option>
+</select></label></div>
+<button type="submit">Check my marks</button>
+<output aria-live="polite" aria-atomic="true"></output>
+</form>
+</section>
+<h2>Combine groups without rounding too soon</h2>
+<p>In the <a href="https://gate2027.iitm.ac.in/question_paper_pattern">GATE 2027 question paper pattern</a>, wrong one-mark and two-mark MCQs lose one third and two thirds of a mark respectively. MSQ and NAT responses carry no negative marks. Here is a small practice selection to show the arithmetic.</p>
+<ul>
+<li>Six one-mark MCQs, five right and one wrong, earn 5 − ⅓.</li>
+<li>Four two-mark MCQs, three right and one wrong, earn 6 − ⅔.</li>
+<li>Two two-mark numerical answers, one right and one wrong, earn 2.</li>
+</ul>
+<p>The combined score is 13 − (⅓ + ⅔) = 12 out of 18. Treating every wrong answer as a one-third penalty can accidentally give the same result here. Change the numerical error to a blank and that shortcut fails. Keep the groups separate and round once at the end. A raw mark alone cannot predict a rank or a normalised result.</p>
+<h2>Choose the next exercise from the evidence</h2>
+<p>Cover the solutions and retry a wrong answer and a blank with no clock running. If both are now correct, record where the timed attempt stalled. For instance, redrawing a table on every question may cost more time than one careful setup. If both attempts use the wrong percentage base again, revise <a href="/library.html#percent">successive percentage changes</a> and explain the denominator before restarting a timer.</p>
+<details><summary>Practice check · Can more attempts lower a score?</summary>
+<p>You keep your original answers and try four previously blank one-mark questions with a one-third penalty. One is correct and three are wrong. The change is 1 − 3 × ⅓ = 0. Four wrong would instead lose 1⅓ marks. An attempt count without a scoring rule cannot measure improvement.</p></details>
+<p class="reading">Take a <a href="/mock.html#fullPaper">timed paper</a> or compare your method with a question from the <a href="/pyq.html">official paper directory</a>.</p>
+</article>
+<nav class="wayback end-links" aria-label="Return links"><a href="/">← Home</a><a href="#main">Back to top ↑</a></nav>
+</main>
+  <footer class="w-full text-center py-8 px-4 text-xs text-slate-500 border-t border-white/10 mt-10 space-y-3 bg-[#020408]"><img src="/favicon.png" alt="" width="42" height="42" style="display:block;margin:0 auto 12px">
+    <div class="max-w-4xl mx-auto flex flex-wrap justify-center items-center gap-x-6 gap-y-2 text-[12px] text-slate-400 font-semibold">
+      <a href="/about.html" class="hover:text-amber-400 transition">About Us</a>
+      <span>•</span>
+      <a href="/contact.html" class="hover:text-amber-400 transition">Contact Us</a>
+      <span>•</span>
+      <a href="/privacy-policy.html" class="hover:text-amber-400 transition">Privacy Policy</a>
+      <span>•</span>
+      <a href="/terms-and-conditions.html" class="hover:text-amber-400 transition">Terms & Conditions</a>
+      <span>•</span>
+      <a href="/disclaimer.html" class="hover:text-amber-400 transition">Disclaimer</a>
+    </div>
+    <p class="text-[11px] text-slate-500">© 2026 ExamResizer. Independent study and application tools.</p>
+  </footer>
+<script src="/js/app.js"></script>
+</body></html>

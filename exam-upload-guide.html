@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Real Google Search Console Verification -->
+  <meta name="google-site-verification" content="iId_f8e82ivBzeD_5ya7rZTJa2ama4Mkf80pJc08fws" />
+  <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#03060c">
+
+<title>Exam photo cropping and upload troubleshooting | ExamResizer</title>
+<meta name="description" content="Predict which edges a centre crop removes. Learn how to check dimensions, file size, signature clarity and the final downloaded JPEG before applying.">
+<link rel="canonical" href="https://www.examresizer.me/exam-upload-guide.html">
+<meta property="og:title" content="Exam photo cropping and upload troubleshooting | ExamResizer">
+<meta property="og:image" content="https://www.examresizer.me/og-image.png">
+<link rel="stylesheet" href="/utilities.css">
+<link rel="stylesheet" href="/brand.css">
+<link rel="stylesheet" href="/site.css">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.examresizer.me/og-image.png">
+<script defer src="/js/guides.js"></script>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-amber-500 selection:text-black">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast"><a href="/" class="wordmark"><img src="/favicon-192.png" width="46" height="46" alt="" style="margin-right:10px"> EXAM<span>RESIZER</span></a>
+<nav aria-label="Main"><a href="/library.html">Study Library</a><a href="/iq.html">Aptitude games</a><a href="/mock.html">Mock tests</a><a href="/pyq.html">Previous papers</a><a href="/resizer.html">Photo & signature</a><a href="/pdf.html">PDF tools</a></nav><button id="pwa-install-btn" class="hidden">Install</button>
+<details class="navmenu"><summary>Menu <span aria-hidden="true">☰</span></summary><nav aria-label="Mobile"><a href="/library.html">Study Library</a><a href="/iq.html">Aptitude games</a><a href="/mock.html">Mock tests</a><a href="/pyq.html">Previous papers</a><a href="/resizer.html">Photo & signature</a><a href="/pdf.html">PDF tools</a></nav></details></header>
+<main id="main" class="guide-page">
+<nav class="wayback" aria-label="Page navigation"><a href="/resizer.html">← Photo &amp; signature</a><a href="#calculator">Try the calculator ↓</a></nav>
+<article>
+<h1>Will your exam photo fit without clipping?</h1>
+<p class="lead">Two files can have the same size in KB and show very different crops. Check the shape first. A smaller file will not bring back a missing signature stroke.</p>
+<h2>Separate the portal’s checks</h2>
+<p>Read the notice for your exam, stage and year. Write down the required format, width and height in pixels, the file size range and any instructions about appearance or capture. Keep the signature rules on a separate line. A portal that asks you to take a live photo may have no place to upload a prepared portrait.</p>
+<p>Consider a 1200 × 1600 portrait and a sample 200 × 230 target. These numbers illustrate the geometry. The source is narrower relative to its height. Using the full width means the crop keeps 1200 × 230 ÷ 200 = 1380 pixels of height. A centred crop removes 110 pixels above and 110 below. If your head starts 70 pixels from the top, the crop will cut into it.</p>
+<section class="panel" id="calculator">
+<h2>Preview the edges before resizing</h2>
+<p>Use the displayed dimensions after correcting orientation. Enter the target in pixels. This estimate assumes a centred crop with no padding. It uses numbers only and never reads your photograph.</p>
+<form data-guide="crop" hidden>
+<div class="filters"><label>Source width (px)<input type="number" name="sw" min="1" max="100000" step="1" value="1200" required></label><label>Source height (px)<input type="number" name="sh" min="1" max="100000" step="1" value="1600" required></label><label>Target width (px)<input type="number" name="tw" min="1" max="100000" step="1" value="200" required></label><label>Target height (px)<input type="number" name="th" min="1" max="100000" step="1" value="230" required></label></div>
+<button type="submit">Estimate crop</button>
+<output aria-live="polite" aria-atomic="true"></output>
+</form>
+</section>
+<h2>Check the shape of a signature</h2>
+<p>Imagine a 1500 × 400 scan going into a 300 × 100 box. Keeping the full height permits a width of 400 × 3 = 1200 pixels. The outer 150 pixels on each side disappear. A flourish at the right edge is at risk even if the middle looks sharp. Scan again with enough clear margin to keep every stroke. Avoid stretching the writing to force it into the box.</p>
+<h2>Diagnose a rejected file in order</h2>
+<ol>
+<li><strong>Unexpected dimensions.</strong> Open the newly downloaded file’s properties. Check width before height and make sure you selected the new file in the portal. A camera rotation can swap those two numbers.</li>
+<li><strong>File too large.</strong> Keep the required pixels fixed. Export from the original with lower JPEG quality and check the actual byte count. If the portal gives an exact byte limit, compare bytes directly. A rounded KB label can conceal a small excess.</li>
+<li><strong>File too small or blurred.</strong> Go back to a clean source, raise the quality if permitted and inspect at full size. Repeatedly saving a blurry JPEG cannot recreate a missing pen stroke. Changing its extension cannot convert its format.</li>
+<li><strong>Accepted file, poor preview.</strong> Inspect the final application preview for cut edges, orientation and legibility before submission. Keep the original separate from the export.</li>
+</ol>
+<details><summary>Check yourself · Is doubling both pixel dimensions a fix?</summary>
+<p>A 200 × 230 crop and a 400 × 460 crop have the same aspect ratio. Both remove the same edges from the original. Doubling the dimensions creates four times as many output pixels and may violate a portal’s exact size requirement.</p></details>
+<p class="reading">Open the <a href="/resizer.html">JPEG resizer</a>. If the notice asks for a document rather than an image, see <a href="/pdf.html#img2pdf">Images to PDF</a>. For the underlying source rectangle calculation, see <a href="https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/drawImage">MDN’s canvas drawing reference</a>.</p>
+</article>
+<nav class="wayback end-links" aria-label="Return links"><a href="/">← Home</a><a href="#main">Back to top ↑</a></nav>
+</main>
+  <footer class="w-full text-center py-8 px-4 text-xs text-slate-500 border-t border-white/10 mt-10 space-y-3 bg-[#020408]"><img src="/favicon.png" alt="" width="42" height="42" style="display:block;margin:0 auto 12px">
+    <div class="max-w-4xl mx-auto flex flex-wrap justify-center items-center gap-x-6 gap-y-2 text-[12px] text-slate-400 font-semibold">
+      <a href="/about.html" class="hover:text-amber-400 transition">About Us</a>
+      <span>•</span>
+      <a href="/contact.html" class="hover:text-amber-400 transition">Contact Us</a>
+      <span>•</span>
+      <a href="/privacy-policy.html" class="hover:text-amber-400 transition">Privacy Policy</a>
+      <span>•</span>
+      <a href="/terms-and-conditions.html" class="hover:text-amber-400 transition">Terms & Conditions</a>
+      <span>•</span>
+      <a href="/disclaimer.html" class="hover:text-amber-400 transition">Disclaimer</a>
+    </div>
+    <p class="text-[11px] text-slate-500">© 2026 ExamResizer. Independent study and application tools.</p>
+  </footer>
+<script src="/js/app.js"></script>
+</body></html>

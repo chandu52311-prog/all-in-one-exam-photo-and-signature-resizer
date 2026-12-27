@@ -33,6 +33,7 @@
 <nav aria-label="Main"><a href="/library.html">Study Library</a><a href="/iq.html">Aptitude games</a><a href="/mock.html">Mock tests</a><a href="/pyq.html">Previous papers</a><a href="/resizer.html">Photo & signature</a><a href="/pdf.html">PDF tools</a></nav><button id="pwa-install-btn" class="hidden">Install</button>
 <details class="navmenu"><summary>Menu <span aria-hidden="true">☰</span></summary><nav aria-label="Mobile"><a href="/library.html">Study Library</a><a href="/iq.html">Aptitude games</a><a href="/mock.html">Mock tests</a><a href="/pyq.html">Previous papers</a><a href="/resizer.html">Photo & signature</a><a href="/pdf.html">PDF tools</a></nav></details></header>
 <main id="main"><nav class="wayback" aria-label="Page navigation"><a href="/">← Home</a><a href="#how-to">How to use ↓</a></nav><h1>Timed practice tests</h1>
+<noscript><style>#attemptHistory,label[for="examDirectory"],#examDirectory,label:has(#paperSearch),#fullPaper button,#fullPaper label:has(select),#fullPaper select,#mock-zone{display:none!important}</style><p class="guide-links">Timed tests and saved attempts need JavaScript. Review the marking examples below or <a href="/pyq.html">open an official paper</a> and time yourself.</p></noscript>
 <details class="panel" id="attemptHistory"><summary>My mock history on this device</summary>
 <p>The latest 30 submitted attempts are saved in this browser. Anyone using this profile can see them.</p>
 <ol id="attempts"></ol><button id="eraseAttempts" type="button" class="exam-btn">Clear mock history</button></details>
@@ -44,7 +45,7 @@
 </optgroup>
 <optgroup label="Banking">
 <option value="BANKING_IBPS_CLERK">IBPS Clerk / CSA prelims · 2 available</option>
-<option value="BANKING_IBPS_PO">IBPS PO prelims · Unavailable</option>
+<option value="BANKING_IBPS_PO" data-lesson="percent" data-topic="percentage changes">IBPS PO prelims · Study only</option>
 <option value="BANKING_IBPS_RRB_PO">IBPS RRB Officer Scale I prelims · 20 available</option>
 <option value="BANKING_SBI_CLERK">SBI Junior Associate prelims · 1 available</option>
 <option value="BANKING_SBI_PO">SBI PO prelims · 1 available</option>
@@ -54,12 +55,12 @@
 <option value="GATE_CH">CH · Chemical · 2 available</option>
 <option value="GATE_CS">CS · Computer Science and Information Technology · 20 available</option>
 <option value="GATE_EC">EC · Electronics and Communication · 2 available</option>
-<option value="GATE_EE">EE · Electrical · 10 available</option>
+<option value="GATE_EE">EE · Electrical · 11 available</option>
 <option value="GATE_IN">IN · Instrumentation · 2 available</option>
 <option value="GATE_ME">ME · Mechanical · 2 available</option>
 </optgroup>
 <optgroup label="Power / PSU">
-<option value="POWER_PSU_EE">Electrical · employer and post unresolved · Unavailable</option>
+<option value="POWER_PSU_EE" data-lesson="turns" data-topic="transformer ratios">Power and PSU electrical · Study only</option>
 </optgroup>
 <optgroup label="RRB">
 <option value="RRB_ALP">Assistant Loco Pilot · CBT 1 · 20 available</option>
@@ -79,7 +80,7 @@
 <option value="SSC_CPO">CPO Paper I · 1 available</option>
 <option value="SSC_GD">GD Constable · 1 available</option>
 <option value="SSC_JE_CE">JE · Civil and Structural · Paper I · 1 available</option>
-<option value="SSC_JE_EC">JE · EC historical entry · no confirmed JE equivalent · Unavailable</option>
+<option value="SSC_JE_EC" data-lesson="rc" data-topic="RC filters">Electronics fundamentals · Study only</option>
 <option value="SSC_JE_EE">JE · Electrical · Paper I · 1 available</option>
 <option value="SSC_JE_ME">JE · Mechanical · Paper I · 1 available</option>
 <option value="SSC_MTS">MTS · Archived 2025 · 1 available</option>
@@ -92,16 +93,17 @@
 <option value="SUBJECT_REASONING">Reasoning practice · 1 available</option>
 </optgroup>
 <optgroup label="Supplementary">
-<option value="JEE_MAIN">JEE Main Paper 1 · Unavailable</option>
+<option value="JEE_MAIN" data-lesson="jm-domain" data-topic="domains of functions">JEE Main Paper 1 · Study only</option>
 <option value="KERALA_AE">KSEB Assistant Engineer · Electrical · 1 available</option>
-<option value="NEET">NEET UG · Unavailable</option>
+<option value="NEET" data-lesson="np-units" data-topic="units and dimensions">NEET UG · Study only</option>
 <option value="UPSC">Civil Services prelims · GS II only · 1 available</option>
 </optgroup>
 <optgroup label="TGPSC">
-<option value="TGPSC_GROUP_1">Group I preliminary · Unavailable</option>
+<option value="TGPSC_GROUP_1" data-lesson="polity" data-topic="the Constitution">Group I preliminary · Study only</option>
 </optgroup></select>
 <label>Find a timed paper <input id="paperSearch" type="search" placeholder="Exam, stage or branch"></label>
 <p id="paperCount" role="status"></p>
+<p class="guide-links" id="examAlternative" hidden><a href="/library.html">Browse study topics</a></p>
 <button class="exam-btn" type="button" id="resetPaperFilter" hidden>Show all available timed papers</button>
 <details class="panel" id="practiceGuide"><summary>How to review a timed paper and choose your next exercise</summary>
 <h2>Separate lost marks from lost time</h2>
@@ -112,11 +114,15 @@
 <h3>Plan for the actual section clock</h3>
 <p>In SBI PO English, 20 minutes for 40 questions averages 30 seconds each. A passage can take longer to read because it serves several questions. Check time after the whole passage set. Unused time cannot be transferred to the next section. Other papers have different timers and penalties, so check the instructions above each start button.</p>
 </details>
+<p class="guide-links"><a href="/mock-score-review.html">Calculate your marks and review mistakes</a></p>
+<details class="panel"><summary>Find a railway exam notice</summary>
+<p>Look up the CEN number, post and year shown beside your paper in your regional board’s notices. For example, NTPC Undergraduate CEN 07/2025 gives the first-stage syllabus on page 19. RRB JE candidates should also check the technical annexure for their discipline.</p>
+<p><a href="https://www.rrbapply.gov.in/">RRB Apply</a> is the application portal. For the document itself, check the board’s notice list and any later corrigenda. Leave the page if your browser reports a certificate error.</p></details>
 <section class="panel" id="fullPaper"><section id="gateForms"><h2>GATE CE, CH, CS, EC, EE, IN, ME · Full-length practice</h2>
 <p>65 questions · 180 minutes · 100 marks. Includes 10 aptitude and 55 subject questions, including engineering mathematics. Independent practice based on the 2027 pattern. No official affiliation or independent faculty sign-off.</p>
 <p>All sections are compulsory. A wrong MCQ loses one third of its marks. MSQ and NAT errors carry no penalty. MSQs require the exact set of choices. Blank answers score zero. <a href="https://gate2027.iitm.ac.in/question_paper_pattern">2027 pattern</a> · <a href="https://gate2027.iitm.ac.in/exam_papers_and_syllabus">Syllabi</a></p>
 <p>Answers save automatically in this tab. You can move freely and flag questions. Flagged answers count. Reopen the paper after refresh to resume the same clock. Open Practice calculator inside the paper for arithmetic, powers, roots, logarithms and degree-based sine and cosine. This practice aid differs from the official exam calculator.</p>
-<button class="action" id="beginEE">Start or resume EE 01</button><button class="action" id="beginEE02" data-stream="EE" data-paper="02">Start or resume EE 02</button><button class="action" id="beginEE03" data-stream="EE" data-paper="03">Start or resume EE 03</button><button class="action" id="beginEE04" data-stream="EE" data-paper="04">Start or resume EE 04</button><button class="action" id="beginEE05" data-stream="EE" data-paper="05">Start or resume EE 05</button><button class="action" id="beginEE06" data-stream="EE" data-paper="06">Start or resume EE 06</button><button class="action" id="beginEE07" data-stream="EE" data-paper="07">Start or resume EE 07</button><button class="action" id="beginEE08" data-stream="EE" data-paper="08">Start or resume EE 08</button><button class="action" id="beginEE09" data-stream="EE" data-paper="09">Start or resume EE 09</button><button class="action" id="beginEE10" data-stream="EE" data-paper="10">Start or resume EE 10</button><button class="action" id="beginEC">Start or resume EC 01</button><button class="action" id="beginEC02" data-stream="EC" data-paper="02">Start or resume EC 02</button><button class="action" id="beginME">Start or resume ME 01</button><button class="action" id="beginME02" data-stream="ME" data-paper="02">Start or resume ME 02</button><button class="action" id="beginCE">Start or resume CE 01</button><button class="action" id="beginCE02" data-stream="CE" data-paper="02">Start or resume CE 02</button><button class="action" id="beginCE03" data-stream="CE" data-paper="03">Start or resume CE 03</button><button class="action" id="beginCE04" data-stream="CE" data-paper="04">Start or resume CE 04</button><button class="action" id="beginCE05" data-stream="CE" data-paper="05">Start or resume CE 05</button><button class="action" id="beginCE06" data-stream="CE" data-paper="06">Start or resume CE 06</button><button class="action" id="beginCE07" data-stream="CE" data-paper="07">Start or resume CE 07</button><button class="action" id="beginCE08" data-stream="CE" data-paper="08">Start or resume CE 08</button><button class="action" id="beginCE09" data-stream="CE" data-paper="09">Start or resume CE 09</button><button class="action" id="beginCE10" data-stream="CE" data-paper="10">Start or resume CE 10</button><button class="action" id="beginIN">Start or resume IN 01</button><button class="action" id="beginIN02" data-stream="IN" data-paper="02">Start or resume IN 02</button><button class="action" id="beginCH">Start or resume CH 01</button><button class="action" id="beginCH02" data-stream="CH" data-paper="02">Start or resume CH 02</button>
+<button class="action" id="beginEE">Start or resume EE 01</button><button class="action" id="beginEE02" data-stream="EE" data-paper="02">Start or resume EE 02</button><button class="action" id="beginEE03" data-stream="EE" data-paper="03">Start or resume EE 03</button><button class="action" id="beginEE04" data-stream="EE" data-paper="04">Start or resume EE 04</button><button class="action" id="beginEE05" data-stream="EE" data-paper="05">Start or resume EE 05</button><button class="action" id="beginEE06" data-stream="EE" data-paper="06">Start or resume EE 06</button><button class="action" id="beginEE07" data-stream="EE" data-paper="07">Start or resume EE 07</button><button class="action" id="beginEE08" data-stream="EE" data-paper="08">Start or resume EE 08</button><button class="action" id="beginEE09" data-stream="EE" data-paper="09">Start or resume EE 09</button><button class="action" id="beginEE10" data-stream="EE" data-paper="10">Start or resume EE 10</button><button class="action" id="beginEE11" data-stream="EE" data-paper="11">Start or resume EE 11</button><button class="action" id="beginEC">Start or resume EC 01</button><button class="action" id="beginEC02" data-stream="EC" data-paper="02">Start or resume EC 02</button><button class="action" id="beginME">Start or resume ME 01</button><button class="action" id="beginME02" data-stream="ME" data-paper="02">Start or resume ME 02</button><button class="action" id="beginCE">Start or resume CE 01</button><button class="action" id="beginCE02" data-stream="CE" data-paper="02">Start or resume CE 02</button><button class="action" id="beginCE03" data-stream="CE" data-paper="03">Start or resume CE 03</button><button class="action" id="beginCE04" data-stream="CE" data-paper="04">Start or resume CE 04</button><button class="action" id="beginCE05" data-stream="CE" data-paper="05">Start or resume CE 05</button><button class="action" id="beginCE06" data-stream="CE" data-paper="06">Start or resume CE 06</button><button class="action" id="beginCE07" data-stream="CE" data-paper="07">Start or resume CE 07</button><button class="action" id="beginCE08" data-stream="CE" data-paper="08">Start or resume CE 08</button><button class="action" id="beginCE09" data-stream="CE" data-paper="09">Start or resume CE 09</button><button class="action" id="beginCE10" data-stream="CE" data-paper="10">Start or resume CE 10</button><button class="action" id="beginIN">Start or resume IN 01</button><button class="action" id="beginIN02" data-stream="IN" data-paper="02">Start or resume IN 02</button><button class="action" id="beginCH">Start or resume CH 01</button><button class="action" id="beginCH02" data-stream="CH" data-paper="02">Start or resume CH 02</button>
 <section id="csForms" aria-labelledby="csHeading">
 <h3 id="csHeading">GATE CS · Computer Science and Information Technology</h3>
 <p>Select a paper to start or resume. Each has a separate 180-minute clock. Some problems share formats. Independent academic review is pending.</p>
@@ -154,129 +160,63 @@
 <label>Time per paper <select id="apGroupOneTime"><option value="240">120 minutes · standard</option><option value="320">160 minutes · eligible for extra time</option></select></label> <a href="https://psc.ap.gov.in/Documents/NotificationDocuments/Details_for_Group_1_Notfn_2023_122023_27122023.pdf#page=20">Extra time rules</a></p>
 <button class="action" data-exam="APPSC_GROUP_1" id="beginAPPSC_GROUP_1">Start or resume APPSC Group I screening</button><h3>APPSC Group II · Screening test · General Studies and Mental Ability</h3>
 <p>English practice based on <a href="https://psc.ap.gov.in/Documents/NotificationDocuments/Notfn_%20Group-II_2023%20with%20Syllabus_112023_07122023.pdf#page=5">Notification 11/2023, pages 5–6</a>. Current affairs use 2024–26 events as an editorial update. Indian History, Geography, Indian Society, Current Affairs and Mental Ability each carry 30 marks. One clock covers all 150 questions. Correct +1, incorrect −⅓, unanswered zero. No calculator. Raw practice marks only. Independent academic review pending. <label>Duration <select id="apGroupTwoTime"><option value="150">150 minutes · standard</option><option value="200">200 minutes · eligible for extra time</option></select></label> <a href="https://psc.ap.gov.in/Documents/NotificationDocuments/Details%20for%20Group-II%20Notfn_No_11_2023_20122023.pdf#page=47">Eligibility on page 47</a>. Resuming keeps the original deadline.</p>
-<button class="action" data-exam="APPSC_GROUP_2" id="beginAPPSC_GROUP_2">Start or resume APPSC Group II screening</button><h3>RRB Assistant Loco Pilot · CBT 1 · CEN 01/2026 · Mock 01</h3>
-<p>75 questions · 60 minutes · +1 correct · −⅓ wrong. One clock. This practice paper uses 25 questions each in mathematics, mental ability and general science. The <a href="https://www.rrbajmer.gov.in/Upload_PDF/CEN%2001-2026%20Eng-639143539720035538.pdf">official notice, §12.1</a> gives an overall total. The split is editorial. Raw scores only.</p>
-<button class="action" data-exam="RRB_ALP" id="beginRRB_ALP">Start or resume RRB ALP CBT 1</button>
-<h3>RRB Assistant Loco Pilot · CBT 1 · CEN 01/2026 · Mock 02</h3>
-<p>75 questions · 60 minutes · +1 correct · −⅓ wrong. One clock. This practice paper uses 25 questions each in mathematics, mental ability and general science. The <a href="https://www.rrbajmer.gov.in/Upload_PDF/CEN%2001-2026%20Eng-639143539720035538.pdf">official notice, §12.1</a> gives an overall total. The split is editorial. Raw scores only.</p>
-<button class="action" data-exam="RRB_ALP" data-paper="02" id="beginRRB_ALP02">Start or resume RRB ALP CBT 1 · Mock 02</button>
-<h3>RRB Assistant Loco Pilot · CBT 1 · CEN 01/2026 · Mock 03</h3>
-<p>75 questions · 60 minutes · +1 correct · −⅓ wrong. One clock. This practice paper uses 25 questions each in mathematics, mental ability and general science. The <a href="https://www.rrbajmer.gov.in/Upload_PDF/CEN%2001-2026%20Eng-639143539720035538.pdf">official notice, §12.1</a> gives an overall total. The split is editorial. Raw scores only.</p>
-<button class="action" data-exam="RRB_ALP" data-paper="03" id="beginRRB_ALP03">Start or resume RRB ALP CBT 1 · Mock 03</button>
-<h3>RRB Assistant Loco Pilot · CBT 1 · CEN 01/2026 · Mock 04</h3>
-<p>75 questions · 60 minutes · +1 correct · −⅓ wrong. One clock. This practice paper uses 25 questions each in mathematics, mental ability and general science. The <a href="https://www.rrbajmer.gov.in/Upload_PDF/CEN%2001-2026%20Eng-639143539720035538.pdf">official notice, §12.1</a> gives an overall total. The split is editorial. Raw scores only.</p>
-<button class="action" data-exam="RRB_ALP" data-paper="04" id="beginRRB_ALP04">Start or resume RRB ALP CBT 1 · Mock 04</button>
-<h3>RRB Assistant Loco Pilot · CBT 1 · CEN 01/2026 · Mock 05</h3>
-<p>75 questions · 60 minutes · +1 correct · −⅓ wrong. One clock. This practice paper uses 25 questions each in mathematics, mental ability and general science. The <a href="https://www.rrbajmer.gov.in/Upload_PDF/CEN%2001-2026%20Eng-639143539720035538.pdf">official notice, §12.1</a> gives an overall total. The split is editorial. Raw scores only.</p>
-<button class="action" data-exam="RRB_ALP" data-paper="05" id="beginRRB_ALP05">Start or resume RRB ALP CBT 1 · Mock 05</button>
-<h3>RRB Assistant Loco Pilot · CBT 1 · CEN 01/2026 · Mock 06</h3>
-<p>75 questions · 60 minutes · +1 correct · −⅓ wrong. One clock. This practice paper uses 25 questions each in mathematics, mental ability and general science. The <a href="https://www.rrbajmer.gov.in/Upload_PDF/CEN%2001-2026%20Eng-639143539720035538.pdf">official notice, §12.1</a> gives an overall total. The split is editorial. Raw scores only.</p>
-<button class="action" data-exam="RRB_ALP" data-paper="06" id="beginRRB_ALP06">Start or resume RRB ALP CBT 1 · Mock 06</button>
-<h3>RRB Assistant Loco Pilot · CBT 1 · CEN 01/2026 · Mock 07</h3>
-<p>75 questions · 60 minutes · +1 correct · −⅓ wrong. One clock. This practice paper uses 25 questions each in mathematics, mental ability and general science. The <a href="https://www.rrbajmer.gov.in/Upload_PDF/CEN%2001-2026%20Eng-639143539720035538.pdf">official notice, §12.1</a> gives an overall total. The split is editorial. Raw scores only.</p>
-<button class="action" data-exam="RRB_ALP" data-paper="07" id="beginRRB_ALP07">Start or resume RRB ALP CBT 1 · Mock 07</button>
-<h3>RRB Assistant Loco Pilot · CBT 1 · CEN 01/2026 · Mock 08</h3>
-<p>75 questions · 60 minutes · +1 correct · −⅓ wrong. One clock. This practice paper uses 25 questions each in mathematics, mental ability and general science. The <a href="https://www.rrbajmer.gov.in/Upload_PDF/CEN%2001-2026%20Eng-639143539720035538.pdf">official notice, §12.1</a> gives an overall total. The split is editorial. Raw scores only.</p>
-<button class="action" data-exam="RRB_ALP" data-paper="08" id="beginRRB_ALP08">Start or resume RRB ALP CBT 1 · Mock 08</button>
-<h3>RRB Assistant Loco Pilot · CBT 1 · CEN 01/2026 · Mock 09</h3>
-<p>75 questions · 60 minutes · +1 correct · −⅓ wrong. One clock. This practice paper uses 25 questions each in mathematics, mental ability and general science. The <a href="https://www.rrbajmer.gov.in/Upload_PDF/CEN%2001-2026%20Eng-639143539720035538.pdf">official notice, §12.1</a> gives an overall total. The split is editorial. Raw scores only.</p>
-<button class="action" data-exam="RRB_ALP" data-paper="09" id="beginRRB_ALP09">Start or resume RRB ALP CBT 1 · Mock 09</button>
-<h3>RRB Assistant Loco Pilot · CBT 1 · CEN 01/2026 · Mock 10</h3>
-<p>75 questions · 60 minutes · +1 correct · −⅓ wrong. One clock. This practice paper uses 25 questions each in mathematics, mental ability and general science. The <a href="https://www.rrbajmer.gov.in/Upload_PDF/CEN%2001-2026%20Eng-639143539720035538.pdf">official notice, §12.1</a> gives an overall total. The split is editorial. Raw scores only.</p>
-<button class="action" data-exam="RRB_ALP" data-paper="10" id="beginRRB_ALP10">Start or resume RRB ALP CBT 1 · Mock 10</button>
-<h3>RRB Assistant Loco Pilot · CBT 1 · CEN 01/2026 · Mock 11</h3>
-<p>75 questions · 60 minutes · +1 correct · −⅓ wrong. One clock. This practice paper uses 25 questions each in mathematics, mental ability and general science. The <a href="https://www.rrbajmer.gov.in/Upload_PDF/CEN%2001-2026%20Eng-639143539720035538.pdf">official notice, §12.1</a> gives an overall total. The split is editorial. Raw scores only.</p>
-<button class="action" data-exam="RRB_ALP" data-paper="11" id="beginRRB_ALP11">Start or resume RRB ALP CBT 1 · Mock 11</button>
-<h3>RRB Assistant Loco Pilot · CBT 1 · CEN 01/2026 · Mock 12</h3>
-<p>75 questions · 60 minutes · +1 correct · −⅓ wrong. One clock. This practice paper uses 25 questions each in mathematics, mental ability and general science. The <a href="https://www.rrbajmer.gov.in/Upload_PDF/CEN%2001-2026%20Eng-639143539720035538.pdf">official notice, §12.1</a> gives an overall total. The split is editorial. Raw scores only.</p>
-<button class="action" data-exam="RRB_ALP" data-paper="12" id="beginRRB_ALP12">Start or resume RRB ALP CBT 1 · Mock 12</button>
-<h3>RRB Assistant Loco Pilot · CBT 1 · CEN 01/2026 · Mock 13</h3>
-<p>75 questions · 60 minutes · +1 correct · −⅓ wrong. One clock. This practice paper uses 25 questions each in mathematics, mental ability and general science. The <a href="https://www.rrbajmer.gov.in/Upload_PDF/CEN%2001-2026%20Eng-639143539720035538.pdf">official notice, §12.1</a> gives an overall total. The split is editorial. Raw scores only.</p>
-<button class="action" data-exam="RRB_ALP" data-paper="13" id="beginRRB_ALP13">Start or resume RRB ALP CBT 1 · Mock 13</button>
-<h3>RRB Assistant Loco Pilot · CBT 1 · CEN 01/2026 · Mock 14</h3>
-<p>75 questions · 60 minutes · +1 correct · −⅓ wrong. One clock. This practice paper uses 25 questions each in mathematics, mental ability and general science. The <a href="https://www.rrbajmer.gov.in/Upload_PDF/CEN%2001-2026%20Eng-639143539720035538.pdf">official notice, §12.1</a> gives an overall total. The split is editorial. Raw scores only.</p>
-<button class="action" data-exam="RRB_ALP" data-paper="14" id="beginRRB_ALP14">Start or resume RRB ALP CBT 1 · Mock 14</button>
-<h3>RRB Assistant Loco Pilot · CBT 1 · CEN 01/2026 · Mock 15</h3>
-<p>75 questions · 60 minutes · +1 correct · −⅓ wrong. One clock. This practice paper uses 25 questions each in mathematics, mental ability and general science. The <a href="https://www.rrbajmer.gov.in/Upload_PDF/CEN%2001-2026%20Eng-639143539720035538.pdf">official notice, §12.1</a> gives an overall total. The split is editorial. Raw scores only.</p>
-<button class="action" data-exam="RRB_ALP" data-paper="15" id="beginRRB_ALP15">Start or resume RRB ALP CBT 1 · Mock 15</button>
-<h3>RRB Assistant Loco Pilot · CBT 1 · CEN 01/2026 · Mock 16</h3>
-<p>75 questions · 60 minutes · +1 correct · −⅓ wrong. One clock. This practice paper uses 25 questions each in mathematics, mental ability and general science. The <a href="https://www.rrbajmer.gov.in/Upload_PDF/CEN%2001-2026%20Eng-639143539720035538.pdf">official notice, §12.1</a> gives an overall total. The split is editorial. Raw scores only.</p>
-<button class="action" data-exam="RRB_ALP" data-paper="16" id="beginRRB_ALP16">Start or resume RRB ALP CBT 1 · Mock 16</button>
-<h3>RRB Assistant Loco Pilot · CBT 1 · CEN 01/2026 · Mock 17</h3>
-<p>75 questions · 60 minutes · +1 correct · −⅓ wrong. One clock. This practice paper uses 25 questions each in mathematics, mental ability and general science. The <a href="https://www.rrbajmer.gov.in/Upload_PDF/CEN%2001-2026%20Eng-639143539720035538.pdf">official notice, §12.1</a> gives an overall total. The split is editorial. Raw scores only.</p>
-<button class="action" data-exam="RRB_ALP" data-paper="17" id="beginRRB_ALP17">Start or resume RRB ALP CBT 1 · Mock 17</button>
-<h3>RRB Assistant Loco Pilot · CBT 1 · CEN 01/2026 · Mock 18</h3>
-<p>75 questions · 60 minutes · +1 correct · −⅓ wrong. One clock. This practice paper uses 25 questions each in mathematics, mental ability and general science. The <a href="https://www.rrbajmer.gov.in/Upload_PDF/CEN%2001-2026%20Eng-639143539720035538.pdf">official notice, §12.1</a> gives an overall total. The split is editorial. Raw scores only.</p>
-<button class="action" data-exam="RRB_ALP" data-paper="18" id="beginRRB_ALP18">Start or resume RRB ALP CBT 1 · Mock 18</button>
-<h3>RRB Assistant Loco Pilot · CBT 1 · CEN 01/2026 · Mock 19</h3>
-<p>75 questions · 60 minutes · +1 correct · −⅓ wrong. One clock. This practice paper uses 25 questions each in mathematics, mental ability and general science. The <a href="https://www.rrbajmer.gov.in/Upload_PDF/CEN%2001-2026%20Eng-639143539720035538.pdf">official notice, §12.1</a> gives an overall total. The split is editorial. Raw scores only.</p>
-<button class="action" data-exam="RRB_ALP" data-paper="19" id="beginRRB_ALP19">Start or resume RRB ALP CBT 1 · Mock 19</button>
-<h3>RRB Assistant Loco Pilot · CBT 1 · CEN 01/2026 · Mock 20</h3>
-<p>75 questions · 60 minutes · +1 correct · −⅓ wrong. One clock. This practice paper uses 25 questions each in mathematics, mental ability and general science. The <a href="https://www.rrbajmer.gov.in/Upload_PDF/CEN%2001-2026%20Eng-639143539720035538.pdf">official notice, §12.1</a> gives an overall total. The split is editorial. Raw scores only.</p>
-<button class="action" data-exam="RRB_ALP" data-paper="20" id="beginRRB_ALP20">Start or resume RRB ALP CBT 1 · Mock 20</button><h3>IBPS RRB Officer Scale I prelims · XV 2026 · Mock 01</h3>
-<p>80 questions · 80 marks · +1 correct · −0.25 wrong. Reasoning has 25 minutes followed by 20 minutes for quantitative aptitude. Both tests are required. The first section locks at expiry. Topic mix is editorial. <a href="https://www.ibps.in/wp-content/uploads/CRP-RRBs-XV-notification_Revised.pdf#page=21">Official notice</a></p>
-<button class="action" data-exam="BANKING_IBPS_RRB_PO" data-paper="01" id="beginBANKING_IBPS_RRB_PO">Start or resume IBPS RRB Officer Scale I prelims · Mock 01</button>
-<h3>IBPS RRB Officer Scale I prelims · XV 2026 · Mock 02</h3>
-<p>80 questions · 80 marks · +1 correct · −0.25 wrong. Reasoning has 25 minutes followed by 20 minutes for quantitative aptitude. Both tests are required. The first section locks at expiry. Topic mix is editorial. <a href="https://www.ibps.in/wp-content/uploads/CRP-RRBs-XV-notification_Revised.pdf#page=21">Official notice</a></p>
-<button class="action" data-exam="BANKING_IBPS_RRB_PO" data-paper="02" id="beginBANKING_IBPS_RRB_PO02">Start or resume IBPS RRB Officer Scale I prelims · Mock 02</button>
-<h3>IBPS RRB Officer Scale I prelims · XV 2026 · Mock 03</h3>
-<p>80 questions · 80 marks · +1 correct · −0.25 wrong. Reasoning has 25 minutes followed by 20 minutes for quantitative aptitude. Both tests are required. The first section locks at expiry. Topic mix is editorial. <a href="https://www.ibps.in/wp-content/uploads/CRP-RRBs-XV-notification_Revised.pdf#page=21">Official notice</a></p>
-<button class="action" data-exam="BANKING_IBPS_RRB_PO" data-paper="03" id="beginBANKING_IBPS_RRB_PO03">Start or resume IBPS RRB Officer Scale I prelims · Mock 03</button>
-<h3>IBPS RRB Officer Scale I prelims · XV 2026 · Mock 04</h3>
-<p>80 questions · 80 marks · +1 correct · −0.25 wrong. Reasoning has 25 minutes followed by 20 minutes for quantitative aptitude. Both tests are required. The first section locks at expiry. Topic mix is editorial. <a href="https://www.ibps.in/wp-content/uploads/CRP-RRBs-XV-notification_Revised.pdf#page=21">Official notice</a></p>
-<button class="action" data-exam="BANKING_IBPS_RRB_PO" data-paper="04" id="beginBANKING_IBPS_RRB_PO04">Start or resume IBPS RRB Officer Scale I prelims · Mock 04</button>
-<h3>IBPS RRB Officer Scale I prelims · XV 2026 · Mock 05</h3>
-<p>80 questions · 80 marks · +1 correct · −0.25 wrong. Reasoning has 25 minutes followed by 20 minutes for quantitative aptitude. Both tests are required. The first section locks at expiry. Topic mix is editorial. <a href="https://www.ibps.in/wp-content/uploads/CRP-RRBs-XV-notification_Revised.pdf#page=21">Official notice</a></p>
-<button class="action" data-exam="BANKING_IBPS_RRB_PO" data-paper="05" id="beginBANKING_IBPS_RRB_PO05">Start or resume IBPS RRB Officer Scale I prelims · Mock 05</button>
-<h3>IBPS RRB Officer Scale I prelims · XV 2026 · Mock 06</h3>
-<p>80 questions · 80 marks · +1 correct · −0.25 wrong. Reasoning has 25 minutes followed by 20 minutes for quantitative aptitude. Both tests are required. The first section locks at expiry. Topic mix is editorial. <a href="https://www.ibps.in/wp-content/uploads/CRP-RRBs-XV-notification_Revised.pdf#page=21">Official notice</a></p>
-<button class="action" data-exam="BANKING_IBPS_RRB_PO" data-paper="06" id="beginBANKING_IBPS_RRB_PO06">Start or resume IBPS RRB Officer Scale I prelims · Mock 06</button>
-<h3>IBPS RRB Officer Scale I prelims · XV 2026 · Mock 07</h3>
-<p>80 questions · 80 marks · +1 correct · −0.25 wrong. Reasoning has 25 minutes followed by 20 minutes for quantitative aptitude. Both tests are required. The first section locks at expiry. Topic mix is editorial. <a href="https://www.ibps.in/wp-content/uploads/CRP-RRBs-XV-notification_Revised.pdf#page=21">Official notice</a></p>
-<button class="action" data-exam="BANKING_IBPS_RRB_PO" data-paper="07" id="beginBANKING_IBPS_RRB_PO07">Start or resume IBPS RRB Officer Scale I prelims · Mock 07</button>
-<h3>IBPS RRB Officer Scale I prelims · XV 2026 · Mock 08</h3>
-<p>80 questions · 80 marks · +1 correct · −0.25 wrong. Reasoning has 25 minutes followed by 20 minutes for quantitative aptitude. Both tests are required. The first section locks at expiry. Topic mix is editorial. <a href="https://www.ibps.in/wp-content/uploads/CRP-RRBs-XV-notification_Revised.pdf#page=21">Official notice</a></p>
-<button class="action" data-exam="BANKING_IBPS_RRB_PO" data-paper="08" id="beginBANKING_IBPS_RRB_PO08">Start or resume IBPS RRB Officer Scale I prelims · Mock 08</button>
-<h3>IBPS RRB Officer Scale I prelims · XV 2026 · Mock 09</h3>
-<p>80 questions · 80 marks · +1 correct · −0.25 wrong. Reasoning has 25 minutes followed by 20 minutes for quantitative aptitude. Both tests are required. The first section locks at expiry. Topic mix is editorial. <a href="https://www.ibps.in/wp-content/uploads/CRP-RRBs-XV-notification_Revised.pdf#page=21">Official notice</a></p>
-<button class="action" data-exam="BANKING_IBPS_RRB_PO" data-paper="09" id="beginBANKING_IBPS_RRB_PO09">Start or resume IBPS RRB Officer Scale I prelims · Mock 09</button>
-<h3>IBPS RRB Officer Scale I prelims · XV 2026 · Mock 10</h3>
-<p>80 questions · 80 marks · +1 correct · −0.25 wrong. Reasoning has 25 minutes followed by 20 minutes for quantitative aptitude. Both tests are required. The first section locks at expiry. Topic mix is editorial. <a href="https://www.ibps.in/wp-content/uploads/CRP-RRBs-XV-notification_Revised.pdf#page=21">Official notice</a></p>
-<button class="action" data-exam="BANKING_IBPS_RRB_PO" data-paper="10" id="beginBANKING_IBPS_RRB_PO10">Start or resume IBPS RRB Officer Scale I prelims · Mock 10</button>
-<h3>IBPS RRB Officer Scale I prelims · XV 2026 · Mock 11</h3>
-<p>80 questions · 80 marks · +1 correct · −0.25 wrong. Reasoning has 25 minutes followed by 20 minutes for quantitative aptitude. Both tests are required. The first section locks at expiry. Topic mix is editorial. <a href="https://www.ibps.in/wp-content/uploads/CRP-RRBs-XV-notification_Revised.pdf#page=21">Official notice</a></p>
-<button class="action" data-exam="BANKING_IBPS_RRB_PO" data-paper="11" id="beginBANKING_IBPS_RRB_PO11">Start or resume IBPS RRB Officer Scale I prelims · Mock 11</button>
-<h3>IBPS RRB Officer Scale I prelims · XV 2026 · Mock 12</h3>
-<p>80 questions · 80 marks · +1 correct · −0.25 wrong. Reasoning has 25 minutes followed by 20 minutes for quantitative aptitude. Both tests are required. The first section locks at expiry. Topic mix is editorial. <a href="https://www.ibps.in/wp-content/uploads/CRP-RRBs-XV-notification_Revised.pdf#page=21">Official notice</a></p>
-<button class="action" data-exam="BANKING_IBPS_RRB_PO" data-paper="12" id="beginBANKING_IBPS_RRB_PO12">Start or resume IBPS RRB Officer Scale I prelims · Mock 12</button>
-<h3>IBPS RRB Officer Scale I prelims · XV 2026 · Mock 13</h3>
-<p>80 questions · 80 marks · +1 correct · −0.25 wrong. Reasoning has 25 minutes followed by 20 minutes for quantitative aptitude. Both tests are required. The first section locks at expiry. Topic mix is editorial. <a href="https://www.ibps.in/wp-content/uploads/CRP-RRBs-XV-notification_Revised.pdf#page=21">Official notice</a></p>
-<button class="action" data-exam="BANKING_IBPS_RRB_PO" data-paper="13" id="beginBANKING_IBPS_RRB_PO13">Start or resume IBPS RRB Officer Scale I prelims · Mock 13</button>
-<h3>IBPS RRB Officer Scale I prelims · XV 2026 · Mock 14</h3>
-<p>80 questions · 80 marks · +1 correct · −0.25 wrong. Reasoning has 25 minutes followed by 20 minutes for quantitative aptitude. Both tests are required. The first section locks at expiry. Topic mix is editorial. <a href="https://www.ibps.in/wp-content/uploads/CRP-RRBs-XV-notification_Revised.pdf#page=21">Official notice</a></p>
-<button class="action" data-exam="BANKING_IBPS_RRB_PO" data-paper="14" id="beginBANKING_IBPS_RRB_PO14">Start or resume IBPS RRB Officer Scale I prelims · Mock 14</button>
-<h3>IBPS RRB Officer Scale I prelims · XV 2026 · Mock 15</h3>
-<p>80 questions · 80 marks · +1 correct · −0.25 wrong. Reasoning has 25 minutes followed by 20 minutes for quantitative aptitude. Both tests are required. The first section locks at expiry. Topic mix is editorial. <a href="https://www.ibps.in/wp-content/uploads/CRP-RRBs-XV-notification_Revised.pdf#page=21">Official notice</a></p>
-<button class="action" data-exam="BANKING_IBPS_RRB_PO" data-paper="15" id="beginBANKING_IBPS_RRB_PO15">Start or resume IBPS RRB Officer Scale I prelims · Mock 15</button>
-<h3>IBPS RRB Officer Scale I prelims · XV 2026 · Mock 16</h3>
-<p>80 questions · 80 marks · +1 correct · −0.25 wrong. Reasoning has 25 minutes followed by 20 minutes for quantitative aptitude. Both tests are required. The first section locks at expiry. Topic mix is editorial. <a href="https://www.ibps.in/wp-content/uploads/CRP-RRBs-XV-notification_Revised.pdf#page=21">Official notice</a></p>
-<button class="action" data-exam="BANKING_IBPS_RRB_PO" data-paper="16" id="beginBANKING_IBPS_RRB_PO16">Start or resume IBPS RRB Officer Scale I prelims · Mock 16</button>
-<h3>IBPS RRB Officer Scale I prelims · XV 2026 · Mock 17</h3>
-<p>80 questions · 80 marks · +1 correct · −0.25 wrong. Reasoning has 25 minutes followed by 20 minutes for quantitative aptitude. Both tests are required. The first section locks at expiry. Topic mix is editorial. <a href="https://www.ibps.in/wp-content/uploads/CRP-RRBs-XV-notification_Revised.pdf#page=21">Official notice</a></p>
-<button class="action" data-exam="BANKING_IBPS_RRB_PO" data-paper="17" id="beginBANKING_IBPS_RRB_PO17">Start or resume IBPS RRB Officer Scale I prelims · Mock 17</button>
-<h3>IBPS RRB Officer Scale I prelims · XV 2026 · Mock 18</h3>
-<p>80 questions · 80 marks · +1 correct · −0.25 wrong. Reasoning has 25 minutes followed by 20 minutes for quantitative aptitude. Both tests are required. The first section locks at expiry. Topic mix is editorial. <a href="https://www.ibps.in/wp-content/uploads/CRP-RRBs-XV-notification_Revised.pdf#page=21">Official notice</a></p>
-<button class="action" data-exam="BANKING_IBPS_RRB_PO" data-paper="18" id="beginBANKING_IBPS_RRB_PO18">Start or resume IBPS RRB Officer Scale I prelims · Mock 18</button>
-<h3>IBPS RRB Officer Scale I prelims · XV 2026 · Mock 19</h3>
-<p>80 questions · 80 marks · +1 correct · −0.25 wrong. Reasoning has 25 minutes followed by 20 minutes for quantitative aptitude. Both tests are required. The first section locks at expiry. Topic mix is editorial. <a href="https://www.ibps.in/wp-content/uploads/CRP-RRBs-XV-notification_Revised.pdf#page=21">Official notice</a></p>
-<button class="action" data-exam="BANKING_IBPS_RRB_PO" data-paper="19" id="beginBANKING_IBPS_RRB_PO19">Start or resume IBPS RRB Officer Scale I prelims · Mock 19</button>
-<h3>IBPS RRB Officer Scale I prelims · XV 2026 · Mock 20</h3>
-<p>80 questions · 80 marks · +1 correct · −0.25 wrong. Reasoning has 25 minutes followed by 20 minutes for quantitative aptitude. Both tests are required. The first section locks at expiry. Topic mix is editorial. <a href="https://www.ibps.in/wp-content/uploads/CRP-RRBs-XV-notification_Revised.pdf#page=21">Official notice</a></p>
-<button class="action" data-exam="BANKING_IBPS_RRB_PO" data-paper="20" id="beginBANKING_IBPS_RRB_PO20">Start or resume IBPS RRB Officer Scale I prelims · Mock 20</button>
+<button class="action" data-exam="APPSC_GROUP_2" id="beginAPPSC_GROUP_2">Start or resume APPSC Group II screening</button><section class="exam-series" aria-labelledby="series-RRB_ALP">
+<h3 id="series-RRB_ALP">RRB Assistant Loco Pilot · CBT 1 · CEN 01/2026</h3>
+<p>75 questions · 60 minutes · +1 correct · −⅓ wrong. One clock. The practice papers use 25 questions each in mathematics, mental ability and general science. The ALP notice CEN 01/2026, §12.1 gives an overall total. The split is editorial. Raw scores only.</p>
+<p class="choose-paper">Choose a paper to start or resume</p>
+<div class="series-choices">
+<button class="action" data-exam="RRB_ALP" id="beginRRB_ALP" aria-label="Start or resume RRB ALP CBT 1 · Mock 01">Mock 01</button>
+<button class="action" data-exam="RRB_ALP" data-paper="02" id="beginRRB_ALP02" aria-label="Start or resume RRB ALP CBT 1 · Mock 02">Mock 02</button>
+<button class="action" data-exam="RRB_ALP" data-paper="03" id="beginRRB_ALP03" aria-label="Start or resume RRB ALP CBT 1 · Mock 03">Mock 03</button>
+<button class="action" data-exam="RRB_ALP" data-paper="04" id="beginRRB_ALP04" aria-label="Start or resume RRB ALP CBT 1 · Mock 04">Mock 04</button>
+<button class="action" data-exam="RRB_ALP" data-paper="05" id="beginRRB_ALP05" aria-label="Start or resume RRB ALP CBT 1 · Mock 05">Mock 05</button>
+<button class="action" data-exam="RRB_ALP" data-paper="06" id="beginRRB_ALP06" aria-label="Start or resume RRB ALP CBT 1 · Mock 06">Mock 06</button>
+<button class="action" data-exam="RRB_ALP" data-paper="07" id="beginRRB_ALP07" aria-label="Start or resume RRB ALP CBT 1 · Mock 07">Mock 07</button>
+<button class="action" data-exam="RRB_ALP" data-paper="08" id="beginRRB_ALP08" aria-label="Start or resume RRB ALP CBT 1 · Mock 08">Mock 08</button>
+<button class="action" data-exam="RRB_ALP" data-paper="09" id="beginRRB_ALP09" aria-label="Start or resume RRB ALP CBT 1 · Mock 09">Mock 09</button>
+<button class="action" data-exam="RRB_ALP" data-paper="10" id="beginRRB_ALP10" aria-label="Start or resume RRB ALP CBT 1 · Mock 10">Mock 10</button>
+<button class="action" data-exam="RRB_ALP" data-paper="11" id="beginRRB_ALP11" aria-label="Start or resume RRB ALP CBT 1 · Mock 11">Mock 11</button>
+<button class="action" data-exam="RRB_ALP" data-paper="12" id="beginRRB_ALP12" aria-label="Start or resume RRB ALP CBT 1 · Mock 12">Mock 12</button>
+<button class="action" data-exam="RRB_ALP" data-paper="13" id="beginRRB_ALP13" aria-label="Start or resume RRB ALP CBT 1 · Mock 13">Mock 13</button>
+<button class="action" data-exam="RRB_ALP" data-paper="14" id="beginRRB_ALP14" aria-label="Start or resume RRB ALP CBT 1 · Mock 14">Mock 14</button>
+<button class="action" data-exam="RRB_ALP" data-paper="15" id="beginRRB_ALP15" aria-label="Start or resume RRB ALP CBT 1 · Mock 15">Mock 15</button>
+<button class="action" data-exam="RRB_ALP" data-paper="16" id="beginRRB_ALP16" aria-label="Start or resume RRB ALP CBT 1 · Mock 16">Mock 16</button>
+<button class="action" data-exam="RRB_ALP" data-paper="17" id="beginRRB_ALP17" aria-label="Start or resume RRB ALP CBT 1 · Mock 17">Mock 17</button>
+<button class="action" data-exam="RRB_ALP" data-paper="18" id="beginRRB_ALP18" aria-label="Start or resume RRB ALP CBT 1 · Mock 18">Mock 18</button>
+<button class="action" data-exam="RRB_ALP" data-paper="19" id="beginRRB_ALP19" aria-label="Start or resume RRB ALP CBT 1 · Mock 19">Mock 19</button>
+<button class="action" data-exam="RRB_ALP" data-paper="20" id="beginRRB_ALP20" aria-label="Start or resume RRB ALP CBT 1 · Mock 20">Mock 20</button>
+</div>
+</section><section class="exam-series" aria-labelledby="series-BANKING_IBPS_RRB_PO">
+<h3 id="series-BANKING_IBPS_RRB_PO">IBPS RRB Officer Scale I prelims · XV 2026</h3>
+<p>80 questions · 80 marks · +1 correct · −0.25 wrong. Reasoning has 25 minutes followed by 20 minutes for quantitative aptitude. Both tests are required. The first section locks at expiry. Topic mix is editorial. <a href="https://www.ibps.in/wp-content/uploads/CRP-RRBs-XV-notification_Revised.pdf#page=21">Official notice, page 21</a></p>
+<p class="choose-paper">Choose a paper to start or resume</p>
+<div class="series-choices">
+<button class="action" data-exam="BANKING_IBPS_RRB_PO" data-paper="01" id="beginBANKING_IBPS_RRB_PO" aria-label="Start or resume IBPS RRB Officer Scale I prelims · Mock 01">Mock 01</button>
+<button class="action" data-exam="BANKING_IBPS_RRB_PO" data-paper="02" id="beginBANKING_IBPS_RRB_PO02" aria-label="Start or resume IBPS RRB Officer Scale I prelims · Mock 02">Mock 02</button>
+<button class="action" data-exam="BANKING_IBPS_RRB_PO" data-paper="03" id="beginBANKING_IBPS_RRB_PO03" aria-label="Start or resume IBPS RRB Officer Scale I prelims · Mock 03">Mock 03</button>
+<button class="action" data-exam="BANKING_IBPS_RRB_PO" data-paper="04" id="beginBANKING_IBPS_RRB_PO04" aria-label="Start or resume IBPS RRB Officer Scale I prelims · Mock 04">Mock 04</button>
+<button class="action" data-exam="BANKING_IBPS_RRB_PO" data-paper="05" id="beginBANKING_IBPS_RRB_PO05" aria-label="Start or resume IBPS RRB Officer Scale I prelims · Mock 05">Mock 05</button>
+<button class="action" data-exam="BANKING_IBPS_RRB_PO" data-paper="06" id="beginBANKING_IBPS_RRB_PO06" aria-label="Start or resume IBPS RRB Officer Scale I prelims · Mock 06">Mock 06</button>
+<button class="action" data-exam="BANKING_IBPS_RRB_PO" data-paper="07" id="beginBANKING_IBPS_RRB_PO07" aria-label="Start or resume IBPS RRB Officer Scale I prelims · Mock 07">Mock 07</button>
+<button class="action" data-exam="BANKING_IBPS_RRB_PO" data-paper="08" id="beginBANKING_IBPS_RRB_PO08" aria-label="Start or resume IBPS RRB Officer Scale I prelims · Mock 08">Mock 08</button>
+<button class="action" data-exam="BANKING_IBPS_RRB_PO" data-paper="09" id="beginBANKING_IBPS_RRB_PO09" aria-label="Start or resume IBPS RRB Officer Scale I prelims · Mock 09">Mock 09</button>
+<button class="action" data-exam="BANKING_IBPS_RRB_PO" data-paper="10" id="beginBANKING_IBPS_RRB_PO10" aria-label="Start or resume IBPS RRB Officer Scale I prelims · Mock 10">Mock 10</button>
+<button class="action" data-exam="BANKING_IBPS_RRB_PO" data-paper="11" id="beginBANKING_IBPS_RRB_PO11" aria-label="Start or resume IBPS RRB Officer Scale I prelims · Mock 11">Mock 11</button>
+<button class="action" data-exam="BANKING_IBPS_RRB_PO" data-paper="12" id="beginBANKING_IBPS_RRB_PO12" aria-label="Start or resume IBPS RRB Officer Scale I prelims · Mock 12">Mock 12</button>
+<button class="action" data-exam="BANKING_IBPS_RRB_PO" data-paper="13" id="beginBANKING_IBPS_RRB_PO13" aria-label="Start or resume IBPS RRB Officer Scale I prelims · Mock 13">Mock 13</button>
+<button class="action" data-exam="BANKING_IBPS_RRB_PO" data-paper="14" id="beginBANKING_IBPS_RRB_PO14" aria-label="Start or resume IBPS RRB Officer Scale I prelims · Mock 14">Mock 14</button>
+<button class="action" data-exam="BANKING_IBPS_RRB_PO" data-paper="15" id="beginBANKING_IBPS_RRB_PO15" aria-label="Start or resume IBPS RRB Officer Scale I prelims · Mock 15">Mock 15</button>
+<button class="action" data-exam="BANKING_IBPS_RRB_PO" data-paper="16" id="beginBANKING_IBPS_RRB_PO16" aria-label="Start or resume IBPS RRB Officer Scale I prelims · Mock 16">Mock 16</button>
+<button class="action" data-exam="BANKING_IBPS_RRB_PO" data-paper="17" id="beginBANKING_IBPS_RRB_PO17" aria-label="Start or resume IBPS RRB Officer Scale I prelims · Mock 17">Mock 17</button>
+<button class="action" data-exam="BANKING_IBPS_RRB_PO" data-paper="18" id="beginBANKING_IBPS_RRB_PO18" aria-label="Start or resume IBPS RRB Officer Scale I prelims · Mock 18">Mock 18</button>
+<button class="action" data-exam="BANKING_IBPS_RRB_PO" data-paper="19" id="beginBANKING_IBPS_RRB_PO19" aria-label="Start or resume IBPS RRB Officer Scale I prelims · Mock 19">Mock 19</button>
+<button class="action" data-exam="BANKING_IBPS_RRB_PO" data-paper="20" id="beginBANKING_IBPS_RRB_PO20" aria-label="Start or resume IBPS RRB Officer Scale I prelims · Mock 20">Mock 20</button>
+</div>
+</section>
 <h3>SSC GD Constable CBE · 2026 · English</h3>
 <p>80 questions · 60 minutes · 160 marks. Four parts of 20 questions. Part D uses English. +2 correct, −0.25 wrong. Raw practice score excludes normalization and certificate bonuses. <a href="https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf#page=15">Official notice</a></p>
 <button class="action" data-exam="SSC_GD" id="beginSSC_GD">Start or resume SSC GD Constable CBE · English</button><h3>RRB Technician Grade I Signal · CEN 02/2025</h3>
-<p>100 questions · 90 minutes · +1 correct · −⅓ wrong. Grade I Signal only. The 10/15/20/20/35 allocation follows the indicative distribution in §13.1(A). <a href="https://www.rrbcdg.gov.in/uploads/2025/02-TECH/022025-CEN_updated.pdf#page=20">Official notice</a></p>
+<p>100 questions · 90 minutes · +1 correct · −⅓ wrong. Grade I Signal only. The 10/15/20/20/35 allocation follows the indicative distribution in §13.1(A). CEN 02/2025 (p. 20)</p>
 <button class="action" data-exam="RRB_TECHNICIAN" id="beginRRB_TECHNICIAN">Start or resume RRB Technician Grade I Signal</button><h3>SBI Junior Associate prelims · Special drive 2026–27</h3>
 <p>Phase I · 100 questions · 60 minutes. English 30, numerical ability 35, reasoning 35. Each section locks after 20 minutes. +1 correct, −0.25 wrong, 0 blank. English practice with editorial topics. Section scores are for feedback only. <a href="https://sbi.bank.in/webfiles/uploads/files_2627/08/JA_2026_Backlog_Detailed_Advt_ENG.pdf#page=4">Official notice §4</a></p>
 <button class="action" data-exam="BANKING_SBI_CLERK" id="beginBANKING_SBI_CLERK">Start or resume SBI Junior Associate prelims</button><h3>SSC CPO Paper I · Sub-Inspector 2026</h3>
@@ -284,24 +224,24 @@
 <button class="action" data-exam="SSC_CPO" id="beginSSC_CPO">Start or resume SSC CPO Paper I</button><h3>SBI PO prelims · 2026–27</h3>
 <p>English Language (40), Quantitative Aptitude (30) and Reasoning Ability (30). Each section closes after 20 minutes. Practice scoring gives one mark per correct answer, deducts 0.25 per error and leaves blanks unscored.</p>
 <button class="action" data-exam="BANKING_SBI_PO" id="beginBANKING_SBI_PO">Start or resume SBI PO prelims</button><h3>RRB JE · Civil and Allied Engineering · CBT 2</h3>
-<p>Paper 01 follows <a href="https://rrbsecunderabad.gov.in/wp-content/uploads/2025/10/CEN-5_2025_JE_DMS_CMA_-English_-28.10.2025.pdf#page=21">CEN 05/2025 §13.2</a> and <a href="https://rrbsecunderabad.gov.in/wp-content/uploads/2025/10/CEN-5_2025_JE_DMS_CMA_-English_-28.10.2025.pdf#page=77">Annexure VII-A</a>. The indicative split is 15 General Awareness, 15 Physics and Chemistry, 10 Computers, 10 Environment and 100 Civil. All 150 questions share one clock. Choose one answer for +1, −⅓ for a wrong answer or zero for a blank. A practice calculator is included. Independent academic review is pending.
+<p>Paper 01 follows CEN 05/2025 §13.2 (p. 21) and Annexure VII-A (p. 77). The indicative split is 15 General Awareness, 15 Physics and Chemistry, 10 Computers, 10 Environment and 100 Civil. All 150 questions share one clock. Choose one answer for +1, −⅓ for a wrong answer or zero for a blank. A practice calculator is included. Independent academic review is pending.
 <span id="jeCivilTiming"><label>Paper 01 duration <select id="jeCivilDuration"><option value="120">120 minutes · standard</option><option value="160">160 minutes · eligible for a scribe</option></select></label> A resumed attempt keeps its original deadline.</span></p>
 <button class="action" data-exam="RRB_JE_CE" id="beginRRB_JE_CE">Start or resume RRB JE Civil CBT 2</button><h3>RRB JE · Mechanical and Allied Engineering · CBT 2</h3>
-<p>Paper 01 follows <a href="https://rrbsecunderabad.gov.in/wp-content/uploads/2025/10/CEN-5_2025_JE_DMS_CMA_-English_-28.10.2025.pdf#page=21">CEN 05/2025 §13.2</a> and <a href="https://rrbsecunderabad.gov.in/wp-content/uploads/2025/10/CEN-5_2025_JE_DMS_CMA_-English_-28.10.2025.pdf#page=79">Annexure VII-D</a>. The indicative split is 15 General Awareness, 15 Physics and Chemistry, 10 Computers, 10 Environment and 100 Mechanical. All 150 questions share one clock. Choose one answer for +1, −⅓ for a wrong answer or zero for a blank. A practice calculator is included. Independent academic review is pending.
+<p>Paper 01 follows CEN 05/2025 §13.2 (p. 21) and Annexure VII-D (p. 79). The indicative split is 15 General Awareness, 15 Physics and Chemistry, 10 Computers, 10 Environment and 100 Mechanical. All 150 questions share one clock. Choose one answer for +1, −⅓ for a wrong answer or zero for a blank. A practice calculator is included. Independent academic review is pending.
 <span id="jeMechanicalTiming"><label>Paper 01 duration <select id="jeMechanicalDuration"><option value="120">120 minutes · standard</option><option value="160">160 minutes · eligible for a scribe</option></select></label> A resumed attempt keeps its original deadline.</span></p>
 <button class="action" data-exam="RRB_JE_ME" id="beginRRB_JE_ME">Start or resume RRB JE Mechanical CBT 2</button><h3>RRB JE · Electronics and Allied Engineering · CBT 2</h3>
-<p>Paper 01 follows <a href="https://rrbsecunderabad.gov.in/wp-content/uploads/2025/10/CEN-5_2025_JE_DMS_CMA_-English_-28.10.2025.pdf#page=21">CEN 05/2025 §13.2</a> and <a href="https://rrbsecunderabad.gov.in/wp-content/uploads/2025/10/CEN-5_2025_JE_DMS_CMA_-English_-28.10.2025.pdf#page=79">Annexure VII-C</a>. The indicative split is 15 General Awareness, 15 Physics and Chemistry, 10 Computers, 10 Environment and 100 Electronics. All 150 questions share one clock. Choose one answer for +1, −⅓ for a wrong answer or zero for a blank. A practice calculator is included. Independent academic review is pending.
+<p>Paper 01 follows CEN 05/2025 §13.2 (p. 21) and Annexure VII-C (p. 79). The indicative split is 15 General Awareness, 15 Physics and Chemistry, 10 Computers, 10 Environment and 100 Electronics. All 150 questions share one clock. Choose one answer for +1, −⅓ for a wrong answer or zero for a blank. A practice calculator is included. Independent academic review is pending.
 <span id="jeElectronicsTiming"><label>Paper 01 duration <select id="jeElectronicsDuration"><option value="120">120 minutes · standard</option><option value="160">160 minutes · eligible for a scribe</option></select></label> A resumed attempt keeps its original deadline.</span></p>
 <button class="action" data-exam="RRB_JE_EC" id="beginRRB_JE_EC">Start or resume RRB JE Electronics CBT 2</button><h3>RRB JE · Electrical and Allied Engineering · CBT 2</h3>
-<p>Paper 01 follows <a href="https://rrbsecunderabad.gov.in/wp-content/uploads/2025/10/CEN-5_2025_JE_DMS_CMA_-English_-28.10.2025.pdf#page=21">CEN 05/2025 §13.2</a> and <a href="https://rrbsecunderabad.gov.in/wp-content/uploads/2025/10/CEN-5_2025_JE_DMS_CMA_-English_-28.10.2025.pdf#page=78">Annexure VII-B</a>. The indicative split is 15 General Awareness, 15 Physics and Chemistry, 10 Computers, 10 Environment and 100 Electrical. All 150 questions share one clock. Choose one answer for +1, −⅓ for a wrong answer or zero for a blank. A practice calculator is included. Independent academic review is pending.
+<p>Paper 01 follows CEN 05/2025 §13.2 (p. 21) and Annexure VII-B (p. 78). The indicative split is 15 General Awareness, 15 Physics and Chemistry, 10 Computers, 10 Environment and 100 Electrical. All 150 questions share one clock. Choose one answer for +1, −⅓ for a wrong answer or zero for a blank. A practice calculator is included. Independent academic review is pending.
 <span id="jeTiming"><label>Paper 01 duration <select id="jeDuration"><option value="120">120 minutes · standard</option><option value="160">160 minutes · eligible for a scribe</option></select></label> A resumed attempt keeps its original deadline.</span></p>
 <button class="action" data-exam="RRB_JE_EE" id="beginRRB_JE_EE">Start or resume RRB JE Electrical CBT 2</button><h3>RPF Constable · CBT · CEN 02/2024</h3>
-<p>Matriculation level · 120 MCQs in 90 minutes · +1 correct · −⅓ wrong · 0 blank. Arithmetic 35, reasoning 35 and general awareness 50. Editorial topic mix and raw score. <a href="https://www.rrbcdg.gov.in/uploads/rpf202402/CEN%202024-02%20RPF-Const.pdf#page=9">Official notice §12.1</a></p>
+<p>Matriculation level · 120 MCQs in 90 minutes · +1 correct · −⅓ wrong · 0 blank. Arithmetic 35, reasoning 35 and general awareness 50. Editorial topic mix and raw score. RPF 02/2024 §12.1 (p. 9)</p>
 <button class="action" data-exam="RRB_RPF_CONSTABLE" id="beginRRB_RPF_CONSTABLE">Start or resume RPF Constable</button><h3>RPF Sub-Inspector · CBT · CEN 01/2024</h3>
-<p>Graduation level · 120 MCQs in 90 minutes · +1 correct · −⅓ wrong · 0 blank. Arithmetic 35, reasoning 35 and general awareness 50. Editorial topic mix and raw score. <a href="https://www.rrbcdg.gov.in/uploads/rpf202401/CEN%202024-01%20RPF-SI.pdf#page=9">Official notice §12.1</a></p>
+<p>Graduation level · 120 MCQs in 90 minutes · +1 correct · −⅓ wrong · 0 blank. Arithmetic 35, reasoning 35 and general awareness 50. Editorial topic mix and raw score. RPF 01/2024 §12.1 (p. 9)</p>
 <button class="action" data-exam="RRB_RPF_SI" id="beginRRB_RPF_SI">Start or resume RPF Sub-Inspector</button><h3>RRB Level 1 / Group D · CEN 09/2025 CBT</h3>
-<p>100 MCQs · 90 standard minutes · +1 correct · −⅓ wrong · 0 blank. Indicative 25/25/30/20 split. Editorial topic mix. Standard timing only, excluding the 120-minute scribe provision. <a href="https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf#page=28">Official notice</a></p>
-<button class="action" data-exam="RRB_GROUP_D" id="beginRRB_GROUP_D">Start or resume RRB Level 1 / Group D</button><h3>RRB NTPC UG CBT 1 · CEN 07/2025</h3><p>100 questions · 90 minutes · 100 marks · +1 correct · −1/3 wrong · 0 blank. Free navigation. Standard time, English practice. <a href="https://www.rrbcdg.gov.in/uploads/2025/07-NTPCUG/072025NTPCUG-CEN.pdf#page=19">Official pattern</a></p>
+<p>100 MCQs · 90 standard minutes · +1 correct · −⅓ wrong · 0 blank. Indicative 25/25/30/20 split. Editorial topic mix. Standard timing only, excluding the 120-minute scribe provision. CEN 09/2025 (p. 28)</p>
+<button class="action" data-exam="RRB_GROUP_D" id="beginRRB_GROUP_D">Start or resume RRB Level 1 / Group D</button><h3>RRB NTPC UG CBT 1 · CEN 07/2025</h3><p>100 questions · 90 minutes · 100 marks · +1 correct · −1/3 wrong · 0 blank. Free navigation. Standard time, English practice. CEN 07/2025 (p. 19)</p>
 <button class="action" data-exam="RRB_NTPC" id="beginRRB_NTPC">Start or resume RRB NTPC UG CBT 1 · CEN 07/2025</button><h3>IBPS CSA XV prelims · 2025</h3><p>100 questions · 60 minutes · 100 marks · +1 correct · −1/4 wrong · 0 blank. Locked sections of 20 minutes each. Standard time, English practice. <a href="https://www.ibps.in/wp-content/uploads/DetailedNotification_CRP_CSA_XV_Final_for_Website_12.9.2025.pdf#page=16">Official pattern</a></p>
 <button class="action" data-exam="BANKING_IBPS_CLERK" id="beginBANKING_IBPS_CLERK">Start or resume IBPS CSA XV prelims</button><h3>IBPS CSA XVI prelims · 2026 · Paper 02</h3>
 <p>English Language (30), Numerical Ability (35), Reasoning Ability (35). All three sections are required and separately timed at 20 minutes each. 100 questions · 60 minutes · 100 marks. Correct +1, wrong −0.25, blank 0. English practice. Section cutoffs vary. <a href="https://www.ibps.in/wp-content/uploads/Notification_CRP_CSA_XVI-Final.pdf#page=17">Official notice</a></p>
@@ -573,6 +513,5 @@
     </div>
     <p class="text-[11px] text-slate-500">© 2026 ExamResizer. Independent study and application tools.</p>
   </footer>
-<script src="/vendor/lucide.min.js"></script>
 <script src="/js/app.js"></script>
 <script src="/js/mock-test.js"></script></body></html>

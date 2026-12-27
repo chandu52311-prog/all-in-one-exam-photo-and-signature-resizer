@@ -917,13 +917,13 @@ const COMPREHENSIVE_AUTHORITY_CATALOG = {
   "UPSC": {
     "label": "UPSC",
     "title": "Union Public Service Commission",
-    "desc": "Select the exam and year, then open the Question Paper entry.",
+    "desc": "Choose the Civil Services category and a year for direct preliminary paper PDFs. If the archive index is unavailable, try a specific paper instead.",
     "subStreams": {
       "Civil Services": [
         {
           "exam": "UPSC Civil Services Preliminary 2026 · General Studies Paper - I",
           "year": "2026",
-          "source": "https://www.upsc.gov.in/uploads/2026/07/QP_CSP_2026_GENERAL_STUDIES_PAPER-I_25052026.pdf",
+          "source": "https://upsc.gov.in/uploads/2026/07/QP_CSP_2026_GENERAL_STUDIES_PAPER-I_25052026.pdf",
           "index": "https://www.upsc.gov.in/active-examinations/civil-services-preliminary-examination-2026/",
           "permission": "link only",
           "documentType": "official question paper",
@@ -932,7 +932,7 @@ const COMPREHENSIVE_AUTHORITY_CATALOG = {
         {
           "exam": "UPSC Civil Services Preliminary 2026 ·  General Studies Paper - II",
           "year": "2026",
-          "source": "https://www.upsc.gov.in/uploads/2026/07/QP_CSP_2026_GENERAL_STUDIES_PAPER-II_25052026.pdf",
+          "source": "https://upsc.gov.in/uploads/2026/07/QP_CSP_2026_GENERAL_STUDIES_PAPER-II_25052026.pdf",
           "index": "https://www.upsc.gov.in/active-examinations/civil-services-preliminary-examination-2026/",
           "permission": "link only",
           "documentType": "official question paper",
@@ -941,7 +941,7 @@ const COMPREHENSIVE_AUTHORITY_CATALOG = {
         {
           "exam": "UPSC Civil Services Preliminary 2025 · General Studies Paper - I",
           "year": "2025",
-          "source": "https://www.upsc.gov.in/uploads/2026/07/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+          "source": "https://upsc.gov.in/uploads/2026/07/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
           "index": "https://www.upsc.gov.in/active-examinations/civil-services-preliminary-examination-2025/",
           "permission": "link only",
           "documentType": "official question paper",
@@ -950,7 +950,7 @@ const COMPREHENSIVE_AUTHORITY_CATALOG = {
         {
           "exam": "UPSC Civil Services Preliminary 2025 · General Studies Paper - II",
           "year": "2025",
-          "source": "https://www.upsc.gov.in/uploads/2026/07/QP-CSP-25-GENERAL-STUDIES-PAPER-II-26052025-1.pdf",
+          "source": "https://upsc.gov.in/uploads/2026/07/QP-CSP-25-GENERAL-STUDIES-PAPER-II-26052025-1.pdf",
           "index": "https://www.upsc.gov.in/active-examinations/civil-services-preliminary-examination-2025/",
           "permission": "link only",
           "documentType": "official question paper",
@@ -959,7 +959,7 @@ const COMPREHENSIVE_AUTHORITY_CATALOG = {
         {
           "exam": "UPSC Civil Services Preliminary 2024 · General Studies Paper - I",
           "year": "2024",
-          "source": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-i-4-1.pdf",
+          "source": "https://upsc.gov.in/uploads/2026/07/general-studies-paper-i-4-1.pdf",
           "index": "https://www.upsc.gov.in/active-examinations/civil-services-preliminary-examination-2024/",
           "permission": "link only",
           "documentType": "official question paper",
@@ -968,7 +968,7 @@ const COMPREHENSIVE_AUTHORITY_CATALOG = {
         {
           "exam": "UPSC Civil Services Preliminary 2024 · General Studies Paper - II",
           "year": "2024",
-          "source": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-ii-4-1.pdf",
+          "source": "https://upsc.gov.in/uploads/2026/07/general-studies-paper-ii-4-1.pdf",
           "index": "https://www.upsc.gov.in/active-examinations/civil-services-preliminary-examination-2024/",
           "permission": "link only",
           "documentType": "official question paper",
@@ -977,7 +977,7 @@ const COMPREHENSIVE_AUTHORITY_CATALOG = {
         {
           "exam": "UPSC Civil Services Preliminary 2023 · General Studies Paper I",
           "year": "2023",
-          "source": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-i-6-1.pdf",
+          "source": "https://upsc.gov.in/uploads/2026/07/general-studies-paper-i-6-1.pdf",
           "index": "https://www.upsc.gov.in/active-examinations/civil-services-preliminary-examination-2023/",
           "permission": "link only",
           "documentType": "official question paper",
@@ -986,7 +986,7 @@ const COMPREHENSIVE_AUTHORITY_CATALOG = {
         {
           "exam": "UPSC Civil Services Preliminary 2023 · General Studies Paper II",
           "year": "2023",
-          "source": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-ii-6-1.pdf",
+          "source": "https://upsc.gov.in/uploads/2026/07/general-studies-paper-ii-6-1.pdf",
           "index": "https://www.upsc.gov.in/active-examinations/civil-services-preliminary-examination-2023/",
           "permission": "link only",
           "documentType": "official question paper",
@@ -995,7 +995,7 @@ const COMPREHENSIVE_AUTHORITY_CATALOG = {
         {
           "exam": "UPSC Civil Services Preliminary 2022 · General Studies Paper I",
           "year": "2022",
-          "source": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-i-7-1.pdf",
+          "source": "https://upsc.gov.in/uploads/2026/07/general-studies-paper-i-7-1.pdf",
           "index": "https://www.upsc.gov.in/active-examinations/civil-services-preliminary-examination-2022/",
           "permission": "link only",
           "documentType": "official question paper",
@@ -1004,7 +1004,7 @@ const COMPREHENSIVE_AUTHORITY_CATALOG = {
         {
           "exam": "UPSC Civil Services Preliminary 2022 · General Studies Paper II",
           "year": "2022",
-          "source": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-ii-7-1.pdf",
+          "source": "https://upsc.gov.in/uploads/2026/07/general-studies-paper-ii-7-1.pdf",
           "index": "https://www.upsc.gov.in/active-examinations/civil-services-preliminary-examination-2022/",
           "permission": "link only",
           "documentType": "official question paper",
@@ -1013,7 +1013,7 @@ const COMPREHENSIVE_AUTHORITY_CATALOG = {
         {
           "exam": "UPSC Civil Services Preliminary 2021 · General Studies Paper - I",
           "year": "2021",
-          "source": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-i-9-1.pdf",
+          "source": "https://upsc.gov.in/uploads/2026/07/general-studies-paper-i-9-1.pdf",
           "index": "https://www.upsc.gov.in/active-examinations/civil-services-preliminary-examination-2021/",
           "permission": "link only",
           "documentType": "official question paper",
@@ -1022,7 +1022,7 @@ const COMPREHENSIVE_AUTHORITY_CATALOG = {
         {
           "exam": "UPSC Civil Services Preliminary 2021 · General Studies Paper - II",
           "year": "2021",
-          "source": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-ii-9-1.pdf",
+          "source": "https://upsc.gov.in/uploads/2026/07/general-studies-paper-ii-9-1.pdf",
           "index": "https://www.upsc.gov.in/active-examinations/civil-services-preliminary-examination-2021/",
           "permission": "link only",
           "documentType": "official question paper",
@@ -1031,7 +1031,7 @@ const COMPREHENSIVE_AUTHORITY_CATALOG = {
         {
           "exam": "UPSC Civil Services Preliminary 2020 · General Studies Paper-I",
           "year": "2020",
-          "source": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-i-11.pdf",
+          "source": "https://upsc.gov.in/uploads/2026/07/general-studies-paper-i-11.pdf",
           "index": "https://www.upsc.gov.in/active-examinations/civil-services-preliminary-examination-2020/",
           "permission": "link only",
           "documentType": "official question paper",
@@ -1040,7 +1040,7 @@ const COMPREHENSIVE_AUTHORITY_CATALOG = {
         {
           "exam": "UPSC Civil Services Preliminary 2020 · General Studies Paper-II",
           "year": "2020",
-          "source": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-ii-11.pdf",
+          "source": "https://upsc.gov.in/uploads/2026/07/general-studies-paper-ii-11.pdf",
           "index": "https://www.upsc.gov.in/active-examinations/civil-services-preliminary-examination-2020/",
           "permission": "link only",
           "documentType": "official question paper",
@@ -1049,7 +1049,7 @@ const COMPREHENSIVE_AUTHORITY_CATALOG = {
         {
           "exam": "UPSC Civil Services Preliminary 2019 · General Studies Paper-I",
           "year": "2019",
-          "source": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-i-13.pdf",
+          "source": "https://upsc.gov.in/uploads/2026/07/general-studies-paper-i-13.pdf",
           "index": "https://www.upsc.gov.in/active-examinations/civil-services-preliminary-examination-2019/",
           "permission": "link only",
           "documentType": "official question paper",
@@ -1058,7 +1058,7 @@ const COMPREHENSIVE_AUTHORITY_CATALOG = {
         {
           "exam": "UPSC Civil Services Preliminary 2019 · General Studies Paper-II",
           "year": "2019",
-          "source": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-ii-13.pdf",
+          "source": "https://upsc.gov.in/uploads/2026/07/general-studies-paper-ii-13.pdf",
           "index": "https://www.upsc.gov.in/active-examinations/civil-services-preliminary-examination-2019/",
           "permission": "link only",
           "documentType": "official question paper",
@@ -1067,7 +1067,7 @@ const COMPREHENSIVE_AUTHORITY_CATALOG = {
         {
           "exam": "UPSC Civil Services Preliminary 2018 · General Studies Paper - I",
           "year": "2018",
-          "source": "https://www.upsc.gov.in/uploads/2026/09/QP-CSP-18-GS-I-C.pdf",
+          "source": "https://upsc.gov.in/uploads/2026/09/QP-CSP-18-GS-I-C.pdf",
           "index": "https://www.upsc.gov.in/active-examinations/civil-services-preliminary-examination-2018/",
           "permission": "link only",
           "documentType": "official question paper",
@@ -1076,7 +1076,7 @@ const COMPREHENSIVE_AUTHORITY_CATALOG = {
         {
           "exam": "UPSC Civil Services Preliminary 2018 · General Studies Paper - II ",
           "year": "2018",
-          "source": "https://www.upsc.gov.in/uploads/2026/09/QP-CSP-18-GS-II-C.pdf",
+          "source": "https://upsc.gov.in/uploads/2026/09/QP-CSP-18-GS-II-C.pdf",
           "index": "https://www.upsc.gov.in/active-examinations/civil-services-preliminary-examination-2018/",
           "permission": "link only",
           "documentType": "official question paper",
@@ -1085,7 +1085,7 @@ const COMPREHENSIVE_AUTHORITY_CATALOG = {
         {
           "exam": "UPSC Civil Services Preliminary 2016 · General Studies Paper I",
           "year": "2016",
-          "source": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-i-19.pdf",
+          "source": "https://upsc.gov.in/uploads/2026/07/general-studies-paper-i-19.pdf",
           "index": "https://www.upsc.gov.in/active-examinations/civil-services-preliminary-examination-2016/",
           "permission": "link only",
           "documentType": "official question paper",
@@ -1094,14 +1094,14 @@ const COMPREHENSIVE_AUTHORITY_CATALOG = {
         {
           "exam": "UPSC Civil Services Preliminary 2016 · General Studies Paper II",
           "year": "2016",
-          "source": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-ii-19.pdf",
+          "source": "https://upsc.gov.in/uploads/2026/07/general-studies-paper-ii-19.pdf",
           "index": "https://www.upsc.gov.in/active-examinations/civil-services-preliminary-examination-2016/",
           "permission": "link only",
           "documentType": "official question paper",
           "availability": "PDF header checked"
         },
         {
-          "exam": "Civil Services Preliminary Examination",
+          "exam": "Civil Services Preliminary Examination · Archive index",
           "source": "https://www.upsc.gov.in/previous-exam-details/?q=Civil+Services+%28Preliminary%29+Examination"
         }
       ],
@@ -1145,7 +1145,7 @@ const COMPREHENSIVE_AUTHORITY_CATALOG = {
   "SSC": {
     "label": "SSC",
     "title": "Staff Selection Commission",
-    "desc": "Notice history only. The CBT-1 response window closed on 20 September 2025. The Chandigarh notice page failed our secure connection check. If your browser warns about the certificate, do not bypass it. Use your regional railway board’s official notice archive instead.",
+    "desc": "SSC publishes answer key notices here. Match the exam name, year and tier. Some notices point to individual response sheets that require a login and are available only during the stated window.",
     "subStreams": {
       "Answer keys": [
         {
@@ -1159,15 +1159,15 @@ const COMPREHENSIVE_AUTHORITY_CATALOG = {
   },
   "RRB": {
     "label": "RRB",
-    "title": "RRB Chandigarh",
-    "desc": "Notice history only. The CBT-1 response window closed on 20 September 2025. The Chandigarh notice page failed our secure connection check. If your browser warns about the certificate, do not bypass it. Use your regional railway board’s official notice archive instead.",
+    "title": "Railway Recruitment Boards",
+    "desc": "For NTPC Undergraduate CEN 06/2024, look for the CBT response notice in your regional board’s archive. Access to candidate responses is time-limited. The link below opens the application portal, not a past paper.",
     "subStreams": {
       "NTPC UG 06/2024": [
         {
-          "exam": "RRB Chandigarh · NTPC UG 06/2024 · notice history",
-          "source": "https://www.rrbcdg.gov.in/2024-06-ntpcug.php",
+          "exam": "RRB Apply · Application portal",
+          "source": "https://www.rrbapply.gov.in/",
           "permission": "link only",
-          "documentType": "notice directory"
+          "documentType": "application portal"
         }
       ]
     }
@@ -1377,6 +1377,29 @@ function renderPaperCards(reset=true) {
       p.exam.toLowerCase().includes(query.value.trim().toLowerCase()));
   }
   document.getElementById('activeAuthorityCount').innerText = 'Category: ' + papers.length + ' official source' + (papers.length===1?'':'s');
+  const empty = document.getElementById('paperEmpty');
+  if (empty) {
+    empty.hidden = papers.length !== 0;
+    empty.querySelector('button').onclick = () => {
+      renderPaperCards();
+      query.focus();
+    };
+  }
+  const retry = document.getElementById('retry-paper');
+  if (retry && typeof retry.replaceChildren === 'function') {
+    const available = papers.filter(p => p.documentType === 'official question paper');
+    const previous = retry.value;
+    retry.replaceChildren(new Option('Choose a paper', ''), ...available.map(p => new Option(p.exam,p.source)));
+    if (available.some(p => p.source === previous)) retry.value = previous;
+    else {
+      document.getElementById('retry-number').value = '';
+      document.getElementById('retry-selected').hidden = true;
+    }
+    document.getElementById('retry-fields').hidden = !available.length;
+    document.getElementById('retry-help').textContent = available.length
+      ? 'Use the printed number in a paper from the filters above. We cannot check it against the external PDF.'
+      : 'No question PDFs match these filters. Choose a paper category above or review a saved question below.';
+  }
   document.getElementById('papersStackContainer').innerHTML = papers.map(p =>
     '<h4><a class="action" href="' + escHtml(p.source) + '">' + escHtml(p.exam) + ' ↗</a></h4>').join('');
 }
@@ -1634,6 +1657,7 @@ function closePyqReader() {
 }
 document.addEventListener('DOMContentLoaded', () => {
   switchAuthority('GATE');
+  setupPaperReview();
   document.getElementById('paperFile').onchange = event => {
     const file = event.target.files[0];
     if (!file) return;
@@ -1655,3 +1679,123 @@ document.addEventListener('keydown', function (e) {
     }
   }
 });
+
+// The official document stays at the issuing authority. Save just a question
+// reference and a study decision when the reader explicitly asks to do so.
+function setupPaperReview() {
+  const form = document.getElementById('retry-form');
+  const select = document.getElementById('retry-paper');
+  const number = document.getElementById('retry-number');
+  const reason = document.getElementById('retry-reason');
+  const status = document.getElementById('retry-status');
+  const list = document.getElementById('retry-list');
+  const count = document.getElementById('retry-count');
+  const note = document.getElementById('retry-storage');
+  const key = 'er.paper-review.v1';
+  const nextStep = {
+    concept: 'Close the key. Name the rule you need and write one condition for using it before solving again.',
+    calculation: 'Estimate the sign and size. Redo the arithmetic on a clean line and compare the first intermediate result that changed.',
+    reading: 'Cover the choices and restate the task. Circle words such as “except” and check the requested unit.',
+    timing: 'Solve without the clock. If the method works, mark where you lost time and try a shorter route on the next attempt.',
+    guess: 'Explain why the strongest distractor fails. A correct guess stays in your revision list until you can justify it.'
+  };
+  const sources = new Map();
+  for (const group of Object.values(COMPREHENSIVE_AUTHORITY_CATALOG)) {
+    for (const paper of Object.values(group.subStreams).flat()) {
+      if (paper.documentType === 'official question paper') sources.set(paper.source, paper.exam);
+    }
+  }
+  let items = [];
+  function restore() {
+    try {
+      const stored = JSON.parse(localStorage.getItem(key) || '[]');
+      if (!Array.isArray(stored)) throw new Error('Invalid saved list');
+      items = stored.filter(entry => entry && sources.has(entry.source) &&
+        Number.isSafeInteger(entry.number) && entry.number > 0 &&
+        Object.hasOwn(nextStep,entry.reason) && typeof entry.done === 'boolean');
+    } catch {
+      note.textContent = 'This browser could not load the saved list. Keep a separate copy of your question numbers.';
+    }
+  }
+  function save(message) {
+    try {
+      if (items.length) localStorage.setItem(key, JSON.stringify(items));
+      else localStorage.removeItem(key);
+      note.textContent = '';
+    } catch {
+      note.textContent = 'Storage unavailable. This change lasts only on this page. Earlier saved entries may return when you reload.';
+    }
+    status.textContent = message;
+    render();
+  }
+  function render() {
+    const open = items.filter(entry => !entry.done);
+    count.textContent = !items.length ? 'Your retry list is empty.' :
+      open.length + ' to retry · ' + (items.length - open.length) + ' revised';
+    list.replaceChildren();
+    for (const item of [...open,...items.filter(entry => entry.done)]) {
+      const row = document.createElement('li');
+      const name = sources.get(item.source) + ' · Q' + item.number;
+      const link = document.createElement('a');
+      link.href = item.source;
+      link.textContent = name + ' ↗';
+      const tag = document.createElement('strong');
+      tag.textContent = (item.done ? 'Revised · ' : '') + reason.querySelector('option[value="' + item.reason + '"]').textContent;
+      const explanation = document.createElement('p');
+      explanation.textContent = nextStep[item.reason];
+      const revise = document.createElement('button');
+      revise.type = 'button';
+      revise.textContent = item.done ? 'Practise again' : 'Mark revised';
+      revise.setAttribute('aria-label', revise.textContent + ' · ' + name);
+      revise.onclick = () => {
+        item.done = !item.done;
+        save(name + (item.done ? ' marked revised.' : ' added back to practice.'));
+        status.focus();
+      };
+      const remove = document.createElement('button');
+      remove.type = 'button';
+      remove.textContent = 'Remove';
+      remove.setAttribute('aria-label','Remove ' + name);
+      remove.onclick = () => {
+        items = items.filter(entry => entry !== item);
+        save(name + ' removed.');
+        status.focus();
+      };
+      row.append(link, tag, explanation, revise, remove);
+      list.append(row);
+    }
+  }
+  select.onchange = () => {
+    const selected = document.getElementById('retry-selected');
+    selected.textContent = sources.get(select.value) || '';
+    selected.hidden = !select.value;
+    number.value = '';
+    status.textContent = '';
+  };
+  form.onsubmit = event => {
+    event.preventDefault();
+    const source = select.value;
+    const q = number.valueAsNumber;
+    if (!sources.has(source) || !Number.isSafeInteger(q) || q < 1 || !Object.hasOwn(nextStep, reason.value)) return;
+    const existing = items.find(entry => entry.source === source && entry.number === q);
+    if (existing) {
+      existing.done = false;
+      existing.reason = reason.value;
+    } else {
+      items.unshift({source, number:q, reason:reason.value, done:false});
+    }
+    save((existing ? 'Updated' : 'Added') + ' Q' + q + ' for another attempt.');
+    number.value = '';
+    number.focus();
+  };
+  restore();
+  render();
+  form.hidden = false;
+  window.addEventListener('storage', event => {
+    if (event.key === key || event.key === null) {
+      restore();
+      render();
+      status.textContent = 'Practice list updated in another tab.';
+    }
+  });
+}

@@ -26,7 +26,8 @@
 <header class="mast"><a href="/" class="wordmark"><img src="/favicon-192.png" width="46" height="46" alt="" style="margin-right:10px"> EXAM<span>RESIZER</span></a>
 <nav aria-label="Main"><a href="/library.html">Study Library</a><a href="/iq.html">Aptitude games</a><a href="/mock.html">Mock tests</a><a href="/pyq.html">Previous papers</a><a href="/resizer.html">Photo & signature</a><a href="/pdf.html">PDF tools</a></nav><button id="pwa-install-btn" class="hidden">Install</button>
 <details class="navmenu"><summary>Menu <span aria-hidden="true">☰</span></summary><nav aria-label="Mobile"><a href="/library.html">Study Library</a><a href="/iq.html">Aptitude games</a><a href="/mock.html">Mock tests</a><a href="/pyq.html">Previous papers</a><a href="/resizer.html">Photo & signature</a><a href="/pdf.html">PDF tools</a></nav></details></header>
-<main id="main"><nav class="wayback" aria-label="Page navigation"><a href="/">← Home</a><a href="#how-to">How to use ↓</a></nav><h1>Previous year papers</h1><p class="lead">Find a paper on the issuing institution’s website. Open your own PDF here to read it locally.</p>
+<main id="main"><nav class="wayback" aria-label="Page navigation"><a href="/">← Home</a><a href="#paper-revision">Review mistakes ↓</a><a href="#how-to">How to use ↓</a></nav><h1>Previous year papers</h1><p class="lead">Find a paper on the issuing institution’s website. Open your own PDF here to read it locally.</p>
+<noscript><style>#pyq-zone > div:first-child,#pyq-zone > .gold-border,#pyq-zone label:has(#paperFile),#paper-revision{display:none!important}</style><p class="guide-links">Filtering, saving questions and reading a local file need JavaScript. Use the official paper links and marking examples below.</p></noscript>
 <section id="pyq-zone" class="space-y-5">
       <div class="flex items-center justify-between gap-3 pb-2 border-b border-white/10">
         <button type="button" onclick="navBack()" class="exam-btn px-4 py-2 text-xs text-amber-400 border-amber-500/40 flex items-center gap-1.5">
@@ -57,27 +58,68 @@
         <div class="p-4 rounded-xl bg-amber-500/10 border border-amber-500/30 flex flex-col md:flex-row md:items-center justify-between gap-3">
           <div>
             <h3 class="font-bold text-white text-base" id="activeAuthorityTitle">Graduate Aptitude Test in Engineering (GATE)</h3>
-            <p class="text-xs text-slate-300" id="activeAuthorityDesc">Curated Past Question Papers & Reference Answer Keys.</p>
+            <p class="text-xs text-slate-300" id="activeAuthorityDesc">Follow links to the issuing authority for each paper.</p>
           </div>
           <span class="px-3 py-1 rounded-md bg-black/60 border border-white/10 text-slate-300 font-bold text-xs" id="activeAuthorityCount" aria-live="polite">Source directory</span>
         </div>
 
         <div class="filters"><label>Paper year <select id="paperYear"></select></label>
 <label>Search this category <input type="search" id="paperQuery" placeholder="Paper or session"></label></div>
+<div id="paperEmpty" hidden>
+  <p>No source matches these filters. Check the category or try a shorter paper code.</p>
+  <button type="button" class="secondary">Reset paper filters</button>
+</div>
 <div class="space-y-3" id="papersStackContainer" aria-live="polite"></div>
 
-</div><section class="panel"><h2>Pair a paper with the right key</h2>
+</div>
+<section class="panel" id="paper-revision" aria-labelledby="retry-title">
+  <h2 id="retry-title">Which questions deserve a second attempt?</h2>
+  <p>After checking the official key, pick the first point where your reasoning went wrong. For example, if a train travels 450 m in 30 s, dividing gives 15 m/s. If you chose 15 km/h, you missed the requested unit. A fresh calculation would give the same 15. Convert it by multiplying by 3.6 to get 54 km/h.</p>
+  <p>Write down the paper code, question number and what to check next. Include guesses that happened to be right. Try again later without looking at the key.</p>
+  <form id="retry-form" hidden>
+    <p id="retry-help">Choose a paper from the filters above. Use its printed question number. We cannot check the number against an external PDF.</p>
+    <fieldset id="retry-fields">
+      <legend>Save a question to retry</legend>
+      <label>Paper<select id="retry-paper" aria-describedby="retry-selected" required></select></label>
+      <span id="retry-selected" aria-live="polite" hidden></span>
+      <label>Question number<input id="retry-number" type="number" inputmode="numeric" min="1" step="1" required></label>
+      <label>What happened?<select id="retry-reason" required>
+        <option value="">Choose a reason</option>
+        <option value="concept">I couldn’t recall the rule</option>
+        <option value="calculation">My calculation went wrong</option>
+        <option value="reading">I missed a condition or unit</option>
+        <option value="timing">I ran out of time</option>
+        <option value="guess">I guessed correctly</option>
+      </select></label>
+      <button type="submit">Save for practice</button>
+    </fieldset>
+    <p>Only the paper reference, question number, reason and revision status are saved in this browser. Anyone sharing this browser profile can see the list. Use Remove to clear an entry.</p>
+    <p id="retry-status" role="status" tabindex="-1"></p>
+    <p id="retry-storage" role="alert"></p>
+    <p id="retry-count"></p>
+    <ul id="retry-list"></ul>
+  </form>
+</section>
+<section class="panel">
+<h2>Start with the right paper</h2>
+<p>Use the links below to open PDFs on the issuing institution’s website. SSC links to answer-key notices and RRB links to its application portal. A notice may explain when a candidate could see a response sheet, even after access to that sheet has closed.</p>
+<ul>
+<li><a href="https://gate2026.iitg.ac.in/doc/download/2026/QPs/CS1.pdf">GATE 2026 CS-1 (PDF)</a> · Note the session number before selecting a master key. Separate numerical entries from multiple-choice answers in your notes.</li>
+<li><a href="https://upsc.gov.in/uploads/2026/07/QP_CSP_2026_GENERAL_STUDIES_PAPER-I_25052026.pdf">UPSC Civil Services Prelims 2026, GS I (PDF)</a> · Write a short reason for eliminating each option. On review, distinguish a sound elimination from a lucky choice.</li>
+<li><a href="https://www.keralapsc.gov.in/sites/default/files/2023-11/225_2023_a.pdf">Kerala PSC Assistant Engineer 225/2023 (PDF)</a> · Record the booklet code as well as the question number. Compare your answer only against the corresponding key.</li>
+</ul>
+<h2>Pair a paper with the right key</h2>
 <p>For <a href="https://gate2026.iitg.ac.in/QPs-answer-keys.html">GATE 2026 master papers and keys</a>, check CE-1 versus CE-2 and CS-1 versus CS-2. Match question text to the master version before comparing letters. Your console may have shown a different option order.</p>
 <p>In the 2026 scheme, an incorrect one-mark MCQ costs one third of a mark. Three such errors cancel one correct one-mark MCQ. A multiple-select question needs the exact set, with no partial credit. Wrong MSQ and numerical responses incur no negative marks.</p>
 <p>For SSC, use the <a href="https://ssc.gov.in/home/answer-key">commission’s answer-key notices</a> to check access dates. A response link can expire. Save your own permitted copy during the window.</p></section>
 <section class="panel"><h2>Read your copy</h2><label>Choose a PDF <input id="paperFile" type="file" accept="application/pdf"></label>
-<p>Use the <a href="https://gate2026.iitg.ac.in/download.html">GATE archive</a> or <a href="https://www.upsc.gov.in/previous-exam-details/?q=Civil+Services+%28Preliminary%29+Examination">UPSC Civil Services archive</a>. Check the paper code, session and language against the key. A memory-based reconstruction may reorder options, so compare the answer text before scoring.</p>
+<p>Use the <a href="https://gate2026.iitg.ac.in/download.html">GATE archive</a> or <a href="https://www.upsc.gov.in/previous-exam-details/?q=Civil+Services+%28Preliminary%29+Examination">UPSC Civil Services archive</a>. If the UPSC directory denies access, select UPSC and Civil Services above for direct paper links by year. Check the paper code, session and language against the key. A memory-based reconstruction may reorder options, so compare the answer text before scoring.</p>
 <h2>Separate timing errors from knowledge gaps</h2><p>Attempt a section under time pressure. Before opening the key, redo skipped items without a clock. If you recover three out of five, revisit the other two concepts first. Practise pacing on the three you could solve alone.</p></section>
       <div id="pyqReaderModal" role="dialog" aria-labelledby="readerPaperTitle" aria-modal="true" class="hidden fixed inset-0 z-50 bg-black/90 backdrop-blur-md flex items-center justify-center p-2 md:p-6">
         <div class="glass-card w-full max-w-5xl h-[94vh] rounded-2xl border border-white/20 overflow-hidden flex flex-col shadow-2xl bg-[#090d16]">
           <div class="p-3.5 md:p-4 border-b border-white/10 flex items-center justify-between bg-black/80">
             <div class="space-y-0.5">
-              <span class="px-2 py-0.5 rounded bg-amber-500/20 text-amber-400 text-[10px] font-extrabold uppercase border border-amber-500/30" id="readerPaperTag">ARCHIVE VAULT</span>
+              <span class="px-2 py-0.5 rounded bg-amber-500/20 text-amber-400 text-[10px] font-extrabold uppercase border border-amber-500/30" id="readerPaperTag">Local PDF</span>
               <h3 class="font-bold text-sm md:text-base text-white line-clamp-1" id="readerPaperTitle">Question Paper</h3>
             </div>
             <div class="flex items-center space-x-2">
@@ -87,18 +129,19 @@
           <div id="readerScrollArea" class="flex-grow overflow-y-auto p-4 md:p-6 space-y-4 text-slate-200 text-xs md:text-sm bg-[#070a12] relative">
             <div class="relative z-10 border border-white/10 rounded-xl p-4 bg-white/[0.02] text-center space-y-1">
               <p class="text-[10px] tracking-widest text-slate-400 font-bold uppercase">Examination Archive Record</p>
-              <h2 class="text-base md:text-lg font-extrabold text-white" id="readerMainSubject">Examination Paper Title</h2>
-              <p class="text-xs text-amber-400 font-semibold" id="readerSessionInfo">Reference Answer Keys Attached</p>
+              <h2 class="text-base md:text-lg font-extrabold text-white" id="readerMainSubject">Your selected paper</h2>
+              <p class="text-xs text-amber-400 font-semibold" id="readerSessionInfo">PDF opened from this device</p>
             </div>
             <div class="relative z-10 w-full" id="readerQuestionsBody"></div>
           </div>
           <div class="p-3 border-t border-white/10 bg-black/80 text-center text-[11px] text-slate-400 flex items-center justify-between px-6">
-            <span>Academic Reference Suite | ExamResizer Hub</span>
+            <span>Local PDF reader</span>
             <span class="text-amber-400 font-semibold">www.examresizer.me</span>
           </div>
         </div>
       </div>
     </section>
+<p class="guide-links">If a railway board link fails, check the notice number on <a href="https://www.rrbapply.gov.in/">RRB Apply</a>. After an attempt, <a href="/mock-score-review.html">work out the score for each marking group</a>.</p>
 <section class="field-guide" id="how-to" aria-labelledby="guide-title">
 <span class="guide-label">How to use this page</span>
 <h2 id="guide-title">Learn from a previous paper</h2>
@@ -126,7 +169,6 @@
     </div>
     <p class="text-[11px] text-slate-500">© 2026 ExamResizer. Independent study and application tools.</p>
   </footer>
-<script src="/vendor/lucide.min.js"></script>
 <script src="/js/app.js"></script>
 <script src="/vendor/pdf.min.js"></script>
 <script src="/js/pyq-hub.js"></script></body></html>

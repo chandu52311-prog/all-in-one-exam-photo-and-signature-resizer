@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Real Google Search Console Verification -->
+  <meta name="google-site-verification" content="iId_f8e82ivBzeD_5ya7rZTJa2ama4Mkf80pJc08fws" />
+  <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#03060c">
+
+<title>Work and time problems with different start times | ExamResizer</title>
+<meta name="description" content="Solve work-rate problems with delays, early departures and unknown rates. Check a two-person schedule in hours and learn to spot impossible answers.">
+<link rel="canonical" href="https://www.examresizer.me/work-rate-problems.html">
+<meta property="og:title" content="Work and time problems with different start times | ExamResizer">
+<meta property="og:image" content="https://www.examresizer.me/og-image.png">
+<link rel="stylesheet" href="/utilities.css">
+<link rel="stylesheet" href="/brand.css">
+<link rel="stylesheet" href="/site.css">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.examresizer.me/og-image.png">
+<script defer src="/js/guides.js"></script>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-amber-500 selection:text-black">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast"><a href="/" class="wordmark"><img src="/favicon-192.png" width="46" height="46" alt="" style="margin-right:10px"> EXAM<span>RESIZER</span></a>
+<nav aria-label="Main"><a href="/library.html">Study Library</a><a href="/iq.html">Aptitude games</a><a href="/mock.html">Mock tests</a><a href="/pyq.html">Previous papers</a><a href="/resizer.html">Photo & signature</a><a href="/pdf.html">PDF tools</a></nav><button id="pwa-install-btn" class="hidden">Install</button>
+<details class="navmenu"><summary>Menu <span aria-hidden="true">☰</span></summary><nav aria-label="Mobile"><a href="/library.html">Study Library</a><a href="/iq.html">Aptitude games</a><a href="/mock.html">Mock tests</a><a href="/pyq.html">Previous papers</a><a href="/resizer.html">Photo & signature</a><a href="/pdf.html">PDF tools</a></nav></details></header>
+<main id="main" class="guide-page">
+<nav class="wayback" aria-label="Page navigation"><a href="/library.html">← Study Library</a><a href="#calculator">Try the calculator ↓</a></nav>
+<article>
+<h1>Work and time when one person starts late</h1>
+<p class="lead">A second worker joins two hours into a job. Do you add two hours to the usual team time? Only if the first worker spent those two hours waiting.</p>
+<h2>Draw the timeline before adding rates</h2>
+<p>One technician can catalogue a collection in 12 hours. Another would need 18 hours. The first starts alone at 9 am and the second arrives at 11 am. Each handles a different part of the collection at a constant rate. When will they finish?</p>
+<p>Choose 36 equal bundles as one collection. A multiple of 12 and 18 keeps the arithmetic whole. The first technician sorts three bundles each hour, the second sorts two. Writing the unit beside each rate helps prevent adding 12 and 18 as if they were speeds.</p>
+<ol>
+<li><strong>9 to 11 am.</strong> The first technician sorts 2 × 3 = 6 bundles. That leaves 30.</li>
+<li><strong>After 11 am.</strong> Together they sort 5 bundles per hour. They need 30 ÷ 5 = 6 more hours.</li>
+<li><strong>Check the answer.</strong> At 5 pm, the first has worked eight hours and the second six. Their totals are 24 and 12 bundles. Exactly 36 are done.</li>
+</ol>
+<p>If both had started at 9 am, the time would have been 36 ÷ 5 = 7.2 hours. A two-hour delay cost only 0.8 hours because just four bundles of the second person’s work were lost. Adding two full hours would have counted the first person’s early work twice as time still owed.</p>
+<section id="calculator" class="panel">
+<h2>Try a different arrival time</h2>
+<p>Enter the hours each person would take alone. The delay is measured from the first person’s start. Change the delay to 12 to see when the second person stops making a difference.</p>
+<form data-guide="rates" hidden>
+<div class="filters"><label>First person (h)<input type="number" name="first" min="0.01" max="100000" step="0.01" value="12" required></label><label>Second person (h)<input type="number" name="second" min="0.01" max="100000" step="0.01" value="18" required></label><label>Delay (h)<input type="number" name="delay" min="0" max="100000" step="0.01" value="2" required></label></div>
+<button type="submit">Calculate finish time</button>
+<output aria-live="polite" aria-atomic="true"></output>
+</form>
+</section>
+<h2>When the problem runs backwards</h2>
+<p>A can finish a task in 10 hours. A and B work together for three hours, then A leaves. B needs another four hours to finish. How long would B take alone?</p>
+<p>Keep one column per worker. A contributes 3/10 of the task. B does the remaining 7/10 across seven hours, including the early overlap. B therefore does 1/10 per hour and would need 10 hours alone. Dividing 7/10 by four would silently discard B’s first three hours.</p>
+<h2>Test your model</h2>
+<p>Two scanners process separate pages at steady rates. One needs eight hours for the whole stack, the other needs six. The faster scanner stops after two hours of joint work. How much longer does the slower scanner need?</p>
+<details><summary>Check your calculation</summary>
+<p>Use 24 equal batches. In two hours the faster scanner does eight batches and the slower does six. Ten remain. At three per hour that takes 10/3 hours, or 3 hours 20 minutes. The total elapsed time is 5 hours 20 minutes. The wording asks only for the time after the stop.</p></details>
+<p>The method assumes neither worker blocks the other. If both scanners need the same operator to feed every page, you need the operator’s capacity before you can promise this finish time.</p>
+<p class="reading">Read <a href="/library.html#rates">the short work-rate lesson</a> or try <a href="/library.html#average">weighted means</a> when rates change. For more equation methods see <a href="https://openstax.org/books/elementary-algebra-2e/pages/8-8-solve-uniform-motion-and-work-applications">OpenStax, Elementary Algebra 2e, §8.8</a>.</p>
+</article>
+<nav class="wayback end-links" aria-label="Return links"><a href="/">← Home</a><a href="#main">Back to top ↑</a></nav>
+</main>
+  <footer class="w-full text-center py-8 px-4 text-xs text-slate-500 border-t border-white/10 mt-10 space-y-3 bg-[#020408]"><img src="/favicon.png" alt="" width="42" height="42" style="display:block;margin:0 auto 12px">
+    <div class="max-w-4xl mx-auto flex flex-wrap justify-center items-center gap-x-6 gap-y-2 text-[12px] text-slate-400 font-semibold">
+      <a href="/about.html" class="hover:text-amber-400 transition">About Us</a>
+      <span>•</span>
+      <a href="/contact.html" class="hover:text-amber-400 transition">Contact Us</a>
+      <span>•</span>
+      <a href="/privacy-policy.html" class="hover:text-amber-400 transition">Privacy Policy</a>
+      <span>•</span>
+      <a href="/terms-and-conditions.html" class="hover:text-amber-400 transition">Terms & Conditions</a>
+      <span>•</span>
+      <a href="/disclaimer.html" class="hover:text-amber-400 transition">Disclaimer</a>
+    </div>
+    <p class="text-[11px] text-slate-500">© 2026 ExamResizer. Independent study and application tools.</p>
+  </footer>
+<script src="/js/app.js"></script>
+</body></html>

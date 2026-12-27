@@ -27,8 +27,15 @@
   }
 
   const list = $('lessons');
-  let view = 'Recently added';
-  const views = {'Recently added':null,'Reading history':'time',Bookmarks:'saved','Revision tracker':'revision','Completed':'done'};
+  if (window.matchMedia('(max-width: 660px)').matches) {
+    for (const group of document.querySelectorAll('.chapter-groups details')) group.open = false;
+  }
+  const bank = $('studyBank');
+  // Chapter pages serve the complete static text. Keep the saved reader offline-capable.
+  if (bank) bank.replaceWith(bank.content);
+  $('study-tools').hidden = false;
+  let view = 'All lessons';
+  const views = {'All lessons':null,'Reading history':'time',Bookmarks:'saved','Revision tracker':'revision','Completed':'done'};
   const fields = ['Exam','Branch','Subject','Chapter','Topic'];
   const selects = fields.map(name => {
     const label = document.createElement('label');
@@ -64,8 +71,16 @@
     pathLine.textContent = path.slice(0,4).join(' / ');
     el.prepend(pathLine);
     const detail = el.querySelector('details');
+    const text = el.textContent.toLowerCase();
+    // Keep the searchable text but attach the worked steps only on first open.
+    const range = document.createRange();
+    range.selectNodeContents(detail);
+    range.setStartAfter(detail.querySelector('summary'));
+    const body = range.extractContents();
+    const reveal = () => { if (body.firstChild) detail.append(body); };
     detail.ontoggle = () => {
       if (detail.open) {
+        reveal();
         (state[id] ||= {}).time = Date.now();
         save();
         if (view === 'Reading history') render();
@@ -97,7 +112,7 @@
       el.scrollIntoView({block:'start'});
     });
     closeLesson.className = 'close-lesson';
-    entries.push({el,id,path,detail,toggles,searchText:el.textContent.toLowerCase()});
+    entries.push({el,id,path,detail,toggles,reveal,searchText:text});
   }
   const pager = document.createElement('div');
   pager.className='buttons';
@@ -150,14 +165,25 @@
   }
   function jump() {
     const match = entries.find(e=>'#'+e.id===location.hash);
-    if (!match) return;
-    view='Recently added';
+    if (!match) {
+      if (location.hash==='#study-plan') $('study-plan').open=true;
+      return;
+    }
+    view='All lessons';
     $('search').value='';
     render(selects.some(select => select.value) ? 0 : fields.length,match);
+    match.reveal();
     match.detail.open=true;
     match.el.scrollIntoView();
   }
   $('search').oninput=()=>{page=0;render();};
+  $('resetLessons').onclick=()=>{
+    page=0;
+    view='All lessons';
+    $('search').value='';
+    render(0);
+    $('search').focus();
+  };
   $('clearStudy').onclick=()=>{
     if (!confirm('Clear all library bookmarks, history and revision marks on this device?')) return;
     state={};
