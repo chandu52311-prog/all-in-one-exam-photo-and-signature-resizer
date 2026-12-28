@@ -1,6 +1,6 @@
 /**
  * ExamResizer Pro - Ultra-Fast Clean PDF Suite
- * 100% Client-Side Safe Operations (Zero Server Uploads)
+ * Document processing runs locally in the browser.
  * Tools: Compress, Merge, Img2PDF, PDF2Img, Split/Extract Pages
  */
 
@@ -205,7 +205,7 @@ const PDFSuite = {
       ws.innerHTML = `
         <div class="space-y-4">
           <div class="flex flex-wrap items-center justify-between gap-2">
-            <label class="text-xs font-bold text-white uppercase tracking-wider">Maximum File Size:</label>
+            <label class="text-xs font-bold text-white uppercase tracking-wider">Maximum File Size (1 KB = 1,000 bytes)</label>
             <div class="flex space-x-2 text-xs">
               ${[100, 200, 300].map(kb => `
                 <button type="button" onclick="PDFSuite.setCompressLimit(${kb})" id="limit-${kb}" aria-pressed="${this.targetLimitKb === kb}" class="px-2.5 py-1 rounded cursor-pointer ${this.targetLimitKb === kb ? 'bg-amber-400 text-black font-extrabold' : 'bg-white/5 border border-white/10 text-slate-300'}">${kb} KB</button>
@@ -284,7 +284,7 @@ const PDFSuite = {
           <div id="pdf-drop-box" tabindex="0" role="button" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click()}" onclick="document.getElementById('splitPdfInput').click()" class="border-2 border-dashed border-amber-400/40 hover:border-amber-300 rounded-xl p-6 sm:p-8 text-center cursor-pointer bg-white/[0.02] transition">
             <i data-lucide="scissors" class="w-9 h-9 text-amber-300 mx-auto mb-2"></i>
             <p class="text-sm font-semibold text-white break-all" id="pdf-file-label">Select a PDF to extract pages</p>
-            <p class="text-[11px] text-slate-400 mt-1">Extract specific pages (e.g., 1, 1-2, or 1,3-4) from a PDF</p>
+            <p class="text-[11px] text-slate-400 mt-1">Enter page numbers or ascending ranges. Pages follow your order. Repeats are included once.</p>
             <input type="file" id="splitPdfInput" class="hidden" accept="application/pdf,.pdf" onchange="PDFSuite.handleFileSelect(event)">
           </div>
           <div class="flex flex-wrap items-center gap-2">
@@ -299,6 +299,13 @@ const PDFSuite = {
       `;
     }
 
+    const pageChoice = document.getElementById('split-page-range') || document.getElementById('pdf2img-page-num');
+    if (pageChoice) pageChoice.addEventListener('input', () => {
+      this.invalidateCompression();
+      const button = document.getElementById('pdf-process-btn');
+      button.disabled = !this.uploadedFiles.length;
+      button.textContent = this.activeTool === 'split' ? 'Extract pages' : 'Save page as JPG';
+    });
     if (window.lucide) lucide.createIcons();
   },
 
@@ -327,17 +334,21 @@ const PDFSuite = {
     if (this.activeTool === 'compress' && files[0].size > this.maxCompressionInputBytes) {
       this.uploadedFiles = [];
       this.invalidateCompression();
+      document.getElementById('pdf-file-label').textContent = 'Choose a different PDF';
       if (inputEl) inputEl.value = '';
       alert(`Please select a PDF smaller than ${(this.maxCompressionInputBytes / (1024 * 1024)).toFixed(0)} MB for safe browser processing.`);
       return;
     }
     this.uploadedFiles = files;
+    const actionNames = {merge:'Merge PDFs', img2pdf:'Create A4 PDF', pdf2img:'Save page as JPG', split:'Extract pages'};
+    const process = document.getElementById('pdf-process-btn');
+    if (process && actionNames[this.activeTool]) process.textContent = actionNames[this.activeTool];
     this.invalidateCompression();
 
     const label = document.getElementById('pdf-file-label');
     if (label) {
       if (files.length === 1) {
-        const sz = (files[0].size / 1024).toFixed(1);
+        const sz = (files[0].size / 1000).toFixed(1);
         label.innerText = `Selected: ${files[0].name} (${sz} KB)`;
       } else {
         label.innerText = `Selected: ${files.length} Files ready to process`;
@@ -350,14 +361,15 @@ const PDFSuite = {
       if (files.length > 1) files.forEach((file, index) => {
         const row = document.createElement('div');
         row.className = 'truncate';
-        row.textContent = `${index + 1}. ${file.name} (${(file.size / 1024).toFixed(1)} KB)`;
+        row.textContent = `${index + 1}. ${file.name} (${(file.size / 1000).toFixed(1)} KB)`;
         listEl.append(row);
       });
     }
 
     const procBtn = document.getElementById('pdf-process-btn');
     if (procBtn) {
-      procBtn.disabled = false;
+      procBtn.disabled = this.activeTool === 'merge' && files.length < 2;
+      if (procBtn.disabled && label) label.innerText += ' · Select at least two PDFs together.';
       procBtn.className =
         'w-full py-3.5 rounded-xl luxury-action-btn text-black font-extrabold text-xs transition cursor-pointer flex items-center justify-center space-x-2';
     }
@@ -369,25 +381,23 @@ const PDFSuite = {
     const raw = String(rangeStr || '').trim();
     if (!raw || totalPages < 1) return [];
     const chosen = new Set();
+    // Validate the entire request. Returning a subset can omit a certificate.
+    for (const part of raw.split(',')) {
+      const match = /^(\d+)(?:\s*-\s*(\d+))?$/.exec(part.trim());
+      if (!match) return [];
+      const from = Number(match[1]);
+      const to = Number(match[2] ?? match[1]);
+      if (from < 1 || to < from || to > totalPages) return [];
+      for (let p = from; p <= to; p++) chosen.add(p - 1);
+    }
+    return [...chosen];
+  },
 
-    raw.split(',').forEach(part => {
-      const token = part.trim();
-      if (!token) return;
-      if (token.includes('-')) {
-        const [aRaw, bRaw] = token.split('-').map(s => parseInt(s.trim(), 10));
-        if (!Number.isInteger(aRaw) || !Number.isInteger(bRaw)) return;
-        const start = Math.max(1, Math.min(aRaw, bRaw));
-        const end = Math.min(totalPages, Math.max(aRaw, bRaw));
-        for (let p = start; p <= end; p++) chosen.add(p - 1);
-      } else {
-        const pageNum = parseInt(token, 10);
-        if (Number.isInteger(pageNum) && pageNum >= 1 && pageNum <= totalPages) {
-          chosen.add(pageNum - 1);
-        }
-      }
-    });
-
-    return Array.from(chosen).sort((a, b) => a - b);
+  beginConversion(button) {
+    const id = ++this.compressionRequestId;
+    this.clearDownloadResult();
+    button.disabled = true;
+    return () => this.compressionRequestId === id;
   },
 
   async normalizeImageForPdf(file, pdfDoc) {
@@ -400,7 +410,10 @@ const PDFSuite = {
         return await pdfDoc.embedPng(rawBuffer);
       } catch (_) {}
     }
-    if (isJpg) {
+    // pdf-lib embeds raw JPEG pixels without applying EXIF orientation.
+    // Decode camera images through the browser before placing them on A4.
+    const hasExif = isJpg && new TextDecoder('latin1').decode(new Uint8Array(rawBuffer,0,Math.min(rawBuffer.byteLength,65536))).includes('Exif');
+    if (isJpg && !hasExif) {
       try {
         return await pdfDoc.embedJpg(rawBuffer);
       } catch (_) {}
@@ -438,6 +451,9 @@ const PDFSuite = {
     const textPages = [];
     const pageMetrics = [];
     try {
+      if (pageCount > this.maxCompressionPages) {
+        throw new Error('PDFs with more than ' + this.maxCompressionPages + ' pages are not accepted.');
+      }
       for (let pageNumber = 1; pageNumber <= pageCount; pageNumber++) {
         const page = await pdf.getPage(pageNumber);
         const viewport = page.getViewport({ scale: 1 });
@@ -474,7 +490,7 @@ const PDFSuite = {
   },
 
   formatFileSize(bytes) {
-    return `${(bytes / 1024).toFixed(1)} KB (${bytes.toLocaleString('en-US')} bytes)`;
+    return `${(bytes / 1000).toFixed(1)} KB (${bytes.toLocaleString('en-US')} bytes)`;
   },
 
   showCompressionStatus(blob, statusText, downloadLabel) {
@@ -566,7 +582,7 @@ const PDFSuite = {
     if (!this.uploadedFiles[0] || !this.ensureLibs(false, true) || this.compressing) return;
     const file = this.uploadedFiles[0];
     const targetLimitKb = this.targetLimitKb;
-    const targetBytes = targetLimitKb * 1024;
+    const targetBytes = targetLimitKb * 1000;
     const requestId = ++this.compressionRequestId;
     const btn = document.getElementById('pdf-process-btn');
     const cancelBtn = document.getElementById('pdf-compression-cancel-btn');
@@ -646,7 +662,7 @@ const PDFSuite = {
       const metTarget = outputBytes !== null && outputSize <= targetBytes;
       const savedBytes = outputBytes === null ? 0 : file.size - outputSize;
       const reduction = file.size ? (savedBytes / file.size) * 100 : 0;
-      const meaningfulReduction = savedBytes >= 1024 && reduction >= 1;
+      const meaningfulReduction = savedBytes >= 1000 && reduction >= 1;
       let outputText = '';
 
       if (outputBytes && savedBytes > 0) {
@@ -672,7 +688,9 @@ const PDFSuite = {
       } else if (!metTarget) {
         note = `The target was not reached. The smaller alternative passed PDF structure and selectable-text checks, but automated checks cannot guarantee visual readability; inspect pages at 100% and 200% zoom before use.${result.quality ? ` Best selected image candidate: ${result.quality.dpi} DPI / JPEG quality ${result.quality.quality}.` : ''}`;
       } else {
-        note = `Target met${result.quality ? ` at ${result.quality.dpi} DPI / JPEG quality ${result.quality.quality}` : ' by lossless optimization'}. ${outputText}`;
+        note = result.stage === 'rgb-jpeg'
+          ? `Target met by converting one RGB image to JPEG at quality ${result.quality.quality}. Check fine lines and small print at high zoom. ${outputText}`
+          : `Target met${result.quality ? ` at ${result.quality.dpi} DPI / JPEG quality ${result.quality.quality}` : ' by lossless optimization'}. ${outputText}`;
       }
       if (result.losslessSkipped) {
         note += ' The separate lossless pass was unavailable; the selected adaptive output still passed validation.';
@@ -703,7 +721,7 @@ const PDFSuite = {
       );
       const downloadLabel = metTarget
         ? 'Download Compressed PDF'
-        : `Download Quality-Limited Alternative (${(outputSize / 1024).toFixed(1)} KB)`;
+        : `Download Quality-Limited Alternative (${(outputSize / 1000).toFixed(1)} KB)`;
       this.showCompressionStatus(
         allowDownload ? new Blob([outputBytes], { type: 'application/pdf' }) : null,
         statusText,
@@ -734,7 +752,7 @@ const PDFSuite = {
     if (!this.ensureLibs(true, false)) return;
 
     const btn = document.getElementById('pdf-process-btn');
-    btn.disabled = true;
+    const current = this.beginConversion(btn);
     btn.innerHTML = `<span>Merging Documents...</span>`;
 
     try {
@@ -742,10 +760,11 @@ const PDFSuite = {
       let addedPages = 0;
 
       for (const file of this.uploadedFiles) {
+        if (!current()) return;
         const fileBuffer = await file.arrayBuffer();
-        const pdf = await PDFLib.PDFDocument.load(fileBuffer, { ignoreEncryption: true });
+        const pdf = await PDFLib.PDFDocument.load(fileBuffer);
         const indices = pdf.getPageIndices();
-        if (!indices.length) continue;
+        if (!indices.length) throw new Error('Empty PDF');
         const copiedPages = await mergedPdf.copyPages(pdf, indices);
         copiedPages.forEach(page => {
           mergedPdf.addPage(page);
@@ -753,6 +772,7 @@ const PDFSuite = {
         });
       }
 
+      if (!current()) return;
       if (!addedPages) {
         alert('No readable pages found in selected PDFs.');
         return;
@@ -760,15 +780,17 @@ const PDFSuite = {
 
       const mergedBytes = await mergedPdf.save({ useObjectStreams: true });
       const blob = new Blob([mergedBytes], { type: 'application/pdf' });
+      if (!current()) return;
       this.showDownloadResult(
         blob,
         'examresizer.me_merge.pdf',
         `Merged ${this.uploadedFiles.length} PDFs (${addedPages} pages)`
       );
     } catch (err) {
-      console.error(err);
+      if (!current()) return;
       alert('Error merging PDFs. Check that files are valid unlocked PDFs.');
     } finally {
+      if (!current()) return;
       btn.disabled = false;
       btn.innerHTML = `<i data-lucide="layers" class="w-4 h-4"></i><span>Merge PDFs</span>`;
       if (window.lucide) lucide.createIcons();
@@ -778,12 +800,13 @@ const PDFSuite = {
   async processImagesToPdf() {
     if (!this.uploadedFiles.length || !this.ensureLibs(true, false)) return;
     const btn = document.getElementById('pdf-process-btn');
-    btn.disabled = true;
+    const current = this.beginConversion(btn);
     btn.innerHTML = `<span>Generating A4 PDF...</span>`;
 
     try {
       const pdfDoc = await PDFLib.PDFDocument.create();
       for (const file of this.uploadedFiles) {
+        if (!current()) return;
         const image = await this.normalizeImageForPdf(file, pdfDoc);
         const page = pdfDoc.addPage([595.28, 841.89]);
         const fitted = image.scaleToFit(550, 780);
@@ -797,15 +820,17 @@ const PDFSuite = {
 
       const pdfBytes = await pdfDoc.save({ useObjectStreams: true });
       const blob = new Blob([pdfBytes], { type: 'application/pdf' });
+      if (!current()) return;
       this.showDownloadResult(
         blob,
         'examresizer.me_img2pdf.pdf',
         `Generated A4 PDF with ${this.uploadedFiles.length} page(s)`
       );
     } catch (err) {
-      console.error(err);
+      if (!current()) return;
       alert('Error creating PDF from images.');
     } finally {
+      if (!current()) return;
       btn.disabled = false;
       btn.innerHTML = `<i data-lucide="file-check" class="w-4 h-4"></i><span>Create A4 PDF</span>`;
       if (window.lucide) lucide.createIcons();
@@ -815,25 +840,39 @@ const PDFSuite = {
   async processPdfToImg() {
     if (!this.uploadedFiles[0] || !this.ensureLibs(false, true)) return;
     const pageInp = document.getElementById('pdf2img-page-num');
-    const requestedPage = pageInp ? parseInt(pageInp.value, 10) : 1;
+    const requestedPage = pageInp?.valueAsNumber;
+    if (!Number.isSafeInteger(requestedPage) || requestedPage < 1) {
+      this.clearDownloadResult();
+      alert('Enter a whole page number starting at 1.');
+      pageInp?.focus();
+      return;
+    }
+    let pdf, canvas;
     const btn = document.getElementById('pdf-process-btn');
-    btn.disabled = true;
+    const current = this.beginConversion(btn);
     btn.innerHTML = `<span>Rendering Page to JPG...</span>`;
 
     try {
       const file = this.uploadedFiles[0];
       const arrayBuffer = await file.arrayBuffer();
-      const pdf = await pdfjsLib.getDocument({ isEvalSupported:false, data: new Uint8Array(arrayBuffer) }).promise;
-      const totalPages = pdf.numPages || 1;
-      const targetPage = Number.isInteger(requestedPage) && requestedPage >= 1 && requestedPage <= totalPages
-        ? requestedPage
-        : 1;
-      if (pageInp) pageInp.value = String(targetPage);
+      pdf = await pdfjsLib.getDocument({ isEvalSupported:false, data: new Uint8Array(arrayBuffer) }).promise;
+      if (!current()) return;
+      const totalPages = pdf.numPages;
+      if (requestedPage > totalPages) {
+        alert('Choose a page from 1 to ' + totalPages + '. No JPG was created.');
+        pageInp.focus();
+        return;
+      }
+      const targetPage = requestedPage;
 
       const page = await pdf.getPage(targetPage);
       const viewport = page.getViewport({ scale: 2.0 });
 
-      const canvas = document.createElement('canvas');
+      if (viewport.width * viewport.height > 32000000 || Math.max(viewport.width,viewport.height)>16384) {
+        alert('This page is too large to render at full resolution in this browser.');
+        return;
+      }
+      canvas = document.createElement('canvas');
       const ctx = canvas.getContext('2d');
       canvas.width = Math.max(1, Math.round(viewport.width));
       canvas.height = Math.max(1, Math.round(viewport.height));
@@ -841,18 +880,20 @@ const PDFSuite = {
       await page.render({ canvasContext: ctx, viewport }).promise;
       const blob = await this.canvasToBlobAsync(canvas, 'image/jpeg', 0.92);
 
-      canvas.width = 0;
-      canvas.height = 0;
 
+      if (!current()) return;
       this.showDownloadResult(
         blob,
         `examresizer.me_pdf2img_page_${targetPage}.jpg`,
         `Extracted Page ${targetPage} of ${totalPages} as JPG (${Math.round(viewport.width)}x${Math.round(viewport.height)}px)`
       );
     } catch (err) {
-      console.error(err);
-      alert('Could not render PDF to JPG.');
+      if (!current()) return;
+      alert('Could not render PDF to JPG. Choose a valid, unlocked PDF.');
     } finally {
+      if (canvas) canvas.width = canvas.height = 0;
+      if (pdf) await pdf.destroy().catch(() => {});
+      if (!current()) return;
       btn.disabled = false;
       btn.innerHTML = `<i data-lucide="download" class="w-4 h-4"></i><span>Save page as JPG</span>`;
       if (window.lucide) lucide.createIcons();
@@ -864,16 +905,17 @@ const PDFSuite = {
     const rangeInputEl = document.getElementById('split-page-range');
     const rangeInput = rangeInputEl ? rangeInputEl.value.trim() : '';
     const btn = document.getElementById('pdf-process-btn');
-    btn.disabled = true;
+    const current = this.beginConversion(btn);
     btn.innerHTML = `<span>Extracting Pages...</span>`;
 
     try {
       const file = this.uploadedFiles[0];
       const arrayBuffer = await file.arrayBuffer();
-      const srcDoc = await PDFLib.PDFDocument.load(arrayBuffer, { ignoreEncryption: true });
+      const srcDoc = await PDFLib.PDFDocument.load(arrayBuffer);
       const totalPages = srcDoc.getPageCount();
       const indices = this.parsePageIndices(rangeInput, totalPages);
 
+      if (!current()) return;
       if (!indices.length) {
         alert(`Invalid page range. This PDF has ${totalPages} page(s).`);
         return;
@@ -885,15 +927,17 @@ const PDFSuite = {
 
       const pdfBytes = await newPdf.save({ useObjectStreams: true });
       const blob = new Blob([pdfBytes], { type: 'application/pdf' });
+      if (!current()) return;
       this.showDownloadResult(
         blob,
         'examresizer.me_split.pdf',
         `Extracted ${indices.length} page(s)`
       );
     } catch (err) {
-      console.error(err);
-      alert('Error splitting PDF.');
+      if (!current()) return;
+      alert('Could not extract pages. Choose a valid, unlocked PDF.');
     } finally {
+      if (!current()) return;
       btn.disabled = false;
       btn.innerHTML = `<i data-lucide="file-minus" class="w-4 h-4"></i><span>Extract pages</span>`;
       if (window.lucide) lucide.createIcons();

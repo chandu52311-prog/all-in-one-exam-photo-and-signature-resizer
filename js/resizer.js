@@ -20,7 +20,9 @@ let currentMode = 'photo';
 let rawImage = null;
 let outputBlob = null;
 let outputUrl = null;
-let outputExceedsMax = false;
+let outputWarning = '';
+let renderVersion = 0;
+let fileVersion = 0;
 
 const $ = (id) => document.getElementById(id);
 
@@ -35,8 +37,8 @@ function selectedSpec() {
 function updateDownloadBtn() {
   const btn = $('downloadBtn');
   if (btn) {
-    btn.innerText = outputExceedsMax ? '⚠️ Download Anyway — Above Limit' : '📥 Download Resized File';
-    btn.style.background = outputExceedsMax ? '#d97706' : '#10b981';
+    btn.innerText = outputWarning ? '⚠️ Download Anyway — ' + outputWarning : '📥 Download Resized File';
+    btn.style.background = outputWarning ? '#d97706' : '#10b981';
     btn.disabled = false;
   }
 }
@@ -64,7 +66,10 @@ function resetOutput() {
     outputUrl = null;
   }
   outputBlob = null;
-  outputExceedsMax = false;
+  outputWarning = '';
+  $('outputImg').removeAttribute('src');
+  $('downloadBtn').disabled = true;
+  renderVersion++;
 }
 
 function updateUI() {
@@ -103,6 +108,8 @@ function updateUI() {
 }
 
 function clearSelectedImage() {
+  fileVersion++;
+  if (rawImage instanceof HTMLCanvasElement) releaseCanvas(rawImage);
   rawImage = null;
   const prev = $('inputPreview');
   if (prev) {
@@ -116,7 +123,10 @@ function clearSelectedImage() {
 }
 
 function setMode(mode) {
-  if (mode !== currentMode) clearSelectedImage();
+  if (mode !== currentMode) {
+    clearSelectedImage();
+    $('keepFullImage').checked = mode === 'sign';
+  }
   currentMode = mode;
   updateUI();
 }
@@ -133,14 +143,10 @@ function clampSourceImageIfHuge(img) {
   const tctx = tmp.getContext('2d');
   tctx.imageSmoothingEnabled = true;
   tctx.imageSmoothingQuality = 'high';
+  tctx.fillStyle = '#fff';
+  tctx.fillRect(0, 0, tw, th);
   tctx.drawImage(img, 0, 0, tw, th);
-  const clamped = new Image();
-  clamped.width = tw;
-  clamped.height = th;
-  clamped.src = tmp.toDataURL('image/jpeg', 0.95);
-  tmp.width = 0;
-  tmp.height = 0;
-  return clamped;
+  return tmp;
 }
 
 function drawToCanvas(img, w, h) {
@@ -153,18 +159,10 @@ function drawToCanvas(img, w, h) {
   ctx.imageSmoothingEnabled = true;
   ctx.imageSmoothingQuality = 'high';
 
-  const srcRatio = img.width / img.height;
-  const dstRatio = w / h;
-  let sx = 0, sy = 0, sw = img.width, sh = img.height;
-
-  if (srcRatio > dstRatio) {
-    sw = img.height * dstRatio;
-    sx = (img.width - sw) / 2;
-  } else {
-    sh = img.width / dstRatio;
-    sy = (img.height - sh) / 2;
-  }
-  ctx.drawImage(img, sx, sy, sw, sh, 0, 0, w, h);
+  const fit = $('keepFullImage').checked ? Math.min : Math.max;
+  const scale = fit(w / img.width, h / img.height);
+  const dw = img.width * scale, dh = img.height * scale;
+  ctx.drawImage(img, (w - dw) / 2, (h - dh) / 2, dw, dh);
   return canvas;
 }
 
@@ -203,8 +201,8 @@ async function compressToTarget(img, spec) {
       return { blob: initialBlob, w, h };
     }
 
-    let lo = 0.08;
-    let hi = 0.98;
+    let lo = 0;
+    let hi = 1;
     let bestUnderMax = null;
     let smallestSeen = initialBlob;
 
@@ -238,8 +236,7 @@ function initResizerEngine() {
       if (target && target.dataset.exam) {
         currentExam = target.dataset.exam;
         $('tabPhoto').disabled = EXAM_PRESETS[currentExam] === railwaySignature;
-        if (EXAM_PRESETS[currentExam] === railwaySignature) currentMode = 'sign';
-        updateUI();
+        setMode($('tabPhoto').disabled ? 'sign' : currentMode);
       }
     });
   });
@@ -254,40 +251,48 @@ function initResizerEngine() {
   const uploadBox = $('uploadBox');
   if (uploadBox) uploadBox.addEventListener('click', () => $('fileInput').click());
 
-  const fileInput = $('fileInput');
-  if (fileInput) {
-    fileInput.addEventListener('change', (e) => {
-      const file = e.target.files && e.target.files[0];
-      if (!file) return;
-      if (!file.type.startsWith('image/')) {
-        alert('Please select an image file (JPG, JPEG or PNG).');
-        e.target.value = '';
-        return;
-      }
-      const reader = new FileReader();
-      reader.onload = (ev) => {
-        const img = new Image();
-        img.onload = () => {
+  function selectImage(file) {
+    if (!file) return;
+    clearSelectedImage();
+    updateUI();
+    const request = fileVersion;
+    if (!['image/jpeg', 'image/png', 'image/webp'].includes(file.type)) {
+      alert('Please select a JPG, PNG or WebP image.');
+      return;
+    }
+    const fail = () => {
+      if (request === fileVersion) alert('Could not read this image. Please try another file.');
+    };
+    const reader = new FileReader();
+    reader.onerror = fail;
+    reader.onload = () => {
+      if (request !== fileVersion) return;
+      const img = new Image();
+      img.onerror = fail;
+      img.onload = () => {
+        if (request !== fileVersion) return;
+        try {
           rawImage = clampSourceImageIfHuge(img);
-          const prev = $('inputPreview');
-          if (prev) {
-            prev.src = ev.target.result;
-            prev.style.display = 'block';
-          }
-          const prompt = $('uploadPrompt');
-          if (prompt) prompt.style.display = 'none';
-          resetOutput();
-        };
-        img.onerror = () => alert('Could not read this image. Please try another file.');
-        img.src = ev.target.result;
+          $('inputPreview').src = reader.result;
+          $('inputPreview').style.display = 'block';
+          $('uploadPrompt').style.display = 'none';
+        } catch {
+          fail();
+        }
       };
-      reader.onerror = () => {
-        alert(`Failed to read "${file.name}". Please try again.`);
-      };
-      reader.readAsDataURL(file);
-      e.target.value = '';
-    });
+      img.src = reader.result;
+    };
+    reader.readAsDataURL(file);
   }
+
+  $('fileInput').addEventListener('change', e => selectImage(e.target.files[0]));
+  uploadBox.addEventListener('dragover', e => e.preventDefault());
+  uploadBox.addEventListener('drop', e => {
+    e.preventDefault();
+    selectImage(e.dataTransfer.files[0]);
+  });
+  $('keepFullImage').addEventListener('change', updateUI);
+  $('customSpec').addEventListener('input', updateUI);
 
   const genBtn = $('generateBtn');
   if (genBtn) {
@@ -296,6 +301,8 @@ function initResizerEngine() {
         alert('Please select an image first.');
         return;
       }
+      resetOutput();
+      const request = renderVersion;
       const originalText = genBtn.innerText;
       genBtn.disabled = true;
       genBtn.innerText = '⏳ Processing...';
@@ -304,29 +311,23 @@ function initResizerEngine() {
         const spec = selectedSpec();
         if (!spec) return;
         const result = await compressToTarget(rawImage, spec);
+        if (request !== renderVersion) return;
         if (!result || !result.blob) throw new Error('Compression failed');
 
-        resetOutput();
         outputBlob = result.blob;
-        outputExceedsMax = outputBlob.size > spec.maxKb * 1000;
+        const tooLarge = outputBlob.size > spec.maxKb * 1000;
+        const tooSmall = outputBlob.size < spec.minKb * 1000;
+        outputWarning = tooLarge ? 'Above Limit' : tooSmall ? 'Below Minimum' : '';
         outputUrl = URL.createObjectURL(outputBlob);
         const outImg = $('outputImg');
         if (outImg) outImg.src = outputUrl;
 
-        const kb = (outputBlob.size / 1000).toFixed(1);
+        const size = outputBlob.size + ' bytes · ' + result.w + '×' + result.h + ' px';
         const pill = $('verifiedPill');
-        if (pill) {
-          if (outputExceedsMax) {
-            pill.className = 'verified-pill warn';
-            pill.innerText = '⚠️ ' + kb + ' KB — above the ' + spec.maxKb + ' KB maximum. This file does not meet the selected size limit.';
-          } else if (outputBlob.size < spec.minKb * 1000) {
-            pill.className = 'verified-pill warn';
-            pill.innerText = '⚠️ ' + kb + ' KB — below the ' + spec.minKb + ' KB minimum. Try a sharper source photo.';
-          } else {
-            pill.className = 'verified-pill';
-            pill.innerText = '✅ ' + kb + ' KB | ' + result.w + '×' + result.h + ' px — Image Ready to Download';
-          }
-        }
+        pill.className = outputWarning ? 'verified-pill warn' : 'verified-pill';
+        pill.textContent = size + (tooLarge ? ' — above the ' + spec.maxKb + ' KB maximum. Try a simpler background.'
+          : tooSmall ? ' — below the ' + spec.minKb + ' KB minimum. Try a sharper original.'
+          : ' — within the selected size limits.');
         updateDownloadBtn();
         const card = $('outputCard');
         if (card) {
@@ -334,10 +335,12 @@ function initResizerEngine() {
           card.scrollIntoView({ behavior: window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block: 'center' });
         }
       } catch (err) {
-        alert('Something went wrong while resizing. Please try a different image.');
+        if (request === renderVersion) alert('Something went wrong while resizing. Please try a different image.');
       } finally {
-        genBtn.disabled = false;
-        genBtn.innerText = originalText;
+        if (request === renderVersion) {
+          genBtn.disabled = !selectedSpec();
+          genBtn.innerText = originalText;
+        }
       }
     });
   }
@@ -358,5 +361,3 @@ if (document.readyState === 'loading') {
 } else {
   initResizerEngine();
 }
-
-document.getElementById('customSpec').oninput = () => {resetOutput();updateUI();};

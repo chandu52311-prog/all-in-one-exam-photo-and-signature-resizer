@@ -74,6 +74,73 @@ function sendResult(requestId, result) {
   self.postMessage(message, transfer);
 }
 
+// Some lossless scans remain Flate streams even at the lowest DPI setting.
+// Only replace a single plain RGB image, keeping all text and vector objects.
+// Reject masks, indexed colour, predictors, custom decoding and extra keys.
+async function tryRgbImage(input, targetBytes, originalMetrics, pageCount) {
+  if (typeof OffscreenCanvas === 'undefined' || typeof DecompressionStream === 'undefined'
+      || !originalMetrics || pageCount !== 1) return null;
+  const pdf = await PDFLib.PDFDocument.load(input, { updateMetadata: false });
+  const { context } = pdf;
+  const key = PDFLib.PDFName.of;
+  const images = context.enumerateIndirectObjects().filter(([, obj]) =>
+    obj instanceof PDFLib.PDFRawStream && obj.dict.get(key('Subtype')) === key('Image'));
+  if (images.length !== 1) return null;
+  const [ref, image] = images[0];
+  const allowed = new Set(['Type', 'Subtype', 'Width', 'Height', 'BitsPerComponent',
+    'ColorSpace', 'Filter', 'Length'].map(k => key(k)));
+  const get = name => image.dict.get(key(name));
+  if (image.dict.keys().some(k => !allowed.has(k)) ||
+      get('Filter') !== key('FlateDecode') || get('ColorSpace') !== key('DeviceRGB') ||
+      get('BitsPerComponent')?.asNumber() !== 8) return null;
+  const width = get('Width')?.asNumber();
+  const height = get('Height')?.asNumber();
+  if (![width, height].every(n => Number.isInteger(n) && n > 0 && n <= 8192)
+      || width * height > 6000000) return null;
+
+  const rgb = new Uint8Array(width * height * 3);
+  const reader = new Blob([image.contents]).stream()
+    .pipeThrough(new DecompressionStream('deflate')).getReader();
+  let offset = 0;
+  try {
+    while (true) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      if (value.length > rgb.length - offset) return null;
+      rgb.set(value, offset);
+      offset += value.length;
+    }
+  } finally {
+    await reader.cancel();
+  }
+  if (offset !== rgb.length) return null;
+
+  const canvas = new OffscreenCanvas(width, height);
+  const ctx = canvas.getContext('2d', { alpha: false });
+  const rgba = ctx.createImageData(width, height);
+  for (let i = 0, j = 0; i < rgb.length; i += 3, j += 4) {
+    rgba.data[j] = rgb[i];
+    rgba.data[j + 1] = rgb[i + 1];
+    rgba.data[j + 2] = rgb[i + 2];
+    rgba.data[j + 3] = 255;
+  }
+  ctx.putImageData(rgba, 0, 0);
+  for (const quality of [88, 80, 72, 65]) {
+    const jpeg = await canvas.convertToBlob({ type: 'image/jpeg', quality: quality / 100 });
+    if (jpeg.type !== 'image/jpeg' || jpeg.size >= targetBytes) continue;
+    const replacement = context.stream(new Uint8Array(await jpeg.arrayBuffer()), {
+      Type: 'XObject', Subtype: 'Image', Width: width, Height: height,
+      ColorSpace: 'DeviceRGB', BitsPerComponent: 8, Filter: 'DCTDecode'
+    });
+    context.assign(ref, replacement);
+    const bytes = await pdf.save({ useObjectStreams: true });
+    if (bytes.length <= targetBytes && (await validateCandidate(bytes, originalMetrics, pageCount)).valid) {
+      return { outputBytes: bytes, quality };
+    }
+  }
+  return null;
+}
+
 async function compressPdf(request) {
   const input = new Uint8Array(request.inputBuffer);
   const originalSize = input.byteLength;
@@ -201,6 +268,17 @@ async function compressPdf(request) {
       && imageStats.by_action.skipped === imageStats.total
       && imageStats.deduplicated === 0;
     if (allImagesSkipped) break;
+  }
+
+  // Optional, guarded fallback. A missing codec must leave the best validated
+  // Gema result available, including the honest over-limit warning.
+  const rgb = await tryRgbImage(input, targetBytes, originalMetrics, pageCount).catch(() => null);
+  if (rgb) {
+    sendResult(requestId, {
+      kind: 'compressed', outputBytes: rgb.outputBytes, stage: 'rgb-jpeg',
+      quality: { quality: rgb.quality }, pageCount, losslessSkipped, rejectedCandidates
+    });
+    return;
   }
 
   sendResult(requestId, {

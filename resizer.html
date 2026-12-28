@@ -11,7 +11,7 @@
   <meta name="theme-color" content="#03060c">
 
 <title>Photo and signature resizer | ExamResizer</title>
-<meta name="description" content="Make a centre-cropped JPEG for your application. Your original stays on your device.">
+<meta name="description" content="Create a JPEG with a centre crop or keep the entire image with white margins. Your original stays on your device.">
 <link rel="canonical" href="https://www.examresizer.me/resizer.html">
 <meta property="og:title" content="Photo and signature resizer | ExamResizer">
 <meta property="og:image" content="https://www.examresizer.me/og-image.png">
@@ -26,7 +26,7 @@
 <header class="mast"><a href="/" class="wordmark"><img src="/favicon-192.png" width="46" height="46" alt="" style="margin-right:10px"> EXAM<span>RESIZER</span></a>
 <nav aria-label="Main"><a href="/library.html">Study Library</a><a href="/iq.html">Aptitude games</a><a href="/mock.html">Mock tests</a><a href="/pyq.html">Previous papers</a><a href="/resizer.html">Photo & signature</a><a href="/pdf.html">PDF tools</a></nav><button id="pwa-install-btn" class="hidden">Install</button>
 <details class="navmenu"><summary>Menu <span aria-hidden="true">☰</span></summary><nav aria-label="Mobile"><a href="/library.html">Study Library</a><a href="/iq.html">Aptitude games</a><a href="/mock.html">Mock tests</a><a href="/pyq.html">Previous papers</a><a href="/resizer.html">Photo & signature</a><a href="/pdf.html">PDF tools</a></nav></details></header>
-<main id="main"><nav class="wayback" aria-label="Page navigation"><a href="/">← Home</a><a href="#how-to">How to use ↓</a></nav><h1>Photo and signature resizer</h1><p class="lead">Make a centre-cropped JPEG for your application. Your original stays on your device.</p>
+<main id="main"><nav class="wayback" aria-label="Page navigation"><a href="/">← Home</a><a href="#how-to">How to use ↓</a></nav><h1>Photo and signature resizer</h1><p class="lead">Create a JPEG with a centre crop or keep the entire image with white margins. Your original stays on your device.</p>
 <noscript><style>#resizer-zone > :not(article,.field-guide,.guide-links,nav){display:none!important}</style><p class="guide-links">Resizing a file needs JavaScript. Use the worked size checks below or <a href="/exam-upload-guide.html">check your crop dimensions</a>.</p></noscript>
 <section id="resizer-zone" class="space-y-4">
 
@@ -68,14 +68,14 @@
         <span>Select a preset or enter the limits from your notification.</span>
       </div>
 
-      <input type="file" id="fileInput" accept="image/*" class="hidden">
-      <canvas id="cropCanvas" class="hidden"></canvas>
+      <label><input type="checkbox" id="keepFullImage"> Keep the whole image with white margins</label>
+      <input type="file" id="fileInput" accept="image/jpeg,image/png,image/webp" class="hidden">
 
       <div class="upload-frame" id="uploadBox" role="button" tabindex="0" aria-label="Select image" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click()}">
         <div class="flex flex-col items-center text-center p-4" id="uploadPrompt">
           <span class="text-4xl mb-2 filter drop-shadow" id="modeIcon">📷</span>
           <span class="text-sm font-bold text-white tracking-wide" id="uploadMainText">Tap or Drop Image Here</span>
-          <span class="text-[11px] text-slate-400 mt-1">Supports JPG, JPEG, PNG (Processed In-Browser Securely)</span>
+          <span class="text-[11px] text-slate-400 mt-1">Choose or drop a JPG, PNG or WebP. Processed on your device.</span>
         </div>
         <img id="inputPreview" alt="Input Preview" class="max-w-full max-h-full object-contain p-2 hidden rounded-xl">
       </div>
@@ -85,10 +85,10 @@
       </button>
 
       <div class="hidden flex flex-col items-center glass-card rounded-2xl p-5 border border-emerald-500/30" id="outputCard">
-        <div class="verified-pill" id="verifiedPill">✅ Matches Common Exam Format</div>
+        <div class="verified-pill" id="verifiedPill" role="status"></div>
         <img id="outputImg" class="max-w-full max-h-[220px] rounded-xl border-2 border-emerald-500 object-contain shadow-2xl" alt="Formatted Output">
         <button type="button" class="w-full py-3.5 mt-4 rounded-xl bg-gradient-to-r from-emerald-400 to-emerald-600 text-black font-black text-sm hover:brightness-110 transition shadow-lg cursor-pointer" id="downloadBtn">
-          📥 Download Exam-Ready File
+          Download resized file
         </button>
       </div>
 
@@ -100,10 +100,11 @@
 <p>RRB ALP CEN 01/2026 §13.5.1,
 JE 05/2025 FAQ,
 NTPC Graduate 06/2025 FAQ and
-Level 1 09/2025 §16.5.1 specify live photo capture. Use the portal camera at eye level, never a resized print. For your signature, scan joined handwriting in black ink on white at 100 DPI or higher. Centre it in the 35 × 20 mm box. JPEG minimum 140 × 60 px, 30–49 KB. Our 560 × 320 crop matches the box proportions. Check scan quality manually.</p>
+Level 1 09/2025 §16.5.1 specify live photo capture. Use the portal camera at eye level, never a resized print. For your signature, scan joined handwriting in black ink on white at 100 DPI or higher. Centre it in the 35 × 20 mm box. JPEG minimum 140 × 60 px, 30–49 KB. Our 560 × 320 canvas matches the box proportions. Check scan quality manually.</p>
 <p>Sources checked 14 December 2026. The preview cannot assess handwriting, background or identity. For SSC, UPSC, other IBPS and SBI cycles, JEE, NEET, other state commissions and PSU applications use custom limits only where file upload is allowed.</p>
 <p>For another exam or year, enter the dimensions from your active notice in Custom limits. A live camera requirement cannot be met with a saved file. The tool uses 1,000 bytes per KB.</p>
-<h2>Prevent a clipped signature</h2><p>When a square scan is cropped to 480 × 150, only the central 31.25% of its height survives. Centre the writing in a wide strip before selecting it. Inspect the edges after generating. If a file falls below the minimum even at maximum JPEG quality, use a sharper original.</p><h2>Measured example</h2><p>In Chromium, our <a href="/og-image.png">1,200 × 630 test graphic</a> (23,910 bytes) produced a 37,669-byte 350 × 450 JPEG and a 34,537-byte 480 × 150 JPEG. These are size tests only. The graphic is unsuitable for an application. A JPEG can be larger than a simple PNG even after resizing, so check bytes as well as pixels.</p></article></section>
+<h2>Prevent a clipped signature</h2><p>A centre crop from a square scan to 480 × 150 keeps only 150 ÷ 480 = 31.25% of the original height. Signature mode keeps the whole image by default. Trim excess space around the handwriting first so the ink stays large and legible. Check both ends of the line in the preview. If your notice requires a tightly framed portrait, leave the white margins option off for photos.</p>
+<h2>Check a borderline file</h2><p>For a 10–20 KB range, 9,999 bytes is too small even though it rounds to 10.0 KB. A file of 20,001 bytes is too large. If the highest JPEG quality still gives a file below the minimum, try a sharper scan. If the size fits, check the face, ink and any required name strip separately. The tool cannot judge portal acceptance.</p></article></section>
 <section class="field-guide" id="how-to" aria-labelledby="guide-title">
 <span class="guide-label">How to use this page</span>
 <h2 id="guide-title">Make a portal-ready photo or signature</h2>
